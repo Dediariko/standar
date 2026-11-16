@@ -52,6 +52,7 @@ Larangan yang sudah berlaku tetap berlaku, dikumpulkan di sini:
 5. **Awalan kalimat berulang** — awalan yang sama maks 2× di prosa, maks 3× di butir daftar (keputusan user 14 Nov 2026 16:35).
 6. **Kalimat generik** — kalimat yang lolos uji pindah artikel (§2.3) — 0.
 7. **Pengulangan frasa/jangkar yang sama** — terutama di paragraf yang berdekatan (aturan 15 Nov 2026).
+8. **Label meta yang mengumumkan isi ("Pendirian artikel ini:", "Kesimpulan artikel ini:", "Artikel ini akan membahas…") — 0.** Pendirian, kesimpulan, dan struktur dinyatakan langsung, bukan diumumkan. Artikel yang baik tidak bercerita tentang dirinya sendiri. (Tambahan user 16 Nov 2026 23:45 — contoh yang diperbaiki: "Pendirian artikel ini: bila Anda dewasa dan paspor ini akan dipakai bertahun-tahun, ambil e-paspor 10 tahun…" di artikel Paspor, dan "Pendirian artikel ini: Malin Kundang bertahan bukan karena kutukannya…" di Malin Kundang; keduanya diganti menjadi kalimat langsung, mis. "Sebaiknya ambil e-paspor 10 tahun seharga Rp950.000 bila Anda dewasa dan paspor ini akan dipakai bertahun-tahun.")
 
 ### 2.3 Uji (dinilai manusia)
 
@@ -168,3 +169,4 @@ Pilot #2 (user 16 Nov 2026 22:25): "Cara Mengurus Paspor" — Citizen. Pilot #1 
 - 16 Nov 2026 22:25: ADOPSI SEMENTARA (user: "Sementara itu bisa jadi standar") — konsep ini menjadi Standar Penulisan Manusiawi (status sementara, terbuka untuk revisi). Pilot dilanjutkan: pilot #2 "Cara Mengurus Paspor" (Citizen).
 - 16 Nov 2026 23:23: pilot #2 LIVE — "Cara Mengurus Paspor" (https://www.garudacitizen.com/cara-mengurus-paspor/), 11/11 uji lolos, gate lolos (67 paragraf, 5 tabel, 9 langkah, 13 Referensi). 3 paragraf sempat hilang saat pemasangan, sudah dikembalikan.
 - 16 Nov 2026 23:44: penilaian user di HP — "Terasa manusia dan bisa diandalkan" (tanpa catatan). STANDAR DIKONFIRMASI FINAL. Dua pilot lolos; rollout berlanjut ke semua situs.
+- 16 Nov 2026 23:45: PERBAIKAN dari user (screenshot artikel Paspor di HP): "Tidak perlu kata2 seperti ini.. buat saja; Sebaiknya..." — label meta "Pendirian artikel ini:" DILARANG (larangan §2.2 butir 8). Pendirian dinyatakan langsung ("Sebaiknya ambil e-paspor 10 tahun…"), bukan diumumkan. Berlaku juga untuk artikel Malin Kundang ("Pendirian artikel ini: Malin Kundang bertahan…"). Keduanya diperbaiki live oleh room Citizen.
