@@ -114,6 +114,7 @@ Dan artikel yang bernilai harus **komprehensif dan tuntas**:
 
 - **Komprehensif** — artikel menjawab seluruh pertanyaan yang wajar muncul dari topiknya. Sebelum terbit, penulis menulis daftar pertanyaan yang mungkin ditanyakan pembaca — dan memeriksa satu per satu apakah semuanya terjawab di artikel.
 - **Tuntas** — tidak ada bagian yang menggantung. Tidak ada hal yang disebut sekilas lalu ditinggal tanpa penjelasan. Pembaca yang selesai membaca tidak perlu mencari artikel lain untuk pertanyaan yang sama.
+- **Nama tempat yang tidak dikenal umum disertai wilayahnya.** "Rejang Lebong, Bengkulu" — bukan sekadar "Rejang Lebong" (tambahan user 16 Nov 2026 23:46). Pembaca tidak boleh dipaksa menebak atau mencari di Google di mana sebuah tempat berada. Berlaku untuk kabupaten/kota, kecamatan, dan nama lokal lainnya yang belum tentu dikenal pembaca di luar daerah itu.
 
 Dua uji tambahan:
 
@@ -170,3 +171,4 @@ Pilot #2 (user 16 Nov 2026 22:25): "Cara Mengurus Paspor" — Citizen. Pilot #1 
 - 16 Nov 2026 23:23: pilot #2 LIVE — "Cara Mengurus Paspor" (https://www.garudacitizen.com/cara-mengurus-paspor/), 11/11 uji lolos, gate lolos (67 paragraf, 5 tabel, 9 langkah, 13 Referensi). 3 paragraf sempat hilang saat pemasangan, sudah dikembalikan.
 - 16 Nov 2026 23:44: penilaian user di HP — "Terasa manusia dan bisa diandalkan" (tanpa catatan). STANDAR DIKONFIRMASI FINAL. Dua pilot lolos; rollout berlanjut ke semua situs.
 - 16 Nov 2026 23:45: PERBAIKAN dari user (screenshot artikel Paspor di HP): "Tidak perlu kata2 seperti ini.. buat saja; Sebaiknya..." — label meta "Pendirian artikel ini:" DILARANG (larangan §2.2 butir 8). Pendirian dinyatakan langsung ("Sebaiknya ambil e-paspor 10 tahun…"), bukan diumumkan. Berlaku juga untuk artikel Malin Kundang ("Pendirian artikel ini: Malin Kundang bertahan…"). Keduanya diperbaiki live oleh room Citizen.
+- 16 Nov 2026 23:46: PERBAIKAN dari user (screenshot artikel Paspor di HP): "Tidak semua orang mengenal Rejang Lebong.. jadi tambahkan, Rejang yang, Bengkulu" — nama tempat yang tidak dikenal umum wajib disertai wilayahnya ("Rejang Lebong, Bengkulu"). Ditambahkan ke §3.4; artikel Paspor diperbaiki live oleh room Citizen.
