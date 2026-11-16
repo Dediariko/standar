@@ -1,6 +1,6 @@
 # Standar Penulisan yang Manusiawi
 
-**Status: STANDAR — DISETUJUI user 16 Nov 2026 22:24 ("Terasa manusia, lanjutkan" — dengan catatan: "Tapi belum begitu yakin"). Standar ini ADOPSI dari konsep; ia tetap terbuka untuk revisi — penilaian user di HP tetap menjadi uji terakhir untuk tiap artikel.**
+**Status: STANDAR — FINAL, disetujui user 16 Nov 2026 23:44. Dua pilot lolos: #1 Malin Kundang (22:24, "Terasa manusia, lanjutkan" dengan catatan "belum begitu yakin") dan #2 Cara Mengurus Paspor (23:44, "Terasa manusia dan bisa diandalkan" — tanpa catatan). Standar tetap terbuka untuk revisi bila penilaian user di HP menemukan kekurangan — penilaian user tetap menjadi uji terakhir untuk tiap artikel.**
 **Peminta: user 16 Nov 2026 21:14 — "kita perlu membuat konsep standar penulisan yang manusiawi. Tidak terpola dan bernilai tinggi."**
 
 ## 0. Kedudukan konsep ini
@@ -153,7 +153,7 @@ Satu-satunya yang BERUBAH: mulai konsep ini, "lolos checker paragraf" dan "lolos
 
 1. **Konsep ini (sekarang).** Ditulis sebagai DRAF. User menilai: apakah tesisnya benar, apakah larangan dan ujinya cukup, apa yang kurang.
 2. **Pilot — 1 artikel per situs.** Satu artikel baru di tiap situs ditulis dengan konsep ini (bentuk bebas, larangan + uji dipenuhi). User menilai di HP: terasa manusia dan bernilai, atau masih AI banget.
-3. **Adopsi sebagai standar — SELESAI 16 Nov 2026 22:25 (user: "Sementara itu bisa jadi standar").** Konsep ini menjadi "Standar Penulisan Manusiawi" (status sementara — tetap terbuka untuk revisi; penilaian user di HP tetap menjadi uji terakhir). Masuk repo `standar` di GitHub (root: `standar-penulisan-manusiawi.md`), dikirim ke semua room, dan ditambahkan ke checklist gate QC (uji §2.3 dan §3 sebagai cek manual).
+3. **Adopsi sebagai standar — SELESAI 16 Nov 2026 22:25 (user: "Sementara itu bisa jadi standar"), DIKONFIRMASI FINAL 23:44 (pilot #2 lolos tanpa catatan).** Konsep ini menjadi "Standar Penulisan Manusiawi" — masuk repo `standar` di GitHub (root: `standar-penulisan-manusiawi.md`), dikirim ke semua room, dan ditambahkan ke checklist gate QC (uji §2.3 dan §3 sebagai cek manual).
 4. **Rollout.** Semua artikel baru memakai standar ini. Artikel lama yang sudah terbit diperbaiki gayanya saat di-refresh, bukan ditulis ulang sekaligus.
 5. **Sapuan arsip (nanti).** Setelah standar terbukti di artikel baru, QC mengaudit arsip lama dengan uji yang sama — dimulai dari 5 artikel paling "AI banget", seperti rencana Fase 1 strategi QC.
 
@@ -166,3 +166,5 @@ Pilot #2 (user 16 Nov 2026 22:25): "Cara Mengurus Paspor" — Citizen. Pilot #1 
 - 16 Nov 2026 21:51: pilot #1 LIVE — "Malin Kundang" (https://www.garudacitizen.com/malin-kundang/), 11/11 uji lolos, gate live lolos, infografis "Lima Babak" (Gemini) ditambahkan 22:19.
 - 16 Nov 2026 22:24: penilaian user di HP — "Terasa manusia, lanjutkan" + "Tapi belum begitu yakin". Pilot lolos dengan catatan.
 - 16 Nov 2026 22:25: ADOPSI SEMENTARA (user: "Sementara itu bisa jadi standar") — konsep ini menjadi Standar Penulisan Manusiawi (status sementara, terbuka untuk revisi). Pilot dilanjutkan: pilot #2 "Cara Mengurus Paspor" (Citizen).
+- 16 Nov 2026 23:23: pilot #2 LIVE — "Cara Mengurus Paspor" (https://www.garudacitizen.com/cara-mengurus-paspor/), 11/11 uji lolos, gate lolos (67 paragraf, 5 tabel, 9 langkah, 13 Referensi). 3 paragraf sempat hilang saat pemasangan, sudah dikembalikan.
+- 16 Nov 2026 23:44: penilaian user di HP — "Terasa manusia dan bisa diandalkan" (tanpa catatan). STANDAR DIKONFIRMASI FINAL. Dua pilot lolos; rollout berlanjut ke semua situs.
