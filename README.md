@@ -5,6 +5,7 @@ Kumpulan standar penulisan, media, dan infografis untuk semua website yang dikel
 ## Isi
 
 - `AGENTS.md` — riwayat semua aturan: pelajaran dan keputusan user, lengkap dengan tanggal dan sumber perintahnya.
+- `standar-antrean-posting.md` — standar antrean posting: setiap situs selalu punya artikel siap posting, lengkap dengan media pendukung; antrean tidak boleh kosong (berlaku semua situs kecuali Sora).
 - `garuda-blog/` — standar artikel SEO & link building, standar media pendukung (berlaku semua situs), aturan artikel statistik, standar media artikel statistik, standar review SEO tools.
 - `garuda-website/` — standar refresh artikel SEO & link building.
 - `garuda-citizen/` — format artikel abadi, format opini gaya Dahlan.
@@ -24,4 +25,4 @@ Kumpulan standar penulisan, media, dan infografis untuk semua website yang dikel
 
 - Dokumen Sora adalah dokumen klien (Yudha yang memutuskan) — jangan diubah tanpa persetujuan klien.
 - Standar ini bukan izin untuk mengubah situs — perubahan live di website tetap butuh persetujuan user.
-- Terakhir diperbarui: 16 November 2026 (ralat infografis statis tetap dipasang, warna branding per situs, Referensi tanpa URL mentah panjang).
+- Terakhir diperbarui: 23 November 2026 (standar antrean posting ditambahkan).

@@ -1,0 +1,89 @@
+# Standar Antrean Posting — Tidak Boleh Kosong
+
+**Status: STANDAR — ditetapkan pemilik 23 Nov 2026 16:40, disusun 16:45. Berlaku semua situs kecuali Sora.**
+**Peminta: pemilik 23 Nov 2026 16:40 — "Buat aturan... Setiap situs harus selalu ada artikel siap posting. Lengkap dengan media pendukung." dan 16:41 — "Jadi harus selalu ada plan yang dibuat.."**
+
+## 0. Asal
+
+Aturan ini lahir dari teguran pemilik di chat Garuda Website, 23 Nov 2026 16:39: ketujuh draf Batch B-2 "seharusnya sudah jadi jika Anda tidak menunggu" — batch berikut ditahan sampai gate batch ini selesai, padahal bisa jalan paralel. Pemilik menambahkan: "Anda harus selalu ada artikel siap posting setiap saat."
+
+Pelajaran yang diambil: menunggu adalah bentuk antrean kosong yang tersembunyi. Antrean yang sehat tidak menunggu satu tahap selesai sebelum tahap berikutnya dimulai.
+
+## 1. Tesis
+
+**Situs yang hidup adalah situs yang selalu punya sesuatu untuk diterbitkan besok.**
+
+- Pembaca tidak melihat antrean — mereka melihat situs yang berhenti terbit.
+- Satu artikel yang tertunda karena menunggu gate sama buruknya dengan tidak ada artikel sama sekali.
+- Karena itu satu kalimat menjadi inti seluruh standar ini: **antrean posting tidak boleh kosong, kapan pun, di situs mana pun.**
+
+Standar ini tidak memotong gate QC dan tidak menurunkan kualitas. Kecepatan datang dari jalur yang berjalan bersamaan, bukan dari tahap yang dilewati.
+
+## 2. Aturan
+
+### 2.1 Prinsip
+
+Setiap situs selalu punya artikel siap posting. Antrean tidak boleh kosong, kapan pun.
+
+### 2.2 Definisi "siap posting"
+
+Sebuah artikel disebut siap posting bila ketiganya terpenuhi:
+
+1. Draf lolos checker aturan paragraf (0 pelanggaran).
+2. Media pendukung lengkap — featured + infografik/screenshot sesuai standar media situs itu.
+3. Lolos gate draf QC.
+
+Artikel tanpa media lengkap BUKAN siap posting — media adalah bagian dari "selesai", bukan tambahan belakangan.
+
+### 2.3 Stok minimum
+
+- Minimum **3 artikel siap posting per situs**, target 5.
+- Bila stok di bawah 3, room langsung menulis — tanpa menunggu perintah.
+
+### 2.4 Plan selalu ada
+
+- Daftar artikel berikutnya (judul + urutan) selalu tersedia sebelum stok habis.
+- Plan dibuat selagi batch berjalan, bukan sesudahnya.
+- Plan adalah bahan bakar antrean: tanpa plan, penulisan baru dimulai dari nol dan antrean pasti kosong.
+
+### 2.5 Paralel tiga jalur
+
+Penulisan, gate, dan pemasangan adalah tiga jalur yang jalan bersamaan — bukan tiga tahap yang saling menunggu:
+
+- Penulisan batch berikut dimulai begitu batch sebelumnya **masuk** gate, bukan menunggu verdict gate itu.
+- Gate draf, pembuatan media, dan pemasangan berjalan di jalurnya masing-masing.
+- Artikel yang menunggu verdict gate tidak menghentikan penulisan artikel berikutnya.
+
+### 2.6 Batas paralel
+
+- Pemasangan maks 3 artikel berbeda sekaligus.
+- Tidak pernah dua tugas pada artikel yang sama.
+- Satu tugas browser per situs dalam satu waktu (trio Digital Bordir / Digital Sablon / Pusat Bordir: satu tugas browser untuk ketiganya dalam satu waktu).
+
+### 2.7 Gate tetap berlaku
+
+- Tidak ada artikel terbit sebelum lolos gate draf + gate live QC.
+- Kecepatan tidak boleh memotong gate. Artikel yang gagal gate diperbaiki dan masuk antrean lagi — bukan diterbitkan apa adanya.
+
+### 2.8 Laporan stok
+
+- Setiap laporan status room mencantumkan stok antrean dalam tiga angka: siap posting / dalam gate / sedang ditulis.
+- Bila stok di bawah minimum, laporan menyebut rencana pengisiannya.
+- Chat utama memantau stok dari laporan tiap room.
+
+### 2.9 Pengecualian
+
+- **Sora tidak ikut aturan ini** — Sora situs klien; keputusan isi dan jadwal di tangan Yudha (ralat pemilik 23 Nov 2026 16:42, "Sora tidak").
+
+## 3. Mengapa aturan ini efektif dan efisien
+
+Efektif karena ia memakai angka, bukan perasaan: minimum 3, target 5, dan tiga angka stok di tiap laporan membuat "antrean kosong" langsung terlihat — tidak ada lagi antrean yang kosong diam-diam.
+
+Efisien karena ia memisahkan tiga jalur: penulis tidak menunggu pemeriksa, pemeriksa tidak menunggu pemasang, dan pemasang tidak menunggu penulis. Satu-satunya yang menunggu adalah artikel yang memang sedang digate — bukan orangnya.
+
+## 4. Riwayat
+
+- 23 Nov 2026 16:40 — ditetapkan pemilik ("Buat aturan... Setiap situs harus selalu ada artikel siap posting. Lengkap dengan media pendukung."); 16:41 — "Jadi harus selalu ada plan yang dibuat.."
+- 23 Nov 2026 16:42 — pengecualian Sora ("Sora tidak").
+- 23 Nov 2026 16:45 — disusun sebagai standar 9 butir atas permintaan pemilik ("Bagaimana agar aturan ini efektif dan efesien? Susun aturannya.."); disampaikan ke room Garuda, Citizen, Sumber Backlink, PBN, Trio, Bengkulu.
+- 23 Nov 2026 — diterbitkan di repo ini sebagai `standar-antrean-posting.md`.
