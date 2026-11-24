@@ -89,6 +89,12 @@ Penulisan, gate, dan pemasangan adalah tiga jalur yang jalan bersamaan — bukan
 - Minimum 3 tetap berlaku sebagai batas bawah.
 - Batas paralel (2.6) dan gate QC (2.7) tetap berlaku.
 
+### 2.12 Menunggu keputusan — tanyakan lagi, kerjakan yang lain dulu
+
+- Bila ada pekerjaan yang menunggu keputusan pemilik, room mengambil inisiatif menanyakannya kembali — jangan dibiarkan menggantung tanpa ditanyakan.
+- Sementara menunggu keputusan, tidak ada jeda kosong: kerjakan pekerjaan lain terlebih dahulu.
+- Keputusan yang menunggu tetap tercatat di daftar pending tiap laporan status, sampai diputuskan.
+
 ## 3. Mengapa aturan ini efektif dan efisien
 
 Efektif karena ia memakai angka, bukan perasaan: minimum 3, tanpa batas atas, dan tiga angka stok di tiap laporan membuat "antrean kosong" langsung terlihat — tidak ada lagi antrean yang kosong diam-diam.
@@ -102,3 +108,4 @@ Efisien karena ia memisahkan tiga jalur: penulis tidak menunggu pemeriksa, pemer
 - 23 Nov 2026 16:45 — disusun sebagai standar 9 butir atas permintaan pemilik ("Bagaimana agar aturan ini efektif dan efesien? Susun aturannya.."); disampaikan ke room Garuda, Citizen, Sumber Backlink, PBN, Trio, Bengkulu.
 - 23 Nov 2026 — diterbitkan di repo ini sebagai `standar-antrean-posting.md`.
 - 24 Nov 2026 22:47–23:04 — ditegaskan pemilik: "Setiap ada kesempatan.. artikel stok langsung di posting dan buat stok baru", "Jangan menunggu", "Artikel stok. Harus selalu ada.", "Untuk seluruh situs", "Dan langsung eksekusi saat ada kesempatan. Tidak boleh ada yang menunggu.", "Buat stok sebanyak-banyaknya. Tidak ada limit.", "Saya tidak mau ada yang berhenti." → butir 2.10 (jangan menunggu) dan 2.11 (tanpa limit); disampaikan ke room Garuda, PBN, Trio, Citizen, Bengkulu.
+- 24 Nov 2026 23:06 — ditambahkan pemilik: "Jika ada yang menunggu keputusan saya, buat inisiatif untuk menanyakan kembali. Dan jangan ada jeda kosong. Sementara menunggu, dapat mengerjakan yang lain terlebih dahulu." → butir 2.12 (menunggu keputusan); disampaikan ke room Garuda, PBN, Trio, Citizen, Bengkulu.
