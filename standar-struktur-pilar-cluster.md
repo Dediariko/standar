@@ -30,13 +30,13 @@ Pilar (topik luas niche — 1 per niche/blog)
 | Pilar | Panduan lengkap topik luas niche; jawaban atas semua pertanyaan dasar pemula | Topik luas (bukan satu kata kunci) | 1 per niche/blog |
 | Artikel Statistik | Angka-angka niche: pemain/pengguna, volume, harga, peringkat, tren, keamanan — semua dari sumber resmi/primer yang terverifikasi | — (judul statistik + tahun) | 1 per niche/blog |
 | Cluster | Artikel mendalam atas satu aspek pilar | SATU kata kunci MEDIUM | 10–12 per pilar |
-| Sub-cluster | Artikel sempit atas satu rincian cluster induknya | SATU kata kunci LONG-TAIL, lebih spesifik dari kata kunci medium cluster induknya | 2–3 per cluster |
+| Sub-cluster | Artikel yang menarget SATU kata kunci LONG-TAIL dan mendukung topik di artikel cluster induknya | SATU kata kunci LONG-TAIL, lebih spesifik dari kata kunci medium cluster induknya | 2–3 per cluster |
 
 ## 4. Aturan kata kunci
 
 1. **Riset dulu, bukan karangan.** Keberadaan tiap kata kunci (medium maupun long-tail) diverifikasi lewat pencarian web — kueri itu memang dicari orang.
 2. **Satu cluster = satu kata kunci medium. Satu sub-cluster = satu kata kunci long-tail.** Tidak ada dua artikel menarget kata kunci yang sama.
-3. **Long-tail harus lebih spesifik dari medium induknya.** Sub-cluster menjawab rincian dari cluster induknya, bukan topik baru yang lepas.
+3. **Definisi sub-cluster.** Sub-cluster adalah artikel yang menargetkan SATU kata kunci long-tail, dan fungsinya mendukung topik di artikel cluster induknya — ia memperdalam dan menjawab satu rincian dari topik cluster itu, bukan topik baru yang lepas. Long-tail-nya harus lebih spesifik dari kata kunci medium cluster induknya.
 4. **Jujur soal angka.** Volume pencarian, KD, dan CPC ditulis "belum terverifikasi" bila tidak ada alat yang memverifikasinya. Jangan tulis angka dari kepala.
 5. **Bahasa mengikuti blog.** Kata kunci dalam bahasa blog itu (blog Inggris → kata kunci Inggris).
 
@@ -95,3 +95,4 @@ Standar media yang lengkap juga berlaku untuk tiap artikel (pilar, cluster, maup
 - 25 Nov 2026 ~05:05 — Struktur ini disusun menjadi dokumen standar baku ini.
 - 25 Nov 2026 ~05:06 — "Artikel komprehensif, lengkap dan tuntas": tiap artikel harus komprehensif, lengkap, dan tuntas atas topiknya; panjang mengikuti kelengkapan.
 - 25 Nov 2026 ~05:07 — "Standar media yang lengkap juga berlaku": standar media lengkap (format WebP, jenis infografik dari pesan, motion, tangkapan bukti, foto asli, produksi paralel + batch) berlaku untuk tiap artikel pilar/cluster/sub-cluster.
+- 25 Nov 2026 ~17:17 — Definisi sub-cluster dipertegas atas perintah pemilik: sub-cluster adalah artikel yang menargetkan SATU kata kunci long-tail, dan fungsinya mendukung topik di artikel cluster induknya (memperdalam satu rincian dari topik cluster itu, bukan topik baru yang lepas).
