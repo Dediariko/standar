@@ -1,6 +1,6 @@
 # Standar Artikel SEO untuk PBN
 
-**Status: DRAF R&D — 26 November 2026.**
+**Status: BERLAKU di room PBN — diterapkan 26 November 2026 atas perintah pemilik.**
 **Disusun oleh:** Divisi R&D, dari standar yang sudah berlaku + artikel hub "Apa Itu SEO?" (draf e13e6502, lolos light re-gate 0, 26 Nov 2026).
 **Ruang lingkup:** artikel bertopik SEO yang terbit di situs PBN. Bukan standar Garuda Website (sudah punya standar sendiri, 14 Nov 2026) — standar ini mengadaptasinya untuk PBN.
 **Berlaku untuk:** artikel baru dan refresh. Gate QC berlaku penuh; R&D tidak menerbitkan atau mengubah artikel sendiri.
@@ -266,6 +266,7 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 
 - 26 Nov 2026 — Draf R&D v1. Disusun sesudah artikel hub "Apa Itu SEO?" lolos light re-gate 0 dan sesudah riset awal bidang algoritma Google + backlink selesai. Menunggu keputusan pemilik: berlaku sebagai standar PBN, atau perlu diubah dulu.
 - 26 Nov 2026 — v1.1. Tiga artikel sumber Garuda dibaca dari halaman live dan diadopsi selektif (§0 butir 8–10): alur sembilan langkah, kata kunci + search intent (§5.6–5.7), judul meta/H1/URL (§5.5), alt + optimasi gambar (§7.1), tautan otoritas (§6.2), fakta AI baru (§4.2), butir checklist baru (§11). Yang tidak diambil dicatat di §13.
+- 26 Nov 2026 — Diterapkan di room PBN atas perintah pemilik ("Terapkan di room PBN").
 - Perubahan berikutnya dicatat di sini dengan tanggal + siapa yang memutuskan.
 
 ## 13. Yang sengaja TIDAK diambil dari ketiga artikel sumber
