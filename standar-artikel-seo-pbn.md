@@ -132,7 +132,7 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 - **Judul meta 15–40 karakter disarankan, maks ~60.** Judul meta dan H1 adalah dua judul yang berbeda: judul meta tampil di hasil pencarian, H1 tampil di halaman. Keduanya harus memuat kata kunci target, tapi susunannya boleh berbeda. Tiap halaman punya judul yang unik — judul yang sama di halaman berbeda membuat Google menampilkan judul alternatif.
 - **H1:** hanya satu per artikel; unik; pakai kata tanya ("bagaimana", "mengapa", "apa", "di mana"), angka ("10 teratas", "5 terbaik"), dan power word secukupnya. H1 harus menjelaskan isi badan — bila H1 dan badan tidak nyambung, Google menilainya sebagai kualitas konten rendah. Judul panduan/petunjuk dan judul daftar cenderung mendapat lebih banyak tautan dan trafik (Semrush 2019, 700.000 artikel).
 - Rumus judul yang menarik (bukan clickbait): kata kunci utama di dalam judul + angka yang menonjolkan data + kata penarik ("terbaik", "terpercaya", "terbaru") atau bentuk pertanyaan yang membuat penasaran. Judul harus menjelaskan isi konten.
-- Meta description 145–160 karakter. Excerpt WordPress WAJIB diisi persis dengan meta description — excerpt tampil sebagai subtitle di bawah judul dan sebagai deskripsi item di RSS.
+- Meta description 145–160 karakter. Excerpt WordPress WAJIB diisi persis dengan meta description — excerpt tampil sebagai subtitle di bawah judul dan sebagai deskripsi item di RSS. **Blogspot: Search Description dibatasi 150 karakter oleh Blogger — isinya potongan setia dari meta description (maks 150 karakter); bila meta ≤150 karakter, Search Description = meta persis.**
 - Meta description: 1–2 kalimat, memuat kata kunci, menggambarkan halaman dengan akurat, boleh berisi ajakan bertindak bila relevan.
 - Slug bersih, tanpa tanggal, tanpa parameter. **URL = kata kunci fokus**, pendek, huruf kecil, tanda hubung (-) bukan garis bawah (_), deskriptif dan cocok dengan kata kunci utama halaman. URL yang bisa dibaca berfungsi sebagai anchor saat tautan disalin tanpa teks jangkar.
 
@@ -202,6 +202,7 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 ## 8. Kategori dan metadata PBN
 
 - Kategori berdasarkan BENTUK, bukan topik: situs Inggris memakai **Guide / Tips / News / Statistics** di bawah induk **Categories**; Peduli memakai **Panduan / Tips / Berita / Statistik** di bawah induk **Kategori**. Uncategorized diganti nama menjadi **Random**. Tepat 1 kategori per artikel (pemetaan ID per situs ada di `~/workspace/tmp-verif/pemetaan-kategori-pbn.md`).
+- **Blogspot: blog PBN di Blogger (mis. List of Domains) memakai label, bukan kategori WordPress.** Label mengikuti bentuk yang sama (Guide/Tips/News/Statistics atau padanannya di bahasa situs).
 - Penulis: Admin, kecuali pengecualian yang diputuskan pemilik dan tercatat.
 - Blogspot: matikan template mobile ("No. Show desktop template on mobile devices") supaya pengunjung tidak dialihkan ke `?m=1`. Jangan blokir `?m=1` di robots.txt, jangan hapus pakai skrip, jangan noindex.
 - Tanggal terbit artikel baru = hari pasang. Refresh mempertahankan tanggal terbit lama, kecuali diputuskan lain.
@@ -243,7 +244,7 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 ## 11. Checklist pra-gate (satu halaman, bisa dicentang)
 
 - [ ] Riset kata kunci SEBELUM menulis; satu kata kunci fokus + turunan terkait; search intent ditentukan dan formatnya cocok
-- [ ] Judul ≤ 60 karakter; meta 145–160; excerpt = meta persis (akan diisi saat instal)
+- [ ] Judul ≤ 60 karakter; meta 145–160; excerpt = meta persis (akan diisi saat instal; Blogspot: Search Description = potongan setia meta, maks 150 karakter)
 - [ ] H1 satu saja, unik, memuat kata kunci; judul meta boleh berbeda susunannya dari H1
 - [ ] URL = kata kunci fokus: pendek, huruf kecil, tanda hubung
 - [ ] Kategori bentuk benar (Guide/Tips/News/Statistics atau Panduan/Tips/Berita/Statistik); tepat 1 kategori
@@ -268,6 +269,7 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 
 - 26 Nov 2026 — Draf R&D v1. Disusun sesudah artikel hub "Apa Itu SEO?" lolos light re-gate 0 dan sesudah riset awal bidang algoritma Google + backlink selesai. Menunggu keputusan pemilik: berlaku sebagai standar PBN, atau perlu diubah dulu.
 - 26 Nov 2026 — v1.1. Tiga artikel sumber Garuda dibaca dari halaman live dan diadopsi selektif (§0 butir 8–10): alur sembilan langkah, kata kunci + search intent (§5.6–5.7), judul meta/H1/URL (§5.5), alt + optimasi gambar (§7.1), tautan otoritas (§6.2), fakta AI baru (§4.2), butir checklist baru (§11). Yang tidak diambil dicatat di §13.
+- 26 Nov 2026 — Dua carve-out Blogspot ditambahkan sesudah pemeriksaan ulang room PBN atas tiga paket yang menunggu instal: Search Description dibatasi 150 karakter (potongan setia meta), dan blog Blogger memakai label bukan kategori WordPress (§5.5, §8, §11).
 - 26 Nov 2026 — Contoh §2 diganti ke niche PBN yang sebenarnya (koreksi pemilik: tidak ada topik SEO di PBN, kecuali mungkin List of Domains) — contoh bertopik SEO dihapus dari tabel jenis artikel.
 - 26 Nov 2026 — Ruang lingkup diperbaiki atas koreksi pemilik: standar berlaku untuk SEMUA artikel di situs PBN, bukan hanya artikel yang bertopik SEO. "Artikel SEO" = artikel yang ditulis mengikuti konsep SEO dalam standar ini.
 - 26 Nov 2026 — Diterapkan di room PBN atas perintah pemilik ("Terapkan di room PBN").
