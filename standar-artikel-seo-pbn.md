@@ -34,12 +34,12 @@ Bila standar ini bertentangan dengan salah satu sumber di atas, yang berlaku ada
 
 | Jenis | Contoh | Kategori |
 |---|---|---|
-| Definisi (pilar) | "Apa itu SEO?", "Apa itu Backlink?" | Guide / Panduan |
-| Panduan / cara | "Cara membangun tautan dari situs otoritas", "Cara membaca Search Console" | Guide / Panduan |
-| Perbandingan / ulasan | "Ahrefs vs Semrush untuk audit tautan", "Nofollow vs sponsored" | Guide / Tips |
-| Statistik | "Statistik pencarian 2026", edisi tahunan (beku — tahun baru = artikel baru) | Statistics / Statistik |
-| Berita | Update inti Google, peluncuran fitur Search Console | News / Berita |
-| Tips singkat | "5 kesalahan anchor text", "3 cara mempercepat LCP" | Tips |
+| Definisi (pilar) | Istilah kunci niche (mis. bahasa Kouri-Vini di Cane River, Coretax di Kantor) | Guide / Panduan |
+| Panduan / cara | "Cara Membaca Hasil Tekanan Darah di Rumah Tanpa Panik" (Peduli); "How to Ride Trains in Japan" (Wowjapan) | Guide / Panduan |
+| Perbandingan / ulasan | "Creole vs Cajun" (Cane River); "Choosing Red Wine for a Mountain Evening" (1420) | Guide / Tips |
+| Statistik | Data tahunan niche situs (edisi tahunan, beku — tahun baru = artikel baru) | Statistics / Statistik |
+| Berita | Kabar terbaru dari niche situs | News / Berita |
+| Tips singkat | Tips praktis niche (mis. luka ringan — Peduli) | Tips |
 
 **Yang TIDAK dibuat:** artikel generik tanpa kaitan niche; artikel daftar kata kunci (keyword stuffing); artikel yang mengulang definisi dari situs lain tanpa sudut baru; artikel berita tanpa sumber primer.
 
@@ -268,6 +268,7 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 
 - 26 Nov 2026 — Draf R&D v1. Disusun sesudah artikel hub "Apa Itu SEO?" lolos light re-gate 0 dan sesudah riset awal bidang algoritma Google + backlink selesai. Menunggu keputusan pemilik: berlaku sebagai standar PBN, atau perlu diubah dulu.
 - 26 Nov 2026 — v1.1. Tiga artikel sumber Garuda dibaca dari halaman live dan diadopsi selektif (§0 butir 8–10): alur sembilan langkah, kata kunci + search intent (§5.6–5.7), judul meta/H1/URL (§5.5), alt + optimasi gambar (§7.1), tautan otoritas (§6.2), fakta AI baru (§4.2), butir checklist baru (§11). Yang tidak diambil dicatat di §13.
+- 26 Nov 2026 — Contoh §2 diganti ke niche PBN yang sebenarnya (koreksi pemilik: tidak ada topik SEO di PBN, kecuali mungkin List of Domains) — contoh bertopik SEO dihapus dari tabel jenis artikel.
 - 26 Nov 2026 — Ruang lingkup diperbaiki atas koreksi pemilik: standar berlaku untuk SEMUA artikel di situs PBN, bukan hanya artikel yang bertopik SEO. "Artikel SEO" = artikel yang ditulis mengikuti konsep SEO dalam standar ini.
 - 26 Nov 2026 — Diterapkan di room PBN atas perintah pemilik ("Terapkan di room PBN").
 - Perubahan berikutnya dicatat di sini dengan tanggal + siapa yang memutuskan.
