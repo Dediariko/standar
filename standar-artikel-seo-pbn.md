@@ -2,7 +2,7 @@
 
 **Status: BERLAKU di room PBN — diterapkan 26 November 2026 atas perintah pemilik.**
 **Disusun oleh:** Divisi R&D, dari standar yang sudah berlaku + artikel hub "Apa Itu SEO?" (draf e13e6502, lolos light re-gate 0, 26 Nov 2026).
-**Ruang lingkup:** artikel bertopik SEO yang terbit di situs PBN. Bukan standar Garuda Website (sudah punya standar sendiri, 14 Nov 2026) — standar ini mengadaptasinya untuk PBN.
+**Ruang lingkup:** SEMUA artikel yang terbit di situs PBN — baru dan refresh. "Artikel SEO" di sini berarti artikel yang ditulis mengikuti konsep SEO yang disusun dalam standar ini, BUKAN hanya artikel yang bertopik SEO. Bukan standar Garuda Website (sudah punya standar sendiri, 14 Nov 2026) — standar ini mengadaptasinya untuk PBN.
 **Berlaku untuk:** artikel baru dan refresh. Gate QC berlaku penuh; R&D tidak menerbitkan atau mengubah artikel sendiri.
 
 ## 0. Sumber standar ini
@@ -24,13 +24,13 @@ Bila standar ini bertentangan dengan salah satu sumber di atas, yang berlaku ada
 
 ## 1. Prinsip dasar
 
-1. **Artikel SEO di PBN menjawab pertanyaan nyata pembaca niche itu.** Uji relevansi niche: bila artikel ini bisa dipindah ke situs lain tanpa diubah, ia gagal. Artikel SEO generik tanpa kaitan dengan niche situs TIDAK dibuat.
+1. **Artikel di PBN menjawab pertanyaan nyata pembaca niche itu.** Uji relevansi niche: bila artikel ini bisa dipindah ke situs lain tanpa diubah, ia gagal. Artikel generik tanpa kaitan dengan niche situs TIDAK dibuat.
 2. **Kejujuran ganda.** Jujur soal risiko (teknik berisiko diperingatkan di awal, disclaimer di penutup) dan jujur soal data (angka selalu disertai sumber + tahun; korelasi dibedakan dari sebab-akibat).
 3. **Premis pemilik — bukan klaim Google.** Google menilai mutu tautan (alami, kontekstual, relevan, beralasan kuat, menambah nilai, pengalaman pengguna baik); bagaimana tautan didapat adalah persoalan lain. **Caveat yang selalu ditulis:** membeli tautan untuk peringkat tetap melanggar kebijakan spam Google, betapa pun bagusnya tautan itu. Standar ini soal mutu, bukan soal bebas risiko.
 4. **Bahasa mengikuti situs.** Situs Inggris (1420, Starting, Pezmp3, Wowjapan, Cane River) → artikel Inggris. Kantor dan Peduli → artikel Indonesia. Jangan memaksakan humor atau idiom Indonesia ke artikel Inggris, dan sebaliknya.
 5. **Satu artikel, satu janji.** Judul menjanjikan satu jawaban; badan menepatinya. Jangan menulis artikel yang sekadar menarget kata kunci tanpa jawaban yang bisa dipakai.
 
-## 2. Jenis artikel SEO di PBN
+## 2. Jenis artikel di PBN
 
 | Jenis | Contoh | Kategori |
 |---|---|---|
@@ -41,7 +41,7 @@ Bila standar ini bertentangan dengan salah satu sumber di atas, yang berlaku ada
 | Berita | Update inti Google, peluncuran fitur Search Console | News / Berita |
 | Tips singkat | "5 kesalahan anchor text", "3 cara mempercepat LCP" | Tips |
 
-**Yang TIDAK dibuat:** artikel SEO generik tanpa kaitan niche; artikel daftar kata kunci (keyword stuffing); artikel yang mengulang definisi dari situs lain tanpa sudut baru; artikel berita tanpa sumber primer.
+**Yang TIDAK dibuat:** artikel generik tanpa kaitan niche; artikel daftar kata kunci (keyword stuffing); artikel yang mengulang definisi dari situs lain tanpa sudut baru; artikel berita tanpa sumber primer.
 
 ## 3. Struktur baku (model hub "Apa Itu SEO?")
 
@@ -65,6 +65,8 @@ Urutan baku untuk artikel definisi/pilar. Panduan dan tips boleh memangkas bagia
 14. **Referensi** — hanya sumber yang dipakai di badan. Cek yatim wajib pra-gate: setiap entri harus muncul di badan DI LUAR entrinya sendiri (lihat §10).
 
 ## 4. Fakta dan angka — isi SEO yang benar
+
+Bagian ini mengatur fakta SEO. Bila artikel tidak membahas SEO, §4.1 dan §4.3 tetap berlaku untuk fakta apa pun yang ditulis; tabel §4.2 dipakai hanya bila artikel memuat fakta SEO.
 
 ### 4.1 Aturan pelabelan klaim
 
@@ -95,7 +97,7 @@ Urutan baku untuk artikel definisi/pilar. Panduan dan tips boleh memangkas bagia
 - Angka tanpa sumber → hapus atau ganti dengan angka bersumber. Jangan dipertahankan.
 - Angka antar-tahun hanya dibandingkan bila panel/metodenya sama; bila panelnya berbeda, tulis "arah, bukan nilai mutlak" (contoh: 68,01% vs 58,5% zero-click SparkToro — panel berbeda).
 - Klaim Google yang belum diverifikasi pihak independen ditulis sebagai klaim Google ("menurut Google", bukan fakta).
-- Setiap artikel SEO mencantumkan tanggal verifikasi fakta kuncinya di Metodologi.
+- Setiap artikel mencantumkan tanggal verifikasi fakta kuncinya di Metodologi.
 
 ## 5. Suara dan gaya
 
@@ -103,7 +105,7 @@ Urutan baku untuk artikel definisi/pilar. Panduan dan tips boleh memangkas bagia
 
 - Penulis tampil sebagai orang pertama yang sudah melakukannya. Satu klaim pengalaman "saya" di awal artikel. Klaim pengalaman yang tidak benar-benar dimiliki dilarang — bila penulis belum pernah melakukannya, tulis batasnya secara terbuka.
 - Sapaan mengikuti bahasa situs: artikel Inggris menyapa "you"; artikel Indonesia menyapa "Anda" (bukan "kamu").
-- Empat kata pemilik tentang penulis artikel SEO: **AHLI, PRAKTISI, sangat memahami KONTEKS, dan mampu memberi CONTOH yang dapat ditindaklanjuti.** Contohnya bernama + berangka + bisa langsung dikerjakan.
+- Empat kata pemilik tentang penulis artikel di PBN: **AHLI, PRAKTISI, sangat memahami KONTEKS, dan mampu memberi CONTOH yang dapat ditindaklanjuti.** Contohnya bernama + berangka + bisa langsung dikerjakan.
 
 ### 5.2 Nada
 
@@ -266,6 +268,7 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 
 - 26 Nov 2026 — Draf R&D v1. Disusun sesudah artikel hub "Apa Itu SEO?" lolos light re-gate 0 dan sesudah riset awal bidang algoritma Google + backlink selesai. Menunggu keputusan pemilik: berlaku sebagai standar PBN, atau perlu diubah dulu.
 - 26 Nov 2026 — v1.1. Tiga artikel sumber Garuda dibaca dari halaman live dan diadopsi selektif (§0 butir 8–10): alur sembilan langkah, kata kunci + search intent (§5.6–5.7), judul meta/H1/URL (§5.5), alt + optimasi gambar (§7.1), tautan otoritas (§6.2), fakta AI baru (§4.2), butir checklist baru (§11). Yang tidak diambil dicatat di §13.
+- 26 Nov 2026 — Ruang lingkup diperbaiki atas koreksi pemilik: standar berlaku untuk SEMUA artikel di situs PBN, bukan hanya artikel yang bertopik SEO. "Artikel SEO" = artikel yang ditulis mengikuti konsep SEO dalam standar ini.
 - 26 Nov 2026 — Diterapkan di room PBN atas perintah pemilik ("Terapkan di room PBN").
 - Perubahan berikutnya dicatat di sini dengan tanggal + siapa yang memutuskan.
 
