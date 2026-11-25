@@ -7,7 +7,8 @@ Kumpulan standar penulisan, media, dan infografis untuk semua website yang dikel
 - `AGENTS.md` — riwayat semua aturan: pelajaran dan keputusan user, lengkap dengan tanggal dan sumber perintahnya.
 - `standar-antrean-posting.md` — standar antrean posting: setiap situs selalu punya artikel siap posting, lengkap dengan media pendukung; antrean tidak boleh kosong (berlaku semua situs kecuali Sora).
 - `standar-nama-tanpa-kode-angka.md` — standar nama: artikel, tugas, dan temuan disebut dengan judul atau deskripsi dalam bahasa manusia, tanpa kode angka (berlaku semua, termasuk QC dan Sora).
-- `standar-pemilihan-jenis-infografik.md` — standar pemilihan jenis infografik: jenis dipilih dari jenis pesannya (porsi → donat, perbandingan → batang, perubahan waktu → garis, proses menyusut → corong, urutan → garis waktu, keputusan → pohon keputusan, aturan → kartu, ringkasan → poster); berlaku semua situs.
+- `standar-pemilihan-jenis-infografik.md` — standar pemilihan jenis infografik: jenis dipilih dari jenis pesannya (porsi → donat, perbandingan → batang, perubahan waktu → garis, proses menyusut → corong, urutan → garis waktu, keputusan → pohon keputusan, aturan → kartu, ringkasan → poster); berlaku semua situs kecuali Sora.
+- `standar-artikel-seo-pbn.md` — standar artikel SEO untuk PBN: artikel bertopik SEO di situs PBN (struktur baku model hub "Apa Itu SEO?", fakta kunci wajib benar, kata kunci + search intent, judul/meta/URL, aturan tanpa-jejak PBN, pra-gate wajib + checklist 21 butir).
 - `garuda-blog/` — standar artikel SEO & link building, standar media pendukung (berlaku semua situs), aturan artikel statistik, standar media artikel statistik, standar review SEO tools.
 - `garuda-website/` — standar refresh artikel SEO & link building.
 - `garuda-citizen/` — format artikel abadi, format opini gaya Dahlan.
@@ -27,4 +28,4 @@ Kumpulan standar penulisan, media, dan infografis untuk semua website yang dikel
 
 - Dokumen Sora adalah dokumen klien (Yudha yang memutuskan) — jangan diubah tanpa persetujuan klien.
 - Standar ini bukan izin untuk mengubah situs — perubahan live di website tetap butuh persetujuan user.
-- Terakhir diperbarui: 23 November 2026 (standar antrean posting, standar nama tanpa kode angka, dan standar pemilihan jenis infografik ditambahkan).
+- Terakhir diperbarui: 26 November 2026 (standar artikel SEO untuk PBN ditambahkan).
