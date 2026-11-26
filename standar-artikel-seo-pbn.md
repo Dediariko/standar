@@ -155,7 +155,7 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 - Periksa manual 10 teratas untuk kata kunci target: format apa yang mereka pakai, judul apa, apa yang mereka janjikan di cuplikan. Artikel yang formatnya tidak cocok dengan maksud pencarian kalah sebelum dibaca.
 - Jawab pertanyaan pengguna di subjudul (H2/H3) — subjudul yang berupa pertanyaan pembaca membuat jawaban cepat ditemukan dan mudah dipindai.
 
-## 6. Tautan
+## 6. Tautan dan kepercayaan (YMYL)
 
 ### 6.1 Internal (di dalam situs yang sama)
 
@@ -167,6 +167,7 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 ### 6.2 Eksternal dan Referensi
 
 - Referensi hanya sumber yang dipakai di badan; nama merek di Referensi berita = teks polos tanpa tautan.
+- Jangkar tiap entri Referensi harus sama dengan judul halaman tujuan (atau potongan setianya) — jangkar yang memakai judul draf lama dilarang.
 - **Tautan keluar ke situs otoritas memperkuat argumen** (Wikipedia, situs resmi organisasi/brand, Google Search Central). Pembaca bisa memeriksa sendiri informasi yang disajikan — dan menaut ke situs spam justru membuat mesin pencari menilai artikel Anda sebagai spam. Aturan tanpa-jejak §6.3 tetap berlaku: otoritas yang ditaut bukan situs PBN lain dan bukan situs uang.
 - Tautan keluar yang meragukan (429/403/5xx/timeout) TIDAK dihitung mati — hanya 404/410/400/405 yang dihitung mati.
 - Tautan afiliasi atau berbayar: pakai `rel="sponsored"` (atau `nofollow`) dan jangan disembunyikan.
@@ -177,6 +178,22 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 - **TIDAK ada tautan ke situs uang** (Garuda Website, Garuda Citizen, Trio, dan situs klien) dari artikel PBN — kecuali diputuskan pemilik per artikel, tertulis.
 - **TIDAK ada tautan yang memperlihatkan jaringan:** jangan sebut situs lain dalam jaringan di badan artikel, jangan pakai pola authorship yang identik massal antar-situs.
 - Pengecualian apa pun atas butir-butir di atas memerlukan keputusan pemilik yang tercatat, bukan kesepakatan room.
+
+### 6.4 Disclaimer YMYL
+
+- Artikel pajak, kesehatan, hukum, dan finansial (YMYL) WAJIB memuat disclaimer — satu kalimat, di PENUTUP artikel (bagian Sebelum Memutuskan/Kesimpulan), bukan di pembuka.
+- Pakai template di bawah ini PERSIS menurut levelnya; jangan mengarang disclaimer lain.
+  - pajak (ID): "Artikel ini bukan nasihat pajak. Untuk keputusan pajak Anda, konsultasikan ke konsultan pajak."
+  - kesehatan (ID): "Artikel ini informasi umum, bukan pengganti nasihat medis."
+  - finansial (ID): "Artikel ini informasi umum, bukan nasihat finansial. Untuk keputusan keuangan Anda, konsultasikan ke perencana keuangan."
+  - hukum (ID): "Artikel ini informasi umum, bukan nasihat hukum. Untuk masalah hukum Anda, konsultasikan ke pengacara."
+  - tax (EN): "This article is not tax advice. Consult a tax professional for your tax decisions."
+  - health (EN): "This article is general information, not a substitute for medical advice."
+  - finance (EN): "This article is general information, not financial advice."
+  - legal (EN): "This article is general information, not legal advice."
+- Deklarasikan level di header draf: baris `YMYL: pajak/kesehatan/hukum/finansial/-` di blok METADATA DRAF (situs Inggris: `YMYL: tax/health/finance/legal/-`). Nilai `-` = bukan YMYL.
+- Cek mekanis (qc-intake): draf yang mendeklarasikan YMYL bukan `-` tetapi tidak memuat frasa disclaimer yang cocok = temuan mekanis; baris YMYL yang tidak ada = peringatan, QC yang memutuskan YMYL-nya. Penempatan di penutup diperiksa QC manual — cek mekanis hanya memeriksa keberadaan frasa di badan draf.
+- Standar Garuda §6.3 ("Peringatan risiko") berisi prinsip peringatan jujur + disclaimer, BUKAN template kalimat YMYL — template di atas adalah teks baru yang ditulis R&D untuk standar PBN ini.
 
 ## 7. Media
 
@@ -221,11 +238,13 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 ### 10.1 Pra-gate wajib (di room, sebelum meminta gate)
 
 1. Checker kanonik 0 pelanggaran (termasuk awalan yang dihitung tangan).
-2. Sapuan difflib penuh dengan set pembanding wajib: teks lama artikel itu sendiri (untuk refresh — ambil dari REST live bila tidak ada berkasnya), draf refresh berpasangan, draf statistik berpasangan, draf utama linkable berpasangan, draf klaster yang ditulis paralel. Sapuan tanpa teks lama TIDAK SAH untuk refresh.
+2. Sapuan difflib penuh dengan set pembanding wajib: teks lama artikel itu sendiri (untuk refresh — ambil dari REST live bila tidak ada berkasnya), draf refresh berpasangan, draf statistik berpasangan, draf utama linkable berpasangan, draf klaster yang ditulis paralel, artikel live di situs yang sama (diambil lewat REST situs itu, disimpan sebagai berkas pembanding sementara — opsi --banding-live qc-intake). Sapuan tanpa teks lama TIDAK SAH untuk refresh.
 3. Cek yatim Referensi: setiap entri harus muncul di badan di luar entrinya sendiri. Entri yang hanya muncul 1× = yatim = hapus sebelum minta gate.
 4. Cek pasangan gabung (merge pairs) + detail sitasi (atribusi, tahun) — checker dan verifier TIDAK memeriksa ini.
 5. Package verifier 0 temuan (di luar positif palsu yang sudah diadjudikasi dan dicatat).
 6. Paket instal lengkap: draf lolos gate + media lengkap (md5 cocok) + paket terverifikasi. Itulah definisi **siap pasang**.
+7. Cek disclaimer YMYL: draf yang mendeklarasikan YMYL di header harus memuat frasa disclaimer yang cocok di penutup; tidak ada = temuan mekanis qc-intake.
+8. Bukti sitasi: untuk setiap entri Referensi, berkas CATATAN memuat satu baris bukti — fakta persis yang didukung entri itu + tanggal halaman dibuka. Format baris: `- [Penerbit, Tahun] Fakta: <fakta persis> — dibuka <tanggal>.` Kurung memuat nama penerbit + kata yang membedakan entri ini dari entri saudaranya (mis. `[Narita Airport Taxi, 2026]`, bukan nama generik `[Narita Airport, 2026]`) — kurung generik membuat entri yatim tertutup baris saudaranya. Entri tanpa baris bukti = peringatan pra-gate.
 
 ### 10.2 Gate QC
 
@@ -237,7 +256,7 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 
 - Instal mengikuti antrean instal FIFO per situs; SLA 2 jam sesudah siap; satu instal penuh dalam satu waktu per situs.
 - Excerpt diisi dengan meta description persis saat instal.
-- Verifikasi live WAJIB dari REST segar: isi tampil (bukan len 0), daftar "Baca selengkapnya" dihitung per butir vs draf, media cocok md5, excerpt = meta, judul/slug/tanggal benar. "Pos diperbarui." + jumlah kata editor TIDAK membuktikan badan tampil.
+- Verifikasi live WAJIB dari REST segar: isi tampil (bukan len 0), daftar "Baca selengkapnya" dihitung per butir vs draf, media cocok md5, excerpt = meta, judul/slug/tanggal benar. "Pos diperbarui." + jumlah kata editor TIDAK membuktikan badan tampil. Verifikasi live tetap berlaku sebagai jaring pengaman kedua, BUKAN penangkap pertama duplikasi — duplikasi vs artikel live seharusnya sudah tertangkap di sapuan pra-gate (§10.1 butir 2).
 - Sesudah instalasi selesai, tulis TERBIT.md di folder paket.
 - URL artikel terbit dibagikan ke room PBN supaya pemilik bisa mengoreksi.
 - Refresh: premis dicek dulu; retensi vs teks lama sendiri di atas ambang ADALAH temuan; draf lama disimpan sebagai `.bak` sebelum perbaikan.
@@ -258,11 +277,15 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 - [ ] Aturan gabung diterapkan; kalimat >25 kata dipecah di batas alami
 - [ ] Tautan internal kontekstual; anchor tanpa kalimat alami = tidak dipasang
 - [ ] Referensi 0 yatim; tautan hidup diperiksa (hanya 404/410/400/405 = mati)
+- [ ] Baris `YMYL:` terisi di header draf (level yang benar, atau `-` bila bukan YMYL)
+- [ ] Artikel YMYL memuat disclaimer template §6.4 di penutup (satu kalimat)
 - [ ] Tidak ada tautan antar-situs PBN; tidak ada tautan ke situs uang tanpa keputusan pemilik
 - [ ] Media lengkap + md5 cocok; featured relevan; infografik jenisnya mengikuti pesan; tanpa baris kredit AI
 - [ ] Gambar diperkecil ke dimensi tampil; nama berkas deskriptif; alt unik dan deskriptif di setiap gambar
 - [ ] Orisinalitas: 0 kalimat salinan dari situs lain (sapuan vs korpus + cek plagiarisme)
 - [ ] Sapuan difflib penuh 0 pasangan prosa (set wajib §10.1 butir 2)
+- [ ] Satu baris bukti sitasi per entri Referensi di CATATAN (fakta persis + tanggal dibuka, §10.1 butir 8)
+- [ ] Jangkar tiap entri Referensi = judul halaman tujuan (atau potongan setianya, §6.2)
 - [ ] Metodologi memuat cara verifikasi + batasan + tanggal verifikasi fakta kunci
 - [ ] FAQ menjawab kebingungan nyata; jawaban langsung di awal
 
@@ -275,6 +298,9 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 - 26 Nov 2026 — Contoh §2 diganti ke niche PBN yang sebenarnya (koreksi pemilik: tidak ada topik SEO di PBN, kecuali mungkin List of Domains) — contoh bertopik SEO dihapus dari tabel jenis artikel.
 - 26 Nov 2026 — Ruang lingkup diperbaiki atas koreksi pemilik: standar berlaku untuk SEMUA artikel di situs PBN, bukan hanya artikel yang bertopik SEO. "Artikel SEO" = artikel yang ditulis mengikuti konsep SEO dalam standar ini.
 - 26 Nov 2026 — Diterapkan di room PBN atas perintah pemilik ("Terapkan di room PBN").
+- 26 Nov 2026 — Aturan disclaimer YMYL (§6.4, §10.1 butir 7, §11) atas perintah pemilik (riset peningkatan kualitas PBN, usulan 1).
+- 26 Nov 2026 — Sapuan pra-gate wajib mencakup artikel live saudara (§10.1 butir 2, §10.3; opsi --banding-live qc-intake) atas perintah pemilik (riset peningkatan kualitas PBN, usulan 2).
+- 26 Nov 2026 — Langkah bukti sitasi pra-gate + jangkar = judul halaman tujuan (§10.1 butir 8, §6.2, §11) atas perintah pemilik (riset peningkatan kualitas PBN, usulan 3).
 - Perubahan berikutnya dicatat di sini dengan tanggal + siapa yang memutuskan.
 
 ## 13. Yang sengaja TIDAK diambil dari ketiga artikel sumber
