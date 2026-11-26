@@ -284,6 +284,11 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 - [ ] Gambar diperkecil ke dimensi tampil; nama berkas deskriptif; alt unik dan deskriptif di setiap gambar
 - [ ] Orisinalitas: 0 kalimat salinan dari situs lain (sapuan vs korpus + cek plagiarisme)
 - [ ] Sapuan difflib penuh 0 pasangan prosa (set wajib §10.1 butir 2)
+- [ ] Satu keluarga = satu riset (tabel fakta + sumber dipakai ulang pilar → cluster → sub-cluster; §14)
+- [ ] Sapuan mencakup draf saudara paralel + artikel live saudara (§10.1 butir 2, §14)
+- [ ] md5 draf + CATATAN dihitung dari disk di giliran yang sama dengan permohonan gate (§14)
+- [ ] Judul/slug dicek vs daftar posting live sebelum melengkapi/memasang (§14)
+- [ ] Instal urutan pilar → cluster → sub-cluster; penanda TERBIT.md ditulis sesudah URL live terverifikasi 200 (§10.3, §14)
 - [ ] Satu baris bukti sitasi per entri Referensi di CATATAN (fakta persis + tanggal dibuka, §10.1 butir 8)
 - [ ] Jangkar tiap entri Referensi = judul halaman tujuan (atau potongan setianya, §6.2)
 - [ ] Metodologi memuat cara verifikasi + batasan + tanggal verifikasi fakta kunci
@@ -301,6 +306,7 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 - 26 Nov 2026 — Aturan disclaimer YMYL (§6.4, §10.1 butir 7, §11) atas perintah pemilik (riset peningkatan kualitas PBN, usulan 1).
 - 26 Nov 2026 — Sapuan pra-gate wajib mencakup artikel live saudara (§10.1 butir 2, §10.3; opsi --banding-live qc-intake) atas perintah pemilik (riset peningkatan kualitas PBN, usulan 2).
 - 26 Nov 2026 — Langkah bukti sitasi pra-gate + jangkar = judul halaman tujuan (§10.1 butir 8, §6.2, §11) atas perintah pemilik (riset peningkatan kualitas PBN, usulan 3).
+- 26 Nov 2026 — Aturan khusus pilar–cluster–sub-cluster (§14, §11) atas perintah pemilik — satu riset per keluarga, batch paralel per situs, sapuan mencakup saudara paralel, md5 dari disk di giliran yang sama, instal urutan pilar → cluster → sub-cluster, cek live + penanda TERBIT.md segera.
 - Perubahan berikutnya dicatat di sini dengan tanggal + siapa yang memutuskan.
 
 ## 13. Yang sengaja TIDAK diambil dari ketiga artikel sumber
@@ -312,3 +318,25 @@ Keempat hal di bawah ini ada di artikel sumber, tapi standar ini memutuskan lain
 3. **Istilah "LSI keyword" TIDAK dipakai.** Artikel "Kriteria" memakai LSI (Latent Semantic Indexing). Google tidak pernah mengonfirmasi memakai LSI — istilahnya kedaluwarsa. Yang dipakai adalah substansinya: kata kunci turunan/variasi yang terkait erat (§5.6).
 4. **Klaim "Google memberi penalti kepada website yang memakai AI content generator" TIDAK dipakai — klaim ini tidak akurat.** Artikel "Kriteria" menulis update Maret 2024 memberi penalti ke website yang memakai generator konten AI seperti ChatGPT. Yang benar: Maret 2024 menargetkan konten massal berkualitas rendah (scaled content abuse) — apa pun alat pembuatnya. Google menilai mutu konten, bukan alatnya. Versi yang benar sudah tertulis di §4.2.
 5. **Alat "keyboardshitter" TIDAK dipakai.** Artikel "Kata Kunci" mengejanya begitu (nama benarnya keywordshitter) dan alatnya sudah kedaluwarsa. Validasi kata kunci memakai hasil pencarian live (§5.6), bukan alat itu.
+
+## 14. Konsep pilar–cluster–sub-cluster (aturan khusus)
+
+**Definisi.** Satu keluarga artikel terdiri dari:
+
+- **Pilar** — artikel induk yang menjawab topik luas secara menyeluruh dan menaut ke setiap cluster-nya.
+- **Cluster** — artikel pendukung yang menjawab satu sub-topik pilar secara mendalam; menaut ke pilar dan ditaut dari pilar.
+- **Sub-cluster** — artikel pendukung cluster yang menjawab satu butir spesifik dari cluster; menaut ke cluster dan ditaut dari cluster.
+
+**Aturan 1 — Satu riset untuk satu keluarga.** Riset dilakukan sekali di tingkat keluarga: satu tabel fakta + satu kumpulan sumber dipakai ulang oleh pilar, cluster, dan sub-cluster. Jangan riset ulang topik yang sama tiga kali.
+
+**Aturan 2 — Tulis dalam batch yang sama, paralel per situs.** Satu batch = 1 cluster + sub-cluster-nya (atau satu keluarga penuh), dikerjakan paralel — satu pekerja per situs. Sapuan pra-gate WAJIB mencakup draf saudara yang ditulis paralel; saudara yang tidak masuk set pembanding lolos dari sapuan dan baru tertangkap di gate. Tautan silang antar keluarga ditulis dari awal, dengan jangkar = judul halaman tujuan (§6.2).
+
+**Aturan 3 — Pra-gate penuh sebelum minta gate.** Berlaku §10.1 seluruhnya: checker kanonik 0, qc-intake v1.1, sapuan lengkap (teks lama + refresh + statistik + linkable + klaster paralel + artikel live saudara), hitungan awalan manual (termasuk penggabungan bentuk "-nya" ke kata dasarnya).
+
+**Aturan 4 — md5 hanya dari disk, di giliran yang sama.** md5 draf dan CATATAN dihitung dari berkas di disk dengan `md5sum` di giliran yang sama dengan permohonan gate, lalu ditempel verbatim. Jangan salin md5 dari laporan atau ringkasan, jangan ketik dari ingatan. Bila md5 laporan tidak cocok dengan disk, yang berlaku adalah disk.
+
+**Aturan 5 — Gate per keluarga; instal urutan pilar dulu.** Gate draf diajukan per keluarga (bersamaan). Media dan paket dibuat paralel per situs sesudah gate draf lolos. Instal berurutan: pilar → cluster → sub-cluster, supaya tautan ke induknya langsung hidup saat terbit, bukan jadi teks polos.
+
+**Aturan 6 — Cek live dulu; penanda terbit segera.** Sebelum melengkapi (media/paket) atau memasang draf apa pun, periksa daftar posting live situs itu (cocokkan judul/slug). Draf yang judul/slug-nya sudah live bukan stok — jangan dilengkapi, jangan dipasang. Sesudah instal dan URL live terverifikasi 200, tulis penanda TERBIT.md di samping draf (Post ID + URL live + tanggal terbit). Tanpa penanda, dashboard menghitung artikel itu siap pasang selamanya.
+
+**Latar.** Gate pertama PBN selama ini 77% gagal (55 dari 71); tiap gagal berarti satu putaran antrean penuh — median waktu tunggu total 141 menit, 86%-nya antrean. Preseden: batch 39 draf 26 Nov 2026 (1 cluster + 2 sub-cluster per situs × 13 situs) selesai ditulis paralel dalam satu hari.
