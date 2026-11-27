@@ -92,7 +92,7 @@ Checker memeriksa artikel live dari atas ke bawah, unsur demi unsur. Urutannya: 
 
 ### 2.7 Metadata
 
-- **Judul H1 ≤ 60 karakter** (angka + kata kunci fokus + power word, maks 1–2 power word); angka di judul = jumlah butir di badan; tahun di judul hanya bila isi benar-benar diperbarui. Aturan §5.5 berlaku untuk H1 di WordPress maupun Blogger: H1 61–65 = peringatan, H1 >65 = temuan. Judul posting WordPress = H1; judul SEO hanya mengisi `<title>` — judul SEO yang pendek tidak menyelamatkan H1 yang panjang. Resep: pakai judul SEO yang sudah ada.
+- **Judul H1 ≤ 60 karakter** (angka + kata kunci fokus + power word, maks 1–2 power word); angka di judul = jumlah butir di badan; tahun di judul hanya bila isi benar-benar diperbarui. Aturan §5.5 berlaku untuk H1 di situs PBN (WordPress maupun Blogger): H1 61–65 = peringatan, H1 >65 = temuan. Untuk Garuda Website, §5.5 tidak mengikat — panjang judul diadjudikasi di gate draf, dan gate paket/live hanya memverifikasi H1 sama persis dengan judul yang lolos gate; judul yang berubah sesudah gate dinilai ulang. Judul posting WordPress = H1; judul SEO hanya mengisi `<title>` — judul SEO yang pendek tidak menyelamatkan H1 yang panjang. Resep: pakai judul SEO yang sudah ada.
 - **Meta 145–160 karakter, verbatim dengan draf.** Judul SEO, meta, dan excerpt dibandingkan kata per kata dengan draf yang lolos gate.
 - **Excerpt = meta description persis.** Excerpt WordPress WAJIB diisi persis dengan meta description — excerpt tampil sebagai subtitle di bawah judul DAN sebagai deskripsi item di RSS. Excerpt otomatis ("Ilustrasi AI" + kalimat pembuka), kalimat artikel lama, atau kalimat badan = temuan wajib. Blogspot: Search Description = potongan setia meta, maks 150 karakter.
 - **H1 satu saja, unik, memuat kata kunci.** URL = kata kunci fokus: pendek, huruf kecil, tanda hubung.
@@ -259,7 +259,7 @@ Laporan yang mengutip kalimat yang tidak ada di live (grep 0×) adalah laporan b
 
 ## 6. Checklist checker (satu halaman, bisa dicentang)
 
-- [ ] Akses: URL 200 tanpa ?m=1 di HP; judul persis, H1 1× (≤60; 61–65 peringatan, >65 temuan); penulis/tanggal/kategori benar
+- [ ] Akses: URL 200 tanpa ?m=1 di HP; judul persis, H1 1× (PBN: ≤60; 61–65 peringatan, >65 temuan; Garuda: H1 = judul lolos gate verbatim); penulis/tanggal/kategori benar
 - [ ] Metadata: meta 145–160 verbatim, excerpt = meta persis, URL = kata kunci, kategori/label benar
 - [ ] Isi live = draf lolos gate (unit, heading, kalimat); tidak diawali `<!-- wp:post-content -->`; tidak ada duplikat
 - [ ] Paragraf: Garuda — ≤2 kalimat, 20–25 kata, awalan manual 0 di atas 2× (gabung "-nya", Ringkasan = prosa); situs lain — tampilan rapi saja
