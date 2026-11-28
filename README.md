@@ -15,6 +15,7 @@ Kumpulan standar penulisan, media, dan infografis untuk semua website yang dikel
 - `garuda-citizen/` — format artikel abadi, format opini gaya Dahlan.
 - `blog-sora/` — standar artikel statistik + format anti-AI. **Dokumen klien — perubahan lewat Yudha.**
 - `blogspot-bundausaha/` — standar penulisan Bunda Usaha, standar gambar unggulan, konsep cluster, template V3, audit subklaster.
+- `wow-japan/` — panduan gaya bahasa, rencana artikel pilar, dan roadmap Wow Japan.
 - `standar-infografis/` — konsep infografis semua situs + template HTML semat siap pakai (model utama: infografis HTML "How Many Panels Do You Need?").
 - `pusat-bordir/`, `blogspot-expo2012online1/`, `digital-bordir/` — konsep pilar-cluster.
 - `custom-skills/` — playbook kerja: aturan paragraf, audit tulisan manusia, refresh artikel, motion Penjelajah Data, dsb.
