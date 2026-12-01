@@ -30,6 +30,18 @@ Dua kalimat yang merangkum standar ini:
 - **Backlink bukan lagi jalan pintas menuju peringkat, melainkan bukti bahwa situs lain menganggap konten Anda layak dirujuk.** (Framing user untuk artikel "Apa itu Backlink"; draf edit, Edit 8.)
 - **Buat konten yang layak dikutip, bukan konten yang sekadar layak diperingkat.** (Draf edit "Apa itu Backlink", Edit 6.)
 
+### Landasan link building Garuda (diputuskan user 18 Nov 2026)
+
+Alasan landasan ini ditulis: **Garuda menjual layanan link building** — jadi pendirian di bawah ini bukan sekadar isi artikel, melainkan dasar layanan yang dijual.
+
+1. **Tautan itu penting.** Fakta, bukan pendapat. Bukti langsung November 2026: Bunda Usaha (blog baru 12 Nov, 82 halaman, sitemap dibaca Google 16 Nov) setelah 6 hari baru homepage yang terindeks — sementara blog Sora yang juga baru, tapi menumpang di domain perusahaan yang sudah lama dirayapi Google, artikelnya terindeks cepat. Yang membedakan bukan isi artikelnya, melainkan tautan dan riwayat domain.
+2. **Soal bagaimana tautan didapat, itu persoalan lain.** Fakta pentingnya tautan dipisah dari cara mendapatkannya. Artikel tegas soal yang pertama, jujur soal yang kedua — dan keputusan di tangan pembaca.
+3. **Tautan berbayar yang alami, kontekstual, dan relevan — logikanya lebih baik daripada tautan spam yang terjadi secara alami.** Yang dinilai mesin adalah mutu tautan (relevansi, konteks, penempatan), bukan niat di baliknya; tautan spam "alami" tetap spam.
+4. **Google tidak peduli bagaimana tautan itu terbentuk. Algoritma menilai berdasarkan pola.** Algoritma tidak melihat kwitansi — ia melihat pola: anchor wajar atau tidak, situs relevan atau tidak, kecepatan normal atau tidak, jejak ada atau tidak. Yang membuat orang ketahuan adalah jejak, bukan pembayarannya.
+5. **Kejujuran yang tetap ditulis:** membeli tautan untuk peringkat melanggar kebijakan spam Google (SpamBrain menetralkan tautan berbayar sejak Desember 2022; membeli massal adalah jalan tercepat menuju penalti manual) — risiko ditanggung pemilik situs. Landasan ini soal mutu, bukan soal bebas risiko.
+6. **Deteksi Google tidak pasti.** PBN memang dilarang, tapi Google tidak bisa secara pasti menginventarisir PBN itu sendiri — deteksinya probabilistik, berbasis pola. Akibatnya dua arah kesalahan selalu mungkin: blog pemula yang tidak memahami SEO dapat saja dinilai sebagai PBN, dan PBN milik SEO ekspert dapat dinilai sebagai blog yang bagus. Inilah alasan "jangan tinggalkan jejak" adalah inti permainan — dan alasan penegakan Google mau tidak mau tidak sempurna.
+7. **Konsekuensi untuk layanan:** yang Garuda jual adalah tautan yang polanya bersih — alami, kontekstual, relevan — bukan spam. Draf sisipan untuk "Apa itu Backlink" (bagian "Mengapa backlink penting" + "Apakah membeli backlink itu penting"): `~/workspace/garuda-blog/catatan-suara-ahli-backlink-bunda-vs-sora.md`.
+
 ---
 
 ## 2. DNA gaya — suara penulis

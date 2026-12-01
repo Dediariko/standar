@@ -155,6 +155,7 @@ Urutan blok ini BAKU untuk setiap artikel abadi baru. Bila satu blok tidak berla
 - **Jangan mengarang:** tidak ada fakta/angka/kutipan yang tidak bersumber dari halaman yang dibuka langsung. Jangan menulis klaim "terverifikasi induk" — itu tugas induk.
 - **Internal link building:** berlaku di semua proses — lihat bagian Internal Link Building di atas. Setiap artikel abadi baru menaut ke minimal satu artikel abadi lain yang relevan; program cluster memakai papan pelacak anchor (satu anchor per artikel, tanpa ganda).
 - **Gate pra-terbit QC:** tidak ada artikel dilaporkan "selesai + terverifikasi" sebelum halaman LIVE diperiksa (struktur `<p>`, gambar hidup, tautan hidup, tanggal/judul/penulis benar).
+- **Tabel HARUS terbungkus figure (17 Nov 2026):** setiap `<table>` di halaman live HARUS berada di dalam `<figure class="wp-block-table">`. Tabel telanjang di blok Classic TIDAK BOLEH — CSS Customizer memberi tabel `min-width:560px` sementara `overflow-x:auto` + header kuning + zebra hanya berlaku pada `figure.wp-block-table`, sehingga tabel telanjang meluber di HP 360px dan menggeser halaman. Konverter draf mengeluarkan `<table>` telanjang — pekerja pemasang WAJIB membungkusnya dengan figure saat pemasangan (atau perbaiki sesudahnya lewat "Edit as HTML" pada blok Classic). Gate memeriksa: `figure.wp-block-table` ada sebanyak jumlah tabel. Preseden: Pendet benar (figure), Rentak + Topeng telanjang (diperbaiki 17 Nov 2026).
 
 ---
 

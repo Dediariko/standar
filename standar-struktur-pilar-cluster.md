@@ -86,7 +86,27 @@ Standar media yang lengkap juga berlaku untuk tiap artikel (pilar, cluster, maup
 - **Produksi:** paralel per situs + batch per situs + pakai yang sudah ada (foto arsip yang diizinkan, sumber terunduh, bukti tangkapan jadi); pemeriksaan data tetap wajib.
 - **Penamaan dan penempatan:** nama berkas media memuat topik/slug artikel; figur media harus ada di draf; pola gambar utama mengikuti yang sudah terverifikasi live per situs (slot-only bila tema merender hero).
 
-## 11. Riwayat keputusan
+## 11. Standar tampilan Blogspot (teknik Bunda Usaha)
+
+Berlaku untuk semua blog Blogspot (baru maupun yang sudah berjalan). Ditetapkan 25 November 2026 (aturan pemilik; acuan: Bunda Usaha, sudah bersih 24 Nov 2026; pemicu: tangkapan layar iGameplay ?m=1 yang menandai kotak iklan, slider, dan footer).
+
+Yang dihapus dari tampilan:
+- **Kotak "Ads go here" (gadget iklan placeholder) — DISEMBUNYIKAN, bukan dihapus:** matikan "Tampilkan widget ini" di dialog Edit gadget (nama gadget mis. "Under header ad", "Ad placement"). Status di Tata Letak menjadi "Saat ini tersembunyi" — bisa ditampilkan lagi kapan saja. Kode tema tidak diubah.
+- **Slider kosong ("Slider 1", gadget "Slider Image 01–04") — DISEMBUNYIKAN dengan cara yang sama.**
+- **Footer — DIHAPUS PERMANEN lewat Edit gadget → HAPUS → OK, lalu simpan Tata Letak:** (1) Attribution "Powered by Blogger", (2) Blog Archive, (3) gadget Label di footer, (4) "Report Abuse".
+- **Yang TIDAK disentuh:** header/logo, navigasi/menu, gadget pencarian, gadget Blog Posts utama, gadget Pages, bilah notifikasi, formulir Kontak, gadget lain. Jangan ubah kode tema (XML). Jangan ubah setelan template seluler.
+- **Verifikasi live per blog:** "Ads go here" 0×, "Slider 1" 0×, "Powered by Blogger" 0×, "Report Abuse" 0× — dicek di URL bersih DAN tampilan ?m=1 (HP). Postingan, halaman, header, dan menu harus tidak berubah.
+- **Pengecualian:** KITTY35 tidak pernah disentuh.
+
+## 12. Kelengkapan tiap blog Blogspot (persona, About, ikon)
+
+Setiap blog Blogspot dilengkapi, sebagai standar baku yang sama:
+- **Persona:** suara/karakter penulis blog yang ditetapkan per blog (contoh: Bunda Usaha — "Suara ibu praktisi berpengalaman"); persona dipakai konsisten di artikel dan halaman About.
+- **Halaman About:** berisi persona blog — siapa penulisnya, untuk siapa blog ini, dan apa yang dibahas — ditulis lengkap, bukan placeholder.
+- **Halaman dasar lain:** Kontak (formulir), Privasi, dan Syarat — sudah ada sejak pembuatan blog, dilengkapi isinya.
+- **Ikon (favicon):** dipasang per blog (Setelan → Favicon); logo header dipasang per blog (gadget Header di Tata Letak).
+
+## 13. Riwayat keputusan
 
 - 25 Nov 2026 ~05:01 — Pemilik memerintahkan rencana pilar + cluster + statistik dengan long-tail per cluster (iGameplay).
 - 25 Nov 2026 ~05:02 — Ditetapkan berlaku untuk seluruh PBN sebagai standar baku.
@@ -95,4 +115,5 @@ Standar media yang lengkap juga berlaku untuk tiap artikel (pilar, cluster, maup
 - 25 Nov 2026 ~05:05 — Struktur ini disusun menjadi dokumen standar baku ini.
 - 25 Nov 2026 ~05:06 — "Artikel komprehensif, lengkap dan tuntas": tiap artikel harus komprehensif, lengkap, dan tuntas atas topiknya; panjang mengikuti kelengkapan.
 - 25 Nov 2026 ~05:07 — "Standar media yang lengkap juga berlaku": standar media lengkap (format WebP, jenis infografik dari pesan, motion, tangkapan bukti, foto asli, produksi paralel + batch) berlaku untuk tiap artikel pilar/cluster/sub-cluster.
+- 25 Nov 2026 ~05:42 — "Hapus yang ditandai" (tangkapan layar iGameplay ?m=1: kotak "Ads go here", slider, "Powered by Blogger" + "Report Abuse") berlaku untuk SEMUA blog Blogspot dengan teknik Bunda Usaha (§11); persona + halaman About + ikon/favicon dilengkapi per blog (§12).
 - 25 Nov 2026 ~17:17 — Definisi sub-cluster dipertegas atas perintah pemilik: sub-cluster adalah artikel yang menargetkan SATU kata kunci long-tail, dan fungsinya mendukung topik di artikel cluster induknya (memperdalam satu rincian dari topik cluster itu, bukan topik baru yang lepas).

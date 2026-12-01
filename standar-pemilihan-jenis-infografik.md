@@ -1,6 +1,6 @@
 # Standar Pemilihan Jenis Infografik
 
-**Status: STANDAR — ditetapkan pemilik 23 Nov 2026 18:07. Berlaku semua situs.**
+**Status: STANDAR — ditetapkan pemilik 23 Nov 2026 18:07. Berlaku semua situs, kecuali Sora.**
 **Peminta: pemilik 23 Nov 2026 18:07 — "Susun aturannya agar berlaku untuk seluruh situs.."**
 
 ## 0. Asal
@@ -59,6 +59,8 @@ Pelajaran yang diambil: jenis infografik bukan soal selera atau variasi. Tiap je
 
 Berlaku untuk semua situs dan semua infografis baru — artikel, PDF, maupun halaman.
 
+PENGECUALIAN: Sora tidak ikut (pemilik 23 Nov 2026 18:14 — Sora dikerjakan tim lain).
+
 Dokumen ini **melengkapi, bukan mengganti** Konsep Infografis Semua Situs (16 Nov 2026). Pembagiannya:
 
 - Dokumen ini menjawab **"jenis apa"** — dipilih dari jenis pesan (§3).
@@ -71,4 +73,5 @@ Dokumen ini **melengkapi, bukan mengganti** Konsep Infografis Semua Situs (16 No
 - 23 Nov 2026 16:18 — pemilik meminta visual untuk PDF "Link Building Blueprint" (grafik data, diagram alir, kartu, ilustrasi pembuka bab, poster).
 - 23 Nov 2026 18:02 — pemilik: "Ternyata ada banyak jenis infografik ya".
 - 23 Nov 2026 18:07 — pemilik: "Susun aturannya agar berlaku untuk seluruh situs..".
+- 23 Nov 2026 18:14 — pemilik: Sora tidak perlu — aturan ini tidak berlaku untuk Sora (dikerjakan tim lain).
 - 23 Nov 2026 — diterbitkan di repo ini sebagai `standar-pemilihan-jenis-infografik.md`.

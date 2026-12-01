@@ -1,6 +1,6 @@
 # Standar Media Pendukung — Semua Situs
 
-**Status: FINAL — 14 November 2026; DIPERLUAS 16 November 2026 (berlaku semua situs).**
+**Status: FINAL — 14 November 2026; DIPERLUAS 16 November 2026 (berlaku semua situs); DIREVISI 20 November 2026 (ralat infografis statis berdampingan motion, Gemini alat utama infografis, paket media PR, relevansi featured, bentuk akhir kotak semat + baris kredit).**
 **Disusun: 14 November 2026, atas perintah user ("pelajari dan buat standar media pendukungnya").**
 **Ruang lingkup: SEMUA situs — Garuda Website, Garuda Citizen (root + Bengkulu), Digital Bordir, Digital Sablon, Pusat Bordir, Bunda Usaha, WordPress.com GLOBAL INDO AURA, dan Sora (klien). Berlaku untuk artikel baru, refresh, dan semua media baru yang dibuat/dipasang. Perluasan diputuskan user 16 Nov 2026 16:51 ("Buat standar gambar yang di update untuk semua situs di kompres dalam bentuk Webp").**
 **Acuan tunggal media.** Dokumen ini menggantikan §4 Standar Refresh (`standar-refresh-seo-link-building.md`) dan §7.2 Standar Artikel SEO & Link Building (`standar-artikel-seo-link-building.md`) sebagai acuan media — keduanya tetap berlaku untuk non-media, dan bila bertentangan soal media, yang berlaku adalah dokumen ini.
@@ -62,9 +62,9 @@ Perintah user 16 Nov 2026 16:51 ("Buat standar gambar yang di update untuk semua
 
 | # | Jenis | Kapan dipakai | Spesifikasi | Contoh yang sudah live |
 |---|---|---|---|---|
-| 1 | **Gambar unggulan (featured)** | Setiap artikel; satu-satunya gambar yang boleh ilustrasi sinematik | 1200×675 WebP (master 1600×900); sinematik, dominan kuning 60–70% (#FFFF00/#FFEB00); watermark kecil "GARUDA SEO" kanan bawah; tanpa teks lain; foto asli TIDAK dipakai sebagai featured | 516/518 featured hidup (audit 13 Nov); featured AI Overviews 48631 |
+| 1 | **Gambar unggulan (featured)** | Setiap artikel; satu-satunya gambar yang boleh ilustrasi sinematik | 1200×675 WebP (master 1600×900); sinematik, dominan kuning 60–70% (#FFFF00/#FFEB00); watermark kecil "GARUDA SEO" kanan bawah; tanpa teks lain; foto asli TIDAK dipakai sebagai featured. **Gambar unggulan HARUS relevan dengan topik artikelnya, bukan sekadar sinematik generik yang bagus (user 18 Nov 2026 14:12).** | 516/518 featured hidup (audit 13 Nov); featured AI Overviews 48631 |
 | 2 | **Screenshot bukti** | Klaim angka/fakta yang sumbernya punya tampilan (dashboard, halaman harga resmi, hasil pencarian, panel tool) | Diunggah ke Pustaka Media (jangan hotlink, jangan menumpang layanan screenshot eksternal); potong (crop) ke bagian yang membuktikan klaim; alt + caption menyebut sumber + tanggal | Screenshot AI Overview "apa itu backlink" (48634); 4 screenshot Yoast 28.8 dari ps.w.org (3746) |
-| 3 | **Infografis** | Data perlu diringkas/diagram (langkah, perbandingan, cara kerja, piramida nilai, timeline) | 900×1200 WebP; teks isi/deskripsi minimal ~20px pada lebar 900px (versi PRO ~24px); bila tidak muat, pendekkan kalimat — jangan kecilkan font; tanpa baris sumber di dalam gambar; branding "GARUDA SEO" kanan bawah; ikon Garuda SEO asli (kotak kuning + bentuk geometris hitam), bukan burung AI. **Semua infografis → motion "Penjelajah Data" (§2.4), bukan gambar.** | 25+ infografis Batch 1–3 + pilot; 34430 PRO2 |
+| 3 | **Infografis** | Data perlu diringkas/diagram (langkah, perbandingan, cara kerja, piramida nilai, timeline) | 900×1200 WebP; teks isi/deskripsi minimal ~20px pada lebar 900px (versi PRO ~24px); bila tidak muat, pendekkan kalimat — jangan kecilkan font; tanpa baris sumber di dalam gambar; branding "GARUDA SEO" kanan bawah; ikon Garuda SEO asli (kotak kuning + bentuk geometris hitam), bukan burung AI. **Infografis data → motion "Penjelajah Data" + infografis statis berdampingan (§2.4, ralat 16 Nov 2026); infografis penjelas → Template HTML Semat (lihat standar-infografis-semua-situs.md).** | 25+ infografis Batch 1–3 + pilot; 34430 PRO2 |
 | 4 | **Foto nyata** | Subjeknya nyata dan bernama (tempat, produk, orang, alat, pemandangan) | Foto asli dari subjeknya; sumber ditulis di caption (nama sumber + tahun/lokasi bila arsip); arsip lama yang nyata tetap dihitung foto asli asal caption jujur; bila tidak ada foto nyatanya, entri dibiarkan tanpa foto — tidak diganti AI/poster/infografis/kartu ucapan | Foto pengelola kanal digital (pilar Digital Marketing Citizen); foto nyata alat di dalam artikel (bukan featured) |
 | 5 | **Video / motion** | Ada video resmi yang menjelaskan topik; artikel statistik wajib 1 motion | Embed YouTube resmi; motion 4:3 di blog, 16:9 di YouTube; kotak embed hanya kolom kode + tombol salin, tanpa judul/deskripsi, dengan tautan balik otomatis ke artikel terkait | Embed YouTube dipertahankan di 28058 |
 | 6 | **Tabel** | Data tabular: perbandingan, harga, langkah berjangka, status | Warna template default; 14px; satu baris per sel; min-width + scroll horizontal via CSS tema (figure overflow-x:auto); caption jujur di bawah tabel; di HP tabel memang lebih lebar dari layar dan digeser ke kiri — itu desain, bukan rusak | Tabel harga 7 tool (26086); tabel Rencana Belajar 30 Hari (28058); tabel 13 nama algoritma (27073) |
@@ -85,15 +85,12 @@ Perintah user 16 Nov 2026 16:51 ("Buat standar gambar yang di update untuk semua
 
 ### 2.4 Infografis data — aturan baku "Penjelajah Data"
 
-**Aturan baku (user 15 Nov 2026, berlaku untuk setiap kebutuhan media
-infografis):** infografis yang menyajikan DATA (angka, perbandingan, tren,
-peringkat) dibuat sebagai motion HTML "Penjelajah Data" — BUKAN gambar statis.
+**Aturan baku (user 15 Nov 2026; DIRALAT 16 Nov 2026 18:26):** infografis yang menyajikan DATA (angka, perbandingan, tren, peringkat) dibuat sebagai motion HTML "Penjelajah Data" — DAN infografis statis tetap dipasang BERDAMPINGAN dengan motion (paket artikel statistik: 1 featured + 4 infografis statis + 1 motion + 5 tabel + 5 FAQ + Metodologi + Referensi + screenshot bukti). Penafsiran sebelumnya ("aturan baru menghapus infografis statis data") SALAH dan sudah diralat — jangan ulangi.
 
 - **Isi:** 3 angka kunci (penghitung animasi), tombol geser tahun bila ada
   data 2 tahun sebanding, batang perbandingan, branding "GARUDA SEO" +
   catatan tambahan bila ada (mis. "Identitas media sosial adalah akun,
-  bukan individu unik.") + baris kredit WAJIB yang menaut ke artikel itu
-  sendiri (format: <a>Judul Artikel</a> by Garuda Website). TANPA baris
+  bukan individu unik.") + baris kredit WAJIB — bentuk baku (user 16 Nov 2026 17:16, Opsi 1 ringkas, berlaku semua situs): `"[Judul Artikel] oleh [Brand] — data ini bebas dikutip dan disematkan."` Dua tautan saja: [Judul Artikel] menaut ke halaman statistik terkait, [Brand] menaut ke homepage. Tanpa branding lain (tanpa logo, tanpa teks brand tambahan). TANPA baris
   sumber eksternal — sumber sudah ada di Referensi di bawah artikel
   (aturan user 15 Nov 2026). Baris kredit itu PENTING: itulah tautan yang
   otomatis didapat saat orang melakukan embed (kode embed = motion
@@ -108,19 +105,13 @@ peringkat) dibuat sebagai motion HTML "Penjelajah Data" — BUKAN gambar statis.
   motion sempat tampil gelap di atas latar gelap di halaman live
   (pilot Internet 2026, 15 Nov 2026). Periksa judul di halaman live,
   bukan hanya di pratinjau editor.
-- **Kotak semat di bawah motion:** textarea readonly berisi kode lengkap
-  motion + tombol "Salin Kode Embed" + skrip salin clipboard. TANPA judul
-  H3 dan TANPA paragraf keterangan (perintah user 11 Nov 2026). Preceden
-  live: kotak embed motion TikTok 2025 (11 Nov 2026).
+- **Kotak semat di bawah motion — BENTUK AKHIR (18 Nov 2026 06:36–06:39):** kolom kode SATU baris saja (textarea rows="1" wrap="off", white-space:pre, overflow-x:auto, ~40px), TANPA teks judul; hanya kolom + tombol pill "Salin kode semat" (aksen brand; inline onclick, tanpa `=>`, tanpa blok script). TANPA judul H3 dan TANPA paragraf keterangan (perintah user 11 Nov 2026). Preseden live: kotak embed motion TikTok 2025 (11 Nov 2026).
 - **Alasan:** infografis gambar mengecil utuh di HP — landscape 1200px
   tampil skala 0,26, teks ~7px, tidak terbaca (inventaris 34 artikel
   statistik Garuda, 15 Nov 2026,
   `~/workspace/garuda-blog/inventaris-statistik-penjelajah-data.md`).
 - **V.1 DICABUT** (keputusan user 15 Nov 2026, "ganti semua"): Penjelajah Data berlaku untuk SEMUA infografis — data maupun konseptual (cara kerja, konsep, piramida, timeline dibuat sebagai motion HTML; layout/diagramnya diadaptasi ke HTML, bukan gambar statis).
-- **Pengecualian:** gambar statis hanya bila visualnya tidak bisa dibangun
-  dalam HTML (peta, tangkapan layar antarmuka asli, foto). Bila dipakai,
-  teksnya harus tetap terbaca di HP 360px (orientasi portrait atau dipecah
-  beberapa gambar).
+- **Infografis statis berdampingan (ralat 16 Nov 2026 18:26):** untuk artikel statistik, 4 infografis statis dipasang BERDAMPINGAN dengan motion Penjelajah Data (bukan pengganti). Infografis statis mengikuti Template HTML Semat / "Lembar" terang bila artikel punya bagian panduan/penjelas (lihat standar-infografis-semua-situs.md); bila visualnya tidak bisa dibangun dalam HTML (peta, tangkapan layar antarmuka asli, foto), gambar statis dipakai langsung — teksnya harus tetap terbaca di HP 360px (orientasi portrait atau dipecah beberapa gambar).
 - **Motion 7-slide lama di artikel statistik DIGANTI Penjelajah Data**
   (keputusan user 15 Nov 2026); berkas lama tetap di Pustaka Media
   (aturan global media: jangan hapus). Rollout diuji satu pilot dulu
@@ -135,7 +126,7 @@ peringkat) dibuat sebagai motion HTML "Penjelajah Data" — BUKAN gambar statis.
 
 ### 2.3 Alat produksi
 
-- **Infografis:** dibuat dengan generator PIL (script `buat-infografis-*.py` di folder media artikel) — hasil bisa diulang dan diubah teksnya tanpa menggambar ulang. ChatGPT adalah alat gambar utama; Gemini atau Flow hanya cadangan bila kuota ChatGPT habis.
+- **Infografis:** dibuat di **Gemini** (alat utama, user 16 Nov 2026 21:40); ChatGPT dan PIL hanya cadangan. Pengecualian ini KHUSUS infografis — gambar umum lainnya tetap ChatGPT utama. Generator PIL (script `buat-infografis-*.py` di folder media artikel) tetap bisa dipakai bila perlu hasil yang bisa diulang dan diubah teksnya tanpa menggambar ulang.
 - **Featured:** dibuat asisten di Gemini (bukan ChatGPT) — gambar buatan user hanya sebagai contoh.
 - **Screenshot:** diambil dari sumber resmi; bila browser terhalang bot check (Cloudflare Turnstile), jangan memaksa berulang kali — catat sebagai "gagal diambil" di draf dan serahkan ke user (lihat §4.3).
 - **Penamaan berkas:** `infografis-<topik>-<isi>-900x1200.webp`, `ss-<sumber>-<topik>.webp`. Bila nama sama sudah ada di Pustaka Media, WordPress menambah sufiks `-1` — catat sufiks itu di draf, karena URL persisnyalah yang diverifikasi.
@@ -188,6 +179,16 @@ Setiap draf refresh memuat bagian "Daftar gambar" dengan format ini (contoh dari
 - Media baru (file lokal, belum diunggah): nama berkas + posisi + alt + caption.
 
 Draf yang tidak memuat daftar ini dianggap belum siap masuk antrean (aturan stok draf: draf masuk antrean HANYA bila sudah lolos checker paragraf + checklist QC).
+
+### 3.4 Hitung media yang sudah ada di artikel lama — per peran, bukan per jumlah (20 Nov 2026)
+
+Sebelum menentukan apa yang ditambah, hitung dulu media pendukung yang SUDAH ADA di artikel lama. Yang dihitung adalah media yang masih hidup (HTTP 200 di URL persisnya) dan masih relevan dengan teks di sekitarnya.
+
+- **Hitung per PERAN, bukan per jumlah.** Paket minimal (§7) terdiri dari peran-peran: infografis peringkas, screenshot bukti, foto nyata, tabel perbandingan, video/motion. Per peran dicek: sudah adakah media hidup dan relevan yang mengisi peran itu? Hanya peran yang BELUM terisi yang dibuat/ditambah.
+- **Media lama yang hidup dan relevan DIHITUNG sebagai bagian dari paket.** Artikel lama bukan "tanpa media" hanya karena medianya lama — empat gambar lama yang hidup dan relevan tetap dihitung, bukan diabaikan.
+- **Yang TIDAK dihitung:** gambar rusak (404), gambar tidak relevan dengan bagiannya, gambar yang isinya sudah tidak berlaku (angka/nama/versi usang). Alt kosong tidak membatalkan hitungan, tetapi alt-nya harus diisi saat refresh (§3.1 kondisi 5).
+- **Rumusnya:** KEKURANGAN = paket minimal jenis artikel itu (§7, disesuaikan §7.1) − peran yang sudah terisi media lama. Hanya kekurangannya yang dibuat/ditambah.
+- **Contoh:** 43507 (2.080 kata) sudah punya 4 gambar lama + 1 tabel → peran tabel terisi, peran visual contoh terisi; yang belum terisi tinggal infografis peringkas + screenshot bukti. Kekurangannya 2 peran itu saja, bukan paket penuh dari nol.
 
 ## 4. Keputusan per media: pertahankan / ganti / tambah / hapus
 
@@ -280,11 +281,28 @@ Media diperiksa dua kali: sekali oleh pemasang di editor, sekali oleh induk di H
 | **Artikel tanpa gambar isi (216 artikel)** | Tambah minimal 1 infografis + 1 tabel di refresh — jangan hanya mengganti tanggal |
 | **Artikel baru** | Featured baru (sinematik kuning) + 2 infografis + 1 tabel + screenshot bukti klaim utama + FAQ 5 + Referensi |
 
+**Paket media PR (user 18 Nov 2026 11:54):** setiap artikel serupa (rebuild P1, bisnis/e-commerce) mendapat paket media PR — foto nyata subjeknya + infografis dari data terverifikasi + screenshot bukti bila klaimnya butuh bukti. Bila tidak ada foto nyata subjeknya, slot dibiarkan kosong — tidak diganti AI/poster/infografis.
+
+### 7.1 Skala paket menurut panjang artikel dan kompleksitas materi (20 Nov 2026)
+
+Paket minimal §7 bukan angka mati — disesuaikan dengan panjang artikel dan kompleksitas materinya:
+
+| Panjang artikel | Kompleksitas | Paket pendukung (selain featured) |
+|---|---|---|
+| <1.000 kata | Satu konsep, satu klaim utama | Minimal 1 media pendukung yang membuktikan klaim utamanya (infografis ATAU tabel ATAU screenshot bukti) |
+| 1.000–2.500 kata | Beberapa bagian, beberapa klaim | Infografis peringkas + tabel perbandingan (bila membandingkan) + screenshot bukti untuk klaim data utama |
+| >2.500 kata | Kompleks: beberapa studi, perbandingan multi-aspek, banyak langkah, beberapa konsep | Infografis peringkas + tabel + screenshot bukti + foto nyata bila subjeknya nyata; disebar satu media per bagian besar |
+
+- **Penanda kompleksitas (selain panjang):** jumlah klaim data/studi yang dikutip, jumlah dimensi perbandingan, jumlah langkah/prosedur, jumlah konsep berbeda yang dijelaskan.
+- **Aturan sebar:** media disebar merata di sepanjang artikel, tidak bergerombol di satu bagian (§2.1); tiap bagian besar yang memuat klaim data penting punya bukti visualnya sendiri.
+- **Batas atas:** satu media, satu bukti (§1.3) — jangan tambah media yang menunjukkan hal yang sama hanya karena artikelnya panjang. Panjang menambah peran yang harus terisi, bukan duplikasi peran yang sudah terisi.
+
 ## 8. Yang masih butuh keputusan user
 
 - **Palet infografis V.1: DICABUT 15 Nov 2026 (user: "ganti semua").** V.1 (teal + oranye, latar terang, diputuskan 14 Nov 2026 23:17) tidak berlaku lagi — diganti Penjelajah Data untuk semua infografis (lihat §2.4). Infografis V.1/navy yang sudah live diganti Penjelajah Data mengikuti rollout per artikel (statistik dulu, lalu artikel lain) — bukan sekaligus hari ini.
 - **PRO2 sebagai standar infografis masa depan?** 34430 PRO2 (teks lebih besar, penuh warna, desain profesional, spasi lebih lega) adalah versi terbaik sejauh ini — belum diputuskan apakah PRO2 menjadi standar berikutnya.
 - **27616 — 6 blok gambar rusak:** web arsip (Wayback Machine) SUDAH DICOBA 14 Nov 2026 23:04 — halaman artikelnya terarsip 15 kali (2021–2025), tetapi keenam berkas gambarnya TIDAK PERNAH terarsip (tidak ada capture varian thumbnail maupun full-size; playback langsung 404). Pilihan yang tersisa: screenshot dari HP user, ganti infografis, atau biarkan.
+- **43507 "Link Internal vs Link External" (20 Nov 2026):** media pendukung kurang — punya featured + 4 gambar lama + 1 tabel, tetapi tanpa infografis dan tanpa screenshot bukti. Yang kurang: infografis "Internal vs Eksternal: Siapa Menang?" (900×1200) + screenshot laporan Internal Links Search Console. Infografis dibuat sesudah standar ini diperbarui; screenshot GSC hanya bisa diambil dari HP user (browser cloud tidak bisa menyimpan screenshot runtime sebagai berkas).
 - **Tanpa space (gap kartu blog):** tawaran pelebaran gap via CSS tema masih menunggu jawaban user — bukan media, dicatat di sini karena menyangkut tampilan visual.
 
 ## 9. Hubungan dengan standar lain
@@ -310,3 +328,4 @@ Media diperiksa dua kali: sekali oleh pemasang di editor, sekali oleh induk di H
 - 15 Nov 2026: aturan baku "Penjelajah Data" untuk SEMUA infografis (motion HTML, bukan gambar statis — §2.4); V.1 dicabut; motion 7-slide artikel statistik DIGANTI Penjelajah Data (keputusan user, pilot satu artikel dulu: Internet 2026 pos 47829); inventaris 34 artikel statistik + rencana rollout 4 gelombang.
 - 16 Nov 2026: standar DIPERLUAS ke SEMUA situs (user: "Buat standar gambar yang di update untuk semua situs di kompres dalam bentuk Webp") — judul dan ruang lingkup diubah; aturan baru §1.5: semua gambar baru dikompres WebP (lossy ~80, <100KB; logo/ikon/transparan wajib lossless); JPG dilarang untuk logo transparan (preseden footer Bengkulu: JPG berlatar hitam → WebP lossless transparan 9 KB); pengecualian tunggal: gambar postingan GBP wajib JPG (komposer GBP menolak WebP); gambar lama dikonversi saat refresh, bukan massal; tabel §5 dan §9 disesuaikan.
 - 16 Nov 2026: konsep infografis "Data Brief" dibuat sebagai dokumen terpisah (`~/workspace/standar-infografis-semua-situs.md`) dari tiga infografis artikel storyboard Sora; pembagian dengan Penjelajah Data: data → motion, penjelas → konsep baru (lihat §9).
+- 20 Nov 2026: standar DIREVISI — ralat infografis statis berdampingan motion (16 Nov 18:26) masuk §2.4; Gemini jadi alat utama infografis (§2.3); paket media PR (§7) + relevansi featured (§2) masuk standar; bentuk akhir kotak semat + baris kredit baku (§2.4); kasus 43507 dicatat di §8; ditambah aturan hitung media lama per peran (§3.4) + skala paket menurut panjang/kompleksitas (§7.1).

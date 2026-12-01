@@ -29,7 +29,7 @@
 ### 2.2 Aturan rumah yang berlaku
 
 - **Judul SEO:** 4 unsur (angka + power word + focus keyword verbatim + janji), ≤60 karakter. Semua 78 judul dalam rencana ini SUDAH diverifikasi Python (§11): 78/78 lolos.
-- **Slug = focus keyword** (huruf kecil, spasi → hubung, tanpa kata tambahan, tanpa angka/tahun). Berlaku penuh untuk artikel BARU. Untuk artikel LIVE yang slug-nya bukan keyword: URL dipertahankan dulu; perubahan slug = ubah URL + redirect + gate ulang → putusan pemilik (§10).
+- **Slug = focus keyword** (huruf kecil, spasi → hubung, tanpa kata tambahan, tanpa angka/tahun). Berlaku penuh untuk artikel BARU. Untuk artikel LIVE yang slug-nya bukan keyword: **DIPUTUSKAN pemilik 29 Nov ~18:08 — slug DIPERTAHANKAN** (kelima slug live tetap, tanpa perubahan URL/redirect/gate ulang karena slug).
 - **Meta description 140–160 karakter, memuat keyword verbatim; excerpt = meta persis.**
 - **Keyword ditentukan di awal dari riset**, judul diturunkan dari keyword — bukan sebaliknya. Semua keyword di rencana ini diambil dari istilah yang terbukti dipakai pembanding peringkat atas / dicari pemula (§4).
 - **Pilar dulu, baru cluster.** Cluster tidak ditulis sebelum pilarnya terbit (kecuali pilot Fushimi Inari yang sudah selesai sebelum pilar Kyoto — pilar Kyoto menjadi artikel ke-2 sesudah pilot).
@@ -136,9 +136,9 @@ Judul BARU sudah terverifikasi (§11). Judul LIVE yang diusulkan berubah ditanda
 
 ### P1 — First Trip to Japan (HUB) — LIVE, refresh
 
-- **Pilar:** "Japan Travel Guide: 7 Proven Steps to a Perfect First Trip" (58) — keyword `japan travel guide` — slug live `japan-trip` (≠ keyword baru; dipertahankan dulu, putusan pemilik) — LIVE* — Hub pemula: 7 langkah perencanaan (visa → musim → anggaran → rute → menginap → transport → berangkat), menaut ke semua pilar. Nilai lebih: satu halaman menjawab tiga keputusan pertama (kapan, berapa, di mana menginap) dengan harga 2026 + sumber resmi — pesaing (japan-atlas, traveldojo) memisahnya ke banyak halaman. (Frasa lama `japan trip for beginners` tetap dipakai di badan + meta sebagai frasa sekunder.)
+- **Pilar:** "Japan Travel Guide: 7 Proven Steps to a Perfect First Trip" (58) — keyword `japan travel guide` — slug live `japan-trip` (≠ keyword baru; DIPERTAHANKAN (putusan pemilik 29 Nov ~18:08)) — LIVE* — Hub pemula: 7 langkah perencanaan (visa → musim → anggaran → rute → menginap → transport → berangkat), menaut ke semua pilar. Nilai lebih: satu halaman menjawab tiga keputusan pertama (kapan, berapa, di mana menginap) dengan harga 2026 + sumber resmi — pesaing (japan-atlas, traveldojo) memisahnya ke banyak halaman. (Frasa lama `japan trip for beginners` tetap dipakai di badan + meta sebagai frasa sekunder.)
 - Cluster:
-  - "Japan Visa Requirements: 5 Proven Facts Before You Apply" (56) — `japan visa requirements` — slug live `japan-visa` (≠ keyword baru; dipertahankan dulu, putusan pemilik) — LIVE* — Visa, eVISA, JESTA, biaya baru 1 Jul 2026 + daftar bebas visa per kewarganegaraan.
+  - "Japan Visa Requirements: 5 Proven Facts Before You Apply" (56) — `japan visa requirements` — slug live `japan-visa` (≠ keyword baru; DIPERTAHANKAN (putusan pemilik 29 Nov ~18:08)) — LIVE* — Visa, eVISA, JESTA, biaya baru 1 Jul 2026 + daftar bebas visa per kewarganegaraan.
   - "eSIM vs Pocket WiFi Japan: 5 Proven Tests to Pick Yours" (55) — `esim vs pocket wifi japan` — `esim-vs-pocket-wifi-japan` — LIVE* — Perbandingan biaya 7 hari eSIM vs pocket WiFi vs SIM fisik + 5 pertanyaan penentu.
   - "Best Time to Visit Japan: 4 Proven Seasons to Pick From" (55) — `best time to visit japan` — `best-time-to-visit-japan` — BARU — Bulan-per-bulan: sakura, koyo, hujan, panas, harga + keramaian; tanggal 2026–2027 dari prakiraan resmi.
   - "Japan Packing List: 15 Proven Essentials to Pack Light" (54) — `japan packing list` — `japan-packing-list` — BARU — Daftar per kategori (dokumen, pakaian, teknologi, toiletries) + ekstra khusus Jepang (dompet koin, handuk kecil, penutup tato, uang tunai).
@@ -202,9 +202,9 @@ Judul BARU sudah terverifikasi (§11). Judul LIVE yang diusulkan berubah ditanda
 
 ### P6 — Getting Around Japan (Transport) — LIVE, refresh jadi pilar
 
-- **Pilar:** "Getting Around Japan: 5 Proven Ways to Ride Like a Local" (56) — keyword `getting around japan` — slug live `how-to-ride-trains-in-japan` (≠ keyword; dipertahankan dulu, putusan pemilik) — LIVE* — 5 moda (kereta, shinkansen, bus, IC card, taksi/mobil) + aturan bagasi 160 cm + biaya per moda. Nilai lebih: satu tabel "moda apa untuk jarak apa" + harga 2026 — pesaing (Nomadic Matt) memberi harga per moda tanpa tabel keputusan.
+- **Pilar:** "Getting Around Japan: 5 Proven Ways to Ride Like a Local" (56) — keyword `getting around japan` — slug live `how-to-ride-trains-in-japan` (≠ keyword; DIPERTAHANKAN (putusan pemilik 29 Nov ~18:08)) — LIVE* — 5 moda (kereta, shinkansen, bus, IC card, taksi/mobil) + aturan bagasi 160 cm + biaya per moda. Nilai lebih: satu tabel "moda apa untuk jarak apa" + harga 2026 — pesaing (Nomadic Matt) memberi harga per moda tanpa tabel keputusan.
 - Cluster:
-  - "JR Pass 2026: 5 Proven Itineraries That Pay for It" (50) — `jr pass` — slug live `jr-pass-worth-it-2026` (≠ keyword; dipertahankan dulu, putusan pemilik) — LIVE* — 5 itinerary berhitung (kapan untung, kapan rugi) + harga ¥50.000/¥53.000 + cara beli.
+  - "JR Pass 2026: 5 Proven Itineraries That Pay for It" (50) — `jr pass` — slug live `jr-pass-worth-it-2026` (≠ keyword; DIPERTAHANKAN (putusan pemilik 29 Nov ~18:08)) — LIVE* — 5 itinerary berhitung (kapan untung, kapan rugi) + harga ¥50.000/¥53.000 + cara beli.
   - "Narita Airport to Tokyo: 6 Proven Ways to Ride for Less" (54) — `narita airport to tokyo` — `narita-airport-to-tokyo` — LIVE* — 6 cara (N'EX, Skyliner, bus, Main Line, taksi, gabungan) + harga + waktu.
   - "How to Ride Shinkansen: 7 Proven Tips to Travel Stress-Free" (59) — `how to ride shinkansen` — `how-to-ride-shinkansen` — BARU — Reservasi kursi + bagasi besar + Nozomi vs Hikari vs Kodama + harga Tokyo–Kyoto ¥14.170.
   - "Suica vs Pasmo: 5 Proven Answers Before You Tap" (47) — `suica vs pasmo` — `suica-vs-pasmo` — BARU — Perbedaan + cara beli + Apple Wallet + refund.
@@ -215,7 +215,7 @@ Judul BARU sudah terverifikasi (§11). Judul LIVE yang diusulkan berubah ditanda
 
 - **Pilar:** "Japan Trip Cost: 5 Proven Budgets for Every Traveler" (52) — keyword `japan trip cost` — slug `japan-trip-cost` — LIVE* — 5 tingkat anggaran (hemat–nyaman) + tabel biaya harian + jebakan dua harga JR Pass. Nilai lebih: anggaran dihitung dari survei JTA (¥228.782 per trip, 9,5 malam) + harga 2026 terverifikasi — pesaing memberi kisaran tanpa sumber.
 - Cluster:
-  - "Cash in Japan: 5 Proven Cash-Only Spots to Plan For" (49) — `cash in japan` — slug live `cash-or-card-in-japan` (≠ keyword; dipertahankan dulu, putusan pemilik) — LIVE* — 5 tempat tunai (kuil, restoran kecil, bus pedesaan) + ATM + batas tarik + berapa bawa.
+  - "Cash in Japan: 5 Proven Cash-Only Spots to Plan For" (49) — `cash in japan` — slug live `cash-or-card-in-japan` (≠ keyword; DIPERTAHANKAN (putusan pemilik 29 Nov ~18:08)) — LIVE* — 5 tempat tunai (kuil, restoran kecil, bus pedesaan) + ATM + batas tarik + berapa bawa.
   - "Tax-Free Shopping in Japan: 5 Proven Steps to Your Refund" (56) — `tax-free shopping in japan` — `tax-free-shopping-in-japan` — LIVE* — 5 langkah + aturan ¥5.000 + refund di bandara (sistem baru: bayar penuh lalu klaim).
   - "Japan on a Budget: 10 Proven Ways to Spend Less Daily" (52) — `japan on a budget` — `japan-on-a-budget` — BARU — 10 cara hemat (konbini, pass, penginapan, atraksi gratis) + anggaran harian ¥7.000–¥12.000.
   - "ATM in Japan: 5 Proven Ways to Get Yen Without Fees" (50) — `atm in japan` — `atm-in-japan` — BARU — 7-Eleven vs Japan Post vs limit + kartu yang diterima.
@@ -383,7 +383,7 @@ Kandidat yang sudah dicatat (belum terverifikasi SERP): "is teamlab borderless w
 | 9 | Tax-Free Shopping (tax-free-shopping-in-japan) | P7 | Cluster | REFRESH | Slug = keyword ✓; JUDUL* |
 | 10 | Japan Trip Cost 2026 (japan-trip-cost) | P7 | Pilar | REFRESH | Slug = keyword ✓; JUDUL* |
 
-**Ringkasan pemetaan:** 5 dari 10 slug sudah = keyword; 5 tidak (P1 hub, P1 visa, P6 pilar, P6 JR Pass, P7 cash). 0 dari 10 judul memenuhi 4 unsur. Refresh TIDAK mengubah URL maupun judul sebelum putusan pemilik (§10) — refresh isi dulu, judul/slug diputuskan terpisah.
+**Ringkasan pemetaan:** 5 dari 10 slug sudah = keyword; 5 tidak (P1 hub, P1 visa, P6 pilar, P6 JR Pass, P7 cash) — kelima slug yang bukan keyword DIPERTAHANKAN atas putusan pemilik 29 Nov ~18:08. 0 dari 10 judul memenuhi 4 unsur. Refresh TIDAK mengubah URL (sudah diputuskan: dipertahankan) maupun judul sebelum putusan pemilik (§10) — refresh isi dulu, judul diputuskan terpisah.
 
 **Yang TIDAK masuk pemetaan:** 5 berita + 1 statistik (§3.2) — bukan panduan, tidak di-refresh ke pola Garuda Journey.
 
@@ -444,7 +444,7 @@ Sub-cluster untuk 51 cluster Gelombang 4 (backlog §6) — riset SERP + judul di
 
 ## 10. Keputusan yang menunggu pemilik
 
-1. **Judul + slug artikel live (10 artikel):** 10 judul diusulkan berubah; 5 slug bukan keyword (bertambah 1 dari revisi 29 Nov: visa — keyword baru `japan visa requirements`, slug live `japan-visa`). Ubah judul saja (tanpa ubah URL) aman; ubah slug = ubah URL + redirect + gate ulang. Terutama P1 (sudah di 3 besar pencarian "japan travel guide for beginners"; keyword baru `japan travel guide`) — risiko vs manfaat perlu diputuskan per artikel.
+1. **Judul + slug artikel live (10 artikel):** 10 judul diusulkan berubah — MASIH menunggu putusan pemilik. **Slug: DIPUTUSKAN pemilik 29 Nov ~18:08 ("Pertahankan slug nya") — kelima slug live DIPERTAHANKAN** (japan-trip, japan-visa, how-to-ride-trains-in-japan, jr-pass-worth-it-2026, cash-or-card-in-japan); tidak ada perubahan URL, redirect, atau gate ulang karena slug. Ubah judul saja (tanpa ubah URL) aman. Alasan P1 tetap relevan: sudah di 3 besar pencarian "japan travel guide for beginners".
 2. **Laju produksi:** usulan 2–3 artikel/minggu (pilar/cluster) + 3–4/minggu (sprint sub-cluster); ±10–11 bulan untuk 129 artikel. Lebih cepat = risiko mutu turun; lebih lambat = pilar kota terlambat berbulan-bulan.
 3. **Skema FAQ:** SoraDigital SEO Optimizer vs JSON-LD tema (terbuka sejak pilot) — harus diputuskan sebelum instalasi pilot.
 4. **Kategori per pilar:** usulan 10 kategori di bawah induk Guide (§5) — atau tetap satu kategori Guide.
