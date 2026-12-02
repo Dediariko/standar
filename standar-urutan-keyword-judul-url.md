@@ -2,7 +2,7 @@
 
 **Status:** v2.0 BERLAKU — disetujui pemilik 3 Desember 2026 ~01:49 ("Ya, berlakukan standar ini"). Perluasan dari v1.0 (BERLAKU sejak 3 Des 2026 ~01:16, GitHub commit `4474cea9`).
 **Menggabungkan:** standar v1.0 (3 Des 2026) · `rencana-focus-keyword-judul.md` (28 Nov 2026) · `standar-konten-data-driven.md` §4.2 · `format-penulisan-v2.1.md` · aturan pemilik 26–28 Nov 2026.
-**Berlaku untuk:** SEMUA situs yang dikelola.
+**Berlaku untuk:** SEMUA situs yang dikelola — **kecuali artikel BERITA** (putusan pemilik 3 Des 2026 ~02:07: "Berita tidak dalam standar SEO").
 
 ---
 
@@ -61,7 +61,7 @@ Focus keyword wajib ada di:
 | 4 | JANJI | Hasil/manfaat yang dijanjikan ke pembaca | Get Paid, First Client, First Sale, Masih Offline |
 
 - Total ≤60 karakter (aturan §2.1 tetap berlaku). Judul yang hanya memuat keyword + angka belum cukup.
-- Berlaku semua artikel SEO (Garuda, PBN, data-driven, Trio). Penegakan: dicek di gate draf dan saat instal.
+- Berlaku semua artikel SEO (Garuda, PBN, data-driven, Trio). **Kecuali BERITA — berita tidak dalam standar SEO** (putusan pemilik 3 Des 2026 ~02:07). Penegakan: dicek di gate draf dan saat instal.
 - Contoh patuh (usulan terverifikasi Python, rencana 28 Nov 2026): "Pengguna Internet Indonesia: 55 Juta Masih Offline" (50 kar); "Jumlah UMKM di Indonesia: 56 Juta, 60% PDB, Ekspor Hanya 16%" (60 kar — tepat di batas); "Perilaku Belanja Online Gen Z: Scroll, Lalu Checkout" (52 kar).
 
 ### 2.3 Bila judul tidak memuat keyword — ubah JUDUL
@@ -79,6 +79,13 @@ Focus keyword wajib ada di:
 - **Meta description 140–160 karakter, 1–2 kalimat, memuat keyword verbatim** (berlaku mulai U9).
 - **Excerpt = meta description persis** di setiap instalasi. Excerpt tampil sebagai subtitle di bawah judul dan deskripsi item di RSS — excerpt yang salah adalah temuan wajib gate live.
 
+### 2.6 Berita dikecualikan — tidak dalam standar SEO
+
+- **Artikel BERITA tidak dalam standar ini** (putusan pemilik 3 Des 2026 ~02:07: "Berita tidak dalam standar SEO").
+- Berita TIDAK wajib: focus keyword (§1), judul 4 unsur (§2.2), slug = keyword (§3), maupun meta description memuat keyword verbatim (§2.5).
+- Judul berita ditulis faktual mengikuti peristiwa — tanpa angka/power word/janji yang dipaksakan. Gate draf dan instal TIDAK memeriksa berita terhadap standar ini.
+- Berlaku semua berita di semua situs (Garuda news-harian, Citizen news harian, berita PBN/LoD).
+
 ---
 
 ## 3. URL (slug) sesuai focus keyword
@@ -94,6 +101,7 @@ Focus keyword wajib ada di:
 ## 4. Penegakan
 
 - **Gate draf:** focus keyword di header draf; judul memuat keyword verbatim + ≤60 kar + 4 unsur; slug = keyword bentuk slug; keyword ada di paragraf pembuka; meta 140–160 kar memuat keyword verbatim.
+- **Berita dikecualikan dari semua pemeriksaan di atas** (§2.6) — tidak ada focus keyword wajib, judul 4 unsur, slug = keyword, atau meta keyword untuk berita.
 - **Saat instal:** slug diisi dari keyword, bukan dari judul; excerpt = meta persis (diperiksa dari REST segar sebelum minta gate live); alt gambar utama memuat keyword.
 - **Pengukuran penempatan** memakai grep atas draf di disk (§1.2) — bukan dari ingatan.
 - **H2 tidak diperiksa untuk keyword** (§1.2); alt diperiksa saat paket dibuat, bukan saat draf (§1.2).
@@ -123,3 +131,4 @@ Focus keyword wajib ada di:
 
 - **v1.0 — 3 Desember 2026:** aturan urutan tiga langkah ditetapkan pemilik (ditegaskan ~01:07 sesudah perbaikan judul post 53524; diperintah masuk GitHub ~01:08, "Ini aturan standar dan baku.. Untuk seluruh situs."). Push GitHub `4474cea9` (md5 `0d945002`).
 - **v2.0 — 3 Desember 2026 (R&D):** perluasan menjadi standar lengkap atas perintah pemilik ("Buat juga standar fokus keyword, judul SEO dan slug nya" + "Fokus keyword+ judul SEO"). Menambah §1 (memilih dan menetapkan keyword, penempatan wajib, keyword TETAP), §2 (judul 4 unsur, judul live, meta), §4 (penegakan + pengukuran grep), §5 (preseden U2/U7 F3/U6/53524/U4), §6 (hubungan standar). §0 dan §3 tidak berubah dari v1.0. Disetujui pemilik 3 Des 2026 ~01:49. BERLAKU.
+- **Amandemen 3 Desember 2026 ~02:07 (putusan pemilik: "Berita tidak dalam standar SEO"):** artikel BERITA dikecualikan dari seluruh standar ini — tanpa focus keyword wajib, judul 4 unsur, slug = keyword, maupun meta keyword (§2.6). Berlaku semua berita di semua situs.
