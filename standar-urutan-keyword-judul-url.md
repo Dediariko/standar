@@ -61,6 +61,7 @@ Focus keyword wajib ada di:
 | 4 | JANJI | Hasil/manfaat yang dijanjikan ke pembaca | Get Paid, First Client, First Sale, Masih Offline |
 
 - Total ≤60 karakter (aturan §2.1 tetap berlaku). Judul yang hanya memuat keyword + angka belum cukup.
+- **4 unsur dipakai bila relevan — jangan memaksakan** (putusan pemilik 3 Des 2026 ~02:08: "Jika relevan, gunakan 4 unsur. Tapi jangan memaksakan"). Bila satu unsur — terutama JANJI atau power word — tidak cocok dengan isi/topik dan memaksakannya akan mengubah fakta atau terdengar dipaksakan, unsur itu BOLEH tidak dipakai: judul 3 unsur yang jujur lebih baik daripada 4 unsur yang dipaksakan. Gate TIDAK menggagalkan judul semata-mata karena satu unsur tidak relevan, selama keyword verbatim + ≤60 karakter terpenuhi.
 - Berlaku semua artikel SEO (Garuda, PBN, data-driven, Trio). **Kecuali BERITA — berita tidak dalam standar SEO** (putusan pemilik 3 Des 2026 ~02:07). Penegakan: dicek di gate draf dan saat instal.
 - Contoh patuh (usulan terverifikasi Python, rencana 28 Nov 2026): "Pengguna Internet Indonesia: 55 Juta Masih Offline" (50 kar); "Jumlah UMKM di Indonesia: 56 Juta, 60% PDB, Ekspor Hanya 16%" (60 kar — tepat di batas); "Perilaku Belanja Online Gen Z: Scroll, Lalu Checkout" (52 kar).
 
@@ -120,7 +121,7 @@ Focus keyword wajib ada di:
 
 ## 6. Hubungan dengan standar lain
 
-- `standar-artikel-seo-pbn.md` §5.5 sudah memuat "URL = kata kunci fokus" untuk situs PBN; dokumen ini menjadikan urutan tiga langkahnya baku untuk SEMUA situs.
+- `standar-artikel-seo-pbn.md` §5.5 sudah memuat "URL = kata kunci fokus" untuk situs PBN; dokumen ini menjadikan urutan tiga langkahnya baku untuk SEMUA situs. Rumus judul PBN 3 unsur (§5.5) tetap sebagai dasar; unsur ke-4 (JANJI) ditambahkan bila relevan, jangan dipaksakan (putusan pemilik 3 Des ~02:08).
 - `format-penulisan-v2.1.md` — aturan format penulisan (paragraf, awalan, suara Garuda); standar ini mengatur keyword, judul, dan URL-nya.
 - `standar-konten-data-driven.md` §4.2 — aturan keyword + judul untuk artikel data-driven; standar ini adalah versi lengkapnya yang berlaku umum.
 - `standar-artikel-statistik.md` v1.0 — judul artikel statistik mengikuti standar ini (keyword verbatim, ≤60 kar, 4 unsur), dengan pembuka bombastis + Ringkasan angka/poin di awal sebagai kekhususan statistik.
@@ -132,3 +133,4 @@ Focus keyword wajib ada di:
 - **v1.0 — 3 Desember 2026:** aturan urutan tiga langkah ditetapkan pemilik (ditegaskan ~01:07 sesudah perbaikan judul post 53524; diperintah masuk GitHub ~01:08, "Ini aturan standar dan baku.. Untuk seluruh situs."). Push GitHub `4474cea9` (md5 `0d945002`).
 - **v2.0 — 3 Desember 2026 (R&D):** perluasan menjadi standar lengkap atas perintah pemilik ("Buat juga standar fokus keyword, judul SEO dan slug nya" + "Fokus keyword+ judul SEO"). Menambah §1 (memilih dan menetapkan keyword, penempatan wajib, keyword TETAP), §2 (judul 4 unsur, judul live, meta), §4 (penegakan + pengukuran grep), §5 (preseden U2/U7 F3/U6/53524/U4), §6 (hubungan standar). §0 dan §3 tidak berubah dari v1.0. Disetujui pemilik 3 Des 2026 ~01:49. BERLAKU.
 - **Amandemen 3 Desember 2026 ~02:07 (putusan pemilik: "Berita tidak dalam standar SEO"):** artikel BERITA dikecualikan dari seluruh standar ini — tanpa focus keyword wajib, judul 4 unsur, slug = keyword, maupun meta keyword (§2.6). Berlaku semua berita di semua situs.
+- **Amandemen 3 Desember 2026 ~02:08 (putusan pemilik: "Jika relevan, gunakan 4 unsur. Tapi jangan memaksakan"):** 4 unsur judul dipakai bila relevan — jangan memaksakan unsur (terutama JANJI/power word) yang tidak cocok dengan isi/topik (§2.2). Menutup pertanyaan PBN 3 vs 4 unsur: PBN tetap berdasar rumus 3 unsur, tambah JANJI bila relevan.
