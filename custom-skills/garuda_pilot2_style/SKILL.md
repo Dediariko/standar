@@ -36,7 +36,7 @@ Aturan: bila tidak ada bukti yang bisa dicek, jangan tulis klaimnya — tulis ke
 ## 4. Kejujuran terbuka soal celah dan posisi ganda
 
 - Celah data diungkap, bukan ditutup-tutupi: gaji TIDAK ditulis karena "kami tidak menemukan sumber primer yang bisa dikutip untuk angkanya" — diungkap di FAQ DAN Metodologi.
-- Posisi ganda soal tautan berbayar dinyatakan dua kali tanpa disembunyikan: "Catatan jujur: membayar tautan sama saja melanggar kebijakan spam Google. Sebagus apa pun polanya. Saya tidak menyembunyikan itu." + "Google menganggap tautan berbayar sebagai spam — dan peringkat yang dibeli bisa hilang semalam."
+- Posisi ganda soal tautan berbayar dinyatakan dua kali tanpa disembunyikan, sebagai prosa biasa tanpa label "Catatan jujur:" (label itu dipensiunkan 2 Des 2026 — lihat format v2.1 §9): "Membayar tautan sama saja melanggar kebijakan spam Google. Sebagus apa pun polanya. Saya tidak menyembunyikan itu." + "Google menganggap tautan berbayar sebagai spam — dan peringkat yang dibeli bisa hilang semalam."
 - Jangan pernah menulis angka/sumber yang tidak terverifikasi — ketiadaan sumber adalah jawaban yang sah, dan harus ditulis sebagai jawaban.
 
 ## 5. Struktur artikel
