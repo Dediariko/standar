@@ -1,6 +1,6 @@
 # Standar Artikel Statistik — Blog Garuda
 
-**Status:** BERLAKU — disetujui pemilik 3 Desember 2026 ~01:34 ("Ya..."). Disusun 3 Desember 2026 (Divisi R&D).
+**Status:** BERLAKU — disetujui pemilik 3 Desember 2026 ~01:34 ("Ya..."). Disusun 3 Desember 2026 (Divisi R&D). **v1.1, 4 Desember 2026: Ringkasan format kartu "In Short" (perintah pemilik 4 Des ~02:0x).**
 **Menggabungkan (satu tempat, tanpa mengubah isinya):** `garuda-blog/aturan-artikel-statistik.md` (10 Nov 2026, perintah pemilik) · `garuda-blog/standar-media-artikel-statistik.md` (11 Nov 2026, disetujui pemilik 11 Nov ~03:54) · `standar-konten-data-driven.md` v1.1 (28 Nov 2026, bagian statistik) · `format-penulisan-v2.1.md` (D18, D19, aturan paragraf, larangan dapur redaksi) · keputusan pemilik 15 Nov–2 Des 2026.
 **Hubungan dengan dokumen lain:** standar ini adalah acuan KHUSUS artikel statistik. Bila ada aturan di dokumen lama yang bertentangan dengan standar ini untuk artikel statistik, standar inilah yang berlaku. Standar data-driven tetap berlaku untuk klaster berita dan alur produksi data umum; format v2.1 tetap menjadi acuan format penulisan. Dokumen lama tidak dihapus — mereka tetap menjadi riwayat.
 **Dokumen Sora TIDAK menjadi sumber:** draf standar statistik Sora (`tmp-verif/standar-artikel-statistik.md.bak-2026-11-18`) adalah dokumen klien (Yudha yang memutuskan) dan memuat aturan yang bertentangan dengan Garuda (mis. koreksi dicatat terbuka di badan artikel, motion 7-slide) — tidak satu pun isinya dipakai di sini.
@@ -9,7 +9,7 @@
 
 ## 0. Kenapa standar ini ada
 
-Aturan artikel statistik tersebar di empat dokumen ditambah belasan keputusan pemilik — dan struktur lama masih menyebut motion 7-slide, padahal pemilik 15 Nov 2026 menggantinya dengan Penjelajah Data. Satu hal yang perlu ditegaskan: aturan umum Ringkasan-di-akhir (2 Des 2026) TIDAK berlaku untuk artikel statistik — statistik adalah pengecualian (perintah pemilik 3 Des 2026 ~01:20): pembuka bombastis, lalu Ringkasan berupa angka/poin DI AWAL, baru isi. Pembaca statistik datang untuk angka — angka disajikan di depan, bukan ditunggu sampai akhir. Standar ini menyatukan semuanya di satu tempat, dengan versi yang berlaku hari ini, supaya drafter, R&D, dan QC memeriksa dari sumber yang sama.
+Aturan artikel statistik tersebar di empat dokumen ditambah belasan keputusan pemilik — dan struktur lama masih menyebut motion 7-slide, padahal pemilik 15 Nov 2026 menggantinya dengan Penjelajah Data. Satu hal yang perlu ditegaskan: aturan umum Ringkasan-di-akhir (2 Des 2026) TIDAK berlaku untuk artikel statistik — statistik adalah pengecualian (perintah pemilik 3 Des 2026 ~01:20): pembuka bombastis, lalu Ringkasan berupa angka/poin DI AWAL dalam KARTU (format §4.1, perintah pemilik 4 Des 2026), baru isi. Pembaca statistik datang untuk angka — angka disajikan di depan, bukan ditunggu sampai akhir. Standar ini menyatukan semuanya di satu tempat, dengan versi yang berlaku hari ini, supaya drafter, R&D, dan QC memeriksa dari sumber yang sama.
 
 Barnya satu kalimat, dari standar data-driven §0:
 
@@ -87,10 +87,23 @@ Tutorial dan cara, konsep dan kerangka, panduan dan opini — meski memuat angka
 | 4 | Metodologi (§5) | ada |
 | 5 | "Apa yang Data Ini Tidak Katakan" — batas data diungkap jujur | ada |
 | 6 | Referensi (§5) | 0 orphan, semua tautan hidup |
-| 7 | Ringkasan — DI AWAL artikel, sesudah pembuka bombastis, berupa butir-butir ANGKA/POIN (angka kunci artikel) — pengecualian dari aturan umum Ringkasan-di-akhir (perintah pemilik 3 Des 2026 ~01:20) | ada |
+| 7 | Ringkasan — DI AWAL artikel, sesudah pembuka bombastis, dalam KARTU berisi tepat 5 butir (§4.1) — pengecualian dari aturan umum Ringkasan-di-akhir (perintah pemilik 3 Des 2026 ~01:20); format kartu perintah pemilik 4 Des 2026 | ada |
 | 8 | Aturan paragraf: maks 2 kalimat per paragraf, target 20–25 kata | 0 pelanggaran |
 | 9 | Pendirian tegas soal arti angka-angkanya (suara Garuda: tegas, lugas, langsung — D19) | minimal 1 |
 | 10 | Media: paket §7 lengkap sebagai berkas nyata, bukan rencana | lengkap |
+
+### 4.1 Ringkasan — format kartu "In Short" (perintah pemilik 4 Des 2026)
+
+Modelnya adalah "In Short" di artikel List of Domains "Domain Expiration Timeline: 3 Key Stages to Know" (post 447, tayang 4 Des 2026) — H2 + daftar 5 butir yang tampil di dalam kartu berbingkai.
+
+1. **Judul seksi: H2 "Ringkasan".** (Di situs Inggris padanannya "In Short" — di Garuda tetap "Ringkasan".)
+2. **Posisi:** tepat sesudah pembuka bombastis, sebelum H2 data pertama.
+3. **Isi: tepat 5 butir** (`<ul>`, satu `<li>` per butir).
+4. **Tiap butir = SATU kalimat, SATU angka kunci.** Kalimatnya memuat angka kunci artikel itu — bukan rangkuman umum tanpa angka.
+5. **Sumber + tahun dalam kurung di AKHIR tiap butir:** "(BPS, 2025)", "(APJII, 2026)", "(ICANN, 2026)". Sumbernya adalah sumber yang sama dengan yang dipakai badan/tabel untuk angka itu (§3.2).
+6. **Tampilan: DI DALAM KARTU.** Ringkasan tampil sebagai kotak berbingkai (kartu) — seperti "In Short" di List of Domains.
+7. **Penulis TIDAK menulis markup kartu.** Isi draf hanya H2 "Ringkasan" + `<ul>` 5 butir — tema yang membungkusnya jadi kartu saat render (pola Garuda Lite: `main.js` membungkus H2 + daftarnya dalam `<div class="in-short">`, CSS `.in-short` memberi bingkai + sudut membulat + latar). **Implementasi kartu di tema blog Garuda masih harus dipasang** (room Garuda Website) — Ringkasan baru tidak bisa diverifikasi tampil sebagai kartu sebelum mekanisme itu live.
+8. **Butir Ringkasan dihitung sebagai prosa** dalam hitungan awalan (metode gabungan §8) — awalan tiap butir maksimal 2× seperti prosa lain.
 
 **Urutan artikel:** Pembuka bombastis → Ringkasan (angka/poin) → isi (H2 data, tabel, motion) → FAQ → Metodologi → "Apa yang Data Ini Tidak Katakan" → Referensi. FAQ di akhir sebelum Referensi; Ringkasan TIDAK di akhir — ia di awal (pengecualian statistik).
 
@@ -239,7 +252,7 @@ Jumlah infografis mengikuti jumlah BLOK DATA UTAMA artikel (bagian H2 yang memba
 - [ ] Metodologi lengkap: sumber, cara verifikasi, sampel + tahun, semua batas diungkap (termasuk NIHIL); hitungan internal HANYA di CATATAN internal
 - [ ] Referensi: 0 orphan; entri berita Garuda di paling atas bila beritanya sudah live; judul sumber sebagai anchor text (bukan URL mentah panjang); merek luar tanpa tautan
 - [ ] Tautan semua hidup — dicek satu per satu
-- [ ] Struktur: pembuka bombastis, Ringkasan angka/poin di AWAL, tepat 5 tabel inti, tepat 5 FAQ, "Apa yang Data Ini Tidak Katakan"
+- [ ] Struktur: pembuka bombastis, Ringkasan 5 butir dalam KARTU di AWAL (§4.1: satu kalimat + satu angka kunci + sumber/tahun per butir), tepat 5 tabel inti, tepat 5 FAQ, "Apa yang Data Ini Tidak Katakan"
 - [ ] Paragraf: maks 2 kalimat, terpanjang ≤25 kata; awalan 0 di atas 2× prosa / 3× daftar
 - [ ] Judul/meta/excerpt/slug: meta 140–160 kar memuat keyword; excerpt = meta
 - [ ] Media: 1 featured + 4 infografis + 1 motion Penjelajah Data + 5 tabel + 5 FAQ — semua berupa BERKAS nyata; alt detail + unik
@@ -270,6 +283,7 @@ Jumlah infografis mengikuti jumlah BLOK DATA UTAMA artikel (bagian H2 yang memba
 - **2 Des 2026 — hitungan berita pindah ke CATATAN internal; larangan dapur redaksi + prinsip pemilik** (cari solusinya, pembaca tidak perlu tahu prosesnya).
 - **2 Des 2026 — U10:** draf "Perilaku Belanja Online Gen Z" mengendap sejak 29 Nov karena light re-gate tidak pernah diminta; sesudah diminta, lolos live gate 0 temuan (GSC #281).
 - **3 Des 2026 ~01:20 — pengecualian statistik (perintah pemilik, atas tangkapan artikel statistik Gen Z):** untuk artikel STATISTIK, Ringkasan TIDAK pindah ke akhir — Ringkasan berupa angka/poin di AWAL, didahului paragraf pembuka yang bombastis. Pembaca statistik datang untuk angka; angka disajikan di depan. Bombastis hanya pada framing/interpretasi, angka tidak pernah diubah/dibesarkan. Pengecualian ini mengesampingkan aturan umum Ringkasan-di-akhir (2 Des) KHUSUS untuk artikel statistik; 13 artikel statistik dalam program pindah Ringkasan tidak lagi dipindah ke akhir.
+- **4 Des 2026 ~02:0x — Ringkasan format kartu "In Short" (perintah pemilik, atas tangkapan artikel List of Domains "Domain Expiration Timeline"):** Ringkasan artikel statistik ditulis sebagai H2 "Ringkasan" + daftar tepat 5 butir, tiap butir satu kalimat + satu angka kunci + sumber/tahun dalam kurung di akhir, dan tampil DI DALAM KARTU (tema membungkus otomatis — pola Garuda Lite `.in-short`: `main.js` + CSS). Model: "In Short" post 447 LoD (5 butir; sumber "(ICANN, 2026)" / "(registrar help pages, 2026)"). Ringkasan 12 butir draf U10 ditulis ulang ke 5 butir format baru (pilot). Implementasi kartu di tema blog Garuda masih menunggu (room Garuda Website).
 - **3 Des 2026 ~01:33 — tautan internal pada angka (perintah pemilik):** angka menaut ke artikel lain yang memuat data itu, bila ada — sebagai internal link building (menegaskan standar tautan internal butir 2). Bila datanya tidak ada di artikel lain, angka tidak dipaksa menaut ke artikel lain.
 
 ---
@@ -278,5 +292,5 @@ Jumlah infografis mengikuti jumlah BLOK DATA UTAMA artikel (bagian H2 yang memba
 
 Standar ini bukan pajangan. Setiap draf statistik yang masuk gate diuji terhadap Lampiran A dan B — dan setiap penyimpangan yang ditemukan sesudah standar ini berlaku dicatat sebagai preseden baru di Lampiran C, lengkap dengan tanggal dan buktinya. Standar ini diperbarui oleh R&D bila ada preseden baru yang mengikat, dan setiap perubahan diumumkan ke Tim SEO sebelum berlaku.
 
-**Versi:** 1.0 — 3 Desember 2026 (R&D). Disetujui pemilik 3 Des 2026 ~01:34. BERLAKU. (Dikoreksi 3 Des ~01:30 atas perintah pemilik: pengecualian Ringkasan statistik; ~01:33: tautan internal pada angka.)
+**Versi:** 1.1 — 4 Desember 2026 (R&D). Disetujui pemilik 3 Des 2026 ~01:34 (v1.0); v1.1 atas perintah pemilik 4 Des 2026 ~02:0x: Ringkasan format kartu "In Short". BERLAKU. (Riwayat: 3 Des ~01:30 pengecualian Ringkasan statistik; ~01:33 tautan internal pada angka.)
 **Yang menilai standar ini:** pemilik, dari HP-nya, atas artikel-artikel statistik yang dihasilkan standar ini.
