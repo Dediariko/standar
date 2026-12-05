@@ -164,6 +164,7 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 
 - Pilar ↔ cluster, dua arah. Tautan kontekstual di kalimat yang alami — pembaca memang ingin tahu lebih jauh di titik itu.
 - Bila anchor yang dijatah tidak punya kalimat alami di artikel, tautan TIDAK dipasang. Jangan menulis kalimat pengisi hanya untuk menampung anchor; catat sebagai "tidak dipasang — tidak relevan".
+- **Kombinasi "Baca juga:" + tautan kontekstual (putusan pemilik 5 Des 2026):** tiap bagian boleh membawa dua tautan internal — satu tautan kontekstual di dalam kalimat badan (di titik rasa penasaran pembaca memuncak, jangkar frasa alami yang menyebut topik tujuan) + satu baris "Baca juga:" di akhir bagian. Target keduanya boleh bertopik berbeda supaya banyak halaman teroptimasi, tetapi hanya bila masing-masing memang lolos uji pembaca; yang tidak ada pasangannya yang layak tidak dipaksakan.
 - Angka yang disebut di artikel menaut ke artikel statistik yang relevan bila ada.
 - Daftar "Baca selengkapnya" dihitung per butir saat verifikasi live (jumlah + isi vs draf) — bukan lewat multiset kalimat.
 
