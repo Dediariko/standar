@@ -158,6 +158,13 @@ Berlaku penuh: tanpa pembuka definisional kaku, tanpa pola pembuka berulang, tan
 - Periksa manual 10 teratas untuk kata kunci target: format apa yang mereka pakai, judul apa, apa yang mereka janjikan di cuplikan. Artikel yang formatnya tidak cocok dengan maksud pencarian kalah sebelum dibaca.
 - Jawab pertanyaan pengguna di subjudul (H2/H3) — subjudul yang berupa pertanyaan pembaca membuat jawaban cepat ditemukan dan mudah dipindai.
 
+### 5.8 Ritme paragraf — jangan terlalu rapi (gaya khas blog Garuda)
+
+- Paragraf artikel **JANGAN** dibuat seragam/terpola rapi seperti template: variasikan panjang dan ritme antar paragraf — ada yang pendek 1 kalimat, ada yang lebih panjang, kalimat pembuka bervariasi — supaya terasa manusiawi khas Garuda Blog, bukan pola AI yang rapi seragam.
+- Aturan maks 2 kalimat/paragraf dan maks 25 kata/kalimat (§5.4) **TETAP** berlaku; variasinya di dalam batas itu, termasuk aturan gabung §5.4.
+- Berlaku untuk semua artikel baru + refresh, semua situs PBN.
+- **Cara menguji di gate:** bila paragraf-paragraf sebuah artikel tampak seragam (panjang hampir sama semua, struktur sama semua), tandai sebagai temuan dan variasikan. (Putusan pemilik 5 Des 2026 ~23:13.)
+
 ## 6. Tautan dan kepercayaan (YMYL)
 
 ### 6.1 Internal (di dalam situs yang sama)
