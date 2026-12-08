@@ -100,7 +100,8 @@ Link earning mengalahkan link building sebagai strategi utama. **66,31% halaman 
 
 ## 9. Tautan internal dulu — fondasi sebelum mengejar backlink
 
-- **Rapikan tautan internal dulu** (Aturan Inti 7). Pilar ↔ klaster dengan tautan kontekstual di badan; anchor tidak dipaksakan; Internal Link Juicer tidak pernah dipaksa.
+- **Rapikan tautan internal dulu** (Aturan Inti 7). Pilar ↔ klaster dengan tautan kontekstual di badan; anchor tidak dipaksakan. **Internal Link Juicer DINONAKTIFKAN 8 Des 2026 (putusan pemilik) — tidak digunakan lagi; semua tautan internal manual.**
+- **Kombinasi "Baca juga:" + tautan kontekstual:** aturannya ada di standar utama — Standar Penulisan Terbaik §9.3 (satu tautan kontekstual di badan + satu baris "Baca juga:" per bagian; target boleh bertopik berbeda; hanya bila lolos uji pembaca; jangan dipaksakan). Skill ini tidak menyimpan salinan terpisah — yang berlaku adalah bunyi di standar utama.
 - **PageRank internal masih dipakai; alirannya kita yang atur.** Tiga tuas dari rumus Brin & Page: jumlah tautan masuk, kepentingan sumber, sedikitnya tautan keluar sumber. Halaman yatim dan rantai redirect adalah kebocoran PageRank yang nyata. Nofollow sculpting mati sejak 2009 — penggantinya: jangan menaut, robots.txt disallow, atau noindex.
 - Studi Zyppy 2022 atas 23 juta tautan internal: URL dengan 40–44 tautan masuk rata-rata mendapat **4 kali klik Google** dibanding URL dengan 0–4 tautan masuk.
 - Jangan memakai `nofollow` untuk tautan internal; itu bukan fungsinya. Untuk mencegah Google mengambil tautan ke halaman di situs sendiri: robots.txt `disallow`. Untuk mencegah pengindeksan: izinkan crawl + pakai `noindex`.
