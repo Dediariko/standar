@@ -134,7 +134,8 @@
 3.2.2 Untuk tiap otoritas, catat SEMUA yang ia miliki: subtopik (H2/H3), tabel data, visual, alat, dan aset lain. Peta adalah berkas **`peta-cakupan-<slug>.md`** di folder draf artikel (templat di Lampiran C).
 3.2.3 Peta ditutup dengan dua angka: **cakupan subtopik** (tercakup/total) dan **cakupan pertanyaan** (terjawab/total, mengikuti §3.4 butir 3.2).
 3.2.4 Tanpa berkas peta, draf refresh TIDAK BOLEH disebut "siap" — betapa pun bagus isinya.
-3.2.5 **Lebih lengkap dari Wikipedia.** Bila ada artikel Wikipedia Bahasa Indonesia tentang topik yang sama, artikel itu WAJIB menjadi salah satu otoritas di peta (§3.2.1) — dan refresh WAJIB mencakup SEMUA subtopiknya (§3.4.1) ditambah ≥1 pembeda (§3.3). Hasil akhirnya dengan demikian PASTI lebih lengkap dari Wikipedia: menyamai saja tidak cukup.
+3.2.5 **Lebih lengkap dari Wikipedia.** Bila ada artikel Wikipedia Bahasa Indonesia tentang topik yang sama, artikel itu WAJIB menjadi salah satu otoritas di peta (§3.2.1) — dan refresh WAJIB mencakup SEMUA subtopiknya (§3.4.1) ditambah ≥1 pembeda (§3.3). Hasil akhirnya dengan demikian PASTI lebih lengkap dari Wikipedia: menyamai saja tidak cukup. Wikipedia adalah patokan MINIMUM — bukan patokan komprehensif.
+3.2.6 **Patokan global — lampaui yang terbaik di dunia (putusan pemilik 9 Des 2026 ~23:15 WIB).** Skala komprehensif bukan Indonesia saja, melainkan global/dunia. Peta otoritas (§3.2.1) WAJIB memuat artikel topik sejenis yang paling lengkap, paling tuntas, dan terbaik dari situs populer dan otoritas tinggi — cari yang terbaik di dunia untuk topik itu. Untuk tiap otoritas global itu, catat SEMUA yang ia miliki (subtopik, tabel data, visual, alat, media — infografis, screenshot, gambar ilustrasi, gambar pendukung, foto asli) lalu cari CELAHNYA: subtopik yang tidak ia bahas, pertanyaan yang tidak ia jawab, media yang tidak ia miliki. Refresh WAJIB MELAMPAUI mereka semua — bukan hanya jumlah teks yang lebih banyak, tetapi juga media pendukung yang lebih lengkap (infografis, screenshot, ilustrasi, foto asli, dan lainnya). Adaptasi dari yang terbaik itu sah — meniru tanpa melampaui tidak.
 
 ### 3.3 Pembeda — satu kalimat, sebelum menulis
 
@@ -163,7 +164,7 @@
 ### 3.6 Verdict — dan apa arti "lolos" untuk refresh
 
 3.6.1 Tiga verdict, hanya tiga kata ini yang dipakai:
-  - **KOMPREHENSIF** — peta 100% + ≥1 pembeda + daftar periksa 9/9 + bar kejujuran lolos.
+  - **KOMPREHENSIF** — peta 100% + ≥1 pembeda + daftar periksa 9/9 + bar kejujuran lolos + melampaui artikel global terbaik (§3.2.6: cakupan DAN media).
   - **LENGKAP** — peta 100% + daftar periksa lolos, TAPI 0 pembeda — atau ada celah alat yang dicatat tetapi tidak dipadankan.
   - **BELUM LENGKAP** — satu pun syarat di atas tidak terpenuhi.
 3.6.2 Artikel yang menyamai tetapi tidak MENGALAHKAN peta otoritas adalah LENGKAP — bukan KOMPREHENSIF. Kata "komprehensif" tidak boleh dipakai untuknya di brief, laporan, gate, maupun percakapan dengan pemilik.
@@ -845,3 +846,4 @@ Buka dan baca artikel-artikel ini sebelum mengerjakan refresh pertama Anda. Inil
 | 8 Des 2026 ~13:26 | Semua tautan internal manual; tidak ada lagi tautan otomatis (menggantikan Pasal 6 Seni ILB) | §6.7, §7.4.4 |
 | 8 Des 2026 ~13:33 | Standar ditulis untuk awam / AI baru + URL contoh artikel yang sudah jadi | §0.3, Lampiran F |
 | 8 Des 2026 ~17:22 | Artikel refresh WAJIB lebih lengkap dari Wikipedia Bahasa Indonesia tentang topik yang sama (Wikipedia dipetakan sebagai otoritas + pembeda) | §3.2.5 |
+| 9 Des 2026 ~23:15 | Patokan komprehensif naik ke skala global: lampaui artikel terbaik dunia (cakupan + media) — Wikipedia hanya patokan minimum | §3.2.6, §3.6.1 |
