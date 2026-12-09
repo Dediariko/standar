@@ -2,6 +2,7 @@
 
 **Status: FINAL — disetujui pemilik 7 Desember 2026 sesudah pilot selesai.** Pilot: artikel teknik pyramid (post 26218), 7 Desember 2026 — lihat "Hasil pilot" di bawah.
 **Tanggal:** 7 Desember 2026 (final sesudah pilot)
+**Revisi:** 8 Desember 2026 — Pasal 4.7 + Pasal 8.9 ditambahkan atas putusan pemilik (contoh 37971); Pasal 4.8 + Pasal 8.10 ditambahkan atas putusan pemilik (standar baku definisi, 8 Desember 2026); Pasal 4.9 + Pasal 8.11 ditambahkan atas putusan pemilik (uji klik "bagaimana", 8 Desember 2026); pengecualian layanan di Pasal 4.8 + 8.10 atas putusan pemilik (guest post sebagai layanan yang dibeli, 8 Desember 2026).
 **Sumber studi:** artikel "Link Building: Panduan Komprehensif Untuk SEO Terbaru" (blog Garuda Website, terbit 15 November 2026, diubah 6 Desember 2026) + artikel pemilik lainnya + artikel "10 Cara Mendapatkan Backlink dari Google Gratis" sebagai pembanding bermasalah + pilot artikel teknik pyramid (7 Desember 2026) + bank data 220 tautan verbatim dari 7 artikel model (`~/workspace/tmp-verif/bank-data-tautan-natural.md`).
 **Ruang lingkup:** aturan inti di dokumen ini ditulis UMUM — berlaku di situs mana pun. Contoh boleh dari Garuda Website, tetapi pasalnya harus bisa dibaca dan dipakai tim situs lain tanpa mengubah intinya. Penyesuaian per situs ada di Lampiran A.
 
@@ -19,7 +20,7 @@
 
 1.4. **Otoritas internal mengalir lewat tautan.** Halaman tanpa satu pun tautan masuk dari halaman lain di situs yang sama adalah halaman yatim — Google sulit menemukannya dan pembaca tidak akan sampai ke sana. Setiap artikel baru wajib punya minimal satu tautan masuk dari artikel lain yang relevan, dan setiap artikel wajib menaut keluar ke artikel lain yang relevan.
 
-1.5. **Yang disimpan adalah yang tampil.** Dengan Internal Link Juicer (ILJ) cache dimatikan, tidak ada lagi tautan otomatis yang muncul saat render. Tautan yang tidak ada di konten tersimpan tidak ada di halaman. Jangan pernah mengandalkan tautan otomatis sebagai tautan artikel.
+1.5. **Yang disimpan adalah yang tampil.** Internal Link Juicer (ILJ) DINONAKTIFKAN 8 Desember 2026 (putusan pemilik) — tidak digunakan lagi. Tidak ada tautan otomatis yang muncul saat render. Tautan yang tidak ada di konten tersimpan tidak ada di halaman. Jangan pernah mengandalkan tautan otomatis sebagai tautan artikel.
 
 1.6. **Tidak ada jumlah tautan internal yang ideal.** Google tidak menetapkan angka. Yang dinilai adalah apakah tiap tautan lolos uji pembaca (Pasal 1.1) — bukan berapa banyaknya.
 
@@ -93,6 +94,14 @@
 
 4.6. **Jangkar merek mengikuti apa yang dibicarakan kalimat.** Jangkar yang sama boleh menunjuk target berbeda bila konteks kalimatnya berbeda — tetapi targetnya harus cocok dengan apa yang dibicarakan kalimat itu. Contoh: jangkar "Garuda SEO" menunjuk /jasa-seo/ di dalam paragraf kredensial penulis panduan ("penyedia layanan pembuatan backlink di Garuda SEO"), tetapi menunjuk beranda di baris atribusi artikel "Relevansi Tautan" ("oleh Garuda SEO — data ini bebas dikutip"). Yang menentukan bukan jangkarnya, melainkan isi kalimatnya.
 
+4.7. **Target "Baca juga:" mengikuti topik seksi yang PALING relevan — bukan artikel yang kebetulan terkait (putusan pemilik 8 Desember 2026).** Bila seksi membahas suatu topik umum, baris "Baca juga:"-nya menunjuk ke PANDUAN topik itu — bukan ke artikel khusus yang hanya bersinggungan dengan topik itu. Uji: "bila pembaca selesai membaca seksi ini, halaman apa yang PALING ia butuhkan selanjutnya?" — bukan "halaman apa yang masih ada kaitannya?" Contoh: strategi ke-2 di "10 Strategi Pemasaran Produk Jitu: Modal Kecil, Untung Besar" (post 37971) membahas dasar SEO — riset kata kunci, judul halaman, kecepatan gambar. Baris "Baca juga:"-nya yang lama menunjuk "10 Cara Mendapatkan Backlink dari Google Gratis"; yang benar menunjuk "Panduan Belajar SEO Untuk Pemula Step By Step Terbaru" (post 28058, /blog/belajar-seo/). **Jangan memakai "Baca juga:" sebuah seksi untuk mendorong artikel yang sudah ditindaklanjuti program lain.** Artikel backlink itu sudah ditindaklanjuti SEO — paragraf pembeda + tautan masuk baru (perlakuan eksperimen indeks, 7 Desember 2026). Mendorongnya lagi dari seksi yang topiknya bukan backlink adalah tautan paksa yang berkedok relevan.
+
+4.8. **Istilah definisi menaut ke halaman definisi (putusan pemilik 8 Desember 2026 — standar baku).** Setiap kata/istilah yang menyangkut definisi di dalam tautan WAJIB menaut ke halaman definisi — artikel definisi ("Apa Itu …" / hub definisi klaster) — BUKAN ke sub-klaster, merek, atau panduan terkait. Uji: "bila pembaca mengklik istilah ini, apakah ia mendapat definisi istilahnya?" Contoh: "franchise" → "Apa Itu Franchise", bukan "Franchise Chatime"; "dropshipping" → halaman definisi dropshipping, bukan artikel peluang usaha bermodel dropshipping. Bila istilah itu belum punya halaman definisi, jangan mengarang target — catat sebagai kesenjangan konten (seperti IDE 7 Guest Post) dan biarkan tautan itu tidak dipasang sampai artikel definisinya ada. Aturan ini berlaku untuk tautan kontekstual maupun baris "Baca juga:" — dan melengkapi korolari klaster (Pasal 4.7): bila halaman definisi sekaligus hub klaster, ia adalah target yang benar di kedua sisi.
+
+**Pengecualian — istilah yang dibahas sebagai LAYANAN yang dibeli (putusan pemilik 8 Desember 2026).** Bila kalimatnya membahas istilah itu sebagai layanan yang dibeli/digunakan — harga, vendor, penawaran — bukan sebagai konsep yang dijelaskan, targetnya adalah halaman layanan yang relevan (Pasal 4.1/4.5b), karena pertanyaan klik pembaca di titik itu adalah soal layanannya. Contoh: "Guest post lewat vendor di DR 80+ rata-rata US$2.983" → /guest-post/ (halaman "Jasa Guest Post"), bukan halaman definisi — kalimatnya soal membeli guest post, jadi layananlah yang menjawab klik itu. Pengecualian ini hanya berlaku untuk kalimat yang membahas istilah sebagai layanan; kalimat yang menjelaskan/mendefinisikan istilah itu tetap mengikuti Pasal 4.8.
+
+4.9. **Target tautan menjawab pertanyaan pembaca saat mengklik — uji "bagaimana" (putusan pemilik 8 Desember 2026 — standar baku).** Saat pembaca mengklik sebuah tautan, mereka sedang bertanya sesuatu — dan bila kalimatnya menyajikan sebuah CONTOH atau HASIL ("X tampil di AI Overviews", "X menaikkan penjualan 3×"), pertanyaan itu hampir selalu "BAGAIMANA caranya?" — bukan "ceritakan soal X itu sendiri". Maka target tautan adalah halaman yang menjelaskan CARA/metode di balik contoh itu (halaman panduan) — BUKAN halaman tentang contoh itu sendiri. Uji: "saat orang klik tautan ini, apa yang ingin mereka tahu — bagaimana contoh ini terjadi, atau soal contoh itu sendiri?" Bila jawabannya "bagaimana", tautkan ke panduan. Contoh: kalimat "Ulasan franchise Shizuka Takoyaki tampil sebagai kartu sumber di AI Overviews" — pembaca yang mengklik "franchise Shizuka Takoyaki" ingin tahu bagaimana Shizuka bisa muncul di AI Overviews, bukan profil waralaba Shizuka — maka tautan mengarah ke panduan "AI SEO: 5 Cara Google Agar Muncul di AI Overviews" (/blog/ai-seo/), bukan ke artikel Franchise Shizuka Takoyaki. Aturan ini melengkapi Pasal 3.9, bukan melanggarnya: jangkar tidak menyesatkan bila targetnya menjawab pertanyaan klik pembaca — jangkar menyebut contohnya, target menjawab caranya. Bila halaman panduan itu sudah tertaut sekali di artikel yang sama, tautan kedua ke panduan yang sama DIIZINKAN bila uji klik di kalimat itu yang memintanya ("buatkan lagi", putusan pemilik 8 Desember 2026) — catat sebagai pengecualian atas izin pemilik, bukan pelanggaran Pasal 7.5. Aturan ini berlaku untuk tautan kontekstual; baris "Baca juga:" tetap mengikuti Pasal 4.7; dan bila jangkarnya adalah ISTILAH definisi, Pasal 4.8 yang berlaku (istilah → halaman definisi).
+
 ## Pasal 5 — Cara pemilik menaut ke landing page (referensi)
 
 Bagian ini mendokumentasikan cara pemilik sendiri menaut ke landing page di artikel-artikelnya — dipelajari dari panduan link building (8 tautan landing), artikel "Relevansi Tautan", dan "Panduan Belajar SEO Untuk Pemula". Pola-pola ini adalah REFERENSI yang sudah terbukti — tiru polanya, jangan tiru kalimatnya kata demi kata.
@@ -100,6 +109,8 @@ Bagian ini mendokumentasikan cara pemilik sendiri menaut ke landing page di arti
 **Prinsip yang mengikat semua pola ini (arahan pemilik 7 Desember 2026): promosi landing page SANGAT HALUS — tautan layanan dibungkus sebagai rujukan alami di dalam kalimat yang memang membahas topik itu, sampai tidak terlihat seperti promosi.** Bila pembaca merasa sedang ditawari sesuatu, tautannya sudah terlalu kasar.
 
 5.1. **Pola kredensial (paragraf perkenalan penulis).** Di awal artikel, penulis memperkenalkan dirinya — dan tiap peran/layanan yang disebut ditautkan ke halaman landing-nya. Contoh dari panduan: "Tentu ditambah dengan pengalaman saya berkecimpung lebih dari 7 tahun sebagai **Konsultan SEO** [→ /jasa-seo/konsultan/], penyedia **layanan pembuatan backlink** [→ /backlink/] di **Garuda SEO** [→ /jasa-seo/]." Tiga tautan landing dalam satu paragraf — semuanya lolos uji pembaca, karena kalimat itu MEMANG tentang siapa penulisnya dan apa layanannya.
+
+5.1a. **Istilah peran SEO → halaman Jasa SEO (arahan pemilik 8 Des 2026 ~18:15 WIB).** Istilah yang menamai profesi/orang SEO — "pakar SEO", "ahli SEO", "praktisi SEO", dan sejenisnya (konsultan SEO, spesialis SEO) — ditautkan ke halaman Jasa SEO (/jasa-seo/), bukan ke artikel definisi atau panduan. Alasan: pembaca yang mengklik nama peran itu ingin tahu soal jasa/pakar SEO Garuda — ini pola kredensial/peran, kelanjutan 5.1, bukan pengecualian Pasal 4.8. Satu target satu tautan per artikel tetap berlaku: bila artikel sudah menaut ke /jasa-seo/ lewat jangkar lain, peran kedua tidak ditautkan. CATATAN (putusan pemilik 8 Des 2026 ~18:23 WIB, "Seharusnya ke definisi SEO"): kata "SEO" polos (disiplin/ilmu, bukan orang) BUKAN istilah peran — targetnya halaman definisi SEO, yaitu panduan belajar SEO (/blog/belajar-seo/ — belum ada artikel "Apa Itu SEO" tersendiri; definisi SEO ada di panduan itu). Jangan pernah menautkan "SEO" polos ke /jasa-seo/.
 
 5.2. **Pola tanda tangan (sitiran merek di penutup kutipan).** Nama merek ditulis di dalam `<cite>` penutup sebuah blockquote — seperti tanda tangan di akhir kutipan. Contoh dari panduan: kutipan "Kita sudah tahu bahwa, backlink berkualitas tinggi mampu memberi dampak pada SEO. Namun, jika salah strategi, backlink justru memberi racun yang dapat menenggelamkan situs Anda ke halaman paling belakang. Jadi berhati-hatilah…" ditutup sitiran "**Garuda SEO**" [→ /jasa-seo/]; kutipan tentang Google PageRank ditutup sitiran "**Garuda Backlink**" [→ /backlink/]. Pola ini hanya dipakai sekali per merek per artikel, hanya di penutup kutipan yang memang dikutip dari merek itu — jangan dipakai di tiap seksi, dan jangan dipakai tanpa kutipan di atasnya. (Dikoreksi 7 Des 2026 dari bank data: bentuk aslinya sitiran blockquote, bukan paragraf yang hanya berisi nama merek.)
 
@@ -113,17 +124,15 @@ Bagian ini mendokumentasikan cara pemilik sendiri menaut ke landing page di arti
 
 5.7. **Yang TIDAK dilakukan pemilik.** Di ketiga artikel yang dipelajari, pemilik TIDAK PERNAH: memakai jangkar "klik di sini"; menautkan layanan di tengah kalimat yang tidak membahas layanan itu; mengulang satu jangkar exact-match untuk satu target; menautkan layanan ke /services/; menaruh tautan layanan di dalam judul seksi.
 
-## Pasal 6 — Internal Link Juicer (ILJ)
+## Pasal 6 — Internal Link Juicer (ILJ) — DINONAKTIFKAN
 
-6.1. **ILJ adalah pelengkap, bukan fondasi.** Tautan yang dihitung sebagai tautan artikel adalah tautan yang TERSIMPAN di konten. Tautan ILJ yang muncul saat render tidak dihitung — dan sejak ILJ Cache dimatikan (4 Desember 2026), tautan itu tidak lagi muncul sama sekali.
+6.1. **ILJ DINONAKTIFKAN — putusan pemilik 8 Desember 2026 ~13:26 WIB ("Non aktifkan plugin link juicer").** Plugin Internal Link Juicer tidak digunakan lagi di Garuda Website. Pasal 6 versi lama yang menjelaskan ILJ sebagai "pelengkap" SUDAH TIDAK BERLAKU — pasal ini menggantikannya.
 
-6.2. **Frasa pemicu tidak pernah dipaksakan.** Kata kunci ILJ hanya ditambahkan bila frasanya muncul alami di kalimat yang memang membahas topik itu. Bila frasa tidak muat secara alami di kalimat yang relevan, halaman itu dibiarkan tanpa tautan otomatis.
+6.2. **Semua tautan internal adalah MANUAL — tersimpan di konten.** Tidak ada tautan otomatis saat render. Tautan yang dihitung sebagai tautan artikel adalah tautan yang TERSIMPAN di konten — hanya itu.
 
-6.3. **Kata kunci + blacklist per artikel.** Setiap artikel yang memakai ILJ membawa daftar kata kuncinya sendiri dan daftar hitamnya sendiri (kata yang tidak boleh ditautkan di artikel itu). Tinjau daftar itu saat refresh: kata kunci yang targetnya sudah berubah judul atau sudah tidak relevan harus dicabut.
+6.3. **Tidak ada lagi daftar kata kunci ILJ atau blacklist per artikel yang dirawat.** Pekerja TIDAK menambah, meninjau, atau mencabut kata kunci ILJ. Bila brief lama masih menyebut daftar kata kunci ILJ, abaikan — dan laporkan ke induk supaya brief diperbaiki.
 
-6.4. **Tautan mati ILJ harus dibersihkan.** Bila kata kunci ILJ menunjuk ke halaman yang sudah dihapus atau berubah slug, tautannya menjadi tautan mati. Contoh temuan lama: 115 tautan masuk menunjuk ke /blog/peluang-usaha/ yang sudah tidak ada — itu kebocoran otoritas terbesar yang pernah ditemukan, dan perbaikannya adalah mengubah target kata kuncinya, bukan menghapus kata kuncinya saja.
-
-6.5. **Bila situs tidak memakai ILJ**, seluruh tautan internal adalah manual — Pasal 2 berlaku penuh tanpa pengecualian, dan tidak ada pemeriksaan ILJ di Pasal 8.
+6.4. **Sisipan ILJ lama yang masih tampil di render (bila ada) adalah sisa — bukan tautan artikel.** Laporkan ke room Garuda Website; jangan menyisipkan tautan manual untuk menutupinya, dan jangan menghitungnya sebagai tautan artikel.
 
 ## Pasal 7 — Larangan
 
@@ -166,6 +175,14 @@ Bagian ini mendokumentasikan cara pemilik sendiri menaut ke landing page di arti
 8.7. **Periksa penghitung awalan.** Baris "Baca juga:" yang lolos Pasal 2.6 boleh tidak ada; tetapi kalimat penunjuk navigasi ("Baca juga:", "Lihat juga:", "Pelajari juga:", "Baca:") TIDAK dihitung sebagai prosa — bila penghitung memasukkannya, adjudikasi dengan metode QC yang mengikat.
 
 8.8. **Periksa halaman yatim.** Setelah artikel terbit, periksa apakah artikel itu punya minimal satu tautan masuk dari artikel lain yang relevan. Artikel tanpa tautan masuk dicatat untuk disambungkan.
+
+8.9. **Periksa target "Baca juga:" paling relevan dengan isi seksi (Pasal 4.7).** Untuk tiap baris "Baca juga:", baca isi seksi di atasnya dan tanyakan: apakah halaman tujuan adalah yang PALING dibutuhkan pembaca sesudah seksi itu — atau hanya masih ada kaitannya? Bila ada panduan topik seksi itu yang lebih relevan, targetnya diganti ke panduan itu.
+
+8.10. **Periksa target istilah definisi (Pasal 4.8).** Untuk tiap tautan yang jangkarnya menyebut istilah yang punya halaman definisi, periksa: apakah targetnya halaman definisi itu? Jangkar istilah definisi yang menunjuk ke sub-klaster, merek, atau panduan terkait adalah temuan — targetnya diganti ke halaman definisi, atau tautan dicabut bila halaman definisinya belum ada. Kecuali: bila kalimat membahas istilah sebagai layanan yang dibeli (harga/vendor/penawaran), targetnya halaman layanan — lihat pengecualian Pasal 4.8.
+
+8.11. **Periksa target tautan kontekstual dengan uji klik "bagaimana" (Pasal 4.9).** Untuk tiap tautan kontekstual yang jangkarnya berupa contoh atau hasil, tanyakan: saat pembaca mengklik ini, apakah mereka ingin tahu bagaimana contoh itu terjadi — atau soal contoh itu sendiri? Bila jawabannya "bagaimana" tetapi targetnya halaman contoh itu sendiri, targetnya diganti ke halaman panduan/metode.
+
+8.12. **Periksa target istilah peran SEO (Pasal 5.1a).** Untuk tiap tautan yang jangkarnya menyebut peran SEO ("pakar SEO", "ahli SEO", "praktisi SEO", konsultan/spesialis SEO), periksa: apakah targetnya halaman Jasa SEO (/jasa-seo/)? Peran yang menunjuk ke artikel definisi/panduan adalah temuan — targetnya diganti ke /jasa-seo/. Kata "SEO" polos bukan istilah peran — targetnya halaman definisi SEO (/blog/belajar-seo/), bukan /jasa-seo/ (putusan pemilik 8 Des 2026).
 
 ## Pasal 9 — Contoh baik dan contoh buruk
 
@@ -240,24 +257,24 @@ Pilot ini adalah cara standar ini diuji dan dibuktikan — bukan sekadar contoh.
 
 Aturan inti di atas berlaku di situs mana pun. Yang di bawah ini adalah penyesuaian yang BERBEDA per situs — tim tiap situs memakai lampiran ini, tanpa mengubah pasal inti.
 
-**A.1. Garuda Website (blog berbahasa Indonesia, memakai ILJ).**
+**A.1. Garuda Website (blog berbahasa Indonesia; ILJ dinonaktifkan 8 Des 2026).**
 - Pasal 4.3 berlaku penuh: tautan layanan TIDAK PERNAH ke /services/.
 - Tabel Pasal 4.2 adalah tabel Garuda — tiap situs membuat tabelnya sendiri dari struktur layanannya.
-- ILJ dipakai (Pasal 6); cache OFF sejak 4 Desember 2026.
+- ILJ DINONAKTIFKAN 8 Desember 2026 (Pasal 6) — semua tautan internal manual.
 - Bahasa: tautan editorial harus se-bahasa dengan pembaca (Indonesia → Indonesia). Pengecualian hanya sitasi data/angka.
 
 **A.2. Situs Trio (Pusat Bordir, Digital Bordir, Digital Sablon).**
 - Pasal 4.3 TIDAK berlaku: di situs Trio, /services/ adalah katalog layanan mereka sendiri — tautan layanan BOLEH (dan harus) ke /services/ atau halaman layanannya.
 - Struktur landing mengikuti katalog tiap situs; tabel Pasal 4.2 diganti tabel katalog masing-masing.
-- Bila situs Trio tidak memakai ILJ, Pasal 6 tidak berlaku (semua tautan manual).
+- Semua tautan internal manual (Pasal 6 — ILJ tidak dipakai di situs mana pun sejak 8 Desember 2026).
 
 **A.3. Situs PBN / Blogspot.**
 - Aturan Ringkasan di atas (Pasal 2) mengikuti standar situs itu (di PBN, Ringkasan di atas — bukan di akhir).
 - Tautan keluar ke situs uang (money site) mengikuti standar PBN masing-masing; Pasal 4.1 (relevansi) tetap berlaku.
-- Bila suatu situs tidak memakai ILJ, Pasal 6 tidak berlaku.
+- Semua tautan internal manual (Pasal 6).
 
-**A.4. Situs tanpa Internal Link Juicer.**
-- Pasal 6 tidak berlaku. Semua tautan internal manual; daftar periksa Pasal 8.1–8.8 tetap berlaku penuh.
+**A.4. Situs tanpa Internal Link Juicer — termasuk Garuda Website sejak 8 Desember 2026.**
+- Semua tautan internal manual; daftar periksa Pasal 8.1–8.8 tetap berlaku penuh.
 
 **A.5. Situs berbahasa lain.**
 - Pasal 1.1 (uji pembaca) berlaku dengan satu tambahan keras: tautan editorial harus se-bahasa dengan pembaca halaman sumber. Tautan ke halaman berbahasa lain hanya diizinkan sebagai sitasi data/angka (angkanya tertulis di teks pensitasi, bukan hanya di balik tautan).
