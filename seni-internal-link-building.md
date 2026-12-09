@@ -20,7 +20,7 @@
 
 1.4. **Otoritas internal mengalir lewat tautan.** Halaman tanpa satu pun tautan masuk dari halaman lain di situs yang sama adalah halaman yatim — Google sulit menemukannya dan pembaca tidak akan sampai ke sana. Setiap artikel baru wajib punya minimal satu tautan masuk dari artikel lain yang relevan, dan setiap artikel wajib menaut keluar ke artikel lain yang relevan.
 
-1.5. **Yang disimpan adalah yang tampil.** Internal Link Juicer (ILJ) DINONAKTIFKAN 8 Desember 2026 (putusan pemilik) — tidak digunakan lagi. Tidak ada tautan otomatis yang muncul saat render. Tautan yang tidak ada di konten tersimpan tidak ada di halaman. Jangan pernah mengandalkan tautan otomatis sebagai tautan artikel.
+1.5. **Yang disimpan adalah yang tampil.** Tidak ada tautan otomatis yang muncul saat render. Tautan yang tidak ada di konten tersimpan tidak ada di halaman. Jangan pernah mengandalkan tautan otomatis sebagai tautan artikel.
 
 1.6. **Tidak ada jumlah tautan internal yang ideal.** Google tidak menetapkan angka. Yang dinilai adalah apakah tiap tautan lolos uji pembaca (Pasal 1.1) — bukan berapa banyaknya.
 
@@ -124,15 +124,13 @@ Bagian ini mendokumentasikan cara pemilik sendiri menaut ke landing page di arti
 
 5.7. **Yang TIDAK dilakukan pemilik.** Di ketiga artikel yang dipelajari, pemilik TIDAK PERNAH: memakai jangkar "klik di sini"; menautkan layanan di tengah kalimat yang tidak membahas layanan itu; mengulang satu jangkar exact-match untuk satu target; menautkan layanan ke /services/; menaruh tautan layanan di dalam judul seksi.
 
-## Pasal 6 — Internal Link Juicer (ILJ) — DINONAKTIFKAN
+## Pasal 6 — Semua tautan internal manual
 
-6.1. **ILJ DINONAKTIFKAN — putusan pemilik 8 Desember 2026 ~13:26 WIB ("Non aktifkan plugin link juicer").** Plugin Internal Link Juicer tidak digunakan lagi di Garuda Website. Pasal 6 versi lama yang menjelaskan ILJ sebagai "pelengkap" SUDAH TIDAK BERLAKU — pasal ini menggantikannya.
+6.1. **Semua tautan internal adalah MANUAL — tersimpan di konten.** Tidak ada tautan otomatis saat render. Tautan yang dihitung sebagai tautan artikel adalah tautan yang TERSIMPAN di konten — hanya itu.
 
-6.2. **Semua tautan internal adalah MANUAL — tersimpan di konten.** Tidak ada tautan otomatis saat render. Tautan yang dihitung sebagai tautan artikel adalah tautan yang TERSIMPAN di konten — hanya itu.
+6.2. **Tautan otomatis lama yang masih tampil di render (bila ada) adalah sisa — bukan tautan artikel.** Laporkan ke room Garuda Website; jangan menyisipkan tautan manual untuk menutupinya, dan jangan menghitungnya sebagai tautan artikel.
 
-6.3. **Tidak ada lagi daftar kata kunci ILJ atau blacklist per artikel yang dirawat.** Pekerja TIDAK menambah, meninjau, atau mencabut kata kunci ILJ. Bila brief lama masih menyebut daftar kata kunci ILJ, abaikan — dan laporkan ke induk supaya brief diperbaiki.
-
-6.4. **Sisipan ILJ lama yang masih tampil di render (bila ada) adalah sisa — bukan tautan artikel.** Laporkan ke room Garuda Website; jangan menyisipkan tautan manual untuk menutupinya, dan jangan menghitungnya sebagai tautan artikel.
+6.3. **Bila brief lama masih menyebut daftar kata kunci tautan otomatis, abaikan.** Pekerja tidak menambah, meninjau, atau mencabut daftar itu. Laporkan ke induk supaya brief diperbaiki.
 
 ## Pasal 7 — Larangan
 
@@ -191,7 +189,7 @@ Bagian ini mendokumentasikan cara pemilik sendiri menaut ke landing page di arti
 - **Kepadatan tautan yang hidup:** 65 tautan blog (51 unik) + 8 tautan landing di satu panduan — tiap seksi besar punya tautan kontekstual, dan Referensi menambah 23 tautan blog. Artikel ini membuktikan panduan panjang bisa menaut banyak tanpa terasa dipaksakan, karena tiap tautan duduk di kalimat yang memang membahas topiknya.
 - **Jangkar bervariasi:** 4 jangkar berbeda untuk /backlink/ (Pasal 5.6); jangkar kontekstual memakai frasa topikal ("strategi backlink piramid", "anchor teks", "tautan berbayar").
 - **Pola pemilik lengkap:** kredensial (Pasal 5.1), tanda tangan (5.2), inline saat layanan menjadi topik (5.3), jawaban FAQ (5.4) — semuanya ada dalam satu artikel.
-- **Tautan tersimpan = tampil:** 0 tautan render-time — semua tautan ada di konten tersimpan, jadi artikel ini tidak kehilangan satu tautan pun saat ILJ Cache dimatikan.
+- **Tautan tersimpan = tampil:** 0 tautan render-time — semua tautan ada di konten tersimpan, jadi artikel ini tidak kehilangan satu tautan pun saat tautan otomatis dimatikan.
 - **Tautan layanan tepat sasaran:** 4 dari 5 tautan landing menuju /backlink/ dan /backlink/media-nasional/ — sesuai topik panduan (link building).
 
 ### Contoh buruk — dari "10 Cara Mendapatkan Backlink dari Google Gratis"
@@ -199,7 +197,7 @@ Bagian ini mendokumentasikan cara pemilik sendiri menaut ke landing page di arti
 - **Terlalu sedikit tautan:** isi artikel hanya punya 4 tautan internal (3 blog + 1 root) untuk 10 langkah — 7 dari 10 langkah tidak menaut ke mana-mana. Pembanding: panduan di atas menaut 65× di 11 seksi.
 - **Nol baris "Baca juga:".** Tidak satu pun seksi ditutup baris "Baca juga:" — pembaca yang selesai membaca satu langkah tidak diberi jalan ke artikel berikutnya.
 - **CTA salah sasaran:** kalimat penutup "Mau pola tautan yang bersih dan tahan lama? Garuda bisa membantu menyusunnya lewat layanan SEO" menaut ke /jasa-seo/ — di artikel backlink. Diperbaiki 7 Desember 2026 menjadi "layanan backlink Garuda" ke /backlink/.
-- **Tautan otomatis yang hilang:** saat diperiksa 3 Desember, halaman ini menampilkan 9 tautan ILJ tambahan di render; sesudah ILJ Cache dimatikan 4 Desember, kesembilannya hilang — karena tidak ada di konten tersimpan. Pelajaran: jangan pernah mengandalkan tautan otomatis sebagai tautan artikel (Pasal 1.5).
+- **Tautan otomatis yang hilang:** saat diperiksa 3 Desember, halaman ini menampilkan 9 tautan otomatis tambahan di render; sesudah tautan otomatis dimatikan 4 Desember, kesembilannya hilang — karena tidak ada di konten tersimpan. Pelajaran: jangan pernah mengandalkan tautan otomatis sebagai tautan artikel (Pasal 1.5).
 
 ## Pasal 10 — Ide baru yang lahir dari pola itu
 
@@ -257,23 +255,23 @@ Pilot ini adalah cara standar ini diuji dan dibuktikan — bukan sekadar contoh.
 
 Aturan inti di atas berlaku di situs mana pun. Yang di bawah ini adalah penyesuaian yang BERBEDA per situs — tim tiap situs memakai lampiran ini, tanpa mengubah pasal inti.
 
-**A.1. Garuda Website (blog berbahasa Indonesia; ILJ dinonaktifkan 8 Des 2026).**
+**A.1. Garuda Website (blog berbahasa Indonesia).**
 - Pasal 4.3 berlaku penuh: tautan layanan TIDAK PERNAH ke /services/.
 - Tabel Pasal 4.2 adalah tabel Garuda — tiap situs membuat tabelnya sendiri dari struktur layanannya.
-- ILJ DINONAKTIFKAN 8 Desember 2026 (Pasal 6) — semua tautan internal manual.
+- Semua tautan internal manual (Pasal 6).
 - Bahasa: tautan editorial harus se-bahasa dengan pembaca (Indonesia → Indonesia). Pengecualian hanya sitasi data/angka.
 
 **A.2. Situs Trio (Pusat Bordir, Digital Bordir, Digital Sablon).**
 - Pasal 4.3 TIDAK berlaku: di situs Trio, /services/ adalah katalog layanan mereka sendiri — tautan layanan BOLEH (dan harus) ke /services/ atau halaman layanannya.
 - Struktur landing mengikuti katalog tiap situs; tabel Pasal 4.2 diganti tabel katalog masing-masing.
-- Semua tautan internal manual (Pasal 6 — ILJ tidak dipakai di situs mana pun sejak 8 Desember 2026).
+- Semua tautan internal manual (Pasal 6).
 
 **A.3. Situs PBN / Blogspot.**
 - Aturan Ringkasan di atas (Pasal 2) mengikuti standar situs itu (di PBN, Ringkasan di atas — bukan di akhir).
 - Tautan keluar ke situs uang (money site) mengikuti standar PBN masing-masing; Pasal 4.1 (relevansi) tetap berlaku.
 - Semua tautan internal manual (Pasal 6).
 
-**A.4. Situs tanpa Internal Link Juicer — termasuk Garuda Website sejak 8 Desember 2026.**
+**A.4. Situs tanpa tautan otomatis.**
 - Semua tautan internal manual; daftar periksa Pasal 8.1–8.8 tetap berlaku penuh.
 
 **A.5. Situs berbahasa lain.**
@@ -287,7 +285,7 @@ Aturan inti di atas berlaku di situs mana pun. Yang di bawah ini adalah penyesua
 - Isi 131.040 karakter; H2 11, H3 15, paragraf 445, butir daftar 92.
 - Tautan: 65 tautan blog (51 unik) + 8 tautan root (4 unik) + 40 eksternal (36 unik); jangkar dalam halaman 10.
 - "Baca juga:" 0; "Lihat juga:" 0; "Pelajari juga:" 0; penunjuk "Baca:" 7 (semua tertaut).
-- Tautan render-time (ILJ): 0 — tersimpan = tampil.
+- Tautan render-time: 0 — tersimpan = tampil.
 - Per seksi (blog/root/eksternal): Ringkasan 0/0/0; "Panduan link building" 0/0/0; "Apa Itu Link Building?" 5/0/0; "Update 2026" 1/0/0; "Cara Kerja Link Building Untuk SEO" 8/4/0; "Menjadi Insinyur Backlink" 6/2/2; "Panduan Link Building Komprehensif" 23/1/35; "Link Building di Era AI" 0/0/0; "Kesimpulan" 1/0/0; Referensi 23/0/8; FAQs 0/1/0.
 - Tautan landing: /backlink/ 4× (4 jangkar berbeda), /backlink/media-nasional/ 1×, /jasa-seo/ 2×, /jasa-seo/konsultan/ 1×; /services/ 0×; nofollow internal 0×.
 - Cacat yang ditemukan: 5 judul H3 dibungkus tautan eksternal (1 H3 kosong tanpa teks); 25 tautan ke satu sumber luar (LinkResearchTools) dalam satu seksi; 2 jangkar usang/salah eja ("Defenisi", "terindkes"); 1 tautan ke diri sendiri; 3 seksi H2 tanpa tautan internal (Ringkasan, "Panduan link building", "Link Building di Era AI").
