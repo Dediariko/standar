@@ -164,12 +164,19 @@
 ### 3.6 Verdict — dan apa arti "lolos" untuk refresh
 
 3.6.1 Tiga verdict, hanya tiga kata ini yang dipakai:
-  - **KOMPREHENSIF** — peta 100% + ≥1 pembeda + daftar periksa 9/9 + bar kejujuran lolos + melampaui artikel global terbaik (§3.2.6: cakupan DAN media).
+  - **KOMPREHENSIF** — peta 100% + ≥1 pembeda + daftar periksa 9/9 + bar kejujuran lolos + melampaui artikel global terbaik (§3.2.6: cakupan DAN media) + inventaris klaster + taut silang (§3.7).
   - **LENGKAP** — peta 100% + daftar periksa lolos, TAPI 0 pembeda — atau ada celah alat yang dicatat tetapi tidak dipadankan.
   - **BELUM LENGKAP** — satu pun syarat di atas tidak terpenuhi.
 3.6.2 Artikel yang menyamai tetapi tidak MENGALAHKAN peta otoritas adalah LENGKAP — bukan KOMPREHENSIF. Kata "komprehensif" tidak boleh dipakai untuknya di brief, laporan, gate, maupun percakapan dengan pemilik.
 3.6.3 **Arti "lolos" untuk refresh (putusan pemilik 8 Des 2026 ~13:15 WIB — "setuju" atas usulan):** refresh hanya memperbaiki **bagian yang disentuh + apa pun yang ia rusak**. Pelanggaran pra-ada (mis. awalan 3× atau kalimat duplikat yang sudah ada sebelum refresh) **dicatat sebagai observasi P3** untuk gate penuh di masa depan — BUKAN penghalang lolos refresh. LOLOS 0 berarti *refresh-nya* lolos, bukan artikelnya bersih. Preseden: QC atas refresh dua artikel statistik 8 Des 2026 (Board 844) — LOLOS 0 dengan 6 pelanggaran awalan pra-ada + 2 kalimat duplikat pra-ada sebagai observasi P3.
 3.6.4 Verdict ditulis di brief dan di laporan verifikasi dengan rumus persis §3.6.1. Peta diperbarui bersama draf — peta basi yang tidak memuat tambahan terbaru TIDAK SAH sebagai bukti verdict yang baru.
+
+### 3.7 Pilar, klaster, sub-klaster — inventaris + taut silang (putusan pemilik 9 Des 2026 ~23:24 WIB)
+
+3.7.1 Setiap refresh/pendalaman WAJIB menginventaris pilar, klaster, dan sub-klaster topiknya — artikel payung (pilar), anggota klaster, dan sub-klaster — dicatat di peta (§3.2.2) SEBELUM menulis. Tanpa inventaris, draf TIDAK BOLEH disebut "siap".
+3.7.2 Terapkan standar internal link building LANGSUNG (Seni Internal Link Building): kombinasi tautan kontekstual + "Baca juga:" per §9.3; minimal 1 tautan masuk per artikel (Pasal 1.4); tautan ke URL akhir tanpa redirect (Pasal 7.7); istilah definisi → halaman definisi (Pasal 4.8); "Baca juga:" → artikel klaster/pilar (Pasal 4.7).
+3.7.3 Semua saling taut silang — pilar ↔ klaster, klaster ↔ klaster yang relevan, sub-klaster → klaster/pilar. Sesudah refresh, tidak ada anggota klaster yang yatim (0 tautan masuk), tidak ada tautan ke diri sendiri, dan tidak ada tautan ke URL yang redirect.
+3.7.4 Berlaku juga untuk artikel yang SUDAH di-refresh: pendalaman artikel-artikel itu memuat inventaris + taut silang ini — bukan hanya artikel baru.
 
 ---
 
@@ -847,3 +854,4 @@ Buka dan baca artikel-artikel ini sebelum mengerjakan refresh pertama Anda. Inil
 | 8 Des 2026 ~13:33 | Standar ditulis untuk awam / AI baru + URL contoh artikel yang sudah jadi | §0.3, Lampiran F |
 | 8 Des 2026 ~17:22 | Artikel refresh WAJIB lebih lengkap dari Wikipedia Bahasa Indonesia tentang topik yang sama (Wikipedia dipetakan sebagai otoritas + pembeda) | §3.2.5 |
 | 9 Des 2026 ~23:15 | Patokan komprehensif naik ke skala global: lampaui artikel terbaik dunia (cakupan + media) — Wikipedia hanya patokan minimum | §3.2.6, §3.6.1 |
+| 9 Des 2026 ~23:24 | Pendalaman artikel yang sudah di-refresh + standar internal link building langsung + inventaris pilar/klaster/sub-klaster + taut silang | §3.7, §3.6.1 |
