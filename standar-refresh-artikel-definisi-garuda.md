@@ -180,7 +180,7 @@
 
 ### 3.8 Kebaruan — sesuaikan dengan perkembangan terbaru (putusan pemilik 9 Des 2026 ~23:36 WIB)
 
-3.8.1 Setiap refresh/pendalaman WAJIB menyesuaikan artikel dengan perkembangan terbaru — khususnya perkembangan teknologi (fitur baru, perubahan algoritma/platform, data terbaru, praktik yang sudah usang diganti).
+3.8.1 Setiap refresh/pendalaman WAJIB menyesuaikan artikel dengan perkembangan terbaru — khususnya perkembangan teknologi (fitur baru, perubahan algoritma/platform, data terbaru, praktik yang sudah usang diganti) dan tren terbaru (tren yang sedang berjalan di topik itu).
 3.8.2 Ini titik utama refresh: artikel yang diperbarui harus mencerminkan kondisi TERKINI, bukan sekadar merapikan tulisan lama. Data, angka, dan contoh yang sudah kedaluwarsa diganti dengan yang terbaru dan terverifikasi (sumber + tahun).
 3.8.3 Bila topiknya tidak punya perkembangan baru sejak versi lama, catat itu di peta (§3.2.2) — jangan mengarang pembaruan.
 
@@ -861,4 +861,4 @@ Buka dan baca artikel-artikel ini sebelum mengerjakan refresh pertama Anda. Inil
 | 8 Des 2026 ~17:22 | Artikel refresh WAJIB lebih lengkap dari Wikipedia Bahasa Indonesia tentang topik yang sama (Wikipedia dipetakan sebagai otoritas + pembeda) | §3.2.5 |
 | 9 Des 2026 ~23:15 | Patokan komprehensif naik ke skala global: lampaui artikel terbaik dunia (cakupan + media) — Wikipedia hanya patokan minimum | §3.2.6, §3.6.1 |
 | 9 Des 2026 ~23:24 | Pendalaman artikel yang sudah di-refresh + standar internal link building langsung + inventaris pilar/klaster/sub-klaster + taut silang | §3.7, §3.6.1 |
-| 9 Des 2026 ~23:36 | Kebaruan: setiap refresh wajib menyesuaikan dengan perkembangan terbaru, khusus teknologi — titik utama refresh | §3.8, §3.6.1 |
+| 9 Des 2026 ~23:36 | Kebaruan: setiap refresh wajib menyesuaikan dengan perkembangan terbaru — khusus teknologi + tren terbaru — titik utama refresh | §3.8, §3.6.1 |
