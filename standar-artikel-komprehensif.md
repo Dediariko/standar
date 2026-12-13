@@ -318,6 +318,7 @@ Salah satu dari lima ini harus ada — dan harus bisa ditunjuk letaknya di artik
 7.1.5 Angka antar-tahun hanya dibandingkan bila panel/metodenya sama; bila panelnya berbeda, tulis "arah, bukan nilai mutlak".
 7.1.6 Setiap artikel mencantumkan tanggal verifikasi fakta kuncinya di Metodologi.
 7.1.7 Data dan fakta dari halaman Statistik kita bila ada yang relevan (§2.4).
+7.1.8 Dalam SATU paragraf, penyebutan sumber + tahun yang sama ("menurut Google 2012") cukup SEKALI — jangan berulang (putusan pemilik 13 Des 2026, temuan Semantic SEO; pola ini sering terjadi di berbagai artikel). Kalimat kedua dalam paragraf yang sama yang bersandar pada sumber + tahun yang sama tidak mengulang labelnya; label diulang hanya bila paragraf berganti atau sumber/tahunnya berbeda. Ini tidak melonggarkan 7.1.2: angka tetap bersumber + bertahun, labelnya yang tidak diduplikasi dalam satu paragraf. Checker kanonik menandai pengulangan ini sebagai temuan pra-gate.
 
 ### 7.2 Pelabelan klaim
 
