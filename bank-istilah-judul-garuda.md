@@ -3409,3 +3409,20 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari
 Log pemakaian tambahan:
 | 15 Des 2026 | Memilih Niche Blog: 5 Langkah yang Tidak Cepat Basi (refresh Garuda) | cara/langkah memilih niche blogging evergreen | yang Tidak Cepat Basi (bank Blogging/content; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; angka 5 = lima langkah isi) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
+
+## Definisi stok refresh Garuda (audit judul pra-PUT gelombang terakhir, 15 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| 5 Alur Pemicu-Aksi | definisi automation lintas kanal | lima alur contoh dienumerasi pembuka + mekanisme pemicu-aturan-aksi dirinci | Apa Itu [KW]? 5 Alur |
+| Jenis dan Imbalannya | definisi pendanaan urun dana | jenis dibedakan dari imbalan pemberi dana di tabel isi | Apa Itu [KW]? 4 Jenis dan Cara Kerjanya |
+| Format, Contoh Nyatanya | definisi format iklan visual | format dienumerasi + contoh nyata dirinci di isi | Apa Itu [KW]? 6 Format, Contoh Nyatanya |
+| Komponen, Bukan Target | definisi skor diagnostik iklan | komponen dienumerasi + beda skor laporan vs peringkat lelang ditegaskan isi | Apa Itu [KW]? 3 Komponen, Bukan Target |
+| Pemicu, Aturan, Aksi | definisi sistem otomatisasi | tiga bagian mekanisme dirinci satu per satu di isi | Apa Itu [KW]? Pemicu, Aturan, Aksi |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu Automation dalam Digital Marketing? 5 Alur (audit judul definisi pra-PUT, judul dipertahankan) | definisi automation digital marketing pemicu-aksi lintas kanal | 5 Alur (angka 5 = lima alur contoh dienumerasi pembuka; ampuh/terbukti tidak dipakai, terlarang definisi + jenuh; terbaru/terbaik/rahasia tidak dipakai; 50 karakter, keyword verbatim) |
+| 15 Des 2026 | Apa Itu Crowdfunding? 4 Jenis dan Cara Kerjanya (audit judul definisi pra-PUT, judul dipertahankan) | definisi crowdfunding pendanaan urun dana | Cara Kerjanya (bank H definisi; angka 4 = empat jenis donasi/reward/utang/ekuitas di tabel isi; ampuh/terbukti tidak dipakai; 47 karakter, keyword verbatim) |
+| 15 Des 2026 | Apa Itu Display Advertising? 6 Format, Contoh Nyatanya (audit judul definisi pra-PUT, Cara Kerjanya diganti Contoh Nyatanya) | definisi display advertising umum | Contoh Nyatanya (adaptasi bank H dengan Contoh Nyata; Cara Kerjanya dicabut karena sudah dipakai Crowdfunding segelombang, batas bank 1x/gelombang; angka 6 = enam format isi, contoh nyata dirinci; ampuh/terbukti tidak dipakai; 54 karakter, keyword verbatim) |
+| 15 Des 2026 | Apa Itu Quality Score Google Ads? 3 Komponen, Bukan Target (audit judul definisi pra-PUT, Apa Itu …? ditambahkan) | informasional definisi/diagnosis skor iklan Penelusuran Google Ads | 3 Komponen, Bukan Target (ide fresh skor diagnostik; judul lama tanpa Apa Itu gagal gerbang definisi; angka 3 = tiga komponen isi, Bukan Target ditepati beda skor vs peringkat lelang; ampuh/terbukti tidak dipakai; 58 karakter, keyword verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Cara Kerjanya tercatat 2x di log 15 Des 2026 sebelum koreksi gelombang ini dan kini 1x pada gelombang definisi ini — mendekati batas harian 3x, dipantau, belum ditandai jenuh. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini.
