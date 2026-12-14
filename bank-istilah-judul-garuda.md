@@ -2814,3 +2814,39 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 Log pemakaian tambahan:
 | 15 Des 2026 | WordPress.com vs WordPress.org: 6 Beda Penentu Pilihan (refresh slug wordpress-com-vs-wordpress-org, modified live read-only 2022-03-23T19:57:07+07:00 post 29666, penulis Mansur Hafiz) | perbandingan cara menjalankan WordPress evergreen: enam aspek hosting/domain/plugin-tema/monetisasi/kontrol/biaya tanpa harga karangan dienumerasi tabel H2 pertama + vonis praktis vs bebas tuntas pembuka sebelum H2 kedua | Beda Penentu Pilihan (ide fresh konteks .com vs .org, turunan Penentu Pilihan bank D; ampuh/terbukti tidak dipakai, terlarang untuk perbandingan dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi karena vonis bersyarat tanpa pemenang mutlak; judul 54 karakter, keyword wordpress.com vs wordpress.org verbatim, angka 6 = enam aspek isi) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Beda Penentu Pilihan pemakaian pertama tercatat, belum jenuh.
+
+## Sejarah kesultanan / kerajaan Islam pesisir (ide gelombang refresh Kesultanan Cirebon, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Sejarah, Sultan, dan Empat Keraton | sejarah kesultanan berkeraton majemuk | kronologi, daftar sultan, dan empat keraton dirinci isi | [KW]: Sejarah, Sultan, dan Empat Keraton |
+| dari Pelabuhan ke Takhta | kerajaan yang tumbuh dari kota dagang | pelabuhan awal dan jalan menuju kedaulatan dibuktikan isi | [KW]: dari Pelabuhan ke Takhta |
+| Jembatan Jawa dan Sunda | kesultanan di perbatasan dua budaya | unsur kedua budaya dienumerasi isi | [KW], Jembatan Jawa dan Sunda |
+| Pecah Jadi Empat Keraton | perpecahan dinasti sesudah sengketa takhta | sebab pecah dan nama keraton dirinci isi | [KW]: Pecah Jadi Empat Keraton |
+| Fakta, Tradisi, dan Legenda | sejarah bersumber babad | lapisan fakta dan tradisi dibedakan jujur isi | [KW]: Fakta, Tradisi, dan Legenda |
+Log pemakaian tambahan:
+| 15 Des 2026 | Kesultanan Cirebon: Sejarah, Sultan, dan Empat Keraton (refresh Gelombang 1 #6 slug kesultanan-cirebon-jembatan-budaya-jawa-dan-sunda, penulis Admin) | sejarah kesultanan Islam pesisir evergreen: Caruban, Walangsungsang, Sunan Gunung Jati 1479-1482, perpecahan 1677, empat keraton, masjid, batik, tari topeng, fakta versus legenda | Sejarah, Sultan, dan Empat Keraton (ide fresh konteks sejarah/kesultanan; ampuh/terbukti tidak dipakai, terlarang untuk sejarah dan jenuh sejak 14 Des 2026 diturunkan 7 hari; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 54 karakter, keyword Kesultanan Cirebon verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Sejarah, Sultan, dan Empat Keraton pemakaian pertama tercatat, belum jenuh.
+
+## Biaya rupiah perjalanan / total berkualifikasi Inggris (ide gelombang perbaikan Wow Rupiah 7 hari ronde 10, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Honest shared-room sum | biaya rupiah kamar berbagi | total per orang, malam, sebelum tiket, basis kurs sisi jual dirinci isi | [KW]: Honest shared-room sum |
+| Sell-Side Total | biaya valuta asing pembeli | kurs jual vs beli vs acuan dibedakan bertanggal isi | [KW]: Sell-Side Total |
+| Before Flights, Counted | biaya perjalanan tanpa tiket | pengecualian tiket + contoh aritmetika dinyatakan isi | [KW], Before Flights, Counted |
+| Six Nights, Six Lines | rincian kategori perjalanan | enam kategori dienumerasi tabel isi | [KW]: Six Nights, Six Lines |
+| Reserve Included | anggaran perjalanan lengkap | pos cadangan + pajak dirinci isi | [KW], Reserve Included |
+Log pemakaian tambahan:
+| 15 Des 2026 | how much rupiah for 7 days in japan: Honest shared-room sum (perbaikan draf Wow ronde 10) | biaya rupiah 7 hari/6 malam per orang kamar berbagi sebelum tiket, kurs jual BI 14 Des 2026 | Honest (bank daftar Honest; Itemised dicabut karena sudah dipakai Trip Cost segelombang, ampuh/terbukti tidak dipakai; judul 59 karakter, keyword verbatim huruf kecil, angka 7 = tujuh hari isi, kualifikasi shared-room) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Itemised tetap milik Trip Cost segelombang ini, tidak dipakai ulang di artikel ini. Honest pemakaian tercatat konteks biaya rupiah, belum jenuh.
+
+## Jurnalistik 5W1H / unsur, contoh, lead (ide gelombang koreksi Rumus 5W 1H, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Unsur, Contoh, Lead | rumus 5w 1h teks berita | enam unsur tabel pembuka + bedah contoh teks + contoh lead dirinci isi | [KW] dalam Teks Berita: Unsur, Contoh, Lead |
+| Enam Pertanyaan Pemeriksa | kelengkapan berita | enam unsur + cara memeriksa dienumerasi isi | [KW]: Enam Pertanyaan Pemeriksa Berita |
+| Adiksimba Dijelaskan | padanan Indonesia 5W1H | padanan apa/di mana/kapan/siapa/mengapa/bagaimana diurai isi | [KW] dan Adiksimba Dijelaskan |
+| Lead Tanpa Sesak | teras berita ringkas | unsur terpenting di lead, sisanya tubuh berita dirinci isi | [KW]: Lead Tanpa Sesak |
+| Sebab Belum Diketahui, Tulis Apa Adanya | why berita awal | atribusi + pernyataan belum diketahui dibedakan dari dugaan isi | [KW]: Sebab Belum Diketahui, Tulis Apa Adanya |
+Log pemakaian tambahan:
+| 15 Des 2026 | Rumus 5W 1H dalam Teks Berita: Unsur, Contoh, Lead (koreksi-regate1 Citizen slug jelaskan-rumus-5w-1h, judul dipertahankan) | jurnalistik/teks berita: enam unsur tabel pembuka + adiksimba + piramida terbalik + bedah contoh teks ilustrasi + contoh lead + kesalahan umum + Keterbatasan dirinci isi | Unsur, Contoh, Lead (ampuh/terbukti tidak dipakai, terlarang untuk definisi/jurnalistik dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 50 karakter, keyword rumus 5w 1h verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Unsur, Contoh, Lead pemakaian koreksi judul sama tercatat, belum jenuh.
