@@ -477,6 +477,7 @@ Salah satu dari lima ini harus ada — dan harus bisa ditunjuk letaknya di artik
 9.1.2 Bila anchor yang dijatah tidak punya kalimat alami di artikel, tautan TIDAK dipasang. Jangan menulis kalimat pengisi hanya untuk menampung anchor; catat sebagai "tidak dipasang — tidak relevan".
 9.1.3 Angka yang disebut di artikel menaut ke artikel statistik yang relevan bila ada.
 9.1.4 Daftar "Baca selengkapnya" dihitung per butir saat verifikasi live (jumlah + isi vs draf) — bukan lewat multiset kalimat.
+9.1.5 **Kalimat tidak pernah dipaksakan demi tautan (aturan baku pemilik 14 Des 2026 ~23:55 WIB, "Jangan terlalu memaksa memasukkan Kalimat di artikel ya"; preseden Backlink Nofollow — kalimat "Pada website jasa yang hosting-nya cepat, klik semacam itu tetap bernilai uang." dipaksakan hanya untuk tautan website + hosting).** Kalimat tidak pernah dibuat/disisipkan hanya untuk memasukkan tautan internal, istilah definisi, atau kata kunci; tautan hanya pada kalimat yang memang wajar ada demi isi. Bila frasa pemicu tidak muncul alami, artikel dibiarkan tanpa tautan itu — kewajiban tautan istilah definisi (Pasal 4.8/4.8a seni internal link) gugur bila satu-satunya cara memenuhinya adalah kalimat tempelan. Kalimat tempelan yang terasa dipaksakan = temuan wajib gate/QC; perbaiki dengan menghapus/merombak kalimatnya, bukan mempertahankan tautannya. Perbaikan satu artikel wajib disapu ke artikel segelombang/refresh sejenis sebelum dinyatakan selesai.
 
 ### 9.2 Relevansi tujuan tautan (aturan pemilik 4 Des 2026)
 
@@ -785,7 +786,7 @@ Aturan §11.5.2–§11.5.6 di atas adalah ATURANNYA. Resep di bawah ini adalah C
 - [ ] Korelasi dibedakan dari sebab-akibat; batasan studi ditulis; selisih antar-sumber diungkap
 - [ ] Aturan paragraf lolos (checker 0) + awalan dihitung tangan (prosa maks 2×, daftar maks 3×) + penghitung awalan kanonik LOLOS
 - [ ] Aturan gabung diterapkan; kalimat >25 kata dipecah di batas alami
-- [ ] Tautan internal kontekstual; anchor tanpa kalimat alami = tidak dipasang; tujuan tautan relevan dengan topik artikel
+- [ ] Tautan internal kontekstual; anchor tanpa kalimat alami = tidak dipasang; tujuan tautan relevan dengan topik artikel; tidak ada kalimat yang dibuat/disisipkan hanya demi tautan internal/istilah definisi/kata kunci — frasa pemicu tidak muncul alami = artikel tanpa tautan itu; kalimat tempelan dipaksakan = temuan wajib, perbaiki dengan menghapus/merombak kalimatnya bukan mempertahankan tautannya, lalu sapu artikel segelombang/refresh sejenis (§9.1.5)
 - [ ] Tidak ada tautan antar-situs PBN; tidak ada tautan ke situs uang tanpa keputusan pemilik
 - [ ] Referensi 0 yatim; jangkar = judul halaman tujuan; bukti sitasi per entri di CATATAN
 - [ ] Baris `YMYL:` terisi di header draf (level yang benar, atau `-` bila bukan YMYL)
