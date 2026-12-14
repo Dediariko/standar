@@ -135,6 +135,7 @@ Kata kunci: `blackjack basic strategy guide`. Artikel: Blackjack Basic Strategy 
 ## 7. Yang tidak berubah
 
 7.1 Aturan paragraf (maks 2 kalimat, kalimat ≤25 kata), aturan awalan, aturan keyword → judul → slug, aturan media (WebP <102.400 B, jejak AI 0 dengan pemindaian byte independen), dan larangan pola AI tetap berlaku penuh. Komprehensif tidak pernah menjadi alasan untuk memadatkan kalimat, menjejalkan keyword, atau mengarang angka.
+7.2 Kata penguat judul definisi dipilih dari bank istilah judul (`bank-istilah-judul-garuda.md`) kelompok definisi/cara menurut konteksnya (tanpa jargon, cara kerjanya, fungsinya, praktis, terbukti, dst.) — bukan tempelan yang sama di semua artikel. "Ampuh/Paling Ampuh" hanya untuk cara/metode yang dibuktikan isi. Kata penguat yang sama dilarang berurutan dan dilarang berulang dalam satu gelombang/batch paralel (putusan pemilik 14 Des 2026).
 7.2 "Tuntas bukan berarti panjang" tetap berlaku: peta yang tertutup penuh pada topik sempit boleh menghasilkan artikel pendek — dan itu tetap KOMPREHENSIF.
 7.3 Dokumen ini tidak menggantikan standar induk; ia memberi arti yang terukur pada satu kata di dalamnya ("komprehensif"). Checklist pra-gate satu halaman (§15 standar induk) bertambah dua baris: `peta-cakupan-<slug>.md` dilampirkan, dan verdict §5.1.2 ditulis.
 
