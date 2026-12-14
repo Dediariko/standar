@@ -3323,3 +3323,89 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 Log pemakaian tambahan:
 | 15 Des 2026 | 7 Langkah Cara Memulai Bisnis Online dari Nol (refresh Garuda) | cara/panduan peluang usaha pemula | dari Nol (bank kelompok Cara/langkah; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
+
+## Persiapan iklan display / sebelum anggaran (ide gelombang refresh Google Display Ads, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| sebelum Anggaran Jalan | persiapan kampanye display | lima persiapan dienumerasi tuntas pembuka + tabel H2 pertama isi | 5 Persiapan [KW] sebelum Anggaran Jalan |
+| Aset Dulu, Tayang Kemudian | urutan persiapan display | aset responsif dibahas sebelum aktivasi isi | [KW]: Aset Dulu, Tayang Kemudian |
+| Tracking Dulu, Klik Kemudian | persiapan pengukuran display | tracking konversi + uji tercatat dirinci isi | [KW], Tracking Dulu, Klik Kemudian |
+| Siapa dan di Mana | audiens + penempatan display | sasaran orang vs ruang tayang dipisah isi | [KW]: Siapa dan di Mana |
+| Anggaran Uji Berbatas | masa belajar kampanye display | batas harian + tanggal evaluasi dirinci isi | [KW] dengan Anggaran Uji Berbatas |
+Log pemakaian tambahan:
+| 15 Des 2026 | 5 Persiapan Google Display Ads sebelum Anggaran Jalan (refresh slug google-display-ads, modified live read-only 2023-01-02T14:08:58 post 32578, penulis Franky Adinegoro) | persiapan kampanye display evergreen: aset responsif, audiens/penempatan, tracking konversi, brand safety, anggaran uji tuntas pembuka sebelum H2 kedua | sebelum Anggaran Jalan (ide fresh konteks persiapan display; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 53 karakter, keyword google display ads verbatim, angka 5 = lima persiapan isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. sebelum Anggaran Jalan pemakaian pertama tercatat, belum jenuh.
+
+## Menghindari Blogspot / kapan masih cukup (ide gelombang refresh Menghindari Blogspot, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Kapan Masih Cukup | perbandingan platform blogging bertahan vs pindah | tujuh batas dienumerasi + keadaan masih cukup dirinci tabel/seksi isi, tanpa vonis mutlak | [KW]: 7 Alasan, Kapan Masih Cukup |
+| Gratis, tapi Terbatas | keseimbangan platform gratis | gratis/mudah diakui + batas kontrol/monetisasi dirinci isi | [KW], Gratis tapi Terbatas |
+| sebelum Blog Jadi Aset | waktu pindah platform | tanda blog jadi aset merek/penghasilan dirinci isi | [KW] sebelum Blog Jadi Aset |
+| Rumah Sendiri, Aturan Sendiri | domain+hosting sendiri | kontrol plugin/tema/server dibahas isi | [KW]: Rumah Sendiri, Aturan Sendiri |
+| Cukup untuk Mulai | platform pemula | keadaan cukup untuk belajar/uji topik dirinci isi | [KW], Cukup untuk Mulai |
+Log pemakaian tambahan:
+| 15 Des 2026 | Menghindari Blogspot: 7 Alasan, Kapan Masih Cukup (refresh slug menghindari-blogspot, modified live read-only 2023-05-26T13:56:02+07:00, penulis Risa Deninta) | perbandingan platform blogging evergreen: Blogspot gratis mudah cukup belajar/uji topik, pindah WordPress domain+hosting sendiri saat jadi aset, tujuh batas kontrol/SEO/monetisasi/ekspor tuntas pembuka + tabel H2 pertama sebelum H2 kedua | Kapan Masih Cukup (ide fresh konteks menghindari blogspot; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 49 karakter, keyword menghindari blogspot verbatim, angka 7 = tujuh alasan isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Kapan Masih Cukup pemakaian pertama tercatat, belum jenuh.
+
+## Kata promosi / contoh copy jualan (ide gelombang refresh kata-kata-promosi, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Siap Salin | contoh templat promosi | contoh benar-benar siap disalin per kebutuhan di pembuka | 20 [KW] Siap Salin untuk Jualan |
+| Syaratnya Jelas | contoh diskon | syarat dan tanggal berlaku tertulis di contoh | [KW] Diskon, Syaratnya Jelas |
+| Tanpa Stok Palsu | urgensi promosi | stok/tenggat nyata dibahas jujur | [KW] Urgensi Tanpa Stok Palsu |
+| Testimoni Berizin | contoh testimoni | izin pelanggan dan penyamaran nama dibahas | [KW] Testimoni Berizin |
+| Tinggal Ganti Datanya | templat isian promosi | penanda isian harga/tanggal tersedia | 20 [KW] Tinggal Ganti Datanya |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | 20 Kata Kata Promosi Siap Salin untuk Jualan (refresh Garuda) | contoh/templat promosi | Siap Salin (bank kelompok Contoh/templat; 20 contoh diskon/launching/testimoni/urgensi jujur sebelum H2 kedua; ampuh/terbukti tidak dipakai, jenuh) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
+
+## Konteks bepergian pesawat (ditambah 15 Des 2026, Gelombang 1 #12 Tips Bepergian Pesawat)
+| Istilah | Konteks | Syarat bukti | Pola |
+|---|---|---|---|
+| Bagasi, Kabin, dan Hak Delay | panduan bepergian pesawat daftar jawaban | bagasi kabin/tercatat + aturan kabin + hak delay PM 89 dirinci isi | [KW]: Bagasi, Kabin, dan Hak Delay |
+| Cairan 100 ml, Tanpa Sita | aturan cairan kabin | batas 100 ml + kantong transparan dirinci isi | [KW]: Cairan 100 ml, Tanpa Sita |
+| Power Bank Tetap di Kabin | baterai litium penumpang | batas 100 Wh + larangan bagasi tercatat bersumber isi | [KW], Power Bank Tetap di Kabin |
+| Transit Tanpa Ketinggalan | penerbangan lanjutan | waktu sambung + satu kode pemesanan dirinci isi | [KW]: Transit Tanpa Ketinggalan |
+| Telinga Aman saat Turun | kesehatan terbang | tekanan eustachius + cara membuka saluran dirinci isi | [KW], Telinga Aman saat Turun |
+Log pemakaian tambahan:
+| 15 Des 2026 | Tips Bepergian Pesawat: Bagasi, Kabin, dan Hak Delay (refresh slug tips-bepergian-dengan-pesawat-terbang, modified live terverifikasi read-only 2015-08-22T09:16:46 post 10364) | panduan bepergian pesawat evergreen: dokumen, bagasi kabin/tercatat, cairan 100 ml, power bank 100 Wh, check-in, keamanan, kabin, kesehatan, transit, jet lag, hak delay PM 89 Tahun 2015 tuntas pembuka + tabel sebelum H2 pertama | Bagasi, Kabin, dan Hak Delay (ide fresh konteks bepergian pesawat; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 52 karakter, keyword Tips Bepergian Pesawat verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku.
+
+## Ide bisnis unik / uji kecil (ide gelombang refresh ide-bisnis-gila, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| yang Layak Diuji Kecil | daftar ide bisnis unik | tiap ide disertai cara uji kecil, modal uji, dan risiko jujur di pembuka | 12 [KW] yang Layak Diuji Kecil |
+| Deposit Dulu, Alat Kemudian | validasi ide usaha | urutan deposit sebelum beli alat dirinci isi | [KW]: Deposit Dulu, Alat Kemudian |
+| Aneh tapi Ada Pembelinya | ide layanan tidak lazim | contoh perusahaan nyata bersumber di isi | [KW] Aneh tapi Ada Pembelinya |
+| Modal Uji, Bukan Modal Buka | peluang usaha pemula | beda biaya percobaan vs biaya buka penuh dijelaskan | [KW]: Modal Uji, Bukan Modal Buka |
+| Berhenti pun Ada Tandanya | uji ide usaha | tanda berhenti tertulis di isi | [KW], Berhenti pun Ada Tandanya |
+Log pemakaian tambahan:
+| 15 Des 2026 | 12 Ide Bisnis Gila yang Layak Diuji Kecil (refresh slug ide-bisnis-gila, modified live read-only 2025-01-05T08:23:29, penulis Dinda Riko) | daftar ide bisnis unik evergreen: 12 ide nyata bisa diuji kecil dengan modal uji kualitatif dan risiko jujur tuntas pembuka sebelum H2 kedua | yang Layak Diuji Kecil (adaptasi bank kelompok Daftar yang Layak Dicoba; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026 dan terlarang untuk daftar; terbaru/terbaik/rahasia tidak dipakai; judul 41 karakter, keyword ide bisnis gila verbatim, angka 12 = dua belas ide isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. yang Layak Diuji Kecil pemakaian pertama tercatat, belum jenuh.
+
+## Platform freelance online lokal + global (ide gelombang refresh freelance-online, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Terbaik Lokal dan Global | daftar platform freelance | kriteria tertulis di isi: dana ditahan, jalur sengketa, freelancer Indonesia diterima | 7 Platform [KW] Terbaik Lokal dan Global |
+| per Kebutuhan | daftar platform per model jual | platform dipetakan per kebutuhan di pembuka isi | 7 Platform [KW] per Kebutuhan |
+| Dana Ditahan Dulu | pembayaran escrow/milestone | mekanisme escrow dirinci di isi | [KW]: Dana Ditahan Dulu, Kerja Kemudian |
+| Komisi Dihitung | biaya platform | komisi resmi bertahun jelas dikutip di isi | 7 Platform [KW], Komisi Dihitung |
+| Lokal Dulu, Global Kemudian | urutan mulai pemula | langkah naik kelas lokal ke global dirinci isi | [KW]: Lokal Dulu, Global Kemudian |
+Log pemakaian tambahan:
+| 15 Des 2026 | 7 Platform Freelance Online Terbaik Lokal dan Global (refresh slug freelance-online, modified live read-only 2025-04-27T19:02:22, penulis Dinda Riko) | daftar platform freelance evergreen: 3 lokal + 4 global per kebutuhan, cara mulai, escrow/pembayaran tuntas pembuka sebelum H2 kedua, kriteria terbaik tertulis | Terbaik Lokal dan Global (bank kelompok E daftar/rekomendasi/terbaik; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaik bebas batas putusan pemilik 14 Des 2026 23:19 WIB dengan kriteria tertulis di pembuka; judul 52 karakter, keyword freelance online verbatim, angka 7 = tujuh platform isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku.
+
+## Memilih niche blog (ide gelombang refresh Garuda, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Tidak Cepat Basi | cara memilih niche evergreen | umur topik + uji ide dibahas di isi | Memilih [KW]: 5 Langkah yang Tidak Cepat Basi |
+| Lolos Empat Saringan | cara memilih topik blog | empat saringan dienumerasi tuntas di pembuka | [KW] Lolos Empat Saringan |
+| Uji 20 Ide Dulu | cara memutuskan niche | uji daftar ide tertulis sebagai langkah | [KW]: Uji 20 Ide Dulu |
+| Sudutnya yang Menang | ide niche blog | contoh sudut pembaca dirinci per ide | 10 Ide [KW], Sudutnya yang Menang |
+| Minat Bertemu Permintaan | cara memilih niche | minat dan permintaan sama-sama disaring | [KW]: Minat Bertemu Permintaan |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Memilih Niche Blog: 5 Langkah yang Tidak Cepat Basi (refresh Garuda) | cara/langkah memilih niche blogging evergreen | yang Tidak Cepat Basi (bank Blogging/content; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; angka 5 = lima langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
