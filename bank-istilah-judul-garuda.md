@@ -650,3 +650,18 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari
 Log pemakaian tambahan:
 | 14 Des 2026 | Definisi Public Relation Menurut Ahli: Fungsi, Unsur (refresh Citizen Cadangan #14) | definisi humas menurut ahli/lembaga | Fungsi, Unsur (ampuh/terbukti tidak dipakai: terlarang untuk definisi dan jenuh) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut jenuh 3x/hari diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini.
+
+## Jurnalistik / teks berita 5W1H (ide gelombang refresh Citizen, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Unsur, Contoh, Lead | rumus unsur berita | enam unsur dirinci tabel + contoh teks dibedah + contoh lead di isi | [KW] dalam Teks Berita: Unsur, Contoh, Lead |
+| Enam Pertanyaan Pemeriksa | kelengkapan berita | daftar periksa enam unsur dipakai memeriksa contoh di isi | [KW]: Enam Pertanyaan Pemeriksa |
+| dari Kipling ke Adiksimba | sejarah istilah jurnalistik | rentang Kipling 1902 sampai padanan Indonesia dirinci kronologis | [KW] dari Kipling ke Adiksimba |
+| yang Sering Tertinggal di Lead | kesalahan menulis berita | unsur yang kerap hilang + perbaikannya dirinci di isi | [KW] yang Sering Tertinggal di Lead |
+| Bedah Satu Berita Utuh | contoh teks berita | satu contoh lengkap dibedah unsur demi unsur di isi | [KW]: Bedah Satu Berita Utuh |
+| Sebabnya Jangan Ditebak | unsur why/penyebab peristiwa | beda sebab resmi vs dugaan dibahas jujur di isi | [KW], Sebabnya Jangan Ditebak |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Rumus 5W 1H dalam Teks Berita: Unsur, Contoh, Lead (refresh Citizen Cadangan #15) | jurnalistik/teks berita | Unsur, Contoh, Lead (ampuh/terbukti tidak dipakai: jenuh dan tidak relevan untuk materi definisi/jurnalistik) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut jenuh 3x/hari diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini. Unsur, Contoh, Lead pemakaian tercatat gelombang ini, belum jenuh.
