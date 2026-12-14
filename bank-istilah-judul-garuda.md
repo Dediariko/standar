@@ -382,6 +382,8 @@ pola + keyword nyata wajib tetap ≤60 karakter.
 | 14 Des 2026 | Voice Query | definisi | Apa Itu …? Saat Jawaban Anda Dibacakan (ampuh dicabut, sapuan D) |
 | 14 Des 2026 | Voice Search Metrics | angka/metrik | Penentu (ampuh dicabut, sapuan D) |
 | 14 Des 2026 | TrustRank | cara/konsep | Praktis (terbukti dicabut, sapuan D) |
+| 14 Des 2026 | Franchise Dum Dum Thai Drink | franchise/biaya | Terbaru (terbukti dicabut, sapuan F; panduan pemilik utamakan Terbaru/terkini untuk franchise/biaya yang diperbarui) |
+| 14 Des 2026 | Status Code 204 | definisi | Apa Itu …? Arti Jawaban Kosong yang Berhasil (terbukti dicabut, sapuan G; definisi murni tanpa Terbaru/terkini) |
 
 ## Ide segar gelombang sapuan D 14 Des 2026
 
@@ -389,3 +391,114 @@ pola + keyword nyata wajib tetap ≤60 karakter.
 - Cara/langkah: Urutan yang Tidak Boleh Dilompat · Fondasi Dulu, Reputasi Kemudian
 - Angka/metrik: Angka yang Menentukan Dipilih · yang Layak Dipantau Tiap Bulan
 - Konsep kepercayaan: Benih Baik, Skor Menyusul · Siapa yang Menaut, Itu Nilainya
+
+## Ide segar gelombang sapuan F 14 Des 2026
+
+- Franchise/biaya diperbarui: Biaya Terbaru · Paket dan Syarat Terkini · Angka Anggaran Tahun Ini · Syarat yang Berlaku Sekarang
+
+## Ide segar gelombang sapuan G 14 Des 2026
+
+- Definisi status code: Arti Jawaban Kosong yang Berhasil · Diam yang Disengaja Server · Kosong tapi Sukses · Kapan Kosong Itu Normal
+- Catatan konteks: Terbaru/terkini hanya data/biaya/franchise/daftar/jadwal yang diperbarui, bukan definisi murni.
+
+## Desain logo / jasa kreatif (ide gelombang refresh Citizen, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Tepat | perbandingan memilih jasa kreatif | kriteria memilih tertulis di isi | 9 [KW] yang Tepat |
+| Sebelum Bayar | checklist jasa/desainer | daftar cek sebelum pembayaran ada | [KW]: Cek Ini Sebelum Bayar |
+| yang Siap Didaftarkan | logo/merek dagang | orisinalitas + jalur DJKI dibahas | [KW] yang Siap Didaftarkan |
+| File Master Lengkap | jasa desain logo | format vektor + variasi dirinci | [KW] dengan File Master Lengkap |
+| Tanpa Template | jasa logo orisinal | red flag template dibahas jujur | [KW] Tanpa Template |
+| yang Haknya Jelas | jasa kreatif/kontrak | klausul hak cipta dibahas | [KW] yang Haknya Jelas |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 9 Tips Memilih Jasa Desain Logo Profesional yang Tepat (refresh Citizen) | perbandingan memilih jasa kreatif | Tepat + angka 9 kriteria (ampuh/terbukti tidak dipakai, jenuh) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
+
+## Iklan/promosi (ide gelombang koreksi r8 batch Iklan Citizen, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Kisaran Nyata | biaya iklan sampel | kisaran sampel berkualifikasi bukan tarif resmi di isi | [KW]: 5 Kisaran Nyata |
+| Runtut | cara promosi berurutan | langkah berurutan tertulis | [KW]: 9 Trik Runtut |
+| Fungsi, Contoh, Cara Kerja | definisi payung | ketiganya dibahas | Apa Itu [KW]? Fungsi, Contoh, Cara Kerja |
+| Tanpa Janji Laku | promosi/konten | kualifikasi bukan janji penjualan eksplisit | [KW] Tanpa Janji Laku |
+| Anggaran Dulu | cara pasang iklan | budget dibahas sebelum tayang | [KW]: Anggaran Dulu, Tayang Kemudian |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Cara Membuat Konten Promosi yang Menarik (koreksi r8) | cara/konten | Jitu |
+| 14 Des 2026 | Cara Efektif Promosi Bisnis di Media Sosial: 9 Trik Runtut (koreksi r8) | cara/medsos | Runtut |
+| 14 Des 2026 | Apa Itu Iklan Google? Fungsi, Contoh, Cara Kerja (koreksi r8) | definisi | Fungsi, Contoh, Cara Kerja |
+| 14 Des 2026 | Cara Pasang Iklan di Google untuk Pemula (koreksi r8) | cara/iklan | Jitu |
+| 14 Des 2026 | Biaya Iklan Google Ads per Bulan: 5 Kisaran Nyata (koreksi r8) | biaya | Kisaran Nyata |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
+
+## Budget iklan (ide gelombang koreksi r8 Cara Menentukan Budget Google Ads, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Hitung Mundur | cara menentukan budget | urutan hitung dari target ke anggaran tertulis | [KW]: 5 Rumus Hitung Mundur |
+| dari Target, Bukan Saldo | cara budget iklan | prinsip target sebelum saldo dibahas | [KW] dari Target, Bukan Saldo |
+| Uji Separuh Dulu | cara menaikkan budget | masa uji separuh rencana ada | [KW]: Uji Separuh Dulu |
+| yang Ditopang Margin | cara budget iklan | kesanggupan bayar diturunkan dari margin | [KW] yang Ditopang Margin |
+| Tanpa Menebak Saldo | cara budget pemula | rumus pengganti tebakan tersedia | [KW] Tanpa Menebak Saldo |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Cara Menentukan Budget Google Ads: 5 Rumus Hitung Mundur (koreksi r8) | cara/budget iklan | Hitung Mundur (Terbaik dicabut, ampuh/terbukti tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
+
+## Contoh copy iklan (ide gelombang koreksi r8 Contoh Iklan Google Ads, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Siap Tiru | daftar contoh copy ilustrasi | contoh dinyatakan ilustrasi buatan, hasil tidak dijanjikan | 10 Copy [KW] Siap Tiru |
+| Siap Sesuaikan Kota | contoh copy usaha lokal | nama kota/wilayah memang variabel contoh | 10 Contoh [KW] Siap Sesuaikan Kota |
+| per Jenis Usaha | daftar contoh lintas usaha | contoh benar-benar dirinci per jenis usaha | 10 [KW] per Jenis Usaha |
+| Tanpa Janji Hasil | contoh copy/promosi | kualifikasi hasil tidak dijanjikan eksplisit di isi | 10 Contoh [KW] Tanpa Janji Hasil |
+| yang Menjawab Kata Pencarian | copy iklan penelusuran | kaitan kata pencarian dan judul dibahas | Copy [KW] yang Menjawab Kata Pencarian |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 10 Copy contoh iklan google ads untuk umkm Siap Tiru (koreksi r8) | daftar contoh copy ilustrasi | Siap Tiru (Terbaik dicabut tanpa bukti peringkat, ampuh/terbukti tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
+
+## Kesalahan iklan / kebocoran budget (ide gelombang koreksi r8 Kesalahan Google Ads, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Hindari | daftar kesalahan iklan | kesalahan dirinci satu per satu di isi | [KW]: 7 Hindari |
+| yang Dapat Menguras Saldo | diagnosis kebocoran budget | pelembut dapat/biasanya selaras badan kondisional | 7 Kesalahan [KW] yang Dapat Menguras Saldo |
+| Tanda Kebocorannya | daftar kesalahan + tabel diagnosis | tanda tiap kesalahan tertulis | [KW]: 7 Kesalahan dan Tanda Kebocorannya |
+| Sebelum Saldo Berikutnya | checklist iklan | daftar periksa sebelum isi ulang saldo ada | Cek [KW] Sebelum Saldo Berikutnya |
+| yang Dapat Ditutup Sendiri | perbaikan mandiri pemilik usaha | langkah periksa mandiri dari laporan akun ada | 7 Kebocoran [KW] yang Dapat Ditutup Sendiri |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Kesalahan Google Ads yang Bikin Budget Habis: 7 Hindari (koreksi r8) | daftar kesalahan iklan/kebocoran budget | Hindari (judul dipertahankan, ampuh/terbukti tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
+
+## Membaca analitik pemula (ide gelombang koreksi r8 Cara Membaca Google Analytics, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Angka Inti | cara membaca laporan, pilihan angka awal rumusan artikel | pilihan dinyatakan rumusan praktis artikel, bukan ketetapan resmi alat | [KW]: 5 Angka Inti |
+| Tanpa Hafal Menu | cara pemula menghindari menu laporan | isi memang membatasi bacaan awal dan menunda menu lain | [KW] Tanpa Hafal Menu |
+| dari Sumber ke Peristiwa | urutan membaca laporan kunjungan | urutan sumber pengunjung sampai peristiwa utama tertulis | [KW] dari Sumber ke Peristiwa |
+| Lima Dulu, Sisanya Nanti | panduan bertahap pemula | lima unsur dienumerasi tuntas di pembuka | [KW]: Lima Dulu, Sisanya Nanti |
+| yang Dibuka Tiap Pekan | rutinitas membaca laporan | jadwal pekanan dan checklist memang dibahas | [KW] yang Dibuka Tiap Pekan |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | cara membaca Google Analytics untuk pemula: 5 Angka Inti (koreksi r8) | cara/membaca analitik pemula | Angka Inti (Jitu dicabut karena pilihan lima angka rumusan praktis artikel, ampuh/terbukti tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
+
+## Definisi alat analitik (ide gelombang koreksi r8 Google Analytics, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Fungsi, Contoh, Cara Kerja | definisi payung alat | ketiganya dibahas, contoh keadaan nyata ada | Apa Itu [KW]? Fungsi, Contoh, Cara Kerja |
+| Angka Contoh yang Dibaca | definisi alat dengan enumerasi angka rumusan artikel | enumerasi dinyatakan rumusan panduan, bukan peringkat resmi | Apa Itu [KW]? Angka Contoh yang Dibaca |
+| dari Kunjungan ke Keputusan | definisi alat pencatat kunjungan | alur kunjungan sampai keputusan tertulis | Apa Itu [KW]? dari Kunjungan ke Keputusan |
+| yang Dicatat, yang Tidak | definisi alat ukur dengan seksi keterbatasan | keterbatasan pencatatan dibahas jujur | Apa Itu [KW]? yang Dicatat, yang Tidak |
+| Tanpa Istilah Laporan | definisi alat untuk pemula | istilah laporan diglos sebutan pertama | Apa Itu [KW]? Tanpa Istilah Laporan |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Apa Itu Google Analytics? Fungsi, Contoh, Cara Kerja (koreksi r8) | definisi payung alat analitik | Fungsi, Contoh, Cara Kerja (Terbaik dicabut karena tujuh angka rumusan panduan tanpa kriteria pembanding, ampuh/terbukti tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
