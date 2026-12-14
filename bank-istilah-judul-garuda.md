@@ -2850,3 +2850,162 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 Log pemakaian tambahan:
 | 15 Des 2026 | Rumus 5W 1H dalam Teks Berita: Unsur, Contoh, Lead (koreksi-regate1 Citizen slug jelaskan-rumus-5w-1h, judul dipertahankan) | jurnalistik/teks berita: enam unsur tabel pembuka + adiksimba + piramida terbalik + bedah contoh teks ilustrasi + contoh lead + kesalahan umum + Keterbatasan dirinci isi | Unsur, Contoh, Lead (ampuh/terbukti tidak dipakai, terlarang untuk definisi/jurnalistik dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 50 karakter, keyword rumus 5w 1h verbatim) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Unsur, Contoh, Lead pemakaian koreksi judul sama tercatat, belum jenuh.
+
+## Definisi humas / menurut ahli — koreksi regate1 (ide gelombang koreksi Definisi Public Relation, 15 Des 2026)
+| Istilah | Konteks pakai | Syarat bukti/relevansi | Pola ≤60 |
+|---|---|---|---|
+| Fungsi, Unsur | definisi menurut ahli/lembaga | fungsi ahli + unsur bersama dirinci tabel di isi | Definisi [KW] Menurut Ahli: Fungsi, Unsur |
+| Ahli demi Ahli | perbandingan rumusan banyak nama | tiap ahli dibahas seksinya sendiri + tabel perbandingan | [KW] Ahli demi Ahli |
+| Enam Unsur Bersama | sintesis lintas rumusan | enam unsur dienumerasi tabel + infografik | [KW]: Enam Unsur Bersama |
+| Pilih Rumusannya | memilih definisi tugas/organisasi | kriteria pilih untuk skripsi + organisasi dirinci isi | [KW]: Pilih Rumusannya |
+| Bukan Sekadar Citra | pelurusan definisi sempit | riset/nasihat/hubungan/evaluasi dibuktikan isi | [KW], Bukan Sekadar Citra |
+| Dari Bernays ke IPRA | garis perkembangan rumusan | kronologi 1923–2019 tabel di isi | [KW] dari Bernays ke IPRA |
+Log pemakaian tambahan:
+| 15 Des 2026 | Definisi Public Relation Menurut Ahli: Fungsi, Unsur (koreksi regate1 Citizen dari pengukuran QC gate live refresh8, judul dipertahankan) | definisi humas menurut ahli/lembaga: rumusan Bernays/Harlow/Jefkins/Meksiko/Grunig-Hunt/Cutlip/Effendy/PRSA/CIPR/IPRA + enam unsur bersama + fungsi + cara memilih definisi tuntas pembuka sebelum H2 kedua | Fungsi, Unsur (ampuh/terbukti tidak dipakai, terlarang untuk definisi dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai di judul, bebas batas bersyarat isi; judul 52 karakter) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Fungsi, Unsur pemakaian koreksi tercatat, belum jenuh.
+
+## Viewers YouTube / penonton nyata tanpa angka buatan (ide gelombang refresh Menambah Viewers YouTube, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tanpa Beli Views | cara menambah viewers youtube organik | tujuh cara dienumerasi sesuai angka judul: topik dicari, judul jujur, thumbnail jelas, pembuka menepati janji, seri/playlist, Shorts/bagikan, baca Analytics + larangan beli views/sub4sub dirinci isi | [N] Cara [KW] Tanpa Beli Views |
+| Penonton Nyata, Bukan Angka | viewers vs metrik buatan | beda penonton memilih menonton vs views buatan + kebijakan interaksi palsu dirinci isi | [KW]: Penonton Nyata, Bukan Angka |
+| Thumbnail Diklik, Janji Ditepati | CTR dan retensi viewers | thumbnail jelas HP + pembuka menepati janji judul dirinci isi | [KW]: Thumbnail Diklik, Janji Ditepati |
+| dari Tayangan ke Tontonan | impressions ke views | tayangan thumbnail, rasio klik-tayang, contoh hitung buatan dinyatakan isi | [KW] dari Tayangan ke Tontonan |
+| Seri yang Mengantar Lanjut | playlist/seri penonton kembali | seri, playlist, kartu, layar akhir dirinci isi | [KW]: Seri yang Mengantar Lanjut |
+Log pemakaian tambahan:
+| 15 Des 2026 | 7 Cara Menambah Viewers YouTube Tanpa Beli Views (refresh slug menambah-viewers-youtube, modified live terverifikasi read-only 2022-05-19T19:36:46 post 29972, penulis Ryen Meikendi) | cara media sosial/YouTube evergreen: tujuh cara dienumerasi ol pembuka + tabel cek H2 pertama + thumbnail 90 persen YouTube Help 2026 + contoh hitung CTR buatan dinyatakan + larangan beli views/sub4sub kebijakan interaksi palsu, tuntas sebelum H2 kedua | Tanpa Beli Views (ide fresh konteks viewers YouTube; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 48 karakter, keyword menambah viewers youtube verbatim, angka 7 = tujuh cara isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tanpa Beli Views pemakaian pertama tercatat, belum jenuh.
+
+## Kalimat iklan / contoh promosi jujur (ide gelombang refresh Kalimat Iklan, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Manfaat + Ajakan yang Jujur | contoh kalimat promosi produk/jasa | contoh buatan per kategori + rumus manfaat-ajakan + batas klaim menyesatkan dirinci isi | [N] Contoh [KW]: Manfaat + Ajakan yang Jujur |
+| Tanpa Janji Pasti | batas klaim promosi | larangan janji belum pasti + klaim menyesatkan dirinci isi | [KW] Tanpa Janji Pasti |
+| Bukti Dulu, Baru Ajakan | rumus copy promosi | bukti harga/garansi/durasi sebelum CTA dienumerasi isi | [KW]: Bukti Dulu, Baru Ajakan |
+| Satu Manfaat, Satu Ajakan | kalimat promosi ringkas | satu manfaat + satu CTA per contoh dibuktikan tabel isi | [KW]: Satu Manfaat, Satu Ajakan |
+| Yang Boleh dan Dilarang | etika klaim iklan | klaim boleh vs dilarang ditabelkan/dibulleted isi | [KW] yang Boleh dan Dilarang |
+Log pemakaian tambahan:
+| 15 Des 2026 | 12 Contoh Kalimat Iklan: Manfaat + Ajakan yang Jujur (refresh slug kalimat-iklan, modified live 2022-06-23T14:31:06, penulis Aura Rico) | strategi content/copy promosi evergreen: 12 contoh buatan sendiri per kategori produk/jasa + rumus manfaat+ajakan lima langkah + larangan klaim menyesatkan UU Perlindungan Konsumen tuntas sebelum H2 kedua | Manfaat + Ajakan yang Jujur (ide fresh konteks kalimat iklan; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 52 karakter, keyword kalimat iklan verbatim, angka 12 = dua belas contoh isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Manfaat + Ajakan yang Jujur pemakaian pertama tercatat, belum jenuh.
+
+## Cek analitik / tag GA4 (ide gelombang refresh Cara Cek Google Analytics, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tanpa Salah Properti | cek tag GA4 terpasang | beda data belum masuk vs ID/properti keliru dirinci isi | [N] Cara [KW] Tanpa Salah Properti |
+| Buktikan Kunjungan Tercatat | verifikasi tag analitik | uji kunjungan sendiri di Realtime dirinci isi | [KW]: Buktikan Kunjungan Tercatat |
+| Tag Menyala atau Diam | diagnosis tag tidak mengirim | gejala tag diam + penyebab sejajar dirinci isi | [KW], Tag Menyala atau Diam |
+| ID Tujuan Harus Cocok | cocokkan measurement ID | samakan ID halaman vs aliran data dirinci isi | [KW]: ID Tujuan Harus Cocok |
+| Kosong yang Wajar | laporan analitik belum terisi | masa pemrosesan vs gejala janggal dibedakan isi | [KW], Kosong yang Wajar |
+Log pemakaian tambahan:
+| 15 Des 2026 | 5 Cara Cek Google Analytics Tanpa Salah Properti (refresh slug cara-cek-google-analytics, modified live terverifikasi read-only 2022-07-18T09:29:54 post 30249, penulis Dedi Ariko) | cara/cek analitik evergreen: lima cek dienumerasi ol pembuka + tabel H2 pertama (Realtime, DebugView/Tag Assistant, tag terpasang, collect, cocokkan properti) + beda data belum masuk vs salah properti tuntas pembuka sebelum H2 kedua | Tanpa Salah Properti (ide fresh konteks cek analitik; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 48 karakter, keyword cara cek google analytics verbatim, angka 5 = lima cek isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tanpa Salah Properti pemakaian pertama tercatat, belum jenuh.
+
+## Memperpendek link / pemendek tautan jujur (ide gelombang refresh Memperpendek Link, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Tanpa Sembunyi Tujuan | cara memperpendek link | larangan menyembunyikan tujuan berbahaya/menyesatkan + alias terbaca + beda domain sendiri vs layanan publik tuntas sebelum H2 kedua | 6 Cara [KW] Tanpa Sembunyi Tujuan |
+| Domain Sendiri Lebih Aman | tautan berumur panjang | risiko tautan mati + kendali DNS/domain dirinci isi | [KW], Domain Sendiri Lebih Aman |
+| Alias Terbaca, Bukan Acak | kepercayaan tautan pendek | alias kata tujuan vs rangkaian acak dibedakan isi | [KW]: Alias Terbaca, Bukan Acak |
+| yang Tidak Mati di Cetakan | tautan pada brosur/kemasan | media cetak tidak bisa diperbaiki + catatan pasangan alamat dirinci isi | [KW] yang Tidak Mati di Cetakan |
+| Satu Lapisan, Tanpa Rantai | pengalihan berlapis | larangan menumpuk pemendek menuju pemendek dirinci isi | [KW]: Satu Lapisan, Tanpa Rantai |
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 Cara Memperpendek Link Tanpa Sembunyi Tujuan (refresh slug memperpendek-link, modified live terverifikasi read-only 2022-09-26T16:36:26, post 30335, penulis Mansur Hafiz) | cara/infrastruktur web evergreen: cara pakai pemendek lima langkah + beda domain sendiri vs layanan publik + risiko tautan mati/kepercayaan + larangan menyembunyikan tujuan berbahaya tuntas sebelum H2 kedua | Tanpa Sembunyi Tujuan (ide fresh konteks pemendek tautan; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 46 karakter, keyword memperpendek link verbatim, angka 6 = enam cara isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tanpa Sembunyi Tujuan pemakaian pertama tercatat, belum jenuh.
+
+## TikTok affiliate / daftar kreator tanpa janji penghasilan (ide gelombang refresh Cara Daftar TikTok Affiliate, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tanpa Janji Cuan | cara daftar tiktok affiliate | syarat 600 pengikut/18 tahun/28 hari + komisi ditetapkan penjual + tanpa janji penghasilan dirinci isi | [N] Langkah [KW] Tanpa Janji Cuan |
+| Syarat 600 Pengikut | ambang kreator afiliasi Indonesia | angka resmi + jalur Link-Share Only di bawah ambang dirinci isi | [N] [KW], Syarat 600 Pengikut |
+| Verifikasi KTP Dulu | sebelum video jualan/LIVE/etalase | verifikasi identitas-usai + data pajak/bank dirinci isi | [KW]: Verifikasi KTP Dulu |
+| Komisi dari Penjual | besaran komisi per produk | tarif penjual + pesanan terpenuhi + atribusi langsung/tidak langsung dirinci isi | [KW], Komisi dari Penjual |
+| Label Promosi Wajib | disclosure konten komersial | pengungkapan konten bermerek + label kemitraan berbayar dirinci isi | [KW]: Label Promosi Wajib |
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 Langkah Cara Daftar TikTok Affiliate Tanpa Janji Cuan (refresh slug cara-daftar-tiktok-affiliate, modified live terverifikasi read-only 2022-09-26T17:35:35 post 30327, penulis Ryen Meikendi) | cara media sosial/TikTok evergreen: syarat resmi Indonesia 600 pengikut/18 tahun/unggahan 28 hari/KTP, enam langkah daftar dienumerasi ol pembuka, beda Link-Share Only vs Afiliasi, komisi penjual tanpa janji penghasilan, disclosure label promosi tuntas sebelum H2 kedua | Tanpa Janji Cuan (ide fresh konteks TikTok affiliate; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 55 karakter, keyword cara daftar tiktok affiliate verbatim, angka 6 = enam langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tanpa Janji Cuan pemakaian pertama tercatat, belum jenuh.
+
+## Kecepatan Blogger / ukur dulu baru ringankan (ide gelombang refresh Cara Mempercepat Loading Blogger, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tanpa Ribet | cara mempercepat loading blogger | tujuh cara dienumerasi sesuai angka judul: ukur PageSpeed, gambar ringan, lazy load, kurangi widget, batasi script pihak ketiga, tema ringan+font, rapikan beranda+ukur ulang, tanpa janji skor dirinci isi | [N] Cara [KW] Tanpa Ribet |
+| Ukur Dulu, Ringankan Kemudian | urutan perbaikan kecepatan blog | pengukuran PageSpeed sebelum dan sesudah menjadi langkah pembuka dan penutup isi | [KW]: Ukur Dulu, Ringankan Kemudian |
+| Gambar Ringan, Widget Sedikit | penyebab utama blog lambat | gambar, widget, dan script pihak ketiga diurai sebagai beban utama isi | [KW]: Gambar Ringan, Widget Sedikit |
+| Tema Ringan, Bukan Tema Ramai | memilih tema Blogger | kriteria tema ringan responsif dan batas font dirinci isi | [KW]: Tema Ringan, Bukan Tema Ramai |
+| Tanpa Janji Skor | kejujuran hasil PageSpeed | isi menolak janji skor tertentu dan menekankan ukur sebelum-sesudah pada halaman yang sama | [KW] Tanpa Janji Skor |
+Log pemakaian tambahan:
+| 15 Des 2026 | 7 Cara Mempercepat Loading Blogger Tanpa Ribet (refresh slug cara-mempercepat-loading-blogger, modified live read-only 2022-09-26T18:47:45+07:00 post 30471, penulis Mansur Hafiz) | cara/infrastruktur blogging evergreen: tujuh cara dienumerasi ol pembuka (ukur PageSpeed, gambar ringan, lazy load, kurangi widget, batasi script pihak ketiga, tema ringan+font, rapikan beranda+ukur ulang) tuntas sebelum H2 kedua tanpa janji skor | Tanpa Ribet (bank B Cara/langkah; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 46 karakter, keyword cara mempercepat loading blogger verbatim, angka 7 = tujuh cara isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tanpa Ribet pemakaian tercatat konteks kecepatan Blogger, belum jenuh.
+
+## Kirim koper bandara / takkyubin Inggris (ide gelombang perbaikan Wow Narita ronde 10, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| easy | cara kirim koper ke bandara berurutan | lima langkah benar-benar menyederhanakan serah hotel/konbini + waybill Inggris di isi, tenggat dinyatakan | [N] easy [KW], 2 days |
+| Two Days Early | tenggat kirim bandara | tenggat 2 hari, 3 sebagian area dirinci isi | [KW], Two Days Early |
+| Counter by Counter | ambil koper per terminal | counter T1/T2/T3 + jam dienumerasi isi | [KW]: Counter by Counter |
+| Hotel Desk to Departures | titik serah ke lantai keberangkatan | serah hotel/konbini + ambil sebelum security dirinci isi | [KW]: Hotel Desk to Departures |
+| Receipt in Hand | ambil koper dengan resi pengirim | resi ditukar di counter + cadangan foto dirinci isi | [KW], Receipt in Hand |
+Log pemakaian tambahan:
+| 15 Des 2026 | 5 easy send luggage to narita airport takkyubin, 2 days (perbaikan draf Wow Narita ronde 10, judul dipertahankan) | cara/langkah kirim koper ke Narita: lima langkah ol, tenggat 2/3 hari, Size 160 Kanto ¥3.680/¥3.674, serah hotel/konbini, counter T1 4F/T2 3F/T3 1F | easy (pemakaian tercatat konteks cara bandara; easy juga tercatat pada Luggage antarhotel gelombang perbaikan Wow 14 Des 2026 — dicatat jujur sebagai pemakaian kedua klaster koper, bukan diklaim tunggal; ampuh/terbukti tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Easy pemakaian klaster koper kedua tercatat, pantau jenuh gelombang berikut.
+
+## Kode AdSense / monetisasi blog (ide gelombang refresh Cara Menempelkan Kode AdSense, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tanpa Salah Tempat | cara menempel kode adsense ke html | beda kode verifikasi/situs di head vs unit iklan di body vs Auto ads vs ads.txt tuntas pembuka sebelum H2 kedua | [N] Cara [KW] Tanpa Salah Tempat |
+| Head atau Body? | beda tempat kode iklan | tabel tiga kode dan rumahnya dirinci isi | [KW]: Head atau Body? |
+| Kode Sendiri, Bukan Contoh | verifikasi kepemilikan situs | larangan ID contoh/orang lain dirinci isi | [KW], Kode Sendiri Bukan Contoh |
+| Tanpa Janji Diterima | peninjauan AdSense | rentang peninjauan bersumber + kepatuhan dinilai, tanpa janji hasil dirinci isi | [KW] Tanpa Janji Diterima |
+| Tiga Kode, Tiga Rumah | beda verifikasi/Auto ads/unit | tiga jenis kode dienumerasi tabel isi | [KW]: Tiga Kode, Tiga Rumah |
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 Cara Menempelkan Kode AdSense ke HTML Tanpa Salah Tempat (refresh slug cara-menempelkan-kode-adsense-ke-html, modified audit global 2022-09-26T19:43:09 post 30449, halaman publik read-only masih versi lama terbit 2022-09-23, penulis Risa Deninta) | cara blogging/monetisasi evergreen: enam langkah dienumerasi ol pembuka, beda kode verifikasi vs unit iklan vs Auto ads, tempel head Blogger/WordPress, ads.txt root/kustom, tunggu peninjauan 2-4 minggu tanpa janji diterima tuntas pembuka sebelum H2 kedua | Tanpa Salah Tempat (ide fresh konteks kode AdSense; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 58 karakter, keyword cara menempelkan kode adsense ke html verbatim, angka 6 = enam langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tanpa Salah Tempat pemakaian pertama tercatat, belum jenuh.
+
+## Nomor halaman blog / pagination Blogger-WordPress (ide gelombang refresh Cara Membuat Page Number di Blog, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Cadangan Tema Dulu | cara memasang nomor halaman blog | cadangan tema Blogger XML/WordPress sebelum sentuh kode + pulihkan bila rusak dirinci isi | [N] Cara [KW], Cadangan Tema Dulu |
+| Plugin atau Kode | pilihan jalur WordPress | WP-PageNavi vs paginate_links() dibandingkan isi | [KW]: Plugin atau Kode |
+| Tanpa Script Asing | keamanan Blogger | larangan script pihak ketiga tak jelas sumbernya dirinci isi | [KW] Tanpa Script Asing |
+| Uji Ketuk di HP | pengujian nomor halaman | klik nomor di HP + area ketuk dirinci isi | [KW], Uji Ketuk di HP |
+| Arsip Lama Terjangkau | manfaat navigasi bernomor | lompat arsip lama tanpa tombol lama berkali-kali dirinci isi | [KW]: Arsip Lama Terjangkau |
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 Cara Membuat Page Number di Blog, Cadangan Tema Dulu (refresh slug cara-membuat-page-number-di-blog, modified live read-only 2022-10-01T09:11:26 post 30524, penulis Mansur Hafiz) | cara/infrastruktur blog evergreen: enam langkah dienumerasi ol pembuka (platform Blogger vs WordPress, cadangan tema, plugin vs kode/gadget vs edit HTML, pasang, atur jumlah nomor, uji HP) tuntas sebelum H2 kedua | Cadangan Tema Dulu (ide fresh konteks nomor halaman; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 54 karakter, keyword cara membuat page number di blog verbatim, angka 6 = enam langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Cadangan Tema Dulu pemakaian pertama tercatat, belum jenuh.
+
+## Sejarah kesultanan / takhta yang bertahan (ide gelombang refresh Kesultanan Ngayogyakarta, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Sejarah, Sultan, dan Keraton | sejarah kesultanan evergreen | kronologi, daftar sultan, dan istana dirinci isi | [KW]: Sejarah, Sultan, dan Keraton |
+| Takhta yang Bertahan | kesultanan yang masih bertahta | suksesi sampai sultan kini dibuktikan isi | [KW], Takhta yang Bertahan |
+| Dari Perjanjian ke Keistimewaan | kesultanan dalam negara modern | perjanjian pendirian + status hukum kini dirinci isi | [KW]: Dari Perjanjian ke Keistimewaan |
+| Sultan Sekaligus Gubernur | kedudukan istimewa DIY | dasar undang-undang + jabatan ganda dirinci isi | [KW], Sultan Sekaligus Gubernur |
+| Gunungan untuk Rakyat | upacara keraton | grebeg/sekaten dan makna sedekah raja dirinci isi | [KW]: Gunungan untuk Rakyat |
+Log pemakaian tambahan:
+| 15 Des 2026 | Kesultanan Ngayogyakarta: Sejarah, Sultan, dan Keraton (refresh slug sekilas-tentang-kesultanan-ngayogyakarta, modified live terverifikasi read-only 2016-06-15T11:05:02 post 17718, penulis Admin) | sejarah kesultanan Jawa evergreen: Giyanti 1755, Hamengkubuwono I, keraton dan sumbu filosofi, suksesi sampai Hamengkubuwono X, maklumat 1945, ibu kota 1946-1949, UU Keistimewaan 2012, grebeg dan sekaten tuntas pembuka sebelum H2 kedua | Sejarah, Sultan, dan Keraton (bank sejarah/kesultanan; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 54 karakter, keyword Kesultanan Ngayogyakarta verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Sejarah, Sultan, dan Keraton pemakaian tercatat konteks kesultanan Ngayogyakarta, belum jenuh.
+
+## Breaking news berjalan / ticker blog (ide gelombang refresh Cara Membuat Breaking News Berjalan di Blog, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Bisa Dijeda | ticker berita berjalan aksesibel | tombol jeda + hover/fokus berhenti + prefers-reduced-motion dirinci isi | [N] Cara [KW], Bisa Dijeda |
+| Gadget atau Plugin | pilihan jalur Blogger vs WordPress | gadget HTML/JavaScript vs plugin/blok Custom HTML dibandingkan isi | [KW]: Gadget atau Plugin |
+| Tanpa Marquee | mengganti tag lama | larangan marquee + CSS animation dirinci isi | [N] Cara [KW] Tanpa Marquee |
+| Berhenti Saat Disentuh | gerak ticker terkendali pembaca | hover/fokus/tombol jeda dienumerasi isi | [KW], Berhenti Saat Disentuh |
+| Kapan Dimatikan | batas pemakaian ticker | isi basi/blog jarang terbit/gangguan HP dirinci isi | [KW] dan Kapan Dimatikan |
+Log pemakaian tambahan:
+| 15 Des 2026 | 7 Cara Membuat Breaking News Berjalan di Blog, Bisa Dijeda (refresh slug cara-membuat-breaking-news-berjalan-di-blog, modified live read-only 2022-10-01T13:32:22+07:00, penulis Mansur Hafiz) | cara/infrastruktur blog evergreen: tujuh langkah dienumerasi ol pembuka (isi ticker, gadget Blogger, plugin/blok WordPress, struktur, gerak CSS, aksesibilitas gerak, uji HP) + kapan tidak dipakai tuntas sebelum H2 kedua | Bisa Dijeda (ide fresh konteks ticker aksesibel; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 58 karakter, keyword cara membuat breaking news berjalan di blog verbatim, angka 7 = tujuh langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Bisa Dijeda pemakaian pertama tercatat, belum jenuh.
+
+## Forum komunitas / blog (ide gelombang refresh Cara Membuat Forum di Blog, 15 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Siap Moderasi | cara membuat forum/komunitas | aturan, peran moderator, anti-spam dirinci di isi | [KW]: 7 Langkah Siap Moderasi |
+| yang Tidak Sepi | cara membangun komunitas | topik pemancing + ritme balasan dibahas | [KW] yang Tidak Sepi |
+| Anti Spam Sejak Awal | forum terbuka/UGC | verifikasi, batas tautan, tinjauan manual ada | [KW], Anti Spam Sejak Awal |
+| Isi Dulu, Baru Undang | peluncuran komunitas | urutan seed topik sebelum undangan tertulis | [KW]: Isi Dulu, Baru Undang |
+| Kapan Ditunda Dulu | panduan keputusan fitur komunitas | syarat menunda dibahas jujur | [KW], Kapan Ditunda Dulu? |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Cara Membuat Forum di Blog: 7 Langkah Siap Moderasi (refresh Garuda) | cara/langkah forum komunitas | Siap Moderasi (ide fresh gelombang ini; moderasi/spam dirinci isi, ampuh/terbukti tidak dipakai: jenuh sejak 14 Des 2026) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; Runtut jenuh 3x/hari diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini.
