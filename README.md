@@ -5,6 +5,7 @@ Kumpulan standar penulisan, media, dan infografis untuk semua website yang dikel
 ## Isi
 
 - `AGENTS.md` — riwayat semua aturan: pelajaran dan keputusan user, lengkap dengan tanggal dan sumber perintahnya.
+- `format-penulisan-v2.md` — format penulisan operasional sehari-hari: penyusunan ulang `standar-penulisan-terbaik.md` yang langsung bisa diterapkan drafter — dua rezim suara (SEO/link building vs data/statistik), inventaris 14 penanda gaya khas Garuda Blog yang dipertahankan, tujuh perubahan dari penulis Inggris; dokumen kanonik tetap berlaku sebagai arsip prinsip.
 - `standar-antrean-posting.md` — standar antrean posting: setiap situs selalu punya artikel siap posting, lengkap dengan media pendukung; antrean tidak boleh kosong (berlaku semua situs kecuali Sora).
 - `standar-nama-tanpa-kode-angka.md` — standar nama: artikel, tugas, dan temuan disebut dengan judul atau deskripsi dalam bahasa manusia, tanpa kode angka (berlaku semua, termasuk QC dan Sora).
 - `standar-pemilihan-jenis-infografik.md` — standar pemilihan jenis infografik: jenis dipilih dari jenis pesannya (porsi → donat, perbandingan → batang, perubahan waktu → garis, proses menyusut → corong, urutan → garis waktu, keputusan → pohon keputusan, aturan → kartu, ringkasan → poster); berlaku semua situs kecuali Sora.
@@ -14,6 +15,7 @@ Kumpulan standar penulisan, media, dan infografis untuk semua website yang dikel
 - `garuda-citizen/` — format artikel abadi, format opini gaya Dahlan.
 - `blog-sora/` — standar artikel statistik + format anti-AI. **Dokumen klien — perubahan lewat Yudha.**
 - `blogspot-bundausaha/` — standar penulisan Bunda Usaha, standar gambar unggulan, konsep cluster, template V3, audit subklaster.
+- `wow-japan/` — panduan gaya bahasa, rencana artikel pilar, dan roadmap Wow Japan.
 - `standar-infografis/` — konsep infografis semua situs + template HTML semat siap pakai (model utama: infografis HTML "How Many Panels Do You Need?").
 - `pusat-bordir/`, `blogspot-expo2012online1/`, `digital-bordir/` — konsep pilar-cluster.
 - `custom-skills/` — playbook kerja: aturan paragraf, audit tulisan manusia, refresh artikel, motion Penjelajah Data, dsb.
@@ -28,4 +30,4 @@ Kumpulan standar penulisan, media, dan infografis untuk semua website yang dikel
 
 - Dokumen Sora adalah dokumen klien (Yudha yang memutuskan) — jangan diubah tanpa persetujuan klien.
 - Standar ini bukan izin untuk mengubah situs — perubahan live di website tetap butuh persetujuan user.
-- Terakhir diperbarui: 26 November 2026 (standar artikel SEO untuk PBN ditambahkan).
+- Terakhir diperbarui: 28 November 2026 (format penulisan v2 ditambahkan).
