@@ -665,3 +665,143 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 Log pemakaian tambahan:
 | 14 Des 2026 | Rumus 5W 1H dalam Teks Berita: Unsur, Contoh, Lead (refresh Citizen Cadangan #15) | jurnalistik/teks berita | Unsur, Contoh, Lead (ampuh/terbukti tidak dipakai: jenuh dan tidak relevan untuk materi definisi/jurnalistik) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut jenuh 3x/hari diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini. Unsur, Contoh, Lead pemakaian tercatat gelombang ini, belum jenuh.
+
+## Tips perjalanan / logistik koper Inggris (ide gelombang perbaikan Wow Luggage, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Easy | tips logistik perjalanan | langkah benar-benar menyederhanakan proses di isi, bukan janji hasil | 6 Easy Tips for [KW] |
+| Hands-Free | kirim koper antarhotel | isi membuktikan pembaca berjalan tanpa koper besar | [KW]: Hands-Free Hotel Moves |
+| Desk to Desk | layanan antarhotel | serah-terima meja hotel ke meja hotel dirinci di isi | [KW], Desk to Desk |
+| Measure First | band ukuran/berat | pengukuran menentukan tarif dan dibahas sebelum harga | [KW]: Measure First, Pay Less |
+| Two Days Early | timing pengiriman | buffer dua hari dibuktikan pola next-day + penyimpanan hotel | [KW], Two Days Early |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 6 Easy Tips for luggage forwarding hotel to hotel japan cost (perbaikan draf Wow ronde 9) | tips/panduan biaya kirim koper antarhotel | Easy (Proven dicabut: enam tip saran praktis, bukan metode yang dibuktikan teruji; judul 62→60 karakter) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Easy pemakaian tercatat gelombang ini, belum jenuh.
+
+## Kuliner budget / daftar makanan Inggris (ide gelombang perbaikan Wow Konbini, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tasty | daftar rekomendasi kuliner | butir bernama dinilai rasa + harga di isi, bukan bukti metode | 9 Tasty [KW], tax incl. |
+| Filling | makanan budget mengenyangkan | porsi/keranjang kenyang dirinci harga di isi | 9 Filling [KW] |
+| Handy | makanan dibawa perjalanan | kemudahan bawa/makan di jalan dibahas di isi | 9 Handy [KW] |
+| Wallet-Friendly | kuliner murah | harga tiap butir di bawah batas terbukti di isi | 9 Wallet-Friendly [KW] |
+| Fresh | makanan segar | kesegaran/batas simpan dibuktikan isi, bukan klaim umum | 9 Fresh [KW] |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 9 Tasty best konbini food in japan under 500 yen, tax incl. (perbaikan draf Wow Konbini ronde 9) | daftar rekomendasi kuliner budget per jaringan | Tasty (Proven/ampuh/terbukti tidak dipakai: daftar kuliner judgement rasa, bukan metode teruji; judul 97→59 karakter, keyword verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Tasty pemakaian tercatat gelombang ini, belum jenuh.
+
+## Kuliner daring / peluang usaha makanan pemula (ide gelombang refresh Citizen, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| untuk Pemula | daftar menu peluang usaha kuliner | saringan peralatan/tenaga pemula + hitung harga + izin dirinci di isi | 10 [KW] untuk Pemula |
+| Tahan Kirim | menu jualan online antarkota | jarak kirim aman tiap menu dirinci tabel di isi | [KW] yang Tahan Kirim |
+| Dibeli Ulang | menu konsumsi habis pakai | alasan pembelian ulang dibahas per menu, bukan janji penjualan | [KW] yang Dibeli Ulang |
+| Stok Kulkas | menu beku rumahan | penyimpanan freezer + rantai dingin dibahas di isi | [KW] untuk Stok Kulkas |
+| Uji Sebulan | validasi menu usaha kecil | masa uji + indikator catatan dirinci di isi | [KW], Uji Sebulan Dulu |
+| Antarkota atau Dekat | memilih menu menurut jarak | pembagian jarak kirim menjadi kerangka daftar di isi | [KW]: Antarkota atau Dekat? |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 10 Ide Jualan Makanan Online Kekinian untuk Pemula (refresh Citizen Cadangan #16) | daftar peluang usaha kuliner daring pemula | untuk Pemula (ampuh/terbukti tidak dipakai: terlarang untuk daftar/peluang usaha dan jenuh) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut jenuh 3x/hari diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini. untuk Pemula pemakaian tercatat gelombang ini, belum jenuh.
+
+## Tips onsen pemula malu Inggris (ide gelombang perbaikan Wow Shy, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Gentle | tips pemula malu/ragu | isi bertangga dari yang paling tidak mengintimidasi, bukan janji hasil | 7 Gentle [KW] Tips |
+| Clothed First | rute mulai berpakaian | langkah berpakaian benar-benar membuka urutan di isi | [KW]: Clothed First |
+| Private First | privasi sebelum bak bersama | opsi privat berbiaya dirinci sebelum bak bersama | [KW], Private First |
+| Quiet-Hour | strategi jam sepi | jam sepi/tanya staf dibahas sebagai langkah nyata | [KW]: Quiet-Hour Route |
+| One Round Counts | izin berhenti/exit plan | satu putaran pendek dinyatakan cukup di isi | [KW]: One Round Counts |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 7 Gentle onsen for shy first time visitors japan Tips (perbaikan draf Wow Shy ronde 8) | tips onsen pemula malu bertangga ashiyu berpakaian → bak privat → bak bersama jam sepi | Gentle (Proven dicabut: tujuh tip saran redaksi + aturan bersumber, bukan metode yang dibuktikan uji/data; judul tetap 53 karakter, keyword verbatim huruf kecil) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Gentle pemakaian tercatat gelombang ini, belum jenuh.
+
+## Daftar tempat salat / panduan praktis Inggris (ide gelombang perbaikan Wow Prayer Rooms ronde 9, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Checked | daftar tempat terverifikasi halaman operator/badan wisata | tiap butir dicek sumber bernama + tanggal cek di isi; yang tidak dinyatakan ditulis apa adanya | 6 Checked [KW] |
+| Clear | daftar dengan kualifikasi jujur | beda jam gedung/ruang dan status tidak dinyatakan eksplisit di isi | [KW], Clear on Hours |
+| Honest | daftar dengan keterbatasan sumber | hitungan jujur (mis. 6+1+1) dan slot kosong dinyatakan di permukaan | [KW]: An Honest Count |
+| Handy | tempat dekat simpul transit | kedekatan stasiun/bandara dirinci per butir di isi | 6 Handy [KW] |
+| By Area | daftar tempat per kawasan | pengelompokan area menjadi kerangka daftar di isi | [KW] by Area |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 6 Checked prayer rooms in tokyo for muslim travellers (perbaikan draf Wow Prayer Rooms ronde 9) | daftar tempat salat/panduan praktis Inggris, jam/wudu sebagian tidak dinyatakan | Checked (Proven dicabut: daftar tempat bersumber, bukan metode yang dibuktikan uji/hasil, dan jam/wudu beberapa tempat tidak dinyatakan; judul 52→53 karakter, keyword verbatim huruf kecil) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Checked pemakaian tercatat gelombang ini, belum jenuh.
+
+## Daftar lokal halal / status sertifikasi Inggris (ide gelombang perbaikan Wow Halal Kyoto ronde 9, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Status-Clear | daftar tempat dengan tingkat bukti/status berbeda | tiap butir statusnya dibedakan apa adanya di permukaan; bukan janji halal menyeluruh | 6 Status-Clear [KW] picks |
+| Prayer-Ready | daftar kuliner dengan ruang salat | ruang salat/wudu dirinci per butir atau dinyatakan tidak ada | 6 Prayer-Ready [KW] |
+| Late-Night | daftar tempat tutup larut | jam tutup tiap butir tercantum dan yang terlarut benar | 6 Late-Night [KW] |
+| Book-Ahead | daftar dengan reservasi wajib | aturan pesan tiap butir dirinci, yang tanpa reservasi dinyatakan | 6 Book-Ahead [KW] |
+| Cash-Ready | daftar konter tunai | pembayaran tiap butir dirinci apa adanya | 6 Cash-Ready [KW] |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 6 Status-Clear halal food in kyoto near station picks (perbaikan draf Wow Halal Kyoto ronde 9) | daftar lokal kuliner halal dekat stasiun, status tiga tingkat | Status-Clear (Proven/ampuh/terbukti tidak dipakai: daftar lokal status campuran, bukan metode yang dibuktikan uji; judul 67→53 karakter, keyword verbatim huruf kecil) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Status-Clear pemakaian tercatat gelombang ini, belum jenuh.
+
+## Daftar ramen halal dekat kuil / status sertifikasi Inggris (ide gelombang perbaikan Wow Halal Ramen ronde 9, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Checked | daftar kedai dicek halaman badan sertifikasi/operator bernama | tiap butir status/jam/kontak dicek sumber bernama + tanggal cek; yang tidak dinyatakan ditulis apa adanya | 6 Checked [KW] by Status |
+| Certificate-First | daftar kuliner status bertingkat | urutan isi mengutamakan sertifikasi bernama di atas klaim operator | [KW], Certificate-First |
+| Walk-Timed | daftar kedai dekat tengaran | waktu jalan tiap butir dirinci sebagai estimasi rute | 6 Walk-Timed [KW] |
+| Prayer-Nearby | daftar kuliner + ruang salat | ruang salat kedai/masjid terdekat dirinci atau dinyatakan tidak ada | [KW], Prayer-Nearby |
+| Price-Stated | daftar kedai dengan harga tercantum | harga tiap butir tercantum atau dinyatakan tidak dinyatakan | [KW], Price-Stated |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 6 Checked halal ramen in tokyo near senso-ji by Status (perbaikan draf Wow Halal Ramen ronde 9) | daftar lokal ramen halal dekat kuil, status sertifikasi bertingkat | Checked (judul lama dipertahankan, kini field formal; ampuh/terbukti/Proven tidak dipakai: daftar lokal status campuran, bukan metode yang dibuktikan uji; pemakaian Checked kedua hari ini di Wow Japan, di bawah batas 3×/hari/situs) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Checked pemakaian tercatat gelombang ini, belum jenuh.
+
+## Jendela bulan tarif penerbangan / snapshot agregator Inggris (ide gelombang perbaikan Wow Cheapest ronde 9, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Fare-Checked | daftar jendela bulan tarif dari snapshot agregator | tiap jendela dicek dataset agregator bernama + tanggal cek di isi; snapshot bergerak dinyatakan | 5 Fare-Checked [KW] Picks |
+| Snapshot | tarif agregator yang bergerak antarjam | tanggal cek + recheck dinyatakan di permukaan ringkas | 5 Snapshot [KW] Picks |
+| Low-Fare Windows | daftar bulan tarif rendah | nilai tiap jendela + basis median/average di isi | [KW]: 5 Low-Fare Windows |
+| By Airport | pilihan bulan beda per bandara tujuan | perbandingan bandara sebasis dirinci di isi | [KW] by Airport |
+| Recheck Dates | tarif promosi/snapshot tidak tetap | anjuran cek ulang tanggal persis + alasan snapshot di isi | [KW], Recheck Dates |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 5 Fare-Checked cheapest month to fly jakarta to tokyo Picks (perbaikan draf Wow Cheapest ronde 9) | daftar jendela bulan tarif Jakarta–Tokyo dari snapshot agregator | Fare-Checked (Proven dicabut: daftar jendela tarif snapshot, bukan cara/metode yang dibuktikan uji/hasil; judul 53→59 karakter, keyword verbatim huruf kecil) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Fare-Checked pemakaian tercatat gelombang ini, belum jenuh.
+
+## Daftar lokal halal kawasan hiburan malam / jam tutup Inggris (ide tambahan gelombang perbaikan Wow Halal Osaka ronde 9, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tier-Clear | daftar tempat status bukti bertingkat di satu kawasan | tier tiap butir dibedakan apa adanya di pembuka/tabel/FAQ, tidak dinaikkan | 7 Tier-Clear [KW] Finds |
+| Hours-Checked | daftar tempat dengan jam tutup penentu pilihan | jam tiap butir dicek sumber bernama + kualifikasi Ramadan/jam tidak menetap di permukaan | 7 Hours-Checked [KW] Finds |
+| Phone-First | daftar tempat yang sebagian jam/reservasinya wajib konfirmasi telepon | nomor tiap butir tercantum atau dinyatakan tidak diterbitkan | 7 Phone-First [KW] Finds |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 7 Checked halal food in osaka dotonbori area Finds (perbaikan draf Wow Halal Osaka ronde 9) | daftar lokal kuliner halal Dotonbori/Namba/Shinsaibashi, status tiga tingkat bukti | Checked (judul lama dipertahankan, kini field formal Konteks/Power Word Terpilih/Alasan Relevansi; ampuh/terbukti/Proven tidak dipakai: daftar lokal status campuran, bukan metode yang dibuktikan uji; pemakaian Checked ketiga hari ini di Wow Japan, tepat di batas 3×/hari/situs) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Checked mencapai batas harian 3× di Wow Japan hari ini, jangan dipakai lagi hari ini di situs itu.
+
+## Wisata pantai desa nelayan (ide gelombang refresh Pantai Linau Citizen, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Rute, Kuliner Gurita, Keamanan | panduan pantai desa nelayan kuliner khas | rute + kuliner bernama + keamanan ombak/karang dirinci jujur di isi | [KW] Kaur: Rute, Kuliner Gurita, Keamanan |
+| Teluk Nelayan di Lintas Barat | pantai persinggahan jalur antarprovinsi | fungsi teluk nelayan + posisi lintas dirinci, bukan label resor | [KW]: Teluk Nelayan di Lintas Barat |
+| Senja, Benteng, Sate Gurita | wisata pantai bersejarah kuliner | senja + jejak benteng bersumber + kuliner khas dibahas di isi | [KW]: Senja, Benteng, Sate Gurita |
+| Bukan Kuta, Ini Teluknya | perbandingan jujur dengan pantai terkenal | klaim mirip diuji tabel aspek, kesimpulan tidak melebihkan | [KW]: Bukan Kuta, Ini Teluknya |
+| Singgah Sejam atau Menginap | memilih durasi kunjungan pantai jauh | susunan singgah singkat vs menginap dirinci menurut titik asal | [KW]: Singgah Sejam atau Menginap |
+| Tiketnya Belum Seragam | panduan wisata data tarif tidak konsisten | perbedaan laporan tiket ditulis apa adanya + anjuran cek lokasi | [KW], Tiketnya Belum Seragam |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Pantai Linau Kaur: Rute, Kuliner Gurita, Keamanan (refresh Citizen Cadangan #18) | panduan wisata pantai desa nelayan Kaur | Rute, Kuliner Gurita, Keamanan (ampuh/terbukti tidak dipakai: terlarang untuk wisata/daftar dan jenuh) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut jenuh 3x/hari diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini. Rute, Kuliner Gurita, Keamanan pemakaian tercatat gelombang ini, belum jenuh.
