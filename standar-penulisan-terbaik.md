@@ -55,8 +55,10 @@ Pembuka harus memuat focus keyword + fakta, adegan, atau pertanyaan spesifik —
 **Keputusan:** pengecualian SATU genre tetap berlaku — artikel SEO/link building Garuda boleh memakai pembuka definisi **fungsional** (definisi maks 2 kalimat, tidak boleh berdiri sendiri, wajib diikuti klaim pengalaman dan blok ringkasan), sesuai keputusan yang dikunci 14 Nov 2026. Di luar genre itu, larangan 0 tanpa pengecualian. Standar Manusiawi wajib dibaca bersama catatan pengecualian ini.
 
 **#2 — Pembuka berpola sama dengan artikel lain — 0.**
-Tiap pembuka unik; tidak ada dua pembuka yang berpola sama. Untuk artikel "contoh": satu website berperingkat untuk satu artikel — pembuka diadaptasi dari SATU website populer yang berbeda tiap artikel, ditulis ulang dengan kata-kata sendiri (bukan menyalin kalimatnya).
-**Cara menguji:** bandingkan pembuka artikel ini dengan pembuka 3 artikel terakhir sejenis; bila kerangkanya sama dengan ganti kata kunci saja, gagal.
+Tiap pembuka unik; tidak ada dua pembuka yang berpola sama. **Metode baku: adaptasi pembuka dari artikel luar.** Setiap artikel mengadaptasi pembukanya dari SATU artikel luar (website lain, topik sejenis) yang BERBEDA untuk tiap artikel — ambil sudut/struktur pembukanya, tulis ulang dengan kata-kata sendiri dan fakta + angka terverifikasi kita (bukan menyalin kalimatnya). **Berlaku untuk SEMUA artikel di SEMUA situs, termasuk PBN** — bukan hanya artikel "contoh".
+**Larangan tambahan — satu gaya pembuka sebagai template baku:** gaya pembuka apa pun — storytelling/skenario, definisi, pertanyaan, data/angka, kontras, pernyataan masalah — dilarang dijadikan template baku lintas artikel. Bila semua artikel membuka dengan gaya yang sama, itu pola baru, betapa pun bagus gaya itu.
+**Keputusan (5 Des 2026, putusan pemilik "Jadikan ini standar di seluruh situs. Termasuk PBN.."):** preseden pemicu — ke-6 artikel kluster Peluang Usaha Garuda semuanya membuka dengan skenario storytelling ("Seorang tetangga menitipkan anaknya…", "Pemilik warung makan…", "Misalnya, seorang penjual kue…", "Celana favorit Anda robek…", "Anak tetangga Anda kesulitan matematika…", "Tetangga Anda mengadakan syukuran…"); storytelling sebagai template baku dinyatakan pola baru dan dilarang, dan keenam pembukanya diganti dengan adaptasi dari 6 artikel luar yang berbeda. Aturan lama #2 sudah memuat inti adaptasi ini tetapi scope-nya terbatas pada artikel "contoh" — scope itu dicabut; mulai 5 Des 2026 aturan ini berlaku untuk semua artikel di semua situs termasuk PBN.
+**Cara menguji:** bandingkan pembuka artikel ini dengan pembuka 3 artikel terakhir sejenis; bila kerangkanya sama dengan ganti kata kunci saja, gagal. Bila dua artikel dalam satu batch/kluster membuka dengan gaya yang sama, gagal — sekalipun masing-masing pembuka "unik" kata-katanya.
 
 **#3 — Penutup template — 0.**
 Bukan blok yang sama di semua artikel. Tiap penutup beda bentuknya (tips, pertanyaan, pendirian, adegan, gambaran hasil), dengan CTA yang dijalin natural dan berbeda-beda.
@@ -98,6 +100,7 @@ Tiap saran harus menyebut SIAPA yang cocok dan SIAPA yang tidak cocok.
 **#12 — Angka tanpa sumber dan tanpa tanggal — 0 di badan artikel.**
 Setiap angka di badan artikel wajib disertai sumber + tahun di tempat yang sama (nama sumber + tahun, singkat — mis. "(Backlinko, 2025)"); sumber lengkapnya di Referensi.
 **Keputusan:** ini menyelesaikan kontradiksi lama antara "sumber disebut namanya di badan" dan "sumber HANYA via Referensi". Aturannya: **angka/fakta di badan wajib membawa atribusi singkat (nama + tahun)** — karena tanpa itu "angka dengan sumber+tahun" tidak bisa diuji. Yang dilarang adalah **mempromosikan** sumber: sumber tidak boleh disebut/dipuji di intro, caption, atau Metodologi, dan tidak boleh ditulis dengan nada iklan ("menurut situs terkenal X…"). Referensi tetap satu-satunya tempat detail lengkap sumber (judul sebagai anchor text, tanpa URL mentah panjang).
+**Keputusan (5 Des 2026, putusan pemilik "Kita punya statistik sendiri.. jadi bangun internal link ke sana."): angka STATISTIK (pengguna, jangkauan iklan, pangsa, dsb.) WAJIB diambil dari artikel statistik KITA bila ada yang relevan, dengan INTERNAL LINK ke artikel statistik itu** — bukan menukil sumber luar langsung. Atribusinya adalah tautan internal ke artikel statistik itu (+ tahun edisinya). Berlaku saat memungkinkan (bila ada artikel statistik relevan di situs itu); bila tidak ada artikel statistik relevan, sumber luar terverifikasi tetap dipakai (nama + tahun). Itulah alasan setiap situs punya artikel statistik. Aturan ini sudah berlaku untuk Garuda sejak format v2.1 (28 Nov 2026 ~20:03); mulai 5 Des 2026 berlaku untuk SEMUA situs termasuk PBN. **Preseden:** pembuka Editing Video "Iklan YouTube 155 juta, TikTok 240 juta (DataReportal Digital 2027)" diperbaiki menjadi menukil Statistik Media Sosial 2026 kita (post 50240, /daftar-media-sosial-paling-banyak-digunakan-2026/) dengan tautan internal.
 **Cara menguji:** hitung semua angka di badan; tiap angka harus punya (sumber, tahun) di kalimat yang sama atau kalimat sebelumnya.
 
 **#13 — "Biaya" yang disembunyikan — 0.**
@@ -477,8 +480,9 @@ Model generatif memprediksi urutan kata, bukan mengambil fakta — outputnya bis
 ## §9.3 Tautan internal
 
 - Tautan kontekstual dengan anchor alami adalah bentuk utama.
+- **Angka statistik menaut ke artikel statistik kita** bila ada yang relevan — angka statistik (pengguna, jangkauan iklan, pangsa, dsb.) diambil dari artikel statistik kita dengan tautan internal ke artikel itu, bukan dari sumber luar langsung (lihat §1.2 #12).
 - **Internal Link Juicer:** penulis sengaja memunculkan frasa kata kunci ILJ secara natural dalam kalimat relevan supaya memicu tautan internal otomatis — **tetapi tidak dipaksakan**: bila frasa tidak masuk natural, jangan dimunculkan. Penulis draf wajib mengecek peta kata kunci → target di konfigurasi ILJ sebelum menulis; gate memeriksa apakah frasa pemicu yang relevan sudah muncul.
-- Jangan menaut manual ke artikel glosarium "Apa itu X" atau review tool (ILJ otomatis yang menangani); tautan manual hanya untuk (a) kontekstual ke panduan relevan, satu per bagian, dalam blok "Baca juga:", (b) eksternal/sumber, (c) CTA akhir. Jangan menaut di H2/H3.
+- Jangan menaut manual ke artikel glosarium "Apa itu X" atau review tool (ILJ otomatis yang menangani); tautan manual hanya untuk (a) kombinasi per bagian: SATU tautan kontekstual di dalam kalimat badan (di titik rasa penasaran pembaca memuncak, jangkar frasa alami yang menyebut topik tujuan) + SATU baris "Baca juga:" di akhir bagian — tautan kontekstual dan "Baca juga:" SEBAIKNYA mengarah ke halaman relevan yang BERBEDA (keduanya tidak boleh ke artikel yang sama; bila hanya ada satu artikel relevan untuk suatu bagian, pakai SATU saja — kontekstual atau "Baca juga:" — jangan paksakan keduanya ke target yang sama), dan masing-masing HANYA bila lolos uji pembaca (jangan dipaksakan; bagian tanpa pasangan yang layak tetap hanya "Baca juga:" atau tanpa tautan), (b) eksternal/sumber, (c) CTA akhir. Jangan menaut di H2/H3. (Putusan pemilik 5 Des 2026; klarifikasi pemilik 7 Des 2026 ~02:16 — kontekstual dan "Baca juga:" sebaiknya ke halaman berbeda; preseden: Strategi Pemasaran Produk.)
 - Setiap artikel baru wajib memuat tautan ke halaman Services (/services/) dengan anchor alami (aturan 6 Nov 2026) — satu paragraf penutup alami + satu anchor bervariasi per artikel. Anchor frasa jasa bordir spesifik → /services/; frasa umum → homepage (aturan 6 Nov 2026 19:06).
 - Focus keyword artikel **tidak boleh** diawali "jasa" (aturan 6 Nov 2026 19:04) — keyword "jasa" adalah milik halaman Services.
 
@@ -509,6 +513,13 @@ Standar ini menyatukan **larangan dan uji**, bukan suara. Suara tetap berbeda pe
 - **Bunda Usaha:** ibu praktisi berpengalaman — praktis, hangat, jujur soal sulitnya, sapaan "Bu" di momen kunci.
 - **WordPress.com GLOBAL INDO AURA:** pemandu GBP untuk UMKM.
 - **Sora (klien):** mengikuti aturan Sora sendiri — tetapi aturan kejujuran dokumen ini (tidak ada angka/kutipan karangan, §1.3 #15) tetap berlaku; bila aturan klien bertentangan dengan kejujuran, konfliknya dieskalasikan ke pemilik situs, bukan diselesaikan diam-diam.
+
+## §9.7 Ritme paragraf — jangan terlalu rapi (gaya khas blog Garuda)
+
+- Paragraf artikel **JANGAN** dibuat seragam/terpola rapi seperti template: variasikan panjang dan ritme antar paragraf — ada yang pendek 1 kalimat, ada yang lebih panjang, kalimat pembuka bervariasi — supaya terasa manusiawi khas Garuda Blog, bukan pola AI yang rapi seragam.
+- Aturan maks 2 kalimat/paragraf dan maks 25 kata/kalimat (§9.1) **TETAP** berlaku; variasinya di dalam batas itu.
+- Berlaku untuk semua artikel baru + refresh, semua situs.
+- **Cara menguji di gate:** bila paragraf-paragraf sebuah artikel tampak seragam (panjang hampir sama semua, struktur sama semua), tandai sebagai temuan dan variasikan. (Putusan pemilik 5 Des 2026 ~23:13.)
 
 
 ---
@@ -746,6 +757,8 @@ Semua keputusan di bawah ini ditandai "Keputusan:" di badan dokumen. Daftar ini 
 | 21 | Halaman /backlink/: perbaikan bahasa tetap ditunda (20 Nov 2026); halaman layanan baru/di-refresh wajib konsisten dengan posisi layanan | §11 |
 | 22 | Panduan ejaan/format: KBBI/EYD; desimal koma; ribuan titik; "Rp" tanpa spasi; tanggal "21 November 2026" di badan; istilah Indonesia diutamakan; elipsis "…" | §12.4 |
 | 23 | Standar ini berlaku untuk situs bisnis (Bordir/Sablon/Pusat) dengan bukti pengalaman berupa fakta bisnis nyata | §3.3, §11 |
+| 24 | Pembuka artikel tidak boleh terpola — metode baku adaptasi dari SATU artikel luar yang berbeda tiap artikel; satu gaya pembuka apa pun (storytelling, definisi, pertanyaan, data, kontras, pernyataan masalah) dilarang jadi template baku lintas artikel; berlaku SEMUA artikel di SEMUA situs termasuk PBN (putusan pemilik 5 Des 2026; preseden: 6 artikel kluster Peluang Usaha Garuda semuanya storytelling) | §1.1 #2 |
+| 25 | Angka statistik wajib diambil dari artikel statistik kita bila ada yang relevan, dengan internal link ke artikel statistik itu — bukan menukil sumber luar langsung; bila tidak ada artikel statistik relevan, sumber luar terverifikasi tetap dipakai (nama + tahun) (putusan pemilik 5 Des 2026; preseden: pembuka Editing Video diperbaiki jadi menukil Statistik Media Sosial 2026 kita) | §1.2 #12, §9.3 |
 
 ---
 
