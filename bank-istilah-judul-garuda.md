@@ -834,3 +834,31 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 Log pemakaian tambahan:
 | 14 Des 2026 | Tugu Amanah Arga Makmur: Tonggak Ibu Kota, Taman Kota (refresh Citizen Cadangan #19) | wisata sejarah lokal monumen pemindahan ibu kota Bengkulu Utara | Tonggak Ibu Kota, Taman Kota (ampuh/terbukti tidak dipakai: terlarang untuk sejarah/wisata/daftar dan jenuh) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut jenuh 3x/hari diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini. Tonggak Ibu Kota, Taman Kota pemakaian tercatat gelombang ini, belum jenuh.
+
+## Wisata air terjun daerah / dua nama (ide gelombang refresh Air Terjun Pondok Suguh Citizen, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Mandi Angin di Air Berau | air terjun nama resmi daerah beda dari nama kecamatan | nama resmi + desa dirinci bersumber pemkab di isi | [KW], Mandi Angin di Air Berau |
+| Basah Sebelum Menyentuh Telaga | air terjun percikan jauh | jarak percikan bersumber resmi dirinci di isi | [KW]: Basah Sebelum Menyentuh Telaga |
+| Tiga Jam, Lalu Turun Tebing | wisata alam akses jauh bertahap | waktu tempuh + tahap jalan kaki dirinci jujur | [KW]: Tiga Jam, Lalu Turun Tebing |
+| Dua Nama, Satu Desa | objek wisata sebutan ganda belum jelas hubungannya | kedua nama dipisah, ketidakpastian dinyatakan apa adanya | [KW]: Dua Nama, Satu Desa |
+| Tiketnya Belum Pasti, Cek Warga | panduan wisata tarif/jam tidak terverifikasi resmi | ketiadaan tarif resmi dinyatakan + anjuran cek setempat | [KW], Tiketnya Belum Pasti, Cek Warga |
+| Di Jantung Hutan Produksi Terbatas | wisata alam kawasan HPT | status kawasan + etika hutan dirinci di isi | [KW] di Jantung Hutan Produksi Terbatas |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Air Terjun Pondok Suguh, Mandi Angin di Air Berau (refresh Citizen antrean cadangan sesudah Tugu Amanah) | wisata air terjun Desa Air Berau Pondok Suguh Mukomuko | Mandi Angin di Air Berau (ampuh/terbukti tidak dipakai: terlarang untuk wisata/daftar dan jenuh) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut jenuh 3x/hari diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini. Mandi Angin di Air Berau pemakaian tercatat gelombang ini, belum jenuh.
+
+## Definisi KPI / manajemen kinerja (ide gelombang perbaikan judul Apa Itu KPI, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Fungsi dan Cara Kerjanya | definisi istilah manajemen kinerja | fungsi + cara kerja/pemilihan dibahas di isi | Apa Itu [KW]? Fungsi dan Cara Kerjanya untuk Bisnis |
+| Jarum Penjaga Tujuan | definisi KPI sebagai indikator kesehatan tujuan | metafora jarum dipakai konsisten di isi | Apa Itu [KW]? Jarum Penjaga Tujuan |
+| Angka yang Mengubah Keputusan | definisi indikator vs metrik biasa | uji keputusan dibahas di isi | Apa Itu [KW]? Angka yang Mengubah Keputusan |
+| Beda Metrik, Target, OKR | definisi istilah yang sering tertukar | keempat istilah dibandingkan di isi | Apa Itu [KW]? Beda Metrik, Target, OKR |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Apa Itu KPI? Fungsi dan Cara Kerjanya untuk Bisnis (perbaikan judul HOLD paket refresh Apa Itu KPI) | definisi | Fungsi dan Cara Kerjanya (Ampuh dicabut: terlarang untuk definisi dan jenuh sejak 14 Des 2026; judul 50 karakter, keyword apa itu kpi verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Fungsi dan Cara Kerjanya pemakaian tercatat gelombang ini, belum jenuh.
