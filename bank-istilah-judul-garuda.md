@@ -1,10 +1,16 @@
-# Bank Istilah Judul Garuda — Kata Penguat per Konteks
+# Bank Data Power Word Judul SEO Garuda — Kata Penguat per Konteks
 
 Dibuat 14 Desember 2026 atas teguran pemilik: kata **"Ampuh"** berulang
 terpola di judul ("Paling Ampuh" di tiga artikel segelombang), padahal
-banyak kata lain yang lebih relevan. Bank ini adalah sumber pilihan kata
-penguat (power word) judul Garuda Website. Tujuannya dua: kata penguat
-**nyambung dengan konteksnya**, dan **tidak terpola** antarartikel.
+banyak kata lain yang lebih relevan. Dipertegas pemilik 14 Des 2026
+18:28 WIB: **"Buat bank data power word. Dan terus update bank data
+dengan ide baru, fresh dan relevan dengan topik."** Bank ini adalah
+sumber pilihan power word judul SEO Garuda Website (nama berkas lama
+dipertahankan agar rujukan standar tidak putus). Tujuannya dua: power
+word **nyambung dengan konteks/topiknya**, dan **tidak terpola**
+antarartikel. Standar judul SEO tetap yang utama — kata kunci verbatim
+di depan, maksud jelas, janji nyata, ≤60 karakter; power word hanya
+pelengkap yang relevan, bukan tempelan wajib.
 
 ## Aturan pakai (mengikat)
 
@@ -36,16 +42,22 @@ penguat (power word) judul Garuda Website. Tujuannya dua: kata penguat
    dengan data/sumber. Superlatif tanpa bukti dilarang (§3.2.3 standar
    komprehensif).
 7. **Bank diperbarui berkelanjutan tiap gelombang** (tambahan pemilik
-   14 Des 2026). Koordinator gelombang wajib: (a) mencatat log pemakaian
-   semua judul segelombang (tanggal, artikel, konteks, kata penguat) —
-   paket instal menulis konteks + kata penguatnya; (b) menambahkan istilah
-   baru yang relevan — minimal istilah terpakai yang belum ada di bank,
-   plus usulan istilah segar untuk konteks yang dipakai gelombang itu;
+   14 Des 2026, dipertegas 18:28 WIB). Koordinator gelombang wajib:
+   (a) mencatat log pemakaian semua judul segelombang (tanggal, artikel,
+   konteks, power word, alasan relevansi singkat) — paket instal WAJIB
+   menulis field **Konteks + Power Word Terpilih + Alasan Relevansi**
+   agar bisa diaudit; (b) menambahkan **minimal 3–5 ide power word baru
+   yang fresh dan relevan** untuk konteks/topik yang dipakai gelombang
+   itu (terkurasi: konteks pakai + syarat bukti/relevansi + contoh pola
+   ≤60 karakter), termasuk istilah terpakai yang belum ada di bank;
    (c) menandai kata **JENUH** (mencapai batas harian atau ≥5× dalam
    7 hari) dan menurunkannya: dilarang 7 hari berikutnya kecuali tidak ada
-   kata konteks lain yang nyambung (alasan dicatat di log). Bank tidak
-   diperbarui = gelombang belum siap. Setiap perubahan bank sinkron
-   otomatis ke GitHub standar tanpa pengumuman ke pemilik.
+   kata konteks lain yang nyambung (alasan dicatat di log). Bank/log
+   tidak diperbarui = gelombang belum siap/ditolak. **Audit mingguan:**
+   buang istilah basi/terlalu generik/clickbait, periksa kata mendekati
+   jenuh, dan tambah variasi dari topik yang sedang diproduksi. Setiap
+   perubahan bank sinkron otomatis ke GitHub standar tanpa pengumuman
+   ke pemilik.
 8. Judul tetap ≤60 karakter, focus keyword verbatim, angka = jumlah butir
    isi. Kata penguat yang membuat judul kepanjangan atau keyword terpotong
    diganti yang lebih pendek dari kelompok yang sama.
@@ -178,6 +190,155 @@ Contoh: "Jam Upload TikTok: Jadwal per Hari + Uji Analitik Sendiri"
 - Definisi: Kenapa Istilah Ini Penting · Contohnya di Situs Nyata
 - Review: yang Sering Dikeluhkan · Harga Naik, Masih Layak?
 - Kesalahan: yang Paling Sering Bikin Gagal · Perbaiki dari Akarnya
+
+## Perluasan fresh 14 Des 2026 18:28 WIB — ide baru per konteks/topik
+
+Syarat umum semua baris: power word hanya dipakai bila isi benar-benar
+memuat yang dijanjikan; superlatif/hasil wajib kriteria atau data
+bersumber di badan; tanpa clickbait kosong, "rahasia", atau jaminan
+hasil. Pola memakai placeholder `[KW]` = focus keyword verbatim;
+pola + keyword nyata wajib tetap ≤60 karakter.
+
+### Definisi
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| dalam Bahasa Sederhana | istilah teknis asing | ada penjelasan awam + contoh | Apa Itu [KW]? dalam Bahasa Sederhana |
+| yang Perlu Anda Pahami | konsep berdampak keputusan | isi menjelaskan dampaknya | Apa Itu [KW] yang Perlu Anda Pahami? |
+| Contohnya di Dunia Nyata | konsep abstrak | ada contoh kasus nyata | Apa Itu [KW]? Contohnya di Dunia Nyata |
+| Kapan Dipakai, Kapan Tidak | istilah pilihan metode | isi memuat syarat pakai | Apa Itu [KW]? Kapan Dipakai, Kapan Tidak |
+
+### Cara / langkah
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| dari Nol | pemula total | langkah mulai prasyarat nol | 7 Cara [KW] dari Nol untuk Pemula |
+| Tanpa Alat Berbayar | cara hemat | semua langkah gratis | 6 Cara [KW] Tanpa Alat Berbayar |
+| yang Tidak Merusak Data | cara teknis berisiko | ada langkah backup/aman | 5 Cara [KW] yang Tidak Merusak Data |
+| Cek Dulu, Baru Jalan | cara rawan salah langkah | ada cek prasyarat di awal | Cara [KW]: Cek Dulu, Baru Jalan |
+
+### Perbedaan
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Bedanya Terasa di Hasil | dua metode mirip | isi membandingkan hasil | 6 Perbedaan [KW] Bedanya Terasa di Hasil |
+| yang Menentukan Biaya | beda berdampak anggaran | isi memuat angka biaya | 5 Perbedaan [KW] yang Menentukan Biaya |
+| Jangan Sampai Tertukar | istilah sering tertukar | isi meluruskan kekeliruan | Perbedaan [KW], Jangan Sampai Tertukar |
+
+### Perbandingan memilih
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| untuk Skala Kecil | vs, pembaca UMKM | kriteria skala dibahas | [KW]: Mana Tepat untuk Skala Kecil? |
+| Biaya Totalnya | vs berlangganan | isi hitung biaya total | [KW]: Bandingkan Biaya Totalnya |
+| yang Lebih Ringan Dijalankan | vs alat/proses | isi banding beban kerja | [KW], yang Lebih Ringan Dijalankan? |
+
+### Contoh / template
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tinggal Ganti Isinya | templat isian | templat siap salin | 8 Contoh [KW] Tinggal Ganti Isinya |
+| untuk Situasi Sulit | contoh komunikasi | contoh kasus sulit ada | 7 Contoh [KW] untuk Situasi Sulit |
+| Versi Singkat dan Panjang | contoh teks | dua versi tersedia | Contoh [KW] Versi Singkat dan Panjang |
+
+### Daftar / rekomendasi
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Masih Bisa Dihubungi | daftar penyedia | kontak terverifikasi aktif | 10 [KW] yang Masih Bisa Dihubungi |
+| Sesuai Anggaran | daftar berbiaya | kisaran harga tercantum | 9 [KW] Sesuai Anggaran Anda |
+| dengan Alasan Memilihnya | rekomendasi | tiap butir ada alasan | 8 [KW] dengan Alasan Memilihnya |
+
+### Franchise / peluang usaha
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Syarat Jujurnya | franchise | syarat resmi tercantum | Franchise [KW]: Syarat Jujurnya |
+| yang Perlu Ditanya Dulu | franchise | daftar pertanyaan verifikasi | Franchise [KW], yang Perlu Ditanya Dulu |
+| Modal Awal Sebenarnya | peluang usaha | rincian modal bersumber | [KW]: Modal Awal Sebenarnya Berapa? |
+
+### Biaya / harga
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Sering Tidak Dihitung | biaya tersembunyi | rincian biaya tambahan ada | Biaya [KW] yang Sering Tidak Dihitung |
+| Murah atau Mahal? | penilaian harga | ada pembanding pasar | Harga [KW], Murah atau Mahal? |
+| Cara Nego yang Wajar | biaya jasa | isi memuat cara nego etis | Biaya [KW] + Cara Nego yang Wajar |
+
+### Statistik / data
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Angka yang Berubah | data tahunan | ada perbandingan periode | Statistik [KW]: Angka yang Berubah |
+| yang Sering Salah Dibaca | data disalahartikan | isi meluruskan tafsir | Data [KW] yang Sering Salah Dibaca |
+| Tren 3 Tahun Terakhir | deret waktu | data 3 tahun tersedia | Statistik [KW], Tren 3 Tahun Terakhir |
+
+### Review alat
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Setelah Sebulan Dipakai | review pengalaman | pemakaian nyata diceritakan | Review [KW] Setelah Sebulan Dipakai |
+| yang Bikin Berpikir Dua Kali | review kritis | kekurangan dibahas jujur | Review [KW] yang Bikin Berpikir Dua Kali |
+| untuk Siapa Sebenarnya | review segmentasi | segmen pengguna jelas | Review [KW]: untuk Siapa Sebenarnya? |
+
+### Kesalahan / masalah
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Diam-Diam Merugikan | kesalahan laten | dampak kerugian dijelaskan | 6 Kesalahan [KW] yang Diam-Diam Merugikan |
+| Kenapa Terus Terulang | masalah berulang | akar sebab dibahas | [KW] Kenapa Terus Terulang? Ini Sebabnya |
+| Perbaiki Tanpa Bongkar Total | perbaikan bertahap | solusi parsial tersedia | Cara [KW], Perbaiki Tanpa Bongkar Total |
+
+### Tips ringan
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| 5 Menit Saja | tips cepat | benar selesai ±5 menit | Tips [KW], 5 Menit Saja |
+| yang Sering Terlewat | tips detail kecil | detail memang sering lupa | 7 Tips [KW] yang Sering Terlewat |
+| Tanpa Beli Apa Pun | tips hemat | tanpa pembelian | Tips [KW] Tanpa Beli Apa Pun |
+
+### Jadwal
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Sesuai Zona Waktu Anda | jadwal global | konversi zona dibahas | Jadwal [KW] Sesuai Zona Waktu Anda |
+| yang Perlu Diuji di Akun Anda | jadwal medsos | cara uji analitik ada | Jam [KW] yang Perlu Diuji di Akun Anda |
+
+### Berita / update
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Berubah untuk Anda | update kebijakan | dampak pembaca dijelaskan | [KW]: yang Berubah untuk Anda |
+| Berlaku Mulai Kapan | update bertanggal | tanggal resmi tercantum | [KW] Berlaku Mulai Kapan? Ini Jadwalnya |
+| Dampaknya ke Situs Kecil | update platform | dampak segmen dibahas | [KW], Dampaknya ke Situs Kecil |
+
+### SEO teknis
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Menghambat Indeks | masalah crawling/indexing | bukti hambatan dibahas | 6 Masalah [KW] yang Menghambat Indeks |
+| Ceknya di Mana | audit teknis | lokasi cek ditunjukkan | [KW]: Ceknya di Mana, Perbaikinya Apa |
+| Tanpa Mengubah URL | perbaikan teknis | URL memang tetap | Cara [KW] Tanpa Mengubah URL |
+
+### Iklan berbayar
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| agar Anggaran Tidak Bocor | optimasi ads | kebocoran anggaran dibahas | 7 Cara [KW] agar Anggaran Tidak Bocor |
+| yang Membuat Klik Mahal | biaya klik | faktor biaya dibahas | 5 Hal [KW] yang Membuat Klik Mahal |
+| Uji Kecil Dulu | strategi ads | metode uji anggaran kecil | [KW]: Uji Kecil Dulu, Baru Skala |
+
+### Media sosial
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Mengundang Komentar | konten medsos | taktik komentar dibahas | 8 Ide [KW] yang Mengundang Komentar |
+| Tanpa Terlihat Jualan Terus | konten brand | keseimbangan konten dibahas | Cara [KW] Tanpa Terlihat Jualan Terus |
+| yang Bisa Diulang Tiap Minggu | konten rutin | format berulang tersedia | 6 Format [KW] yang Bisa Diulang Tiap Minggu |
+
+### E-commerce
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Membuat Pembeli Ragu | halaman produk | keraguan pembeli dibahas | 6 Hal [KW] yang Membuat Pembeli Ragu |
+| agar Tidak Ditinggal di Keranjang | checkout | sebab cart abandon dibahas | Cara [KW] agar Tidak Ditinggal di Keranjang |
+| Foto Produk yang Menjawab | listing produk | standar foto dibahas | [KW]: Foto Produk yang Menjawab |
+
+### Website / developer
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Membuat Situs Lambat | performa web | penyebab terukur dibahas | 7 Hal [KW] yang Membuat Situs Lambat |
+| Aman untuk Diupdate | maintenance | prosedur update aman ada | Cara [KW] Aman untuk Diupdate |
+| Tanpa Mengganggu Pengunjung | perubahan live | metode non-disruptif ada | Cara [KW] Tanpa Mengganggu Pengunjung |
+
+### Blogging / content
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Dibaca Sampai Habis | penulisan artikel | retensi pembaca dibahas | 7 Cara [KW] yang Dibaca Sampai Habis |
+| Ide yang Tidak Cepat Basi | ide konten evergreen | umur topik dibahas | 9 Ide [KW] yang Tidak Cepat Basi |
+| dari Pertanyaan Pembaca | ide konten | sumber pertanyaan nyata | Ide [KW] dari Pertanyaan Pembaca |
 
 ## Log pemakaian (diisi koordinator gelombang)
 
