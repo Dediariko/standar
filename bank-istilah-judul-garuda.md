@@ -2623,3 +2623,194 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 Log pemakaian tambahan:
 | 15 Des 2026 | Top 3 Daerah dengan IPM Terendah di Bengkulu 2025 (koreksi-regate2 Citizen Bengkulu, slug top-3-daerah-ipm-terendah-bengkulu-2025) | statistik daerah/daftar peringkat tahunan: Seluma 71,85, Kaur 72,45, Bengkulu Tengah 72,48 + peringkat lengkap 10 daerah + komponen + tren 2022-2025 dirinci isi | Top 3 (judul dipertahankan dari live; ampuh/terbukti tidak dipakai, terlarang untuk statistik/daftar dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, syarat isi tidak terpenuhi; judul 49 karakter) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Top 3 pemakaian tercatat konteks statistik daerah, belum jenuh.
+
+## SEO on page / delapan langkah per halaman (ide gelombang refresh Langkah Optimasi SEO On-Page, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| dari Niat sampai Schema | cara optimasi seo on page per halaman | delapan langkah dienumerasi niat pencarian-judul/meta-heading-isi-tautan internal-gambar alt-URL-schema tuntas pembuka dan isi | [KW]: 8 Langkah dari Niat sampai Schema |
+| Satu Halaman, Satu Maksud | optimasi halaman tunggal | satu niat utama per halaman dirinci isi | [KW]: Satu Halaman, Satu Maksud |
+| Tanpa Menjejalkan Kata Kunci | isi on page natural | penjejalan kata kunci dibahas sebagai kesalahan isi | [KW] Tanpa Menjejalkan Kata Kunci |
+| yang Bisa Dicek Per Halaman | checklist on page mandiri | tiap langkah punya cek mandiri tertulis isi | 8 [KW] yang Bisa Dicek Per Halaman |
+| Judul, Isi, Tautan, Gambar | unsur on page inti | empat unsur inti dirinci isi | [KW]: Judul, Isi, Tautan, Gambar |
+Log pemakaian tambahan:
+| 15 Des 2026 | Optimasi SEO On Page: 8 Langkah dari Niat sampai Schema (refresh slug langkah-optimasi-seo-on-page, modified live terverifikasi read-only 2022-01-25T17:20:44+07:00, penulis Dedi Ariko) | cara/langkah SEO on page evergreen: delapan langkah dienumerasi + beda off page/teknis singkat + kesalahan umum tuntas pembuka sebelum H2 kedua | dari Niat sampai Schema (ide fresh konteks SEO on page; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 55 karakter, keyword optimasi seo on page verbatim, angka 8 = delapan langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. dari Niat sampai Schema pemakaian pertama tercatat, belum jenuh.
+
+## Sejarah maskapai / aviasi (ide gelombang koreksi-regate2 Sejarah Garuda Indonesia Citizen, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| dari Sumbangan Emas ke SkyTeam | sejarah maskapai nasional rentang pendanaan awal ke aliansi | sumbangan awal + masuk aliansi sama-sama dirinci bersumber isi | Sejarah [KW] dari Sumbangan Emas ke SkyTeam |
+| yang Bertahan Sesudah PKPU | sejarah krisis maskapai | PKPU + homologasi + kondisi sesudahnya dibuktikan angka isi | Sejarah [KW] yang Bertahan Sesudah PKPU |
+| Bintang Lima yang Turun | sejarah penghargaan maskapai | naik-turun peringkat + tahun + alasan bersumber isi | Sejarah [KW]: Bintang Lima yang Turun |
+| Dakota, Jet, Berbadan Lebar | sejarah armada aviasi | tiga era armada dirinci tipe + tahun isi | Sejarah [KW]: Dakota, Jet, Berbadan Lebar |
+Log pemakaian tambahan:
+| 15 Des 2026 | Sejarah Garuda Indonesia dari Seulawah hingga Kini (koreksi-regate2 Citizen, judul dipertahankan) | sejarah perusahaan/maskapai nasional: kronologi 1949–2026 dirinci isi | dari Seulawah hingga Kini (penanda rentang tercatat 14 Des 2026, pemakaian koreksi judul sama; ampuh/terbukti tidak dipakai, terlarang konteks sejarah dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 50 karakter, keyword sejarah Garuda Indonesia verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Penanda rentang dari [awal] hingga Kini belum jenuh.
+
+## eSIM vs pocket WiFi / biaya rombongan (ide gelombang Wow Japan eSIM ronde 9, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Which Costs Less | perbandingan biaya eSIM vs pocket WiFi | tabel total 1–4 orang membuktikan pemenang + titik balik, pre-insurance dan data tidak setara dinyatakan isi | [KW]: Which Costs Less? |
+| Flip Point by Group Size | biaya konektivitas menurut ukuran rombongan | titik balik jumlah orang dienumerasi tabel pembuka | [KW]: Flip Point by Group Size |
+| Solo Cheap, Group Shared | eSIM per orang vs router bersama | total solo dan rombongan sama-sama dirinci isi | [KW]: Solo Cheap, Group Shared |
+| Before Insurance | total rental router belum termasuk cover | biaya asuransi/kehilangan dirinci terpisah isi | [KW], Before Insurance |
+| Unequal Data, Honest Totals | perbandingan kuota tidak setara | kuota tiap sisi + total sama-sama dinyatakan isi | [KW]: Unequal Data, Honest Totals |
+Log pemakaian tambahan:
+| 15 Des 2026 | esim vs pocket wifi in japan cost: Which Costs Less? (draf Wow Japan slug esim-vs-pocket-wifi-in-japan-cost, penulis Daniel Okafor, perbaikan ronde 9) | perbandingan biaya: tabel tujuh hari 1–4 orang Ubigi 10GB per orang vs satu router NINJA Unlimited Plan 3GB/5GB per day pre-insurance data tidak setara, titik balik tiga orang, asuransi/kehilangan/baterai/kompatibilitas dirinci isi | Which Costs Less (ide fresh konteks perbandingan biaya konektivitas; ampuh/terbukti/proven tidak dipakai di judul, terlarang untuk perbandingan dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 52 karakter, keyword esim vs pocket wifi in japan cost verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Which Costs Less pemakaian pertama tercatat konteks perbandingan biaya eSIM, belum jenuh.
+
+## Alasan SEO / keputusan website (ide gelombang refresh Kenapa Website Harus SEO, 15 Des 2026)
+| Istilah | Konteks pakai | Syarat bukti/relevansi | Pola ≤60 |
+|---|---|---|---|
+| Tanpa Janji Instan | alasan SEO/keputusan | batas tidak instan + tidak menjamin peringkat dinyatakan isi | [KW]: 5 Alasan Tanpa Janji Instan |
+| Ditemukan Saat Dicari | alasan SEO/kehadiran | niat pencari + pintu halaman dirinci isi | [KW]: Ditemukan Saat Dicari |
+| Iklan Berhenti, Organik Tinggal | alasan SEO vs iklan | beda biaya per klik + anggaran berhenti dirinci isi | [KW]: Iklan Berhenti, Organik Tinggal |
+| Aset, Bukan Sewa Klik | alasan SEO jangka panjang | perawatan + kunjungan sesudah iklan dirinci isi | [KW]: Aset, Bukan Sewa Klik |
+| Hadir Saat Dibutuhkan | alasan SEO/keputusan | momen kebutuhan pencari dirinci isi | [KW]: Hadir Saat Dibutuhkan |
+Log pemakaian tambahan:
+| 15 Des 2026 | Kenapa Website Harus SEO: 5 Alasan Tanpa Janji Instan (refresh slug kenapa-website-harus-seo, modified live terverifikasi read-only 2022-01-25T17:22:03, penulis Dedi Ariko) | alasan SEO evergreen: lima alasan ditemukan/dipercaya/tanpa bayar per klik/terukur/aset jangka panjang dienumerasi + batas tidak instan/tidak menjamin peringkat tuntas pembuka, dibedakan dari apa itu SEO (definisi) dan SEO organik (beda berbayar) pada alasan keputusannya | Tanpa Janji Instan (ide fresh konteks alasan SEO; ampuh/terbukti tidak dipakai, terlarang untuk alasan dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 53 karakter, keyword kenapa website harus seo verbatim, angka 5 = lima alasan isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tanpa Janji Instan pemakaian pertama tercatat, belum jenuh.
+
+## Faktor SEO / tiga penopang peringkat (ide gelombang refresh Faktor Penentu SEO, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| 3 Penopang Peringkat Google | faktor penentu seo evergreen | tiga penopang relevansi-otoritas-pengalaman dienumerasi pembuka/tabel + batas tanpa daftar berbobot resmi dinyatakan isi | [KW]: 3 Penopang Peringkat Google |
+| Relevansi, Kepercayaan, Kenyamanan | faktor peringkat tiga kelompok | ketiga kelompok dirinci bukti pemeriksaannya di isi | [KW]: Relevansi, Kepercayaan, Kenyamanan |
+| Tanpa Bobot Karangan | faktor seo jujur soal algoritma | ketiadaan daftar resmi berbobot + bobot berubah per pencarian dinyatakan isi | [KW], Tanpa Bobot Karangan |
+| Gerbang, Jawaban, Rujukan | urutan prioritas faktor seo | urutan teknis-isi-tautan sebagai keputusan anggaran dirinci isi | [KW]: Gerbang, Jawaban, Rujukan |
+| yang Saling Mengunci | faktor peringkat saling terkait | kelemahan satu penopang membatasi dua lainnya dibahas isi | [KW] yang Saling Mengunci |
+Log pemakaian tambahan:
+| 15 Des 2026 | Faktor Penentu SEO: 3 Penopang Peringkat Google (refresh slug faktor-penentu-seo, modified live read-only 2022-01-25T18:54:56, penulis Dedi Ariko) | faktor SEO evergreen: tiga penopang relevansi niat/isi, otoritas tautan, pengalaman halaman/teknis dienumerasi + batas tidak ada daftar resmi berbobot Google tuntas pembuka sebelum H2 kedua | 3 Penopang Peringkat Google (ide fresh konteks faktor SEO; ampuh/terbukti tidak dipakai, terlarang untuk daftar faktor dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 47 karakter, keyword faktor penentu seo verbatim, angka 3 = tiga penopang isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. 3 Penopang Peringkat Google pemakaian pertama tercatat, belum jenuh.
+
+## Fitur toko online / wajib vs nanti (ide gelombang refresh Fitur Web Toko Online, 15 Des 2026)
+| Istilah | Konteks pakai | Syarat bukti/relevansi | Pola ≤60 |
+|---|---|---|---|
+| yang Wajib, Sisanya Nanti | fitur toko online fondasi vs penambah | tujuh fitur wajib dienumerasi + kelompok nanti dibedakan tuntas pembuka isi | [KW]: 7 yang Wajib, Sisanya Nanti |
+| Fondasi Dulu, Promo Kemudian | urutan bangun toko online | fondasi transaksi + syarat promo/voucher dirinci isi | [KW]: Fondasi Dulu, Promo Kemudian |
+| dari Katalog sampai Keamanan | rentang fitur toko online | katalog/pencarian sampai keamanan dienumerasi sesuai angka judul isi | [KW]: 7 dari Katalog sampai Keamanan |
+| Tanpa Kerja Manual Berlebih | admin/stok/pembayaran toko online | status lunas otomatis + stok berkurang sendiri dirinci isi | [KW] Tanpa Kerja Manual Berlebih |
+| Total Jelas sebelum Bayar | checkout/ongkir toko online | ongkir tampil sebelum pembayaran + total akhir dirinci isi | [KW]: Total Jelas sebelum Bayar |
+Log pemakaian tambahan:
+| 15 Des 2026 | Fitur Web Toko Online: 7 yang Wajib, Sisanya Nanti (refresh slug fitur-web-toko-online, modified live terverifikasi read-only 2022-01-25T19:27:22, penulis Mansur Hafiz) | fitur toko online teknis evergreen: tujuh fitur wajib katalog/pencarian, keranjang-checkout, pembayaran, ongkir, akun, admin stok, keamanan dienumerasi + beda wajib vs nanti tuntas pembuka sebelum H2 kedua | yang Wajib, Sisanya Nanti (ide fresh konteks fitur toko online; ampuh/terbukti tidak dipakai, terlarang untuk daftar fitur dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 50 karakter, keyword fitur web toko online verbatim, angka 7 = tujuh fitur wajib isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. yang Wajib, Sisanya Nanti pemakaian pertama tercatat, belum jenuh.
+
+## Indeksasi artikel / antrean Google (ide gelombang refresh Berapa Lama Artikel Terindex Google, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Cek Jujurnya | berapa lama artikel terindex google | lima cek dienumerasi site:-URL Inspection-sitemap-tautan internal-penghalang + ketiadaan durasi resmi dinyatakan pembuka, tanpa janji durasi pasti | [KW]? 5 Cek Jujurnya |
+| Tanpa Durasi Pasti | waktu indeksasi artikel | ketiadaan tenggat resmi Google bersumber panduan primer di isi | [KW], Tanpa Durasi Pasti |
+| Crawl Bukan Indeks | beda perayapan dan pengindeksan | tahap ditemukan-di-crawl-terindeks dibedakan isi | [KW]: Crawl Bukan Indeks |
+| Statusnya Dulu | cek indeks sebelum menunggu | site: + URL Inspection dirinci sebelum saran isi | [KW]: Statusnya Dulu |
+| Antre Bukan Hilang | status discovered belum terindeks | label discovered/crawled dibedakan dari penolakan isi | [KW]: Antre Bukan Hilang |
+Log pemakaian tambahan:
+| 15 Des 2026 | Berapa Lama Artikel Terindex Google? 5 Cek Jujurnya (refresh slug berapa-lama-artikel-terindex-google, modified live terverifikasi read-only 2022-01-25T19:38:13+07:00, penulis Dedi Ariko) | indeksasi artikel evergreen: ketiadaan durasi resmi + beda crawl vs indeks + faktor situs baru/otoritas/sitemap/tautan internal + cek site:/URL Inspection tuntas pembuka sebelum H2 kedua, lima cek dienumerasi tabel H2 pertama | Cek Jujurnya (ide fresh konteks indeksasi; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 51 karakter, keyword berapa lama artikel terindex google verbatim, angka 5 = lima cek isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Cek Jujurnya pemakaian pertama tercatat, belum jenuh.
+
+## Wisata gua / situs budaya batu karang (ide gelombang refresh Gua Sunyaragi, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tiket, Rute, dan Labirin Batu Karang | wisata situs budaya gua buatan | tiket listing + rute + labirin batu dirinci isi, tarif resmi belum terverifikasi dinyatakan | [KW]: Tiket, Rute, dan Labirin Batu Karang |
+| Taman Air Sultan di Jantung Cirebon | situs keraton taman air | fungsi sultan + lokasi kota dibuktikan isi | [KW]: Taman Air Sultan di Jantung Cirebon |
+| Empat Gaya dalam Satu Labirin | sinkretisme arsitektur situs | empat gaya dienumerasi dengan bukti unsur isi | [KW]: Empat Gaya dalam Satu Labirin |
+| Mitos Jodoh di Balik Batu Karang | folklore situs budaya | mitos dibedakan dari fakta secara jujur isi | [KW]: Mitos Jodoh di Balik Batu Karang |
+| Dari Danau Jati ke Taman Kota | perubahan lanskap situs | danau mengering + fungsi kini dirinci isi | [KW]: Dari Danau Jati ke Taman Kota |
+Log pemakaian tambahan:
+| 15 Des 2026 | Gua Sunyaragi: Tiket, Rute, dan Labirin Batu Karang (refresh Gelombang 1 #5 slug wisata-gua-sunyaragi-art-mitos-budaya) | wisata gua/situs budaya evergreen: tiket listing Rp15-17 ribu belum resmi, jam 08-17, rute Kesambi, sejarah 1703 dua versi, 12 bagian, sinkretisme empat gaya, mitos Perawan Sunti dibedakan fakta | Tiket, Rute, dan Labirin Batu Karang (ide fresh konteks wisata gua/situs budaya; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026 diturunkan 7 hari; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 51 karakter, keyword gua sunyaragi verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tiket, Rute, dan Labirin Batu Karang pemakaian pertama tercatat, belum jenuh.
+
+## Redirect 301 / membatalkan pengalihan permanen (ide gelombang refresh Cara Membatalkan Redirect 301, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tanpa Loop | membatalkan redirect 301 | urutan hapus aturan di sumber, hidupkan URL lama, uji header dan peringatan loop arah balik dirinci isi | [N] [KW] Tanpa Loop |
+| URL Lama Hidup Lagi | menghidupkan kembali alamat lama | halaman lama diterbitkan lagi sampai 200 + nasib tujuan diputuskan isi | [N] [KW], URL Lama Hidup Lagi |
+| Hapus di Sumbernya | pelacakan aturan redirect | empat tempat aturan .htaccess/plugin/panel/CDN dienumerasi isi | [KW]: Hapus di Sumbernya |
+| Sampai Header Bersih | verifikasi pembatalan redirect | uji curl header 200 tanpa Location + purge cache dirinci isi | [KW] Sampai Header Bersih |
+| Cache Pengunjung Bukan Urusan Server | batas cache peramban lama | batas cache browser pengunjung lama dinyatakan jujur isi, tanpa janji menarik salinan | [KW]: Cache Pengunjung Bukan Urusan Server |
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 Cara Membatalkan Redirect 301 Tanpa Loop (refresh slug cara-membatalkan-redirect-301, modified live terverifikasi read-only 2022-01-26T18:12:06+07:00, penulis Dedi Ariko) | cara SEO teknis evergreen: enam langkah catat-uji header, temukan sumber .htaccess/plugin/panel/CDN, cadangkan-hapus aturan, hidupkan URL lama 200, purge cache, uji header + Search Console; beda 301 permanen vs 302/307 sementara vs 410 hilang dan batas cache peramban pengunjung lama tuntas pembuka sebelum H2 kedua | Tanpa Loop (ide fresh konteks membatalkan redirect; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 42 karakter, keyword cara membatalkan redirect 301 verbatim, angka 6 = enam langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tanpa Loop pemakaian tercatat konteks membatalkan redirect 301, belum jenuh.
+
+## Plugin SEO WordPress / perbandingan memilih plugin (ide gelombang refresh Plugin SEO WordPress, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Mana yang Paling Tepat? | perbandingan memilih plugin SEO | kriteria pembanding tertulis (fungsi gratis, kemudahan, schema/redirect, jenis situs) + tabel nyata pembuka | [N] [KW] Terbaik: Mana yang Paling Tepat? |
+| Dipasang Satu Saja | larangan dua plugin SEO sekaligus | risiko tag ganda judul/meta/sitemap/schema dirinci isi | [N] [KW] Terbaik untuk Dipasang Satu Saja |
+| Gratisnya Sejauh Mana | batas versi gratis vs berbayar | batas gratis tiap plugin dirinci tanpa harga karangan | [KW]: Gratisnya Sejauh Mana |
+| Sesuai Jenis Situs Anda | kecocokan plugin per jenis situs | blog/toko/bisnis lokal dibedakan isi | [N] [KW] Sesuai Jenis Situs Anda |
+| Tanpa Berebut Tag | konflik antarplugin SEO | mekanisme perebutan judul/meta/schema dijelaskan isi | [KW] Tanpa Berebut Tag |
+Log pemakaian tambahan:
+| 15 Des 2026 | 4 Plugin SEO WordPress Terbaik: Mana yang Paling Tepat? (refresh slug plugin-seo-wordpress, modified live terverifikasi read-only 2022-02-15T14:26:44, penulis Dedi Ariko) | perbandingan memilih plugin SEO WordPress evergreen: Rank Math/Yoast SEO/SEOPress/AIOSEO dinilai kriteria tertulis fungsi gratis, kemudahan, schema/redirect, jenis situs; tabel nyata H2 pertama; larangan dua plugin sekaligus sebelum H2 kedua | Terbaik + Mana yang Paling Tepat? (Terbaik bebas batas per putusan pemilik 14 Des 2026 23:19 WIB, syarat kriteria pembanding tertulis terpenuhi di pembuka/tabel; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026 dan terlarang untuk perbandingan; judul 55 karakter, keyword plugin seo wordpress verbatim, angka 4 = empat plugin dibandingkan) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Mana yang Paling Tepat? pemakaian tercatat konteks plugin SEO, belum jenuh.
+
+## Penjualan online / dari trafik ke order (ide gelombang refresh Meningkatkan Penjualan Online, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| dari Trafik ke Order | cara meningkatkan penjualan online | enam cara dienumerasi sesuai angka judul: penawaran jelas, halaman produk, ulasan jujur tanpa imbalan, checkout gesekan rendah, retensi, ukur konversi tuntas pembuka dan isi | [KW]: 6 Cara dari Trafik ke Order |
+| Konversi Naik, Bukan Sekadar Ramai | penjualan online vs trafik | beda trafik dan konversi + rumus pesanan dibagi sesi dirinci isi | [KW]: Konversi Naik, Bukan Sekadar Ramai |
+| Checkout Singkat, Order Tuntas | gesekan checkout penjualan online | formulir seperlunya + total terang + checkout tamu dirinci isi | [KW]: Checkout Singkat, Order Tuntas |
+| Ulasan Jujur, Pembeli Kembali | kepercayaan dan retensi penjualan online | ulasan tanpa imbalan nada positif + tindak lanjut pembeli lama dirinci isi | [KW]: Ulasan Jujur, Pembeli Kembali |
+| Penawaran Jelas, Total Terang | penawaran penjualan online | untuk siapa, hasil apa, isi paket, dan total harga terang dirinci isi | [KW]: Penawaran Jelas, Total Terang |
+Log pemakaian tambahan:
+| 15 Des 2026 | Meningkatkan Penjualan Online: 6 Cara dari Trafik ke Order (refresh slug meningkatkan-penjualan-online, modified live terverifikasi read-only 2022-01-26T19:52:45, penulis Aura Rico) | strategi e-commerce evergreen: enam cara dienumerasi + penawaran jelas + halaman produk + kepercayaan/ulasan jujur tanpa imbalan + checkout gesekan rendah + retensi + ukur konversi dengan contoh hitung buatan dinyatakan, tuntas sebelum H2 kedua | dari Trafik ke Order (ide fresh konteks penjualan online; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026 diturunkan 7 hari; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 58 karakter, keyword meningkatkan penjualan online verbatim, angka 6 = enam cara isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. dari Trafik ke Order pemakaian pertama tercatat, belum jenuh.
+
+## Pasang tema WordPress / cadangan sebelum aktif (ide gelombang refresh Cara Pasang Template WordPress, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Cadangan Dulu | cara pasang template wordpress | cadangan database+berkas langkah pertama + jalan pulang dirinci isi | [N] [KW], Cadangan Dulu |
+| Direktori atau Zip, Sama Aktifnya | dua jalur pasang tema | jalur direktori gratis vs unggah zip berbayar dibedakan isi | [KW]: Direktori atau Zip, Sama Aktifnya |
+| Tema Induk Tetap, Anak yang Jalan | child theme sesudah pasang | urutan induk terpasang, child diaktifkan dirinci isi | [KW]: Tema Induk Tetap, Anak yang Jalan |
+| Pratinjau Dulu, Baru Aktif | aktivasi tema aman | Live Preview + tanda berhenti pratinjau kosong dirinci isi | [KW], Pratinjau Dulu, Baru Aktif |
+| Menu Dicek Sesudah Aktif | pemeriksaan sesudah pasang tema | cek beranda/menu/logo/formulir/HP dienumerasi isi | [KW]: Menu Dicek Sesudah Aktif |
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 Cara Pasang Template WordPress, Cadangan Dulu (refresh slug cara-pasang-template-wordpress, modified live terverifikasi read-only 2022-03-01T19:43:27, penulis Mansur Hafiz) | cara pasang tema WordPress evergreen: beda tema vs template halaman, enam langkah cadangkan-pastikan-pasang direktori/zip-pratinjau-aktifkan child theme-cek menu/beranda/HP tuntas pembuka sebelum H2 kedua | Cadangan Dulu (ide fresh konteks pasang tema; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 47 karakter, keyword cara pasang template wordpress verbatim, angka 6 = enam langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Cadangan Dulu pemakaian pertama tercatat, belum jenuh.
+
+## Jenis pekerjaan freelance / dari skill ke klien (ide gelombang refresh Jenis Pekerjaan Freelance, 15 Des 2026)
+| Istilah | Konteks pakai | Syarat bukti/relevansi | Pola ≤60 |
+|---|---|---|---|
+| dari Skill ke Klien Pertama | jenis pekerjaan freelance pemula | jenis dienumerasi sesuai angka judul + keterampilan/klien/cara mulai tabel pembuka + langkah klien pertama dirinci isi, tanpa janji penghasilan | [N] [KW] dari Skill ke Klien Pertama |
+| Tanpa Janji Gaji | freelance jujur soal penghasilan | ketiadaan angka gaji/penghasilan karangan dinyatakan pembuka + faktor penentu dirinci isi | [N] [KW] Tanpa Janji Gaji |
+| Portofolio Dulu, Baru Tarif | freelance pemula | contoh karya + penawaran sempit sebelum tarif dirinci isi | [KW]: Portofolio Dulu, Baru Tarif |
+| Klien yang Membayar | freelance vs kerja gratis | lingkup uji berbayar + uang muka/pelunasan dirinci isi | [N] [KW] untuk Klien yang Membayar |
+| Batasnya Jelas sejak Awal | freelance kontrak aman | hasil/tenggat/revisi/pembayaran tertulis dirinci isi | [KW], Batasnya Jelas sejak Awal |
+Log pemakaian tambahan:
+| 15 Des 2026 | 10 Jenis Pekerjaan Freelance dari Skill ke Klien Pertama (refresh slug jenis-pekerjaan-freelance, modified live read-only 2022-03-02T18:32:31+07:00 post 29621, penulis Dinda Riko) | peluang usaha/karier freelance evergreen: sepuluh jenis penulis/desainer/editor video/pembuat situs/admin media sosial/asisten virtual/penerjemah/fotografer produk/tutor daring/pembukuan dienumerasi tabel H2 pertama dengan keterampilan/klien/cara mulai + klien pertama + harga/kontrak tanpa janji penghasilan/gaji karangan, tuntas sebelum H2 kedua | dari Skill ke Klien Pertama (ide fresh konteks freelance; ampuh/terbukti tidak dipakai, terlarang untuk daftar/peluang usaha dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 56 karakter, keyword jenis pekerjaan freelance verbatim, angka 10 = sepuluh jenis isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. dari Skill ke Klien Pertama pemakaian pertama tercatat, belum jenuh.
+
+## Cek tema WordPress / membaca jejak tema (ide gelombang refresh Cek Theme WordPress, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tanpa Menebak-nebak | cek theme wordpress situs sendiri vs orang | lima cara dienumerasi dashboard/view-source/style.css/detektor/Template + batas detektor dan child theme tuntas pembuka isi | [N] Cara [KW] Tanpa Menebak-nebak |
+| Baca Jejaknya | mengenali tema dari kode sumber | jejak wp-content/themes + header style.css dirinci isi | [KW]: [N] Cara Baca Jejaknya |
+| dari Style.css | header tema sebagai penentu nama | baris Theme Name/Author/Version/Template dirinci isi | [N] Cara [KW], dari Style.css |
+| Induknya Ketahuan | child theme menyembunyikan tema induk | baris Template membuka folder induk dirinci isi | [KW]: Child-nya Tampil, Induknya Ketahuan |
+| Folder Bukan Nama | nama folder tema diganti pemilik | beda nama folder vs Theme Name dibuktikan isi | [KW], Folder Bukan Nama |
+Log pemakaian tambahan:
+| 15 Des 2026 | 5 Cara Cek Theme WordPress Tanpa Menebak-nebak (refresh slug cek-theme-wordpress, modified live terverifikasi read-only 2022-02-26T12:19:56, penulis Mansur Hafiz) | cara teknis WordPress evergreen: lima cara dashboard situs sendiri, view-source wp-content/themes, header style.css Theme Name, alat detektor + batasnya, baris Template child theme; etika jangan tiru persis tuntas pembuka sebelum H2 kedua | Tanpa Menebak-nebak (ide fresh konteks cek tema; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026 dan terlarang untuk cara/daftar; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 46 karakter, keyword cek theme wordpress verbatim, angka 5 = lima cara isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tanpa Menebak-nebak pemakaian tercatat konteks cek tema WordPress, belum jenuh.
+
+## Template WordPress / cek sebelum memilih tema (ide gelombang refresh Template WordPress, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Cek Sebelum Memilih Tema | template wordpress informasional | lima cek ringan/responsif/dukungan/lisensi GPL/sumber resmi dienumerasi daftar bernomor sejajar + beda tema-template dan gratis-premium tuntas pembuka | [KW]: [N] Cek Sebelum Memilih Tema |
+| Ringan, Responsif, Resmi | kriteria memilih tema | ketiga kriteria dirinci isi + dukungan/GPL menyusul | [KW] Ringan, Responsif, Resmi |
+| Gratis Cukup, Premium Bila Perlu | gratis vs premium tema | batas gratis dan alasan bayar dirinci tanpa harga karangan | [KW]: Gratis Cukup, Premium Bila Perlu |
+| Bukan Berkas Nulled | keamanan sumber tema | bahaya nulled + jalur resmi dirinci isi | [KW], Bukan Berkas Nulled |
+| Tema, Bukan Template Halaman | pelurusan istilah template wordpress | beda tema situs vs template halaman dijelaskan pembuka | [KW]: Tema, Bukan Template Halaman |
+Log pemakaian tambahan:
+| 15 Des 2026 | Template WordPress: 5 Cek Sebelum Memilih Tema (refresh slug template-wordpress, modified live terverifikasi read-only 2022-04-06T13:06:26 post 29681, penulis Mansur Hafiz) | template WordPress informasional evergreen: beda tema vs template halaman, gratis direktori vs premium berbayar, lima cek ringan/responsif/dukungan hidup/lisensi GPL/sumber resmi anti-nulled tuntas pembuka sebelum H2 kedua, cek dienumerasi daftar bernomor sejajar | Cek Sebelum Memilih Tema (ide fresh konteks template; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026 dan terlarang untuk daftar/perbandingan; terbaik tidak dipakai meski bebas batas karena tidak ada daftar tema berperingkat, kriteria tertulis saja; judul 46 karakter, keyword template wordpress verbatim, angka 5 = lima cek isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Cek Sebelum Memilih Tema pemakaian pertama tercatat, belum jenuh.
+
+## WordPress.com vs WordPress.org / praktis melawan bebas (ide gelombang refresh WordPress.com vs WordPress.org, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Beda Penentu Pilihan | perbandingan .com vs .org | enam aspek penentu dienumerasi tabel + diurai per seksi isi | [KW]: 6 Beda Penentu Pilihan |
+| Praktis atau Bebas | hosting terkelola vs self-hosted | vonis bersyarat kebutuhan tertulis pembuka isi | [KW]: Praktis atau Bebas? |
+| Siapa Mengurus Server | beda tanggung jawab hosting | pembaruan/cadangan/keamanan kedua jalur dirinci isi | [KW]: Siapa Mengurus Server? |
+| Tanpa Urus Server | layanan terkelola pemula | batas paket plugin/domain tetap dinyatakan isi | [KW] Tanpa Urus Server |
+| Kontrol Penuh, Tanggung Sendiri | self-hosted jujur soal beban | akses penuh + tanggung jawab perbaikan dirinci isi | [KW]: Kontrol Penuh, Tanggung Sendiri |
+Log pemakaian tambahan:
+| 15 Des 2026 | WordPress.com vs WordPress.org: 6 Beda Penentu Pilihan (refresh slug wordpress-com-vs-wordpress-org, modified live read-only 2022-03-23T19:57:07+07:00 post 29666, penulis Mansur Hafiz) | perbandingan cara menjalankan WordPress evergreen: enam aspek hosting/domain/plugin-tema/monetisasi/kontrol/biaya tanpa harga karangan dienumerasi tabel H2 pertama + vonis praktis vs bebas tuntas pembuka sebelum H2 kedua | Beda Penentu Pilihan (ide fresh konteks .com vs .org, turunan Penentu Pilihan bank D; ampuh/terbukti tidak dipakai, terlarang untuk perbandingan dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi karena vonis bersyarat tanpa pemenang mutlak; judul 54 karakter, keyword wordpress.com vs wordpress.org verbatim, angka 6 = enam aspek isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Beda Penentu Pilihan pemakaian pertama tercatat, belum jenuh.
