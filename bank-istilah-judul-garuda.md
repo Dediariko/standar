@@ -13,17 +13,21 @@ penguat (power word) judul Garuda Website. Tujuannya dua: kata penguat
    kata penguat dari kelompok konteks itu. Kata yang tidak nyambung dengan
    benda yang diterangkannya adalah temuan gate — contoh: "perbedaan paling
    ampuh" (ampuh menerangkan cara/obat, bukan perbedaan).
-2. **"Ampuh" dibatasi.** Hanya untuk cara/metode/obat yang memang diklaim
-   bekerja mengatasi masalah, dan isi membuktikannya. Bukan untuk perbedaan,
-   perbandingan, contoh, daftar, definisi, atau biaya. Bentuk "Paling Ampuh"
-   tidak dipakai sebagai tempelan baku.
+2. **"Ampuh" dan "Terbukti" dibatasi keras** (diperkuat 14 Des 2026 ~18:02
+   WIB, pemilik muak keduanya dipakai kurang relevan). Hanya untuk
+   cara/metode/obat yang benar-benar dibuktikan isi — badan memuat bukti
+   hasil/uji/data/studi bersumber, bukan sekadar langkah ditulis. TIDAK
+   PERNAH untuk definisi, perbandingan/perbedaan, contoh, franchise,
+   daftar/rekomendasi, biaya, review, statistik, atau jadwal. Judul definisi
+   wajib "Apa Itu …?" + fungsi/contoh/cara kerja.
 3. **Dilarang kata penguat yang sama berurutan.** Kata penguat yang dipakai
    artikel sebelumnya (terbit atau draf segelombang) tidak boleh dipakai lagi
    pada artikel berikutnya.
-4. **Satu gelombang, semua berbeda.** Dalam satu gelombang/batch paralel,
-   tiap artikel memakai kata penguat berbeda — termasuk bentuk turunannya
-   ("praktis" dan "paling praktis" dihitung sama). Koordinator gelombang
-   memeriksa daftar judul segelombang sebelum paket dinyatakan siap.
+4. **Batas frekuensi.** Kata penguat yang sama (turunan dihitung sama):
+   maks 1× per gelombang/batch paralel dan maks 3× per hari per situs.
+   "Ampuh"/"Terbukti" masing-masing maks 2× per hari per situs, gabungannya
+   maks 3× per hari per situs. Koordinator memeriksa daftar judul
+   segelombang + log pemakaian sebelum paket dinyatakan siap.
 5. **Bank bukan templat baru.** Bila satu kata bank mulai dipakai semua
    artikel, itu kegagalan yang sama dengan "Ampuh" — ganti. Variasikan juga
    posisi kata penguat (awal, tengah, akhir judul) dan bentuk janji sesudahnya.
@@ -31,9 +35,17 @@ penguat (power word) judul Garuda Website. Tujuannya dua: kata penguat
    "termurah", "gratis", "dijamin" hanya bila badan artikel membuktikannya
    dengan data/sumber. Superlatif tanpa bukti dilarang (§3.2.3 standar
    komprehensif).
-7. **Catat pemakaian.** Paket instal menulis kata penguat yang dipilih;
-   koordinator mencatatnya di log pemakaian di bawah agar aturan 3–4 bisa
-   diperiksa gelombang berikutnya.
+7. **Bank diperbarui berkelanjutan tiap gelombang** (tambahan pemilik
+   14 Des 2026). Koordinator gelombang wajib: (a) mencatat log pemakaian
+   semua judul segelombang (tanggal, artikel, konteks, kata penguat) —
+   paket instal menulis konteks + kata penguatnya; (b) menambahkan istilah
+   baru yang relevan — minimal istilah terpakai yang belum ada di bank,
+   plus usulan istilah segar untuk konteks yang dipakai gelombang itu;
+   (c) menandai kata **JENUH** (mencapai batas harian atau ≥5× dalam
+   7 hari) dan menurunkannya: dilarang 7 hari berikutnya kecuali tidak ada
+   kata konteks lain yang nyambung (alasan dicatat di log). Bank tidak
+   diperbarui = gelombang belum siap. Setiap perubahan bank sinkron
+   otomatis ke GitHub standar tanpa pengumuman ke pemilik.
 8. Judul tetap ≤60 karakter, focus keyword verbatim, angka = jumlah butir
    isi. Kata penguat yang membuat judul kepanjangan atau keyword terpotong
    diganti yang lebih pendek dari kelompok yang sama.
@@ -50,7 +62,7 @@ Contoh: "8 Perbedaan Iklan Baris dan Iklan Kolom Paling Menentukan" ·
 
 ## B. Cara / langkah / panduan
 
-Praktis · Terbukti · Aman · Realistis · Langkah demi Langkah · Tanpa Ribet ·
+Praktis · Aman · Realistis · Runtut Sekali Jalan · Langkah demi Langkah · Tanpa Ribet ·
 yang Benar · untuk Pemula · yang Sering Berhasil · Anti Gagal (hanya bila isi
 memang membahas kegagalan) · yang Bisa Langsung Dicoba · Runtut · Tuntas ·
 yang Aman Dicoba Sendiri · Sesuai Urutan
@@ -113,9 +125,8 @@ Tanpa Jargon · dengan Contoh Nyata · Cara Kerjanya · Fungsinya · yang Sering
 Disalahpahami · Panduan Lengkapnya · dari Dasar · Kenapa Penting · Bedanya
 dengan … (bila isi membandingkan) · Manfaat dan Risikonya
 
-Contoh: "Apa Itu Link Audit: 8 Langkah Ampuh Bersihkan Backlink Beracun"
-— "ampuh" di sini menerangkan langkah membersihkan, jadi sah; tetap tunduk
-aturan 3–4.
+Contoh: "Apa Itu Meta Title? Fungsi, Contoh, Cara Menulisnya" ·
+"Apa Itu CTR? Rumus, Contoh, Cara Membacanya" — tanpa ampuh/terbukti.
 
 ## I. Statistik / data
 
@@ -146,8 +157,9 @@ Contoh: "Jam Upload TikTok: Jadwal per Hari + Uji Analitik Sendiri"
 
 ## Kata yang dibatasi / dilarang sebagai tempelan
 
-- **Ampuh / Paling Ampuh** — hanya cara/metode/obat yang dibuktikan isi
-  (aturan 2). Tidak pernah untuk perbedaan/perbandingan/contoh/daftar.
+- **Ampuh / Paling Ampuh / Terbukti** — JENUH sejak 14 Des 2026, diturunkan.
+  Hanya cara/metode/obat yang dibuktikan isi (aturan 2); tidak pernah untuk
+  definisi/perbandingan/contoh/franchise/daftar/biaya/review/statistik/jadwal.
 - **Terbaik / Tercepat / Termurah / Nomor Satu** — hanya dengan kriteria
   atau data pembanding tertulis di isi.
 - **Gratis** — hanya bila benar-benar gratis tanpa syarat tersembunyi.
@@ -156,10 +168,21 @@ Contoh: "Jam Upload TikTok: Jadwal per Hari + Uji Analitik Sendiri"
 - **Rahasia / Trik Tersembunyi** — dilarang; isi Garuda terbuka dan jujur.
 - **Ultimate / Lengkap Banget / Super** — hindari; ganti kata konteks di atas.
 
+## Istilah segar tambahan 14 Des 2026 (pengganti ampuh/terbukti)
+
+- Perbedaan: yang Paling Terasa di Kantong · Bedanya di Praktik
+- Cara: yang Tidak Bikin Akun Bermasalah · Urutan yang Benar · Sekali Jalan
+- Contoh: Tinggal Ganti Nama · untuk Pemula sampai Mahir
+- Perbandingan: yang Lebih Masuk Akal · untuk Anggaran Kecil
+- Franchise: Hitung Dulu Balik Modalnya · yang Kontaknya Jelas
+- Definisi: Kenapa Istilah Ini Penting · Contohnya di Situs Nyata
+- Review: yang Sering Dikeluhkan · Harga Naik, Masih Layak?
+- Kesalahan: yang Paling Sering Bikin Gagal · Perbaiki dari Akarnya
+
 ## Log pemakaian (diisi koordinator gelombang)
 
-| Tanggal | Artikel | Kata penguat |
-|---|---|---|
-| 14 Des 2026 | Perbedaan Iklan Baris dan Iklan Kolom | Paling Menentukan (pengganti Paling Ampuh) |
-| 14 Des 2026 | Facebook Ads vs Instagram Ads | Lebih Tepat (pengganti Paling Ampuh) |
-| 14 Des 2026 | Perbedaan PPC dan SEO | Paling Mendasar (pengganti Paling Ampuh) |
+| Tanggal | Artikel | Konteks | Kata penguat |
+|---|---|---|---|
+| 14 Des 2026 | Perbedaan Iklan Baris dan Iklan Kolom | perbedaan | Paling Menentukan (pengganti Paling Ampuh) |
+| 14 Des 2026 | Facebook Ads vs Instagram Ads | perbandingan | Lebih Tepat (pengganti Paling Ampuh) |
+| 14 Des 2026 | Perbedaan PPC dan SEO | perbedaan | Paling Mendasar (pengganti Paling Ampuh) |
