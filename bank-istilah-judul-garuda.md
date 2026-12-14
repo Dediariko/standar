@@ -340,6 +340,16 @@ pola + keyword nyata wajib tetap ≤60 karakter.
 | Ide yang Tidak Cepat Basi | ide konten evergreen | umur topik dibahas | 9 Ide [KW] yang Tidak Cepat Basi |
 | dari Pertanyaan Pembaca | ide konten | sumber pertanyaan nyata | Ide [KW] dari Pertanyaan Pembaca |
 
+
+### GBP / ulasan / foto produk (ide gelombang koreksi r7b3, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Bisa Dicek Sendiri | diagnosis profil Maps | langkah cek mandiri ada | [KW] yang Bisa Dicek Sendiri |
+| Tanpa Minta-minta | review etis | cara tanpa imbalan/paksaan dibahas | Cara [KW] Tanpa Minta-minta |
+| Siap Sesuaikan | contoh/templat balasan | contoh fiktif dinyatakan | [KW]: Contoh Sopan Siap Sesuaikan |
+| dari Sudut yang Tepat | foto produk HP | sudut wajib dibahas | [KW] dari Sudut yang Tepat |
+| Rumusan Panduan Ini | daftar/fondasi rumusan redaksi | kualifikasi tanpa janji hasil di permukaan | [KW]: 7 Fondasi Rumusan Panduan Ini |
+
 ## Log pemakaian (diisi koordinator gelombang)
 
 | Tanggal | Artikel | Konteks | Kata penguat |
@@ -354,3 +364,28 @@ pola + keyword nyata wajib tetap ≤60 karakter.
 | 14 Des 2026 | CTR | definisi | Apa Itu …? Rumus, Contoh (terbukti dicabut) |
 | 14 Des 2026 | Event Organizer | definisi | Apa Itu …? Tugas dan Cara Memulainya (terbukti dicabut) |
 | 14 Des 2026 | SEMUA | — | Ampuh + Terbukti JENUH, diturunkan 7 hari |
+| 14 Des 2026 | Cara Foto Produk dengan HP (koreksi r8) | cara/foto produk | Rumusan Panduan Ini + tanpa janji laris (Terbaik agar Laris dicabut) |
+| 14 Des 2026 | Cara Menulis Deskripsi Produk yang Menjual (koreksi r8) | cara/deskripsi | Rumus Jujur (Jitu dicabut) |
+| 14 Des 2026 | Google Business Profile (koreksi r8) | payung GBP | Rumusan Panduan Ini (Terbaik dicabut) |
+| 14 Des 2026 | Cara Daftar Google Business Profile (koreksi r8) | cara/langkah | Berurutan (Terbaik dicabut) |
+| 14 Des 2026 | Bisnis Tidak Muncul di Google Maps (koreksi r8) | diagnosis GBP | Terbaik dikualifikasi meta urutan diagnosis panduan, bukan survei |
+| 14 Des 2026 | Cara Mendapatkan Review Google secara Etis (koreksi r8) | cara/review | Aman (Jitu dicabut) |
+| 14 Des 2026 | Cara Membalas Ulasan Google (koreksi r8) | contoh/templat | Sopan Siap Sesuaikan (Terbaik & Aman dicabut) |
+| 14 Des 2026 | Product Page Optimization | definisi | Apa Itu …? Naikkan Beli (ampuh dicabut, sapuan D) |
+| 14 Des 2026 | Content Depth | definisi | Apa Itu …? Artikel Tuntas Dibaca (ampuh dicabut, sapuan D) |
+| 14 Des 2026 | Decentralized Content | definisi | Apa Itu …? Cara Kerjanya Tanpa Pusat (terbukti dicabut, sapuan D) |
+| 14 Des 2026 | Optimasi SEO | cara/langkah | Runtut (terbukti dicabut, sapuan D) |
+| 14 Des 2026 | Image Optimization | definisi | Apa Itu …? Gambar Ringan, Tetap Tajam (terbukti dicabut, sapuan D) |
+| 14 Des 2026 | Site Scalability | definisi | Apa Itu …? Situs Tahan Lonjakan (ampuh dicabut, sapuan D) |
+| 14 Des 2026 | Static URL | definisi | Apa Itu …? Alamat Tetap yang Dipercaya (ampuh dicabut, sapuan D) |
+| 14 Des 2026 | Trust Signal | definisi | Apa Itu …? Bukti yang Bikin Berani Beli (ampuh dicabut, sapuan D) |
+| 14 Des 2026 | Voice Query | definisi | Apa Itu …? Saat Jawaban Anda Dibacakan (ampuh dicabut, sapuan D) |
+| 14 Des 2026 | Voice Search Metrics | angka/metrik | Penentu (ampuh dicabut, sapuan D) |
+| 14 Des 2026 | TrustRank | cara/konsep | Praktis (terbukti dicabut, sapuan D) |
+
+## Ide segar gelombang sapuan D 14 Des 2026
+
+- Definisi: yang Terlihat di Layar Pembeli · Kenapa Pembaca Bertahan · Tanpa Server Pusat · Ringan tapi Tetap Tajam · Tahan Saat Ramai · Alamat yang Tidak Berpindah · Bukti Sebelum Tombol Beli · Satu Jawaban yang Dibacakan
+- Cara/langkah: Urutan yang Tidak Boleh Dilompat · Fondasi Dulu, Reputasi Kemudian
+- Angka/metrik: Angka yang Menentukan Dipilih · yang Layak Dipantau Tiap Bulan
+- Konsep kepercayaan: Benih Baik, Skor Menyusul · Siapa yang Menaut, Itu Nilainya
