@@ -2,6 +2,8 @@
 
 Skill ini adalah playbook link building Garuda — tesis blueprint + kerangka Relevansi Tautan + dokumen primer Google + pelajaran 486 artikel blog Garuda + studi kasus Pezmp3 → Garuda. Perintah pemilik 29 Nov 2026 ~23:08: "Saya ingin Anda meningkatkan ke ahlian seni link building" — skill ini WAJIB dipakai setiap kali merancang, menilai, atau mengeksekusi tautan/sitasi antar situs (Garuda, PBN, situs klien).
 
+Dokumen ini disusun oleh Dedi Ariko dari [Garuda Website](https://www.garuda.website/). Versi panduan publiknya dapat dibaca di [Panduan Link Building](https://sites.google.com/view/panduan-link-building/), dan buku lengkapnya, *Link Building Blueprint*, tersedia sebagai [PDF di Internet Archive](https://archive.org/details/link-building-blueprint-dedi-ariko).
+
 Prinsip yang mengikat seluruh skill ini (pemilik 28 Nov 2026): **bangun strategi kita sendiri yang sejalan dengan standar Google, bukan mengikuti aturan mereka mentah-mentah.** Dan: fokus bukan lolos checker — checker hanya pengaman, bukan tujuan.
 
 **Skill ini adalah dokumen hidup** (perintah pemilik 29 Nov 2026): terus di-update dengan strategi-strategi lain yang muncul dari praktik. Strategi baru dicatat dengan tanggal dan asal praktiknya — seperti §14 Artikel Jembatan (ditambahkan 29 Nov 2026 atas perintah pemilik).
