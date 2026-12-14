@@ -971,3 +971,593 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari
 Log pemakaian tambahan:
 | 14 Des 2026 | Cara Promosi di IG Story: 8 Langkah yang Mengundang Klik (refresh belum tersentuh, modified 2021-11-24) | cara/media sosial promosi IG Story | yang Mengundang Klik (8 Langkah kelompok cara, adaptasi yang Mengundang Komentar kelompok media sosial; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 56 karakter, keyword cara promosi di IG Story verbatim) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. yang Mengundang Klik pemakaian pertama tercatat, belum jenuh.
+
+## Ekspor / jualan ke luar negeri (ide gelombang refresh Cara Menjual Barang ke Luar Negeri, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Siap Ekspor | cara menjual barang ke luar negeri pemula | legalitas, buyer, dokumen, dan pengiriman dirinci berurutan di isi | [KW]: 8 Langkah Siap Ekspor |
+| Dokumen Dulu, Kirim Kemudian | ekspor rawan dokumen tertinggal | urutan dokumen sebelum pemuatan dibahas eksplisit | [KW], Dokumen Dulu, Kirim Kemudian |
+| Buyer Terverifikasi Dulu | mencari pembeli asing | cara verifikasi perusahaan buyer dirinci, bukan janji dapat buyer | [KW]: Buyer Terverifikasi Dulu |
+| Harga Sampai Pelabuhan | penentuan harga ekspor | syarat penyerahan dan komponen ongkos dirinci di isi | [KW] + Harga Sampai Pelabuhan |
+| Tanpa Kirim Sebelum Dibayar | pembayaran buyer baru | uang muka/jaminan sebelum pengiriman dibahas jujur | [KW] Tanpa Kirim Sebelum Dibayar |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Cara Menjual Barang ke Luar Negeri: 8 Langkah Siap Ekspor (refresh belum tersentuh, modified 2021-11-24) | cara/usaha ekspor barang ke luar negeri | Siap Ekspor (8 Langkah kelompok cara; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 57 karakter, keyword cara menjual barang ke luar negeri verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Siap Ekspor pemakaian pertama tercatat, belum jenuh.
+
+## Definisi mimpi / psikologi tidur (ide gelombang refresh Interpretasi Mimpi Citizen, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Arti, Sains Tidur, Batasnya | definisi interpretasi mimpi jujur bukan ramalan | arti + sains REM/teori + batas tafsir dirinci di isi | Apa Itu [KW]? Arti, Sains Tidur, Batasnya |
+| Bukan Ramalan, Ini Sainsnya | definisi mimpi anti-klaim gaib | bukti ramalan ditolak + mekanisme tidur bersumber | Apa Itu [KW]? Bukan Ramalan, Ini Sainsnya |
+| REM, Freud, dan Primbon | definisi mimpi lintas sains dan budaya | ketiganya dibahas terpisah status buktinya | Apa Itu [KW]? REM, Freud, dan Primbon |
+| Simbol Bukan Kamus Tetap | arti simbol mimpi tentatif | asosiasi pemimpi + konteks, bukan arti universal | Apa Itu [KW]? Simbol Bukan Kamus Tetap |
+| Jurnal Mimpi yang Jernih | panduan refleksi mimpi praktis | langkah jurnal + tanda bahaya profesional | [KW]: Jurnal Mimpi yang Jernih |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Apa Itu Interpretasi Mimpi? Arti, Sains Tidur, Batasnya (refresh Citizen sesudah Desa Kandeman) | definisi mimpi/psikologi tidur | Arti, Sains Tidur, Batasnya (ampuh/terbukti tidak dipakai: terlarang untuk definisi dan jenuh) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Arti, Sains Tidur, Batasnya pemakaian tercatat gelombang ini, belum jenuh.
+
+## Excel / data SEO (ide gelombang refresh Tips Menggunakan Excel, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tanpa Ribet | cara langkah bawaan alat | semua langkah fitur bawaan, tanpa makro/alat tambahan | [KW]: 7 Cara Tanpa Ribet Olah Data SEO |
+| URL Jadi Domain | pengolahan daftar URL/backlink | wildcard pemotong URL dirinci di isi | [KW] agar URL Jadi Domain |
+| Tanpa Makro | cara spreadsheet pemula | isi memang tidak memakai makro | 7 Cara [KW] Tanpa Makro |
+| Tabel Bersih Sekali Jalan | perapian data berurutan | urutan bersih-sampai-gabung dirinci | [KW]: Tabel Bersih Sekali Jalan |
+| Salinan Dulu, Ubah Kemudian | cara rawan merusak data | langkah backup/salinan di awal isi | [KW]: Salinan Dulu, Ubah Kemudian |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Tips Menggunakan Excel: 7 Cara Tanpa Ribet Olah Data SEO (refresh, modified 2021-09-14, penulis Dedi Ariko) | cara/langkah Excel untuk data SEO | Tanpa Ribet (7 Cara kelompok cara; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 56 karakter, keyword tips menggunakan excel verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Tanpa Ribet pemakaian tercatat gelombang ini, belum jenuh.
+
+## Lelang domain / expired domain (ide gelombang refresh Cara Jual Beli Domain Expired di GoDaddy, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tanpa Salah Bid | cara lelang domain pemula | batas proxy bid + audit sebelum bid dirinci di isi | Cara [KW] Tanpa Salah Bid |
+| Batas Bid Dulu | cara menawar lelang rawan emosi | batas maksimum tertulis sebelum lelang dibahas | [KW]: Batas Bid Dulu |
+| Audit Riwayat Dulu | beli domain expired untuk SEO | riwayat/backlink/merek dagang dicek sebelum bid | [KW], Audit Riwayat Dulu |
+| Closeout Harga Turun | memanfaatkan closeout lelang | mekanisme harga tetap menurun dijelaskan bersumber | [KW] lewat Closeout Harga Turun |
+| Hitung Komisi Jual | menjual domain aftermarket | tarif komisi + syarat nameserver dirinci bersumber | [KW] + Hitung Komisi Jual |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Cara Jual Beli Domain Expired di GoDaddy Tanpa Salah Bid (refresh belum tersentuh, modified 2021-08-30, penulis Dedi Ariko) | cara/lelang domain expired | Tanpa Salah Bid (kelompok cara; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 56 karakter, keyword cara jual beli domain expired di godaddy verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Tanpa Salah Bid pemakaian pertama tercatat, belum jenuh.
+
+## Blogging / pengunjung blog (ide gelombang refresh Cara Mendapatkan Pengunjung ke Blog, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Jalur Tanpa Iklan | cara mendatangkan pengunjung blog organik | jalur pencarian, sosial, komunitas, dan email dirinci tanpa iklan berbayar | [KW]: 8 Jalur Tanpa Iklan |
+| dari Pembaca Pertama | blog baru mencari kunjungan awal | langkah pembaca pertama sampai kembali dirinci di isi | [KW] dari Pembaca Pertama |
+| Pembaca Kembali Lagi | retensi pengunjung blog | email/langganan dan jadwal terbit dibahas di isi | [KW] agar Pembaca Kembali Lagi |
+| Tanpa Spam Grup | penyebaran artikel di komunitas | etika bantu dulu, tautkan seperlunya dirinci di isi | [KW] Tanpa Spam Grup |
+| Artikel Lama Naik Lagi | pembaruan artikel blog berpotensi | ukur impresi/klik lalu perbarui dirinci di isi | [KW]: Artikel Lama Naik Lagi |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Cara Mendapatkan Pengunjung ke Blog: 8 Jalur Tanpa Iklan (refresh belum tersentuh, modified 2020-09-18, penulis Risa Deninta) | cara/blogging pengunjung blog | Jalur Tanpa Iklan (8 Jalur kelompok cara; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 56 karakter, keyword cara mendapatkan pengunjung ke blog verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Jalur Tanpa Iklan pemakaian pertama tercatat, belum jenuh.
+
+## Fungsi profil bisnis lokal / GBP (ide gelombang refresh Fungsi Google Bisnisku, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Bisa Dicek Sendiri | daftar fungsi profil Maps | tiap fungsi dapat diverifikasi pemilik di profilnya | [KW]: 9 Manfaat yang Bisa Dicek Sendiri |
+| Etalase di Peta | fungsi profil bisnis lokal | profil dibahas sebagai etalase sebelum situs | [KW] sebagai Etalase di Peta |
+| Sebelum Pelanggan Datang | manfaat profil lokal | keputusan pelanggan sebelum kunjungan dibahas | [KW] Sebelum Pelanggan Datang |
+| Tombol yang Bekerja | fungsi tindakan profil | telepon/arah/situs dibahas nyata | [KW]: Tombol yang Bekerja |
+| Tanpa Beli Peringkat | peringkat lokal jujur | larangan beli peringkat bersumber di isi | [KW] Tanpa Beli Peringkat |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Fungsi Google Bisnisku: 9 Manfaat yang Bisa Dicek Sendiri (refresh belum tersentuh, modified 2020-07-01, penulis Dedi Ariko) | daftar fungsi profil bisnis lokal/GBP | yang Bisa Dicek Sendiri (9 Manfaat kelompok daftar; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 57 karakter, keyword fungsi google bisnisku verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. yang Bisa Dicek Sendiri pemakaian tercatat gelombang ini, belum jenuh.
+
+## Link building / tautan balik (ide gelombang refresh Cara Menghasilkan Tautan Balik, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Aman Dicoba | cara menghasilkan tautan balik etis | batas spam + penanda rel bersumber di isi | 7 Cara [KW] yang Aman Dicoba |
+| Aset Dulu, Outreach Kemudian | urutan link building | aset layak taut dibahas sebelum outreach | Cara [KW]: Aset Dulu, Outreach Kemudian |
+| Tanpa Generator Spam | cara tautan balik jujur | larangan otomatis bersumber kebijakan di isi | 7 Cara [KW] Tanpa Generator Spam |
+| Alasan Editor Menaut | outreach editorial | alasan nilai bagi pembaca tuan rumah dirinci | Cara [KW] dengan Alasan Editor Menaut |
+| yang Dihormati Editor | kontribusi ahli/guest editorial | etika kontribusi jujur dirinci di isi | 7 Cara [KW] yang Dihormati Editor |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 7 Cara Menghasilkan Tautan Balik yang Aman Dicoba (refresh belum tersentuh, modified 2020-04-28, penulis Dedi Ariko) | cara/link building tautan balik | yang Aman Dicoba (kelompok cara bank; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 49 karakter, keyword cara menghasilkan tautan balik verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. yang Aman Dicoba pemakaian tercatat gelombang ini, belum jenuh.
+
+## Update algoritma / core update SEO (ide gelombang refresh Google Update Algoritma Inti, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Dampak & Cara Cek | definisi update algoritma | dampak + langkah cek Search Console dirinci di isi | Apa Itu [KW]? Dampak & Cara Cek |
+| Bukan Hukuman, Ini Penilaian Ulang | definisi core update | beda hukuman manual dibahas eksplisit | Apa Itu [KW]? Bukan Hukuman, Ini Penilaian Ulang |
+| Turun Kecil atau Jatuh Jauh | dampak peringkat core update | ambang turun kecil vs besar bersumber di isi | [KW]: Turun Kecil atau Jatuh Jauh |
+| Tunggu Rollout Tuntas | cara menilai dampak update | urutan tunggu selesai + seminggu dirinci | [KW], Tunggu Rollout Tuntas |
+| Perbaiki Isi, Bukan Hapus Massal | pemulihan sesudah core update | penghapusan jalan terakhir dibahas jujur | [KW]: Perbaiki Isi, Bukan Hapus Massal |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Apa Itu Google Update Algoritma Inti? Dampak & Cara Cek (refresh belum tersentuh, modified 2020-05-08, penulis Dedi Ariko) | definisi update algoritma inti SEO | Dampak & Cara Cek (pola Apa Itu definisi + adaptasi Ceknya di Mana kelompok SEO teknis; ampuh/terbukti tidak dipakai, terlarang definisi dan jenuh sejak 14 Des 2026; judul 55 karakter, keyword google update algoritma inti verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Dampak & Cara Cek pemakaian pertama tercatat, belum jenuh.
+
+## Fitur laporan SEO / Search Console Insights (ide gelombang refresh Fitur Baru Google Rilis Search Console Insights, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| 6 Kartu | fitur laporan berkartu | jumlah kartu di judul sama dengan kartu dirinci di isi | [KW]: 6 Kartu |
+| Baca Trennya | laporan tren konten/kueri | tren naik-turun + cara membacanya dirinci di isi | [KW]: Baca Trennya |
+| Kini Terpadu | fitur pindah ke antarmuka utama | perpindahan dari versi mandiri bersumber di isi | [KW] Kini Terpadu |
+| Tanpa Laporan Rumit | ringkasan untuk non-ahli data | ringkasan vs laporan detail dibedakan di isi | [KW] Tanpa Laporan Rumit |
+| Pindai Dulu, Gali Kemudian | alur ringkasan ke analisis | urutan pindai ringkasan lalu laporan detail dirinci | [KW]: Pindai Dulu, Gali Kemudian |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Fitur Baru Google Rilis Search Console Insights: 6 Kartu (refresh belum tersentuh, modified 2020-08-30, penulis Dedi Ariko) | fitur laporan SEO/Search Console Insights | 6 Kartu (jumlah kartu kelompok daftar/fitur; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 56 karakter, keyword fitur baru google rilis search console insights verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. 6 Kartu pemakaian pertama tercatat, belum jenuh.
+
+## Mobile friendly / ramah ponsel (ide gelombang refresh Faktor Web Mobile Friendly, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Cek HP | daftar faktor mobile friendly | faktor diperiksa langsung di ponsel sungguhan dirinci di isi | 8 [KW]: Cek HP |
+| Tanpa Geser Samping | layout responsif | larangan geser horizontal + viewport dibahas di isi | [KW] Tanpa Geser Samping |
+| Sekali Sentuh Kena | target sentuh | ukuran minimum + ruang pisah tautan bersumber di isi | [KW]: Sekali Sentuh Kena |
+| Isi Setara Desktop | kesetaraan konten seluler | paritas isi mobile-first indexing bersumber di isi | [KW], Isi Setara Desktop |
+| Terbaca Tanpa Cubit | teks di layar kecil | ukuran huruf + kontras minimum bersumber di isi | [KW] Terbaca Tanpa Cubit |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 8 Faktor-Faktor yang Membuat Web Mobile Friendly: Cek HP (refresh belum tersentuh, modified 2019-08-26, penulis Mansur Hafiz) | daftar faktor website/mobile friendly | Cek HP (ide fresh konteks mobile friendly; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 56 karakter, keyword faktor-faktor yang membuat web mobile friendly verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Cek HP pemakaian pertama tercatat, belum jenuh.
+
+## Desain website minimalis (ide gelombang refresh Strategi Desain Website Minimalis, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Langkah Rapi | cara menerapkan desain minimalis | langkah merapikan halaman dirinci berurutan di isi | [KW]: 8 Langkah Rapi |
+| Ruang Kosong yang Bekerja | desain minimalis ruang kosong | fungsi jarak mengelompokkan isi dibahas di isi | [KW]: Ruang Kosong yang Bekerja |
+| Sedikit Elemen, Jelas Arahnya | strategi minimalis tugas halaman | tugas tunggal + pangkasan elemen dirinci | [KW]: Sedikit Elemen, Jelas Arahnya |
+| Tanpa Hiasan Berlebih | pangkasan elemen website | elemen tanpa tugas dihapus dibahas eksplisit | [KW] Tanpa Hiasan Berlebih |
+| Satu Layar, Satu Tugas | halaman minimalis fokus tindakan | satu tindakan utama per halaman dirinci | [KW]: Satu Layar, Satu Tugas |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Strategi Desain Website Minimalis: 8 Langkah Rapi (refresh belum tersentuh, modified 2019-10-20, penulis Mansur Hafiz) | cara/langkah desain website minimalis | 8 Langkah Rapi (8 Langkah kelompok cara; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 49 karakter, keyword strategi desain website minimalis verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Langkah Rapi pemakaian pertama tercatat, belum jenuh.
+
+## Bahasa Jawa / kata gaul daerah (ide gelombang refresh Arti Rungkad Citizen, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Makna dan Contohnya | definisi kata daerah/gaul | makna harfiah + kiasan + contoh kalimat dirinci di isi | Arti [KW] dalam Bahasa Jawa? Makna dan Contohnya |
+| Dari Akar sampai Gaul | kata daerah yang viral | asal kata + perluasan makna gaul ditelusuri bersumber | [KW]: Dari Akar sampai Gaul |
+| Harfiah, Kiasan, Medsos | definisi kata viral | tiga lapisan makna dipisah eksplisit di isi | Arti [KW]? Harfiah, Kiasan, Medsos |
+| Contoh Kalimatnya | definisi kata daerah | contoh Jawa + Indonesia minimal empat konteks | Arti [KW] dalam Bahasa Jawa? Contoh Kalimatnya |
+| Batas Candanya | kata gaul hiperbola | batas kepekaan bencana/duka dibahas eksplisit | Arti [KW] dan Batas Candanya |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Arti Rungkad dalam Bahasa Jawa? Makna dan Contohnya (refresh Citizen sesudah Interpretasi Mimpi) | definisi kata gaul daerah/bahasa Jawa | Makna dan Contohnya (ampuh/terbukti tidak dipakai: terlarang untuk definisi dan jenuh sejak 14 Des 2026; judul 51 karakter, keyword arti rungkad verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Makna dan Contohnya pemakaian pertama tercatat konteks kata gaul daerah, belum jenuh.
+
+## Tren desain dan pengembangan web (ide gelombang refresh Web Design Development Trends, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Arah yang Bertahan | tren desain/pengembangan web | arah yang awet dibedakan dari mode sesaat dan dirinci di isi | [KW]: 8 Arah yang Bertahan |
+| yang Layak Diikuti | tren website untuk pemilik situs | kriteria memilih tren + uji satu halaman dirinci | [KW] yang Layak Diikuti |
+| Bukan Sekadar Mode | tren visual website | beda mode sesaat vs fondasi pengalaman dibahas eksplisit | [KW], Bukan Sekadar Mode |
+| Fondasi Dulu, Gaya Kemudian | urutan prioritas tren web | kecepatan/aksesibilitas didahulukan dari tren visual di isi | [KW]: Fondasi Dulu, Gaya Kemudian |
+| Uji di Satu Halaman | menerapkan tren website | langkah uji satu halaman + ukur hasil dirinci | [KW], Uji di Satu Halaman |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Web Design Development Trends: 8 Arah yang Bertahan (refresh belum tersentuh, modified 2019-08-24, penulis Mansur Hafiz) | tren desain dan pengembangan web | 8 Arah yang Bertahan (ide fresh konteks tren; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 51 karakter, keyword web design development trends verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Arah yang Bertahan pemakaian pertama tercatat, belum jenuh.
+
+## Blogging / essay (ide gelombang refresh Cara Menulis Essay, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| dari Tesis ke Revisi | cara menulis essay | tesis satu kalimat + revisi terpisah dirinci berurutan di isi | [KW]: 7 Langkah dari Tesis ke Revisi |
+| Satu Kalimat Posisi | penulisan essay argumentatif | perumusan tesis yang bisa diperdebatkan dibahas eksplisit | [KW] dari Satu Kalimat Posisi |
+| Bukti yang Terhubung | paragraf isi essay | penghubung bukti ke tesis dirinci di isi | [KW]: Bukti yang Terhubung ke Tesis |
+| Draf Kasar Dulu | proses menulis essay | penulisan tanpa mengedit + revisi terpisah dibahas | [KW], Draf Kasar Dulu Baru Revisi |
+| Lima Paragraf Rapi | struktur essay pemula | struktur 1 pembuka + 3 isi + 1 penutup dirinci | [KW] dalam Lima Paragraf Rapi |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Cara Menulis Essay: 7 Langkah dari Tesis ke Revisi (refresh belum tersentuh, modified 2021-10-10, penulis Risa Deninta) | cara/blogging penulisan essay | 7 Langkah dari Tesis ke Revisi (ide fresh konteks essay; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 50 karakter, keyword cara menulis essay verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. dari Tesis ke Revisi pemakaian pertama tercatat, belum jenuh.
+
+## Keputusan kanal / perlu website (ide gelombang refresh Kenapa Tidak Perlu Website, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Cukup Kanal Lain | keputusan strategi kanal bisnis | tanda kanal chat/marketplace/profil mencukupi dirinci di isi | [KW]: 7 Tanda Cukup Kanal Lain |
+| Tunda Dulu, Rawat Kanalnya | penundaan website strategis | kanal pengganti minimum + pemicu bangun dirinci | [KW]: Tunda Dulu, Rawat Kanalnya |
+| Belum Wajib, Ini Tandanya | keputusan perlu website | tanda belum wajib + batas wajib dipisah eksplisit | [KW]? Belum Wajib, Ini Tandanya |
+| Kanal yang Sudah Jalan | strategi kanal bisnis kecil | kanal penghasil pesanan dinilai dari catatan nyata | [KW], Rawat Kanal yang Sudah Jalan |
+| Situs Nanti, Pelanggan Dulu | prioritas anggaran bisnis | hambatan penjualan mendesak dibahas sebelum situs | [KW]: Situs Nanti, Pelanggan Dulu |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Tidak Perlu Membuat Website: 7 Tanda Cukup Kanal Lain (refresh belum tersentuh, modified 2019-08-15, penulis Aura Rico) | keputusan strategi kanal bisnis/website | Cukup Kanal Lain (ide fresh konteks keputusan kanal; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 53 karakter, keyword tidak perlu membuat website verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Cukup Kanal Lain pemakaian pertama tercatat, belum jenuh.
+
+## Diagnosis downtime website (ide gelombang refresh Website Down, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| dari Luar ke Dalam | diagnosis gangguan situs | urutan jaringan-DNS-server-aplikasi dirinci di isi | [KW]: 7 Langkah dari Luar ke Dalam |
+| Satu Lapis Sekali | pemecahan masalah teknis | satu lapis diperiksa per langkah, tanpa lompat | [KW], Satu Lapis Sekali Periksa |
+| Sebelum Mengubah Apa Pun | diagnosis insiden | pencatatan gejala/kode/jam menjadi langkah awal | [KW]: Catat Dulu Sebelum Mengubah Apa Pun |
+| yang Baru Berubah Dulu | tersangka perubahan terakhir | plugin/tema/update terakhir dinonaktifkan berurutan | [KW]? Periksa yang Baru Berubah Dulu |
+| Pulih, Lalu Dipantau | pemulihan insiden | pemantauan sesudah akses kembali dirinci di isi | [KW]: Pulih, Lalu Dipantau |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Website Down: 7 Langkah Praktis Cek dan Pulihkan Akses (refresh belum tersentuh halaman 2, modified 2024-01-04, penulis Mansur Hafiz) | cara/langkah diagnosis infrastruktur website | Praktis (kelompok B cara/langkah; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 54 karakter, keyword website down verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Praktis pemakaian tercatat gelombang ini, belum jenuh.
+
+## Blogging / novel (ide gelombang refresh Cara Menulis Novel, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| dari Premis ke Draf | cara menulis novel | premis satu kalimat + draf kasar tamat dirinci berurutan di isi | [KW]: 8 Langkah dari Premis ke Draf |
+| Satu Kalimat Janji | perumusan premis novel | premis sebagai janji cerita dibahas eksplisit | [KW] dari Satu Kalimat Janji |
+| Tokoh yang Menginginkan | penciptaan tokoh novel | keinginan kuat + kekurangan tokoh dirinci di isi | [KW]: Tokoh yang Menginginkan Sesuatu |
+| Draf Kasar Dulu | proses menulis novel | penulisan tanpa mengedit + revisi bertahap dibahas | [KW], Draf Kasar Dulu Baru Revisi |
+| Tiga Babak Rapi | struktur novel pemula | struktur pembuka-tengah-akhir dirinci di isi | [KW] dalam Tiga Babak Rapi |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Cara Menulis Novel: 8 Langkah dari Premis ke Draf (refresh belum tersentuh, modified 2021-10-15, penulis Risa Deninta) | cara/blogging penulisan novel | 8 Langkah dari Premis ke Draf (ide fresh konteks novel; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 49 karakter, keyword cara menulis novel verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. dari Premis ke Draf pemakaian pertama tercatat, belum jenuh.
+
+## Blogging / surat izin (ide gelombang refresh Cara Menulis Surat Izin Sakit, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Contoh Siap Kirim | cara + contoh surat resmi | contoh utuh sekolah + kerja siap salin di awal isi | [KW]: Contoh Siap Kirim |
+| Tinggal Ganti Tanggal | templat surat izin | templat lengkap, hanya nama/tanggal diganti | [KW], Tinggal Ganti Tanggal |
+| untuk Sekolah dan Kerja | surat izin dua penerima | kedua contoh dirinci terpisah di isi | [KW] untuk Sekolah dan Kerja |
+| Tanpa Bertele-tele | surat resmi ringkas | alasan satu kalimat dibahas eksplisit | [KW] Tanpa Bertele-tele |
+| Lampiran Dokternya Kapan | surat izin + keterangan dokter | syarat lampiran + aturan upah dirinci | [KW]: Lampiran Dokternya Kapan |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Cara Menulis Surat Izin Sakit: Contoh Siap Kirim (refresh belum tersentuh, modified 2021-10-15, penulis Risa Deninta) | cara/contoh blogging penulisan surat izin | Contoh Siap Kirim (kelompok C contoh/templat Siap Kirim; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 48 karakter, keyword cara menulis surat izin sakit verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Contoh Siap Kirim pemakaian pertama tercatat, belum jenuh.
+
+## Blogging / puisi (ide gelombang refresh Cara Menulis Puisi, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| dari Momen ke Larik | cara menulis puisi | momen konkret + jeda larik dirinci berurutan di isi | [KW]: 7 Langkah dari Momen ke Larik |
+| Satu Benda, Satu Rasa | citraan puisi pemula | benda konkret pengganti kata abstrak dibahas eksplisit | [KW]: Satu Benda, Satu Rasa |
+| Jeda yang Bekerja | pemotongan larik | akhir larik + napas pembaca dirinci di isi | [KW] dengan Jeda yang Bekerja |
+| Rima Belakangan | draf puisi tanpa paksaan bunyi | draf gambar dulu, rima kemudian dibahas | [KW], Rima Belakangan |
+| Dibaca Nyaring Dulu | revisi puisi | baca nyaring + tanda larik tersandung dirinci | [KW]: Dibaca Nyaring Dulu Baru Direvisi |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Cara Menulis Puisi: 7 Langkah dari Momen ke Larik (refresh belum tersentuh, modified 2021-10-15, penulis Risa Deninta) | cara/blogging penulisan puisi | 7 Langkah dari Momen ke Larik (ide fresh konteks puisi; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 49 karakter, keyword cara menulis puisi verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. dari Momen ke Larik pemakaian pertama tercatat, belum jenuh.
+
+## Bus antarkota / rute langsung (ide gelombang perbaikan live Wow Bus Nagoya-Shirakawa-go, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| No-Transfer | rute bus langsung tanpa transit | keberangkatan langsung + durasi persis dirinci di isi; pembanding transit dinyatakan | [KW]: No-Transfer Times & Fares |
+| Book-Ahead | rute kursi reservasi wajib | aturan reservasi + tenggat bayar + kontak dirinci; minimum order dinyatakan apa adanya | [KW]: Book-Ahead Times and Fares |
+| Last-Bus-Back | rute wisata pulang-pergi sehari | jam bus terakhir kembali + tiba dirinci di pembuka/isi | [KW]: Last-Bus-Back Times |
+| Fare-by-Date | tarif bergerak menurut tanggal/tier | rentang tarif + tier + kalender tarif dirinci | [KW]: Fare-by-Date Guide |
+| Seat-Reserved | semua kursi reservasi, tanpa walk-up | aturan kursi + kanal pesan + telepon dirinci | [KW]: Seat-Reserved Times & Fares |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | bus from Nagoya to Shirakawa-go: No-Transfer Times & Fares (perbaikan live Wow Japan) | bus antarkota rute langsung/jadwal/tarif Inggris | No-Transfer (Proven dicabut: jadwal/tarif bersumber operator, bukan metode yang dibuktikan uji/hasil; judul 47→58 karakter, keyword verbatim huruf kecil; Checked tidak dipakai karena batas harian 3x Wow Japan tercapai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. No-Transfer pemakaian pertama tercatat, belum jenuh.
+
+## Komunikasi / laporan wawancara (ide gelombang refresh Cara Menulis Laporan Hasil Wawancara, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Langkah Tertib | cara menulis laporan wawancara | langkah berurutan persiapan sampai verifikasi dirinci di isi | [KW]: 7 Langkah Tertib |
+| Setia pada Kutipan | laporan wawancara berkutipan | kutipan langsung persis + parafrase tanpa geser makna dirinci | [KW], Setia pada Kutipan |
+| dari Rekaman ke Rapi | transkrip wawancara | transkrip, pengelompokan tema, sunting dirinci berurutan | [KW]: dari Rekaman ke Rapi |
+| Tanpa Mengarang Jawaban | etika laporan wawancara | larangan mengarang + pengakuan kekosongan bahan dibahas eksplisit | [KW] Tanpa Mengarang Jawaban |
+| Narasumber Bicara Dulu | wawancara narasumber utama | identitas + kesempatan tanggapan pihak terkait dirinci | [KW]: Narasumber Bicara Dulu |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Cara Menulis Laporan Hasil Wawancara: 7 Langkah Tertib (refresh belum tersentuh, modified 2021-10-12, penulis Endar Julian) | cara/komunikasi laporan hasil wawancara | 7 Langkah Tertib (ide fresh konteks wawancara; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 54 karakter, keyword cara menulis laporan hasil wawancara verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Langkah Tertib pemakaian pertama tercatat, belum jenuh.
+
+## Panduan lingkungan / kerja bakti (ide gelombang refresh Gotong Royong Citizen, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Cara Bersihkan Selokan | panduan kerja bakti lingkungan | langkah survei, alat, pengerukan, dan angkutan dirinci di isi | [KW] Cegah Banjir: Cara Bersihkan Selokan |
+| Selokan Lancar | panduan drainase lingkungan | tanda sumbatan dan pemantauan berkala dirinci di isi | [KW]: Selokan Lancar |
+| Satu Pagi Beres | kerja bakti ruas lingkungan | batas ruas realistis dan pembagian tugas dirinci di isi | [KW], Satu Pagi Beres |
+| Tanpa Tumpuk di Tepi | pembersihan saluran | pengangkutan hasil pengerukan dibahas eksplisit di isi | [KW] Tanpa Tumpuk di Tepi |
+| Jadwal Warga | pemeliharaan lingkungan berkala | jadwal pemeriksaan dan giliran warga dirinci di isi | [KW]: Jadwal Warga |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Gotong Royong Cegah Banjir: Cara Bersihkan Selokan (refresh Citizen sesudah Arti Rungkad, Kopi Luwak dan Seserahan Apa Saja dilewati) | panduan lingkungan/kerja bakti | Cara Bersihkan Selokan (ampuh/terbukti tidak dipakai: tidak relevan untuk panduan cara dan jenuh sejak 14 Des 2026; judul 50 karakter, keyword gotong royong verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Cara Bersihkan Selokan pemakaian pertama tercatat konteks panduan lingkungan, belum jenuh.
+
+## Demografi / statistik media sosial (ide gelombang refresh Pemecahan Demografi Pengguna Media Sosial, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| dalam Angka | demografi/statistik pengguna | angka kunci diringkas di pembuka + dibuktikan tabel per usia/platform | [KW]: 180 Juta dalam Angka |
+| Siapa Mayoritasnya | komposisi gender/usia audiens | pangsa mayoritas + pembandingnya tertulis bersumber di isi | [KW], Siapa Mayoritasnya? |
+| per Platform | demografi lintas platform | jangkauan + gender tiap platform dirinci tabel | [KW] per Platform |
+| Identitas, Bukan Individu | tafsir data identitas pengguna | caveat akun ganda/bukan manusia dibahas eksplisit | [KW]: Identitas, Bukan Individu |
+| Audiens Dewasanya | demografi usia 18+ | pangsa populasi dewasa terjangkau tertulis bersumber | [KW], Audiens Dewasanya Seberapa? |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Demografi Pengguna Media Sosial: 180 Juta dalam Angka (refresh belum tersentuh halaman 2, modified 2024-01-09, penulis Ryen Meikendi) | demografi/statistik media sosial Indonesia | 180 Juta dalam Angka (kelompok I statistik/data dalam Angka; ampuh/terbukti tidak dipakai, terlarang untuk statistik dan jenuh sejak 14 Des 2026; judul 53 karakter, keyword demografi pengguna media sosial verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. dalam Angka pemakaian tercatat konteks demografi, belum jenuh.
+
+## Plugin SEO / setting wizard (ide gelombang refresh Cara Setting Rank Math SEO, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Runtut Sekali Jalan | setting plugin berurutan | langkah cadangan sampai uji akhir dirinci berurutan di isi | [KW]: 8 Langkah Runtut Sekali Jalan |
+| Impor Dulu, Baru Utak-atik | migrasi plugin SEO | impor data lama + verifikasi sebelum ubah templat dirinci | [KW]: Impor Dulu, Baru Utak-atik |
+| Wizard sampai Sitemap | setting plugin SEO WordPress | wizard, identitas, sitemap, kirim Search Console dirinci | [KW] dari Wizard sampai Sitemap |
+| Modul Secukupnya | plugin modular | modul wajib vs opsional dipisah eksplisit di isi | [KW], Modul Secukupnya Saja |
+| Uji Satu Artikel Dulu | setting berdampak situs | uji satu artikel sebelum templat menyentuh semua dirinci | [KW]: Uji Satu Artikel Dulu |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Cara Setting Rank Math SEO: 8 Langkah Runtut Sekali Jalan (refresh belum tersentuh halaman 2, modified 2024-01-04, penulis Dedi Ariko) | cara/langkah setting plugin SEO WordPress | Runtut Sekali Jalan (kelompok B cara/langkah; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 57 karakter, keyword cara setting rank math seo verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Runtut Sekali Jalan pemakaian pertama tercatat konteks setting plugin SEO, belum jenuh.
+
+## Definisi iklan display / jaringan iklan (ide gelombang refresh Google Display Network, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Bukan Hasil Pencarian | definisi jaringan iklan display | beda display vs pencarian dirinci tabel di isi | Apa Itu [KW]? Bukan Hasil Pencarian |
+| Iklan yang Mengikuti Pembaca | definisi remarketing/display | remarketing + contoh keseharian dibahas eksplisit | Apa Itu [KW]? Iklan yang Mengikuti Pembaca |
+| Orang atau Konteksnya | definisi penargetan display | sasaran orang vs konteks halaman dipisah di isi | Apa Itu [KW]? Orang atau Konteksnya |
+| Jaringan Tempat Banner Tampil | definisi jaringan penerbit | tempat tampil + peran penerbit dirinci | Apa Itu [KW]? Jaringan Tempat Banner Tampil |
+| Sebelum Orang Mencari | definisi display untuk kesadaran merek | peran sebelum pencarian + batas klik dibahas jujur | Apa Itu [KW]? Sebelum Orang Mencari |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Apa Itu Google Display Network? Bukan Hasil Pencarian (refresh belum tersentuh halaman 2, modified 2024-01-18, penulis Franky Adinegoro) | definisi jaringan iklan display | Bukan Hasil Pencarian (ide fresh konteks display; ampuh/terbukti tidak dipakai, terlarang untuk definisi dan jenuh sejak 14 Des 2026; judul 53 karakter, keyword Google Display Network verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Bukan Hasil Pencarian pemakaian pertama tercatat, belum jenuh.
+
+## Belanja daring aman / anti-penipuan (ide koreksi Tips Belanja Online, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Aman Agar Tidak Tertipu | cara belanja daring | langkah periksa toko–bayar resmi–lapor dirinci berurutan di isi | [KW] Aman Agar Tidak Tertipu |
+| Berhenti Sebelum Transfer | tanda bahaya transaksi | tanda berhenti + cek rekening dirinci di isi | [KW]: Berhenti Sebelum Transfer |
+| Periksa Toko Dulu | verifikasi penjual | identitas/ulasan/harga pasaran diperiksa di isi | [KW], Periksa Toko Dulu |
+| Tetap di Aplikasi Resmi | kanal pembayaran | risiko pindah obrolan + dana ditahan platform dirinci | [KW] Tetap di Aplikasi Resmi |
+| Simpan Bukti, Siap Lapor | pascatransaksi/tertipu | arsip bukti + jalur bank/IASC/CekRekening dirinci | [KW]: Simpan Bukti, Siap Lapor |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 12 Tips Belanja Online Aman Agar Tidak Tertipu (koreksi re-gate1 refresh Garuda Citizen, judul tidak berubah) | cara/langkah belanja daring aman anti-penipuan | Aman Agar Tidak Tertipu (angka 12 sesuai 12 H3; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 46 karakter, keyword tips belanja online verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Aman Agar Tidak Tertipu pemakaian tercatat koreksi ini, belum jenuh.
+
+## Daftar kode status / referensi teknis (ide gelombang refresh HTTP Status Code, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Arti + Tindakan | daftar kode status | tiap butir daftar diberi arti + tindakan pertama di tabel awal | [KW]: Daftar 5 Kelas, Arti + Tindakan |
+| Baca Angka Pertamanya | referensi kelas kode | pengelompokan kelas dari digit pertama dirinci di isi | [KW], Baca Angka Pertamanya |
+| Siapa yang Bertindak | diagnosis kode error | penanggung jawab tiap kelas dipisah eksplisit di isi | [KW]: Siapa yang Bertindak? |
+| Tabel Sekali Lihat | daftar kode tersering | tabel kode+arti+tindakan di seksi awal | [KW] dalam Tabel Sekali Lihat |
+| Kode Tersering Saja | daftar ringkas kode | hanya kode tersering yang dirinci, sisanya kelasnya | [KW]: Kode Tersering Saja |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | HTTP Status Code: Daftar 5 Kelas, Arti + Tindakan (refresh belum tersentuh halaman 2, modified 2024-01-23, penulis Mansur Hafiz) | daftar/referensi teknis kode status protokol | Arti + Tindakan (kelompok E daftar; ampuh/terbukti tidak dipakai, terlarang untuk daftar dan jenuh sejak 14 Des 2026; judul 49 karakter, keyword HTTP Status Code verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Arti + Tindakan pemakaian pertama tercatat, belum jenuh.
+
+## Perbandingan harga pass / break-even Inggris (ide gelombang perbaikan live Wow JR Pass, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Priced Routes, Break-Even Verdict | perbandingan harga pass vs satuan per rute | tiap rute dihargai leg-by-leg + ambang break-even eksplisit di isi | [KW]: 5 Priced Routes, Break-Even Verdict |
+| Singles or Pass | keputusan beli pass vs tiket satuan | total satuan pembanding dirinci per rute | [KW]: Singles or Pass |
+| Route-by-Route Maths | hitungan per rute | komponen leg + total tiap rute ditampilkan | [KW]: Route-by-Route Maths |
+| Past the Break-Even Line | ambang harga penentu | angka ambang + rute yang melewatinya dinyatakan | [KW]: Past the Break-Even Line |
+| When It Pays, When It Doesn't | verdict dua arah | rute menang dan kalah sama-sama dihargai | [KW]: When It Pays, When It Doesn't |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | jr pass worth it 2026: 5 Priced Routes, Break-Even Verdict (perbaikan live Wow Japan) | perbandingan harga pass/break-even Inggris | Priced Routes, Break-Even Verdict (Proven dicabut sendiri dari judul/H1: perbandingan harga bersumber operator, bukan metode yang dibuktikan uji/hasil; judul 58 karakter, keyword verbatim huruf kecil; panel SEO title/meta masih nilai lama, terbuka untuk induk) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Priced Routes, Break-Even Verdict pemakaian pertama tercatat, belum jenuh.
+
+## Akun iklan / pembatalan (ide gelombang refresh Cara Menghapus Akun Google Ads, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Cek Saldo Dulu | cara membatalkan akun iklan | saldo + penagihan diperiksa sebelum tombol batal dirinci di isi | [KW]: 5 Langkah Cek Saldo Dulu |
+| Jeda Dulu atau Batalkan | cara memilih berhenti iklan | beda jeda kampanye vs batal akun dirinci tabel di isi | [KW]: Jeda Dulu atau Batalkan |
+| sampai Dana Kembali | cara batal + pengembalian dana | rentang pengembalian dana bersumber dirinci di isi | [KW] sampai Dana Kembali |
+| Tanpa Salah Akun | cara teknis akun pengelola | cek ID pelanggan sebelum batal dirinci di isi | [KW] Tanpa Salah Akun |
+| Bisa Dihidupkan Lagi | cara batal yang reversibel | reaktivasi + batas aksesnya dirinci di isi | [KW], Bisa Dihidupkan Lagi |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Cara Menghapus Akun Google Ads: 5 Langkah Cek Saldo Dulu (refresh belum tersentuh halaman 2, modified 2024-03-29, penulis Franky Adinegoro) | cara/membatalkan akun iklan Google Ads | Cek Saldo Dulu (ide fresh konteks pembatalan akun; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 56 karakter, keyword cara menghapus akun google ads verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Cek Saldo Dulu pemakaian pertama tercatat, belum jenuh.
+
+## Kesehatan / makanan berlemak (ide gelombang koreksi Tips Makanan Berlemak, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tanpa Pantang Total | tips makanan berlemak | strategi porsi/frekuensi, bukan larangan total, dirinci di isi | [KW] Tanpa Pantang Total |
+| Porsi Kecil, Rasa Tetap | tukar-menukar masakan | contoh tukar-menukar hidangan dirinci di isi | [KW]: Porsi Kecil, Rasa Tetap |
+| dari Meja ke Rak Belanja | tips bertahap | urutan meja makan-dapur-label gizi dirinci di isi | [KW] dari Meja ke Rak Belanja |
+| Baca Labelnya Dulu | label gizi kemasan | takaran saji + lemak jenuh/trans dibahas eksplisit | [KW], Baca Labelnya Dulu |
+| Gorengan Sesekali Saja | frekuensi gorengan | jarak antarhidangan berlemak dirinci, tanpa janji penetral | [KW]: Gorengan Sesekali Saja |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 10 Tips Sehat Menikmati Makanan Berlemak (koreksi re-gate 1 Garuda Citizen, judul tidak berubah) | cara/langkah kesehatan makanan berlemak | 10 Tips Sehat (angka terbukti sepuluh H3 tips; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 40 karakter, keyword makanan berlemak verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. 10 Tips Sehat pemakaian tercatat, belum jenuh.
+
+## Cara kriya membatik / nglorod (ide koreksi Penghilangan Lilin Membatik, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang benar | cara/langkah kriya | urutan lengkap bersumber + kesalahan umum dirinci di isi | [KW]: cara nglorod yang benar |
+| Sampai Malam Luruh | cara pelorodan batik | tanda selesai luruh + bilas-jemur dirinci di isi | [KW] sampai Malam Luruh |
+| Tanpa Merusak Warna | cara nglorod pewarna alami/sutra | batas suhu/takaran per kain-pewarna dirinci di isi | [KW] Tanpa Merusak Warna |
+| Urutan Lengkapnya | cara proses membatik utuh | tahap nyungging s.d. nglorod akhir berurutan di isi | [KW]: Urutan Lengkapnya |
+| Beda Nembok-Ngerok | perbandingan istilah kriya | tiga istilah dipisah tegas di isi | [KW], Beda Nembok-Ngerok |
+| Aman untuk Sutra | cara bahan peka alkali | suhu/takaran sutra bersumber dirinci di isi | [KW] Aman untuk Sutra |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Penghilangan lilin dalam membatik: cara nglorod yang benar (koreksi re-gate1 refresh Garuda Citizen, judul tidak berubah) | cara/langkah kriya tekstil nglorod | yang benar (urutan nglorod lengkap + kesalahan umum bersumber di isi; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 58 karakter, keyword penghilangan lilin dalam membatik verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. yang benar pemakaian tercatat koreksi ini, belum jenuh.
+
+## Prediksi klik / status Quality Score (ide gelombang refresh Expected Click Through Rate, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Cara Menaikkannya | definisi metrik + langkah perbaikan | langkah menaikkan status dirinci di isi | Apa Itu [KW]? 5 Cara Menaikkannya |
+| Baca Statusnya Dulu | diagnosis label metrik | arti tiap label dirinci tabel di isi | Apa Itu [KW]? Baca Statusnya Dulu |
+| Bukan Persen, Melainkan Label | metrik berlabel status | beda label vs persen dijelaskan di pembuka | [KW]: Bukan Persen, Melainkan Label |
+| yang Dibersihkan dari Posisi | metrik ternormalisasi posisi | normalisasi posisi dibuktikan sumber primer | [KW] yang Dibersihkan dari Posisi |
+| Below Average Saja Dulu | prioritas perbaikan iklan | urutan prioritas status dirinci di isi | [KW]: Below Average Saja Dulu |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Apa Itu Expected Click Through Rate? 5 Cara Menaikkannya (refresh belum tersentuh halaman 2, modified 2024-03-29, penulis Franky Adinegoro) | definisi metrik iklan berbayar + cara menaikkan status | Cara Menaikkannya (ide fresh konteks prediksi klik; ampuh/terbukti tidak dipakai, terlarang untuk definisi dan jenuh sejak 14 Des 2026; judul 56 karakter, keyword expected click through rate verbatim, angka 5 = lima cara isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Cara Menaikkannya pemakaian pertama tercatat, belum jenuh.
+
+## Klasifikasi seni rupa / batik pakaian (ide gelombang koreksi Batik Pakaian Seni Rupa, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Seni Rupa Terapan | klasifikasi fungsi karya | fungsi pakai + beda murni dibuktikan isi | [KW]: Seni Rupa Terapan |
+| Dua Sumbu Jawabannya | klasifikasi fungsi + wujud | dua sumbu dirinci tabel di isi | [KW]: Dua Sumbu Jawabannya |
+| Motif 2D, Busana 3D | dwimatra motif vs trimatra pakaian | beda bidang motif dan volume busana dirinci | [KW]: Motif 2D, Busana 3D |
+| Bukan Seni Murni | pembeda murni vs terapan | kriteria tujuan karya dibahas eksplisit | [KW], Bukan Seni Murni |
+| Printing Bukan Batik | definisi teknik batik | perintang malam vs cetak dirinci bersumber | [KW]: Printing Bukan Batik |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Batik yang Dibuat pada Pakaian: Seni Rupa Terapan (koreksi re-gate1 refresh Garuda Citizen, judul tidak berubah) | klasifikasi/definisi seni rupa batik pakaian | Seni Rupa Terapan (sufiks jawaban klasifikasi; ampuh/terbukti tidak dipakai, terlarang untuk klasifikasi/definisi dan jenuh sejak 14 Des 2026; judul 49 karakter, keyword batik yang dibuat pada pakaian verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Seni Rupa Terapan pemakaian tercatat koreksi ini, belum jenuh.
+
+## Kontak dukungan iklan / nomor resmi (ide gelombang refresh Cara Menghubungi Google Ads Indonesia, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| 3 Jalur Resmi | cara menghubungi dukungan platform | tiga jalur beda tujuan dirinci tabel di isi | [KW]: 3 Jalur Resmi |
+| Nomor Resmi, Bukan Nomor Blog | kontak dukungan rawan nomor lama | nomor resmi vs nomor beredar dibedakan eksplisit di isi | [KW]: Nomor Resmi, Bukan Nomor Blog |
+| Siapkan ID Dulu | cara menelepon dukungan akun | ID pelanggan + verifikasi dirinci sebelum langkah telepon | [KW]: Siapkan ID Dulu |
+| Beda Nomor, Beda Tujuan | kontak dengan banyak nomor resmi | tiap nomor dipetakan ke tujuannya di tabel | [KW], Beda Nomor Beda Tujuan |
+| Jam Layanannya Sekalian | kontak dukungan berjam terbatas | jam + hari + bahasa layanan dirinci di pembuka | [KW] + Jam Layanannya |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Cara Menghubungi Google Ads Indonesia: 3 Jalur Resmi (refresh belum tersentuh halaman 2, modified 2024-03-29, penulis Franky Adinegoro) | cara/kontak dukungan Google Ads Indonesia | 3 Jalur Resmi (ide fresh konteks kontak dukungan; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 52 karakter, keyword Cara Menghubungi Google Ads Indonesia verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. 3 Jalur Resmi pemakaian pertama tercatat, belum jenuh.
+
+## Pembayaran iklan / alat bayar (ide gelombang refresh Metode Pembayaran Google Ads, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Sesuai Setelan Akun | daftar alat bayar terikat setelan/mata uang | tiap alat dirinci syarat setelan + mata uangnya di tabel isi | 4 [KW] Sesuai Setelan Akun |
+| Isi Dulu atau Ditagih Nanti | beda prabayar vs pascabayar | dua waktu bayar dibandingkan eksplisit di isi | [KW]: Isi Dulu atau Ditagih Nanti |
+| Tambah Dulu, Hapus Kemudian | cara mengganti alat bayar | urutan tambah-jadikan utama-hapus dirinci di isi | Cara Ganti [KW]: Tambah Dulu, Hapus Kemudian |
+| yang Tampil di Akun Anda | ketersediaan metode per negara | batas daftar mengikat di akun dinyatakan jujur di isi | [KW] yang Tampil di Akun Anda |
+| Terikat Mata Uangnya | alat bayar spesifik mata uang | syarat mata uang tiap alat dibuktikan sumber primer | [KW] Terikat Mata Uangnya |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 4 Metode Pembayaran Google Ads Sesuai Setelan Akun (refresh belum tersentuh halaman 2, modified 2024-03-29, penulis Franky Adinegoro) | daftar alat bayar iklan berbayar Indonesia + beda setelan | Sesuai Setelan Akun (ide fresh konteks pembayaran iklan; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 50 karakter, keyword metode pembayaran google ads verbatim, angka 4 = empat alat isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Sesuai Setelan Akun pemakaian pertama tercatat, belum jenuh.
+
+## Anggaran iklan harian (ide gelombang refresh Cara Mengubah Anggaran Harian Google Ads, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| 5 Langkah Aman | cara mengubah anggaran kampanye | jalur menu persis + jebakan batas nilai tertinggi dirinci di isi | [KW]: 5 Langkah Aman |
+| Cek Kolom Budget | cara edit anggaran di daftar kampanye | ikon pensil kolom Budget menjadi langkah eksplisit isi | [KW]: Cek Kolom Budget |
+| Rata-rata Bukan Batas | beda anggaran rata-rata vs batas belanja | tabel 1x/2x/30,4x dirinci di isi | [KW], Rata-rata Bukan Batas |
+| Bagi 30,4 Dulu | target bulanan ke harian | hitungan pembagi + contoh rupiah dirinci di isi | [KW]: Bagi 30,4 Dulu |
+| Nilai Tertinggi Hari Ini | dampak ubah anggaran hari yang sama | aturan batas hari perubahan dirinci bersumber di isi | [KW] dan Nilai Tertinggi Hari Ini |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Cara Mengubah Anggaran Harian Google Ads: 5 Langkah Aman (refresh belum tersentuh halaman 2, modified 2024-03-29, penulis Franky Adinegoro) | cara mengubah anggaran iklan berbayar + jebakan batas belanja | 5 Langkah Aman (Aman kelompok B cara/langkah; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 56 karakter, keyword cara mengubah anggaran harian google ads verbatim, angka 5 = lima langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. 5 Langkah Aman pemakaian tercatat konteks anggaran harian, belum jenuh.
+
+## Perbandingan generasi (ide koreksi Perbedaan Gen Z dan Milenial, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tahun Lahir & Ciri-Cirinya | perbandingan generasi | rentang tahun + ciri kecenderungan dirinci tabel di pembuka | [KW]: Tahun Lahir & Ciri-Cirinya |
+| Beda Titik Berangkat | perbandingan generasi/teknologi | pengalaman tumbuh berbeda dibuktikan data di isi | [KW]: Beda Titik Berangkat |
+| Bukan Soal Siapa Unggul | perbandingan dua kelompok | vonis anti-stereotip + kesamaan dibahas eksplisit | [KW], Bukan Soal Siapa Unggul |
+| Dua Generasi, Satu Ruang Digital | demografi + internet | data penduduk dan pengguna internet Indonesia di isi | [KW]: Dua Generasi, Satu Ruang Digital |
+| Label Bukan Vonis | label generasi/stereotip | peringatan batas generasi + cara membaca label di isi | [KW]: Label Bukan Vonis |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Perbedaan Gen Z dan Milenial: Tahun Lahir & Ciri-Cirinya (koreksi re-gate1 refresh Citizen, live belum diubah) | perbandingan generasi | Tahun Lahir & Ciri-Cirinya (konteks perbandingan; ampuh/terbukti tidak dipakai, terlarang untuk perbandingan dan jenuh sejak 14 Des 2026; judul 56 karakter, keyword perbedaan gen z dan milenial verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Tahun Lahir & Ciri-Cirinya pemakaian tercatat konteks perbandingan generasi, belum jenuh.
+
+## Skor Kualitas keseluruhan / diagnosis komponen (ide gelombang refresh Cara Mengoptimasi Skor Kualitas, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| dari Komponennya | cara menaikkan skor keseluruhan | tiga komponen + tempat perbaikan dirinci tabel/H3 di isi | 7 Cara [KW] dari Komponennya |
+| Diagnosis, Bukan Target | skor diagnostik bukan KPI | beda diagnosis vs target/lelang dibuktikan sumber primer | [KW]: Diagnosis, Bukan Target |
+| Below Average yang Mahal | prioritas perbaikan iklan | urutan status + biaya/tayangan dirinci di isi | [KW]: Below Average yang Mahal Dulu |
+| Tiga Tuas Perbaikannya | optimasi tiga komponen | tiga tuas (iklan, grup, halaman) dirinci di isi | [KW]: Tiga Tuas Perbaikannya |
+| Tanpa Kejar Angka Sepuluh | skor skala 1-10 bukan target | kualifikasi bukan KPI/masukan lelang eksplisit di isi | Cara [KW] Tanpa Kejar Angka Sepuluh |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 7 Cara Mengoptimasi Skor Kualitas dari Komponennya (refresh belum tersentuh halaman 2, modified 2024-03-29, penulis Franky Adinegoro) | cara/menaikkan Skor Kualitas keseluruhan Google Ads | dari Komponennya (ide fresh konteks diagnosis komponen; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 50 karakter, keyword cara mengoptimasi skor kualitas verbatim, angka 7 = tujuh langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. dari Komponennya pemakaian pertama tercatat, belum jenuh.
+
+## Pangsa tayangan hilang / Search Lost IS (ide gelombang refresh Search Lost IS, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| 2 Penyebab Tayangan Hilang | definisi metrik dua kolom hilang | dua penyebab Rank vs Budget dirinci tabel di isi | Apa Itu [KW]? 2 Penyebab Tayangan Hilang |
+| Kalah Lelang atau Anggaran Habis | diagnosis pangsa tayangan hilang | beda kalah lelang vs uang habis dipisah eksplisit di isi | [KW]: Kalah Lelang atau Anggaran Habis? |
+| Baca Budget Dulu | urutan membaca kolom metrik | urutan Budget kampanye sebelum Rank dirinci di isi | [KW], Baca Budget Dulu Baru Rank |
+| Persen yang Tidak Tayang | definisi metrik persen hilang | arti persen waktu tidak tampil dijelaskan di pembuka | Apa Itu [KW]? Persen yang Tidak Tayang |
+| Kolom Kosong Bukan Nol | jebakan data metrik kosong | sebab kolom Rank kosong dibuktikan sumber primer | [KW]: Kolom Kosong Bukan Nol |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Apa Itu Search Lost IS? 2 Penyebab Tayangan Hilang (refresh belum tersentuh halaman 2, modified 2024-03-29, penulis Franky Adinegoro) | definisi metrik pangsa tayangan hilang Google Ads | 2 Penyebab Tayangan Hilang (ide fresh konteks pangsa tayangan hilang; ampuh/terbukti tidak dipakai, terlarang untuk definisi dan jenuh sejak 14 Des 2026; judul 50 karakter, keyword search lost is verbatim, angka 2 = dua penyebab isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. 2 Penyebab Tayangan Hilang pemakaian pertama tercatat, belum jenuh.
+
+## Topik blog / pilihan niche (ide gelombang refresh Topik Blog Paling Banyak Dikunjungi, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Sudut Awalnya | daftar topik blog + artikel pertama | sudut artikel pertama tiap topik dirinci tabel di isi | 20 [KW]: Sudut Awalnya |
+| Tanpa Peringkat Karangan | daftar topik rawan klaim kunjungan | ketiadaan peringkat resmi dinyatakan + dasar sumber disebut | [KW] Tanpa Peringkat Karangan |
+| dari Tujuan Aksesnya | daftar topik berdasar data tujuan internet | data tujuan akses bersumber dirinci di pembuka | [KW] dari Tujuan Aksesnya |
+| yang Anda Jalani Sendiri | memilih niche blog pemula | pengalaman pribadi sebagai kriteria dirinci di isi | [KW] yang Anda Jalani Sendiri |
+| Sepuluh Artikel Uji | validasi pilihan topik blog | uji sepuluh artikel satu topik dirinci di isi | [KW]: Sepuluh Artikel Uji |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 20 Topik Blog yang Paling Banyak Dikunjungi: Sudut Awalnya (refresh belum tersentuh halaman 2, modified 2024-05-26, penulis Risa Deninta) | daftar topik blog/blogging + sudut artikel pertama | Sudut Awalnya (ide fresh konteks topik blog; ampuh/terbukti tidak dipakai, terlarang untuk daftar dan jenuh sejak 14 Des 2026; judul 58 karakter, keyword topik blog yang paling banyak dikunjungi verbatim, angka 20 = dua puluh topik isi, peringkat kunjungan tidak dikarang, dasar BPS 2024) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Sudut Awalnya pemakaian pertama tercatat, belum jenuh.
+
+## Thumbnail video / sampul YouTube (ide gelombang refresh Thumbnail YouTube, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Jelas di Layar Kecil | tips thumbnail video | keterbacaan tampilan kecil dirinci tips isi | 7 Tips [KW] yang Jelas di Layar Kecil |
+| Satu Janji, Teks Singkat | desain sampul video | satu pesan + batas kata teks dirinci isi | [KW]: Satu Janji, Teks Singkat |
+| Bukan Angka Lama Lagi | spesifikasi platform berubah | spesifikasi resmi baru vs lama dibuktikan sumber primer | [KW], Bukan Angka Lama Lagi |
+| Jauhi Sudut Durasi | komposisi sampul video | area label durasi + margin aman dirinci isi | [KW]: Jauhi Sudut Durasi |
+| Uji Variannya Sekalian | thumbnail + uji A/B | batas varian + pemenang waktu tonton bersumber primer | [KW], Uji Variannya Sekalian |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 7 Tips Thumbnail YouTube yang Jelas di Layar Kecil (refresh belum tersentuh halaman 2, modified 2024-08-11, penulis Ryen Meikendi) | tips thumbnail/sampul video YouTube | yang Jelas di Layar Kecil (ide fresh konteks thumbnail video; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026, klaim menghipnotis judul lama dibuang; judul 50 karakter, keyword thumbnail youtube verbatim, angka 7 = tujuh tips isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. yang Jelas di Layar Kecil pemakaian pertama tercatat, belum jenuh.
+
+## Halaman profil / About Us (ide gelombang refresh Konten About Us, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Siap Pakai | cara membuat halaman profil + struktur siap isi | kerangka/contoh struktur benar-benar siap diisi di pembuka | [KW]: 9 Cara Membuatnya Siap Pakai |
+| yang Menjawab Siapa Anda | halaman profil/identitas | isi menjawab identitas + penanggung jawab | [KW] yang Menjawab Siapa Anda |
+| Bukti, Bukan Slogan | profil kepercayaan | bukti nyata menggantikan klaim sifat di isi | [KW]: Bukti, Bukan Slogan |
+| Tinggal Ganti Kurungnya | templat struktur profil | contoh bertanda kurung siap isi tersedia | Struktur [KW] Tinggal Ganti Kurungnya |
+| Satu Ajakan Jelas | penutup halaman profil | satu ajakan penutup dibahas, bukan banyak pilihan | [KW] dengan Satu Ajakan Jelas |
+| yang Tidak Basi | pemeliharaan halaman profil | jadwal pembaruan + cek berkala dibahas | [KW] yang Tidak Basi |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Konten About Us: 9 Cara Membuatnya Siap Pakai (refresh Garuda) | cara membuat halaman profil + struktur siap isi | Siap Pakai (bank kelompok contoh/templat; ampuh/terbukti tidak dipakai, jenuh) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Siap Pakai pemakaian tercatat gelombang ini, belum jenuh.
+
+## Layanan kesehatan lokal / jadwal poli (ide gelombang refresh Poli Kulit dan Kelamin RSUD Curup, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Jadwal + BPJS | panduan layanan poli rumah sakit daerah | hari layanan terumumkan + alur FKTP-rujukan dirinci di isi, jam belum terverifikasi dinyatakan jujur | [KW]: Jadwal + BPJS |
+| Hari Buka dan Cara Daftar | layanan lokal terjadwal | hari buka/tutup + langkah daftar dirinci sebelum H2 kedua | [KW]: Hari Buka dan Cara Daftar |
+| Syarat Rujukan Sekali Lihat | layanan BPJS spesialis | dokumen + alur rujukan dalam tabel pembuka | [KW]: Syarat Rujukan Sekali Lihat |
+| Keluhan yang Ditangani | poli spesialis daerah | daftar keluhan bersumber pengumuman resmi dirinci per kelompok | [KW]: Keluhan yang Ditangani |
+| Konfirmasi sebelum Berangkat | jadwal layanan mudah berubah | hal belum terverifikasi dinyatakan eksplisit, bukan dikarang | [KW], Konfirmasi sebelum Berangkat |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Poli Kulit dan Kelamin RSUD Curup: Jadwal + BPJS (refresh evergreen pool sesudah Gotong Royong, Garuda Citizen) | layanan kesehatan lokal/jadwal poli | Jadwal + BPJS (hari layanan Senin Rabu Kamis Sabtu + alur BPJS FKTP-rujukan terbukti di isi; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026 dan tidak relevan untuk panduan layanan; judul 48 karakter, keyword poli kulit dan kelamin rsud curup verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Jadwal + BPJS pemakaian pertama tercatat, belum jenuh.
+
+## Konten video / YouTube (ide gelombang refresh Cara Buat Konten YouTube, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| 2 Aplikasi Edit Pilihan | cara buat konten + pilihan alat edit | dua aplikasi dibahas kriteria + batas jujur, tanpa peringkat karangan | 8 [KW] + 2 Aplikasi Edit Pilihan |
+| dari Ide sampai Unggah | alur produksi video utuh | langkah ide-naskah-rekam-edit-unggah dirinci isi | 8 Cara [KW] dari Ide sampai Unggah |
+| Janji Judul Dibayar di Pembuka | retensi pembuka video | kontrak judul + pembuka dirinci isi | [KW]: Janji Judul Dibayar di Pembuka |
+| Rekam per Bagian | produksi video pemula | klip per poin + ulang bagian dirinci isi | [KW], Rekam per Bagian |
+| Cepat di Ponsel, Terkendali di Desktop | pilihan aplikasi edit beda kebutuhan | dua kebutuhan + dua alat dibandingkan kriteria di isi | [KW]: Cepat di Ponsel, Terkendali di Desktop |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 8 Cara Buat Konten YouTube + 2 Aplikasi Edit Pilihan (refresh belum tersentuh halaman 2, modified 2024-08-23, penulis Ryen Meikendi) | cara/konten video YouTube + pilihan aplikasi edit | 2 Aplikasi Edit Pilihan (ide fresh konteks konten video; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026, klaim terbaik judul lama dibuang tanpa peringkat karangan; judul 52 karakter, keyword cara buat konten youtube verbatim, angka 8 = delapan langkah isi dan 2 = dua aplikasi isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. 2 Aplikasi Edit Pilihan pemakaian pertama tercatat, belum jenuh.
+
+## Ebook / template kerangka (ide gelombang refresh Cara Membuat Ebook, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Template Gratis Siap Salin | cara + kerangka tertulis di artikel | template lengkap tertulis di badan, gratis tanpa unduhan tersembunyi | 5 Cara [KW] + Template Gratis Siap Salin |
+| dari Outline sampai ePub | cara membuat ebook utuh | outline, naskah, ekspor PDF/ePub dirinci | Cara [KW] dari Outline sampai ePub |
+| Satu Janji, Lima Langkah | cara ebook pemula | janji pembaca + lima langkah dienumerasi | [KW]: Satu Janji, Lima Langkah |
+| Sampul Terbaca Seukuran Perangko | sampul ebook | uji keterbacaan gambar kecil dibahas | Cara [KW], Sampul Terbaca Seukuran Perangko |
+| Bab demi Bab sampai Jadi | penulisan naskah ebook | urutan penulisan per bab tertulis | Cara [KW] Bab demi Bab sampai Jadi |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 5 Cara Membuat Ebook + Template Gratis Siap Salin (refresh Garuda Website) | cara/langkah + template kerangka | Template Gratis Siap Salin (kerangka delapan bagian tertulis di H2 pertama, gratis tanpa janji unduhan; ampuh/terbukti tidak dipakai, jenuh) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Template Gratis Siap Salin pemakaian pertama tercatat, belum jenuh.
