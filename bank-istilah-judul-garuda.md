@@ -502,3 +502,123 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari
 Log pemakaian tambahan:
 | 14 Des 2026 | Apa Itu Google Analytics? Fungsi, Contoh, Cara Kerja (koreksi r8) | definisi payung alat analitik | Fungsi, Contoh, Cara Kerja (Terbaik dicabut karena tujuh angka rumusan panduan tanpa kriteria pembanding, ampuh/terbukti tidak dipakai) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
+
+## Public relation / humas (ide gelombang refresh Citizen, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tugas, Contoh, Keahlian | definisi profesi humas | ketiganya dirinci di isi | Apa Itu [KW]? Tugas, Contoh, Keahlian |
+| Bukan Sekadar Publisitas | definisi humas strategis | fungsi mendengar/nasihat dibahas | Apa Itu [KW]? Bukan Sekadar Publisitas |
+| Saat Krisis Datang | komunikasi krisis | langkah krisis tertulis di isi | [KW] Saat Krisis Datang |
+| yang Dipercaya Publik | reputasi/kepercayaan | etika dan konsistensi dibahas | [KW] yang Dipercaya Publik |
+| Tanpa Membeli Ruang Tayang | beda humas vs iklan | perbandingan kendali pesan ada | [KW] Tanpa Membeli Ruang Tayang |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Apa Itu Public Relation? Tugas, Contoh, Keahlian (refresh Citizen) | definisi profesi humas | Tugas, Contoh, Keahlian (ampuh/terbukti tidak dipakai, jenuh dan terlarang untuk definisi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
+
+## Analitik lanjutan + definisi budaya (ide gelombang koreksi r8 Analytics2/Geisha, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| dari Tag ke Laporan Pertama | cara memasang alat analitik | urutan pasang tag sampai uji laporan pertama tertulis | [KW]: dari Tag ke Laporan Pertama |
+| Angka yang Menuntut Tindakan | daftar metrik/rekomendasi | tiap angka dikaitkan keputusan/tindakan di isi | [KW]: 5 Angka yang Menuntut Tindakan |
+| Sebelum Mengganti Kanal | cek traffic/diagnosis kanal | perbandingan kanal sebelum keputusan ganti dibahas | [KW] Sebelum Mengganti Kanal |
+| Pengunjung Bukan Pembeli | membaca jumlah pengunjung | beda kunjungan vs transaksi dijelaskan jujur | [KW]: Pengunjung Bukan Pembeli |
+| Sejarah, Peran, Etiketnya | definisi budaya/profesi tradisional | ketiganya dirinci, bukan sekadar definisi | Apa Itu [KW]? Sejarah, Peran, Etiketnya |
+| Istilah yang Sering Tertukar | definisi budaya dengan istilah mirip | istilah pembeda dirinci satu per satu | Apa Itu [KW]? Istilah yang Sering Tertukar |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Cara Memasang Google Analytics di Website: 6 Langkah Runtut (koreksi r8, folder regate9) | cara/langkah pasang analitik | Runtut (Jitu dicabut, ampuh/terbukti tidak dipakai) |
+| 14 Des 2026 | Cara Melihat Jumlah Pengunjung Website Tanpa Hafal Menu (koreksi r8) | cara membaca analitik pemula | Tanpa Hafal Menu (Terbaik dicabut) |
+| 14 Des 2026 | Cara Cek Traffic Website: 5 Langkah Tuntas (koreksi r8) | cara/langkah cek traffic | Tuntas (Terbaik & Akurat dicabut; Runtut diganti koordinator karena batas bank) |
+| 14 Des 2026 | Metrik Website yang Harus Dipantau: 5 Angka Pilihan (koreksi r8) | daftar/rekomendasi metrik | Pilihan (Terbaik dicabut) |
+| 14 Des 2026 | Apa Itu Geisha Jepang? Sejarah, Peran, Etiketnya (koreksi r8) | definisi budaya | Sejarah, Peran, Etiketnya (pola Apa Itu, ampuh/terbukti terlarang definisi) |
+Penanda jenuh: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut mencapai 3x/14 Des 2026 (Optimasi SEO, Promosi Media Sosial, Memasang Analytics) = batas harian, ditandai jenuh dan diturunkan 7 hari mulai 15 Des 2026; tidak dipakai lagi gelombang berikutnya.
+
+## Sejarah/budaya/wisata alam (ide gelombang koreksi bernama Toleransi/Sejarah/Ombak, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Dibicarakan Dunia | tokoh/ajaran lokal dikenal luas | pembahasan luar daerah/negeri dibuktikan isi bersumber, bukan klaim mendunia kosong | [KW] yang Dibicarakan Dunia |
+| Asal-Usulnya | sejarah nama/istilah | kronologi sumber nama dirinci di isi | Sejarah [KW] dan Asal-Usulnya |
+| Musim, Rute, Cara Aman Menonton | panduan wisata fenomena alam | musim+rute+keselamatan tuntas di pembuka | [KW]: Musim, Rute, Cara Aman Menonton |
+| dari Prasasti ke Proklamasi | sejarah nama negara | rentang bukti prasasti sampai proklamasi tertulis | Sejarah Nama [KW] dari Prasasti ke Proklamasi |
+| Jejaknya di Kota Hari Ini | warisan tokoh/budaya lokal | jejak kini (kuliner/tradisi/bangunan) dirinci | [KW]: Jejaknya di Kota Hari Ini |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Toleransi Beragama Sunan Kudus yang Dibicarakan Dunia (koreksi bernama) | sejarah/budaya tokoh lokal | yang Dibicarakan Dunia (kualifikasi mengganti Mendunia, ampuh/terbukti tidak dipakai) |
+| 14 Des 2026 | Sejarah Nama Indonesia dan Asal-Usulnya (koreksi bernama) | sejarah nama negara | Asal-Usulnya (ampuh/terbukti tidak dipakai) |
+| 14 Des 2026 | Ombak Bono Sungai Kampar: Musim, Rute, Cara Aman Menonton (koreksi bernama) | panduan wisata fenomena alam | Aman (bank kelompok cara/panduan; Panduan Lengkap dicabut, ampuh/terbukti tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut jenuh 3x/hari diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini.
+
+## Log pemakaian gelombang sapuan lanjutan 14 Des 2026 (6 judul 13 Des + excerpt/H2)
+
+| Tanggal | Artikel | Konteks | Power Word Terpilih | Alasan Relevansi |
+|---|---|---|---|---|
+| 14 Des 2026 | Heatmap | definisi | Apa Itu …? Membaca Perilaku | fungsi alat, ampuh dicabut |
+| 14 Des 2026 | Search Query Expansion | definisi | Apa Itu …? Cara Kerjanya | mekanisme, terbukti dicabut |
+| 14 Des 2026 | Scraped Content | definisi | Apa Itu …? Cara Melindungi | perlindungan konten, terbukti dicabut |
+| 14 Des 2026 | Short Tail Keyword | definisi | Apa Itu …? Menang Tanpa Bakar Uang | janji isi dipertahankan tanpa terbukti |
+| 14 Des 2026 | Google Manual Action | definisi | Apa Itu …? Cara Pulih Cepat | pemulihan, terbukti dicabut |
+| 14 Des 2026 | Conversion Rate | definisi | Apa Itu …? Strategi Digital Marketing | konteks strategi, ampuh dicabut |
+| 14 Des 2026 | Review Management excerpt | excerpt/meta | praktis | langkah ulasan, ampuh dicabut |
+| 14 Des 2026 | Content Depth excerpt | excerpt/meta | runtut | urutan langkah, ampuh dicabut |
+| 14 Des 2026 | Optimasi SEO excerpt | excerpt/meta | runtut | urutan langkah, terbukti dicabut |
+| 14 Des 2026 | Decentralized Content H2 | H2 isi | tanpa power word | terbukti dicabut, janji aman tetap |
+
+Ide segar gelombang ini (definisi SEO): Peta Panas Klik Pengunjung · Kata Kunci Pendek, Persaingan Panjang · Hukuman Manual Google, Jalan Pulangnya · Persentase Pengunjung yang Jadi Pembeli · Konten Dicuri, Cara Menjaganya. Syarat: hanya bila isi memuat fungsi/cara itu; pola Apa Itu [KW]? + frasa, total ≤60.
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari.
+
+## Statistik kekayaan / daftar orang terkaya (ide gelombang koreksi-regate2 50 Orang Terkaya Citizen, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Peta Lengkap | daftar/statistik kekayaan | isi memetakan peringkat + sektor + jaringan + skala, bukan sekadar daftar nama | [KW] 2026: Peta Lengkap Kekayaan |
+| Siapa Naik, Siapa Turun | daftar tahunan berulang | perubahan vs edisi sebelumnya dirinci di isi | [KW] 2026: Siapa Naik, Siapa Turun |
+| di Balik Angkanya | statistik valuasi | metodologi + keterbatasan estimasi dibahas jujur | [KW] 2026, di Balik Angkanya |
+| Konsentrasinya Seberapa | statistik ketimpangan/kekayaan | pangsa kelompok teratas dihitung dari data isi | [KW]: Konsentrasinya Seberapa? |
+| Bukan Saldo Tunai | valuasi aset | beda nilai aset vs uang tunai dijelaskan di isi | [KW] Bukan Saldo Tunai |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 50 Orang Terkaya di Indonesia 2026: Peta Lengkap Kekayaan (koreksi-regate2 Citizen) | statistik/daftar kekayaan | Peta Lengkap (ampuh/terbukti tidak dipakai: terlarang untuk statistik/daftar dan jenuh) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Peta Lengkap pemakaian pertama tercatat, belum jenuh.
+
+## Soft selling / penjualan halus (ide gelombang refresh Citizen, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Contoh, Kelebihan, Cara Kerja | definisi teknik penjualan | ketiganya dirinci di isi | Apa Itu [KW]? Contoh, Kelebihan, Cara Kerja |
+| Tanpa Tekanan Membeli | definisi penjualan konsultatif | beda urgensi dibahas jujur | Apa Itu [KW]? Tanpa Tekanan Membeli |
+| yang Membangun Kepercayaan | hubungan pelanggan | bukti/etika kepercayaan dibahas | [KW] yang Membangun Kepercayaan |
+| Kapan Halus, Kapan Langsung | pilihan pendekatan penjualan | syarat pakai dua pendekatan ada | [KW]: Kapan Halus, Kapan Langsung |
+| Edukasi Dulu, Penawaran Kemudian | konten promosi | urutan edukasi ke penawaran tertulis | [KW]: Edukasi Dulu, Penawaran Kemudian |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Apa Itu Soft Selling? Contoh, Kelebihan, Cara Kerja (refresh Citizen) | definisi teknik penjualan | Contoh, Kelebihan, Cara Kerja (ampuh/terbukti tidak dipakai, jenuh dan terlarang untuk definisi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
+
+## Statistik IPM / peringkat daerah (ide gelombang koreksi-regate1 IPM Bengkulu, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tiga Terbawah | daftar/statistik peringkat daerah | tiga daerah dasar dirinci angka + komponennya di isi | [KW] 2025: Tiga Terbawah |
+| Jurangnya Seberapa | statistik kesenjangan antardaerah | selisih ke puncak/provinsi dihitung dari data isi | [KW]: Jurangnya Seberapa? |
+| Naik tapi Belum Beranjak | tren peringkat daerah | kenaikan + peringkat tetap dibuktikan deret tahun di isi | [KW] Naik tapi Belum Beranjak |
+| Beda Lemah Tiap Daerah | komponen indeks per daerah | komponen terlemah tiap daerah dirinci, bukan klaim se-provinsi tanpa tabel | [KW]: Beda Lemah Tiap Daerah |
+| di Bawah Rata-rata Provinsi | statistik daerah vs provinsi | angka provinsi + selisih tiap daerah tertulis di isi | [KW] di Bawah Rata-rata Provinsi |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Top 3 Daerah dengan IPM Terendah di Bengkulu 2025 (koreksi-regate1 Citizen Bengkulu) | statistik/daftar peringkat daerah | Top 3 (judul dipertahankan dari live; penanda daftar tiga daerah yang dirinci isi, ampuh/terbukti tidak dipakai: terlarang untuk statistik/daftar dan jenuh) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Top 3 pemakaian tercatat gelombang ini, belum jenuh.
+
+## Statistik daerah / peringkat tahunan (ide gelombang koreksi-regate1 Kemandirian Fiskal Bengkulu, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Top 3 | daftar peringkat daerah tahunan | tiga teratas/terbawah dirinci dengan angka dan pembanding 10 daerah | Top 3 [KW] di [Daerah] [Tahun] |
+| dalam Angka | statistik daerah ringkas | angka kunci diringkas di poster/Ringkasan dan dibuktikan tabel | [KW] dalam Angka, [Tahun] |
+| dari yang Terendah | peringkat statistik terbalik | urutan tabel memang dari nilai terendah, dinyatakan eksplisit | Peringkat [KW], dari yang Terendah |
+| Jaraknya Seberapa | statistik kesenjangan daerah | selisih poin/rupiah ke pembanding dihitung dari data isi | [KW]: Jaraknya Seberapa? |
+| yang Bertahan di Dasar | tren peringkat multi-tahun | daerah yang sama bertahan di kelompok terbawah dirinci per tahun | [KW] yang Bertahan di Dasar |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Top 3 Daerah dengan Kemandirian Fiskal Terendah di Bengkulu 2025 (koreksi-regate1 Citizen Bengkulu) | statistik daerah/daftar peringkat tahunan | Top 3 (ampuh/terbukti tidak dipakai: terlarang untuk statistik/daftar dan jenuh; judul 64 karakter dipertahankan sebagai judul statistik bertahun) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Top 3 pemakaian tercatat untuk konteks statistik daerah, belum jenuh.
