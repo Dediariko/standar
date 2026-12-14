@@ -186,3 +186,10 @@ Contoh: "Jam Upload TikTok: Jadwal per Hari + Uji Analitik Sendiri"
 | 14 Des 2026 | Perbedaan Iklan Baris dan Iklan Kolom | perbedaan | Paling Menentukan (pengganti Paling Ampuh) |
 | 14 Des 2026 | Facebook Ads vs Instagram Ads | perbandingan | Lebih Tepat (pengganti Paling Ampuh) |
 | 14 Des 2026 | Perbedaan PPC dan SEO | perbedaan | Paling Mendasar (pengganti Paling Ampuh) |
+| 14 Des 2026 | Meta Title | definisi | Apa Itu …? Fungsi, Contoh (ampuh/terbukti dicabut) |
+| 14 Des 2026 | Organic Search | definisi | Apa Itu …? Cara Dapat Klik (ampuh dicabut) |
+| 14 Des 2026 | Google Sandbox | definisi | Apa Itu …? Tanda dan Cara Keluarnya (ampuh dicabut) |
+| 14 Des 2026 | Rewrite | definisi | Apa Itu …? Cara Menulis Ulang (ampuh dicabut) |
+| 14 Des 2026 | CTR | definisi | Apa Itu …? Rumus, Contoh (terbukti dicabut) |
+| 14 Des 2026 | Event Organizer | definisi | Apa Itu …? Tugas dan Cara Memulainya (terbukti dicabut) |
+| 14 Des 2026 | SEMUA | — | Ampuh + Terbukti JENUH, diturunkan 7 hari |
