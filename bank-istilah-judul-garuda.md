@@ -805,3 +805,32 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 Log pemakaian tambahan:
 | 14 Des 2026 | Pantai Linau Kaur: Rute, Kuliner Gurita, Keamanan (refresh Citizen Cadangan #18) | panduan wisata pantai desa nelayan Kaur | Rute, Kuliner Gurita, Keamanan (ampuh/terbukti tidak dipakai: terlarang untuk wisata/daftar dan jenuh) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut jenuh 3x/hari diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini. Rute, Kuliner Gurita, Keamanan pemakaian tercatat gelombang ini, belum jenuh.
+
+## Daftar ramen vegan/plant-based label campuran Inggris (ide gelombang perbaikan Wow Vegan ronde 8, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| True-Label | daftar kedai tingkat label campuran (vegan/plant-based/nama cabang) | wording operator persis tiap butir di pembuka/tabel/badan, status tidak dinaikkan di permukaan mana pun | 6 True-Label [KW], plant-based |
+| Shared-Kitchen | daftar kedai vegan dengan dapur/panci bersama terungkap | pengungkapan dapur/panci bersama tiap butir dirinci atau dinyatakan tidak ada | 6 Shared-Kitchen [KW] |
+| Price-Stated | daftar kedai sebagian harga tercantum sebagian tidak | harga tiap butir tercantum atau dinyatakan tidak diterbitkan operator | 6 Price-Stated [KW] |
+| Gate-Side | daftar kedai di dalam gerbang stasiun/butuh tiket | syarat tiket tiap butir dirinci, yang di luar gerbang dinyatakan | 6 Gate-Side [KW] |
+| No-Day-Range | daftar kedai jam tanpa rentang hari terbit | ketiadaan rentang hari dinyatakan apa adanya per butir, tidak dikarang harian | 6 No-Day-Range [KW] |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | 6 True-Label vegan ramen in tokyo near shinjuku, plant-based (perbaikan draf Wow Vegan ronde 8) | daftar lokal ramen dekat Shinjuku, label vegan/plant-based/nama cabang campuran | True-Label (Proven/ampuh/terbukti tidak dipakai: daftar lokal status campuran, bukan metode yang dibuktikan uji; judul 58→60 karakter, keyword verbatim huruf kecil, plant-based di ekor judul sebagai kualifikasi payung) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Checked mencapai batas harian 3× di Wow Japan hari ini; tidak dipakai gelombang ini. True-Label pemakaian tercatat gelombang ini, belum jenuh.
+
+## Wisata sejarah lokal / monumen ibu kota (ide gelombang refresh Tugu Amanah Citizen, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Tonggak Ibu Kota, Taman Kota | monumen pemindahan ibu kota yang kini taman | tanggal pemindahan + dasar hukum + fungsi taman dirinci di isi | [KW]: Tonggak Ibu Kota, Taman Kota |
+| Nama Resminya Bukan Julukan | monumen dengan sebutan populer keliru | nama resmi vs julukan dipisah, asal julukan belum terbukti dinyatakan | [KW], Nama Resminya Bukan Julukan |
+| Tanggal Pindah, Bukan Tanggal Aturan | sejarah daerah dua tanggal berdekatan | tanggal peraturan dan tanggal peringatan dibedakan bersumber | [KW]: Tanggal Pindah, Bukan Tanggal Aturan |
+| Prasasti yang Perlu Dibaca | kunjungan monumen bersejarah | isi prasasti/jejak arsip dibahas, yang belum terverifikasi dinyatakan | [KW], Prasasti yang Perlu Dibaca |
+| Singgah di Taman, Lanjut ke Alun-alun | monumen dekat ruang publik lain | jarak/pasangan kunjungan dirinci bersumber | [KW]: Singgah di Taman, Lanjut ke Alun-alun |
+| Amanah yang Dijaga Warga | monumen bernama nilai moral | makna simbolik ditulis sebagai tafsir, bukan kutipan prasasti | [KW], Amanah yang Dijaga Warga |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Tugu Amanah Arga Makmur: Tonggak Ibu Kota, Taman Kota (refresh Citizen Cadangan #19) | wisata sejarah lokal monumen pemindahan ibu kota Bengkulu Utara | Tonggak Ibu Kota, Taman Kota (ampuh/terbukti tidak dipakai: terlarang untuk sejarah/wisata/daftar dan jenuh) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut jenuh 3x/hari diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini. Tonggak Ibu Kota, Taman Kota pemakaian tercatat gelombang ini, belum jenuh.
