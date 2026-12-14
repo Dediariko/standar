@@ -622,3 +622,31 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari
 Log pemakaian tambahan:
 | 14 Des 2026 | Top 3 Daerah dengan Kemandirian Fiskal Terendah di Bengkulu 2025 (koreksi-regate1 Citizen Bengkulu) | statistik daerah/daftar peringkat tahunan | Top 3 (ampuh/terbukti tidak dipakai: terlarang untuk statistik/daftar dan jenuh; judul 64 karakter dipertahankan sebagai judul statistik bertahun) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Top 3 pemakaian tercatat untuk konteks statistik daerah, belum jenuh.
+
+## Sejarah maskapai / aviasi (ide gelombang koreksi-regate1 Sejarah Garuda Indonesia Citizen, 14 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| dari [Pesawat Pertama] hingga Kini | sejarah maskapai/perusahaan | rentang awal sampai kondisi kini dirinci kronologis di isi | Sejarah [KW] dari [Pesawat Pertama] hingga Kini |
+| dari Dakota ke Jet | sejarah armada aviasi | peralihan baling-baling ke jet dirinci tipe + tahun di isi | Sejarah [KW]: dari Dakota ke Jet |
+| yang Nyaris Berhenti Terbang | sejarah krisis maskapai | krisis + restrukturisasi dibuktikan angka/sumber di isi, bukan dramatisasi | Sejarah [KW] yang Nyaris Berhenti Terbang |
+| di Balik Livery-nya | sejarah merek maskapai | perubahan livery/identitas dirinci per era di isi | [KW]: Sejarah di Balik Livery-nya |
+| Rute yang Hilang, Rute yang Kembali | sejarah jaringan penerbangan | rute ditutup + dibuka kembali dirinci di isi | Sejarah [KW]: Rute yang Hilang, Rute yang Kembali |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Sejarah Garuda Indonesia dari Seulawah hingga Kini (koreksi-regate1 Citizen) | sejarah perusahaan/maskapai nasional | penanda rentang dari Seulawah hingga Kini (ampuh/terbukti tidak dipakai: tidak relevan untuk sejarah dan jenuh; rentang dibuktikan kronologi 1949–2026 di isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Penanda rentang dari [awal] hingga Kini pemakaian tercatat gelombang ini, belum jenuh.
+
+## Definisi humas / menurut ahli (ide gelombang refresh Definisi Public Relation, 14 Des 2026)
+
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Fungsi, Unsur | definisi menurut ahli/lembaga | fungsi ahli + unsur bersama dirinci tabel di isi | Definisi [KW] Menurut Ahli: Fungsi, Unsur |
+| dari Bernays ke IPRA | perkembangan rumusan ahli | rentang rumusan awal sampai lembaga modern dirinci kronologis | Definisi [KW] dari Bernays ke IPRA |
+| yang Sering Salah Kutip | definisi ahli rawan salah atribusi | kesalahan atribusi dirinci + asal rumusan dibuktikan sumber | Definisi [KW] yang Sering Salah Kutip |
+| untuk Skripsi dan Organisasi | memilih definisi ahli | panduan memilih untuk karya ilmiah + organisasi tertulis | Definisi [KW] untuk Skripsi dan Organisasi |
+| Enam Unsur Bersamanya | perbandingan rumusan ahli | enam unsur lintas ahli dirinci tabel/infografik | Definisi [KW]: Enam Unsur Bersamanya |
+| Manajerial atau Reputasi | perbandingan penekanan ahli | dua penekanan rumusan dibandingkan jujur di isi | Definisi [KW]: Manajerial atau Reputasi |
+
+Log pemakaian tambahan:
+| 14 Des 2026 | Definisi Public Relation Menurut Ahli: Fungsi, Unsur (refresh Citizen Cadangan #14) | definisi humas menurut ahli/lembaga | Fungsi, Unsur (ampuh/terbukti tidak dipakai: terlarang untuk definisi dan jenuh) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut jenuh 3x/hari diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini.
