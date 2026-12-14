@@ -24,11 +24,36 @@ Rumus populer dari artikel sumber:
 
 > **Angka + Kata Sifat (power word) + Kata Kunci Target + Alasan + Janji**
 
-Dalam praktik kita, urutan disesuaikan dengan aturan kata kunci di
-depan (§3.2.11 standar komprehensif). Bentuk bakunya:
+Dalam praktik kita unsur-unsurnya tetap, tetapi **urutannya
+fleksibel menyesuaikan topik dan jenis niat** (putusan pemilik
+15 Des 2026 ~03:02 WIB: "Posisi angka bisa variasi, menyesuaikan
+topik. Artinya, variasi unsur itu"). Angka tidak kaku selalu di
+depan; power word dan alasan/janji pun boleh berpindah posisi
+selama judul tetap wajar dan kata kunci mudah ditemukan pembaca.
+Contoh bentuk-bentuk sahnya:
 
-> **[Angka] + [Kata Kunci Fokus verbatim] + [Power Word relevan] +
-> [Alasan/Janji konkret]**, ≤60 karakter.
+> **[Angka] + [Kata Kunci verbatim] + [Power Word] + [Janji]** —
+> angka di depan: "9 Cara Optimasi Google Maps Praktis agar Mudah
+> Ditemukan".
+>
+> **[Kata Kunci verbatim] + [Angka] + [Janji]** — angka di tengah
+> sesudah kata kunci: "Distributor Sembako Terdekat: 6 Jalur Nyata
+> + Kontak".
+>
+> **[Kata Kunci verbatim] + [Power Word] + [Angka sebagai janji di
+> akhir]** — "Apa Itu Rewrite? Panduan Menulis Ulang dalam 7
+> Langkah".
+>
+> **[Power Word] + [Kata Kunci verbatim] + [Angka/Janji]** —
+> "Rahasia Backlink Berkualitas: 5 Ciri yang Sering Terlewat".
+
+Syarat tetap di semua variasi: kata kunci fokus verbatim dan mudah
+ditemukan (di depan atau segera sesudah unsur pembuka pendek,
+definisi tetap "Apa Itu [Istilah]?"), ≤60 karakter, angka judul =
+jumlah badan, power word relevan konteks, janji konkret ditepati
+isi. Variasi posisi dipakai untuk menghindari judul segelombang
+berpola sama persis; posisi dipilih karena topiknya, bukan asal
+berbeda.
 
 - **Angka** = jumlah butir/cara/langkah/contoh di badan; angka judul
   wajib sama dengan jumlah di badan. Bila isi menyebut langkah/cara/
@@ -36,7 +61,7 @@ depan (§3.2.11 standar komprehensif). Bentuk bakunya:
   tanpa angka padahal isi terhitung adalah kegagalan (preseden
   "Apa Itu Rewrite" tanpa "7 Langkah"). Angka ganjil dan spesifik
   lebih menarik klik daripada angka bulat, selama jujur terhadap isi.
-- **Kata kunci fokus verbatim di depan** judul, hasil riset kata
+- **Kata kunci fokus verbatim dan mudah ditemukan** di judul (di depan atau segera sesudah unsur pembuka pendek seperti angka/power word), hasil riset kata
   kunci (bahasa yang benar-benar dipakai audiens saat mencari), bukan
   karangan dari judul. Kata kunci dimasukkan alami, tidak dipaksakan
   sampai judul terdengar canggung; bila judul tidak memuat kata
@@ -140,10 +165,11 @@ Batas kerasnya (§3.2.3, §3.2.6 standar komprehensif):
 2. **Tulis beberapa kandidat judul** untuk setiap artikel (artikel
    sumber: ahli menyarankan waktu mengerjakan judul sebanding dengan
    artikelnya). Pilih dari bank istilah menurut konteks; variasikan
-   posisi power word dan bentuk janji antarartikel segelombang.
+   posisi angka, power word, dan bentuk janji antarartikel
+   segelombang menyesuaikan topik — urutan unsur fleksibel (§1).
 3. **Uji terhadap isi**: angka = jumlah badan, janji ditepati,
    power word nyambung dengan bendanya, ≤60 karakter, kata kunci
-   verbatim di depan.
+   verbatim mudah ditemukan.
 4. **Judul untuk audiens target**, bukan untuk terdengar pintar di
    mata pemasar lain. Perhatikan judul yang Anda sendiri klik saat
    menelusuri blog, koran, video, email — respons itu bahan riset;
@@ -158,8 +184,10 @@ Batas kerasnya (§3.2.3, §3.2.6 standar komprehensif):
 
 ## 7. Pola judul per jenis niat
 
-Semua pola ≤60 karakter, kata kunci verbatim di depan (definisi:
-sesudah "Apa Itu"), power word dari bank sesuai konteks.
+Semua pola ≤60 karakter, kata kunci verbatim mudah ditemukan
+(definisi: sesudah "Apa Itu"), power word dari bank sesuai konteks.
+Pola di bawah adalah contoh susunan, bukan urutan kaku — posisi
+angka/power word/janji bervariasi menyesuaikan topik (§1).
 
 - **Definisi**: "Apa Itu [Istilah]? [Fungsi/Cara Kerja] + [Angka]
   [Contoh/Langkah]" — mis. "Apa Itu Rewrite? 7 Langkah Menulis Ulang
@@ -222,7 +250,7 @@ Salah:
    CTR, bukan mengganti judul live sendiri: perubahan judul live
    perlu keputusan pemilik dan gate ulang.
 4. Artikel sumber tidak mengatur panjang judul, kata kunci verbatim
-   di depan, bank istilah, batas frekuensi, dan larangan
+   mudah ditemukan, bank istilah, batas frekuensi, dan larangan
    ampuh/terbukti — semuanya aturan kita yang lebih ketat dan tetap
    berlaku penuh.
 5. Angka pada judul artikel sumber (10 cara, badan 9) adalah contoh
@@ -231,7 +259,7 @@ Salah:
 
 ## 10. Checklist judul pra-gate
 
-- [ ] Kata kunci fokus verbatim di depan judul (definisi: "Apa Itu
+- [ ] Kata kunci fokus verbatim mudah ditemukan di judul (definisi: "Apa Itu
       [Istilah]?" + fungsi/contoh/cara kerja).
 - [ ] Angka judul = jumlah butir/cara/langkah/contoh di badan; isi
       terhitung tanpa angka di judul = gagal.

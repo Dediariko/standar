@@ -3426,3 +3426,290 @@ Log pemakaian tambahan:
 | 15 Des 2026 | Apa Itu Display Advertising? 6 Format, Contoh Nyatanya (audit judul definisi pra-PUT, Cara Kerjanya diganti Contoh Nyatanya) | definisi display advertising umum | Contoh Nyatanya (adaptasi bank H dengan Contoh Nyata; Cara Kerjanya dicabut karena sudah dipakai Crowdfunding segelombang, batas bank 1x/gelombang; angka 6 = enam format isi, contoh nyata dirinci; ampuh/terbukti tidak dipakai; 54 karakter, keyword verbatim) |
 | 15 Des 2026 | Apa Itu Quality Score Google Ads? 3 Komponen, Bukan Target (audit judul definisi pra-PUT, Apa Itu …? ditambahkan) | informasional definisi/diagnosis skor iklan Penelusuran Google Ads | 3 Komponen, Bukan Target (ide fresh skor diagnostik; judul lama tanpa Apa Itu gagal gerbang definisi; angka 3 = tiga komponen isi, Bukan Target ditepati beda skor vs peringkat lelang; ampuh/terbukti tidak dipakai; 58 karakter, keyword verbatim) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Cara Kerjanya tercatat 2x di log 15 Des 2026 sebelum koreksi gelombang ini dan kini 1x pada gelombang definisi ini — mendekati batas harian 3x, dipantau, belum ditandai jenuh. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini.
+
+## Sejarah brand olahraga (ide gelombang refresh Gelombang 1 #13 Sejarah Brand Nike Citizen, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| 8 Tonggak dari Blue Ribbon Sports | sejarah brand dengan garis waktu terhitung | delapan tonggak dienumerasi pembuka + dirinci badan | [KW]: 8 Tonggak dari Blue Ribbon Sports |
+| Swoosh US$35 | asal logo brand | bayaran perancang + kelanjutannya bersumber isi | [KW]: Swoosh US$35 dan Kisahnya |
+| dari Bagasi Mobil | awal usaha distributor | penjualan awal dari mobil bersumber isi | [KW] dari Bagasi Mobil |
+| Dewi Kemenangan Oregon | asal nama + kota asal | mitologi nama + Oregon dirinci isi | [KW], Dewi Kemenangan Oregon |
+| Just Do It Bukan Awalnya | slogan terkenal bukan titik mulai | slogan 1988 dibedakan dari pendirian 1964 isi | [KW]: Just Do It Bukan Awalnya |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Sejarah Brand Nike: 8 Tonggak dari Blue Ribbon Sports (refresh Gelombang 1 #13 slug sejarah-brand-nike, live read-only post 9997 terbit 2015-04-16, modified 2026-11-17 sentuhan media, 531 kata) | sejarah brand olahraga evergreen: Blue Ribbon Sports 1964, Swoosh US$35, Cortez, Air Jordan, Air Max, Just Do It, Converse, pendapatan 2025 | 8 Tonggak dari Blue Ribbon Sports (ide fresh konteks sejarah brand; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026 dan terlarang untuk sejarah; terbaru/terbaik/rahasia tidak dipakai; judul 53 karakter, keyword Sejarah Brand Nike verbatim di depan, angka 8 = delapan tonggak isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini.
+
+## Definisi platform digital / marketplace (ide gelombang sapuan pra-PUT platform-digital, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Fungsi, Cara Kerja | definisi platform digital payung | fungsi mempertemukan pihak + 8 jenis + alur cara kerja dirinci isi | Apa Itu [KW]? 8 Jenis, Fungsi, Cara Kerja |
+| Keramaian yang Disewa | definisi platform untuk penjual | ketergantungan algoritma/komisi/akun dibahas jujur isi | Apa Itu [KW]? Keramaian yang Disewa |
+| Bukan Sekadar Aplikasi | definisi yang membedakan aplikasi/website | tabel perbandingan platform vs aplikasi vs website ada isi | Apa Itu [KW]? Bukan Sekadar Aplikasi |
+| yang Mengatur Keramaian | definisi platform dua sisi | aturan main pemilik platform + efek jaringan dibahas isi | Apa Itu [KW]? yang Mengatur Keramaian |
+| Delapan Jenis, Satu Aturan Main | daftar jenis platform | delapan jenis dienumerasi + aturan pengelola dibahas isi | Apa Itu [KW]? Delapan Jenis, Satu Aturan Main |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu Platform Digital? 8 Jenis, Fungsi, Cara Kerja (sapuan pra-PUT refresh slug platform-digital, belum PUT/live, HOLD screenshot bukti) | definisi platform digital payung: pengertian OECD, beda aplikasi/website, 8 jenis, cara kerja 5 tahap, efek jaringan, data Indonesia, model bisnis, checklist memilih | Fungsi, Cara Kerja (bank H definisi; Terbaik untuk E-Commerce Tumbuh dicabut karena 8 jenis bukan peringkat terbaik berkriteria dan janji tumbuh e-commerce tidak dibuktikan isi yang lebih luas; ampuh/terbukti tidak dipakai, terlarang definisi + jenuh sejak 14 Des 2026; terbaru/rahasia tidak dipakai; judul 53 karakter, keyword platform digital verbatim sesudah Apa Itu, angka 8 = delapan jenis H3 isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai pada judul terpilih gelombang ini.
+
+## Definisi redirect teknis / SEO teknis (ide gelombang sapuan 301 Redirect, 15 Des 2026)
+
+| Power word | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Fungsi + 9 Kesalahan Fatal | definisi pengalihan permanen dengan daftar kesalahan terhitung | fungsi/cara kerja dirinci + tepat 9 kesalahan dienumerasi isi | Apa Itu [KW]? Fungsi + 9 Kesalahan Fatal |
+| Satu Lompatan, Tanpa Rantai | definisi pengalihan dengan bahasan rantai/loop | rantai, loop, dan soft 404 dibedakan di isi | Apa Itu [KW]? Satu Lompatan, Tanpa Rantai |
+| Pindah Permanen, Sinyal Ikut | definisi pengalihan permanen dan PageRank | pengaruh sinyal/PageRank bersumber di isi, tanpa janji peringkat | Apa Itu [KW]? Pindah Permanen, Sinyal Ikut |
+| Alamat Lama Tetap Sampai | definisi pengalihan untuk migrasi alamat | migrasi per alamat setara + masa pertahankan pengalihan dirinci isi | Apa Itu [KW]? Alamat Lama Tetap Sampai |
+| Jangan Paksa ke Beranda | definisi pengalihan dengan bahasan soft 404 | tujuan tidak relevan/soft 404 dijelaskan, pengganti terdekat dianjurkan isi | Apa Itu [KW]? Jangan Paksa ke Beranda |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu 301 Redirect? Fungsi + 9 Kesalahan Fatal (sapuan paket refresh 301-redirect, belum PUT, HOLD screenshot) | definisi teknis pengalihan permanen: fungsi, cara kerja, beda 301/302/308/canonical/404/410, migrasi, audit, 9 kesalahan | Fungsi + 9 Kesalahan Fatal (bank H definisi Fungsinya + bank K kesalahan yang Membuat Gagal; angka 9 = sembilan butir kesalahan isi; judul 48 karakter, keyword 301 Redirect verbatim; ampuh/terbukti tidak dipakai, terlarang definisi dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Fungsi + 9 Kesalahan Fatal pemakaian pertama tercatat, belum jenuh.
+
+### Ide fresh definisi error/status HTTP (sapuan pra-PUT 401-unauthorized, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Cara Kerja | definisi kode status dengan mekanisme tantangan-respons | alur tantangan/bukti dirinci isi | Apa Itu [KW]? Cara Kerja + [N] Uji |
+| Bukan Soal Izin | definisi 401 yang sering tertukar 403 | beda autentikasi vs izin dibuktikan isi | Apa Itu [KW]? Bukan Soal Izin |
+| Baca Tantangannya | definisi error dengan header petunjuk | header tantangan dibahas sebagai langkah diagnosis pertama | Apa Itu [KW]? Baca Tantangannya |
+| Pintu Mana yang Menolak | definisi error berlapis server/aplikasi/API | lapis penolak dienumerasi isi | Apa Itu [KW]? Pintu Mana yang Menolak |
+| Tanpa Menebak | definisi error dengan urutan uji diagnosis | uji berurutan ada isi, berhenti di kegagalan pertama | Apa Itu [KW]? Tanpa Menebak + [N] Uji |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu Error 401 Unauthorized? Cara Kerja + 8 Uji (sapuan pra-PUT refresh slug 401-unauthorized, belum PUT/live, HOLD screenshot bukti) | definisi error/status HTTP: pengertian, cara kerja WWW-Authenticate, beda 403/404/407, penyebab, cara mengatasi, dampak SEO, 8 uji berurutan | Cara Kerja (bank H definisi; Terbukti dicabut karena terlarang definisi + jenuh sejak 14 Des 2026; ampuh/terbaru/terbaik/rahasia tidak dipakai; judul 50 karakter, keyword error 401 unauthorized verbatim sesudah Apa Itu, angka 8 = delapan uji <ol> isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai pada judul terpilih gelombang ini.
+
+## Definisi iklan berbayar / advertiser (ide gelombang sapuan pra-PUT advertiser-adalah, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| 7 Peran dan Contoh Nyata | definisi advertiser dengan enumerasi peran | tepat 7 peran <ol> + contoh toko/marketplace/kreator/hitung ROAS di isi | Apa Itu [KW]? 7 Peran dan Contoh Nyata |
+| Pemilik Anggaran Iklan | definisi advertiser penekanan risiko | risiko anggaran + beda publisher dirinci isi | Apa Itu [KW]? Pemilik Anggaran Iklan |
+| yang Membayar, yang Menanggung Risiko | definisi advertiser vs publisher | arah uang + risiko hasil dibedakan isi | Apa Itu [KW]? yang Membayar, yang Menanggung Risiko |
+| Bukan Pemilik Ruang Iklan | definisi advertiser yang tertukar publisher | tabel peran advertiser/publisher/agency/network ada isi | Apa Itu [KW]? Bukan Pemilik Ruang Iklan |
+| dari Tujuan sampai Evaluasi | definisi advertiser alur keputusan | alur tujuan-audiens-penawaran-materi-evaluasi dirinci isi | Apa Itu [KW]? dari Tujuan sampai Evaluasi |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu Advertiser? 7 Peran dan Contoh Nyata (sapuan pra-PUT refresh slug advertiser-adalah, belum PUT/live, HOLD screenshot bukti) | definisi iklan berbayar: pengertian, beda publisher/agency/network, jenis, 7 peran, model bayar, ROAS, afiliasi, kanal, verifikasi, 5 kesalahan, checklist | 7 Peran dan Contoh Nyata (bank H definisi dengan Contoh Nyata; angka 7 = tujuh peran <ol> isi; Terbukti dicabut karena terlarang definisi + jenuh sejak 14 Des 2026; ampuh/terbaru/terbaik/rahasia tidak dipakai; judul 44 karakter, keyword advertiser verbatim sesudah Apa Itu) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai pada judul terpilih gelombang ini.
+
+## Definisi strategi bisnis UMKM / SWOT (ide gelombang sapuan pra-PUT analisis-swot-adalah, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Tanpa Jargon | definisi alat strategi untuk UMKM pemula | istilah internal/eksternal + pasangan strategi diglos bahasa sehari-hari, contoh nyata ada isi | Apa Itu [KW]? 7 Langkah Tanpa Jargon |
+| Empat Kotak, Satu Keputusan | definisi matriks empat kategori berakhir keputusan | empat kotak dirinci + keputusan/tindakan penutup ada isi | Apa Itu [KW]? Empat Kotak, Satu Keputusan |
+| Bukan Sekadar Daftar | definisi alat yang sering berhenti sebagai daftar | kritik daftar tanpa prioritas/tindak lanjut bersumber isi | Apa Itu [KW]? Bukan Sekadar Daftar |
+| dari Kotak ke Tindakan | definisi dengan pasangan faktor menjadi strategi | pasangan faktor internal-eksternal menjadi tindakan dirinci isi | Apa Itu [KW]? dari Kotak ke Tindakan |
+| yang Sering Tertukar Kotaknya | definisi dengan kesalahan klasifikasi faktor | beda asal internal/eksternal + contoh tertukar dirinci isi | Apa Itu [KW]? yang Sering Tertukar Kotaknya |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu Analisis SWOT? 7 Langkah Tanpa Jargon (sapuan pra-PUT refresh slug analisis-swot-adalah, belum PUT/live, HOLD screenshot bukti) | definisi analisis SWOT UMKM: empat kotak, sejarah SOFT/SWOT/TOWS, bahan bukti, 7 langkah, contoh kedai kopi, TOWS, prioritas, kesalahan, beda PESTLE/Five Forces | Tanpa Jargon (bank H definisi; Ampuh dicabut karena terlarang definisi + jenuh sejak 14 Des 2026; angka 7 = tujuh langkah <ol> isi; judul 45 karakter, keyword analisis SWOT verbatim sesudah Apa Itu; Terbukti/Terbaru/Terbaik/Rahasia tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini.
+
+## Definisi pencarian bermerek / branded keyword (ide gelombang sapuan pra-PUT branded-keyword, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Kenapa Penting | definisi istilah SEO dengan seksi nilai/manfaat | nilai pencarian bermerek dirinci isi + cara terhitung ada | Apa Itu [KW]? Kenapa Penting + 7 Cara |
+| yang Dicari karena Diingat | definisi pencarian berbasis pengenalan merek | pengenalan sebelum pencarian dijelaskan isi | Apa Itu [KW]? yang Dicari karena Diingat |
+| Bukan Sekadar Nama | definisi yang membedakan varian/produk khas | salah eja, singkatan, produk khas dirinci isi | Apa Itu [KW]? Bukan Sekadar Nama |
+| Etalase Nama Anda | definisi dengan bahasan halaman hasil pencarian merek | etalase SERP + checklist dirinci isi | Apa Itu [KW]? Etalase Nama Anda |
+| Pisahkan Dulu Laporannya | definisi dengan cara ukur terpisah | filter/regex pemisah branded-non-branded dirinci isi | Apa Itu [KW]? Pisahkan Dulu Laporannya |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu Branded Keyword? Kenapa Penting + 7 Cara (sapuan pra-PUT refresh slug apa-itu-branded-keyword, belum PUT/live, HOLD screenshot bukti) | definisi branded keyword: pengertian, 6 jenis, beda non-branded, nilai/cara kerja, ukur Search Console + regex, klasifikasi 5 Des 2026, iklan merek, 5 kesalahan, era AI, 7 cara, checklist | Kenapa Penting (bank H definisi; angka 7 = tujuh cara <ol> isi; judul 48 karakter, keyword Branded Keyword verbatim sesudah Apa Itu; Ampuh/Terbukti tidak dipakai, terlarang definisi + jenuh sejak 14 Des 2026; Terbaru/Terbaik/Rahasia tidak dipakai, bebas batas bersyarat isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini.
+
+## Definisi affiliate marketing / komisi berbasis kinerja (ide gelombang sapuan pra-PUT apa-itu-affiliate-marketing, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| dari Dasar | definisi affiliate marketing untuk pemula | pengertian + peran + alur + 5 model komisi dirinci isi | Apa Itu [KW]? 5 Model dari Dasar |
+| Komisi sesudah Tindakan Sah | definisi penekanan pemicu bayaran | verifikasi tindakan + retur/pembatalan dibahas isi | Apa Itu [KW]? Komisi sesudah Tindakan Sah |
+| Bukan Sekadar Tautan | definisi dengan disclosure/thin affiliation | disclosure + halaman tipis dibahas isi | Apa Itu [KW]? Bukan Sekadar Tautan |
+| yang Membayar, yang Merekomendasikan | definisi beda merchant dan mitra | peran merchant/mitra/jaringan/pembeli dirinci isi | Apa Itu [KW]? yang Membayar, yang Merekomendasikan |
+| Tanpa Stok, Tetap Berisiko | definisi kelebihan/kekurangan mitra | tanpa stok + penghasilan tidak pasti dibahas jujur isi | Apa Itu [KW]? Tanpa Stok, Tetap Berisiko |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu Affiliate Marketing? 5 Model dari Dasar (sapuan pra-PUT refresh slug apa-itu-affiliate-marketing, belum PUT/live, HOLD screenshot bukti) | definisi affiliate marketing: pengertian berbasis kinerja, empat pihak, alur 6 langkah, 5 model komisi, tarif, jenis, contoh, disclosure, risiko | dari Dasar (bank H definisi, pemakaian pertama tercatat; angka 5 = lima model komisi <ul> + Tabel 2 isi; judul 47 karakter, keyword affiliate marketing verbatim sesudah Apa Itu; Ampuh/Terbukti tidak dipakai, terlarang definisi + jenuh sejak 14 Des 2026; Terbaru/Terbaik/Rahasia tidak dipakai, bebas batas tetapi syarat isi tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. dari Dasar pemakaian pertama tercatat, belum jenuh. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai pada judul terpilih gelombang ini.
+
+## Definisi canonical / duplikat alamat (ide gelombang sapuan pra-PUT apa-itu-canonical-tag, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Cara Kerja | definisi istilah SEO dengan mekanisme pemilihan wakil | cara mesin memilih versi kanonis + sinyal dirinci isi | Apa Itu [KW]? 9 Kesalahan + Cara Kerja |
+| Satu Wakil, Banyak Alamat | definisi klaster duplikat | klaster varian menuju satu URL kanonis dijelaskan isi | Apa Itu [KW]? Satu Wakil, Banyak Alamat |
+| yang Sering Tertukar Redirect | definisi yang membedakan alat mirip | tabel beda canonical/redirect/noindex/robots.txt ada isi | Apa Itu [KW]? yang Sering Tertukar Redirect |
+| Sinyal, Bukan Perintah | definisi penanda yang bisa dikesampingkan | sifat sinyal vs perintah mutlak dibuktikan isi | Apa Itu [KW]? Sinyal, Bukan Perintah |
+| 9 Kesalahan | daftar kesalahan definisi teknis | tepat 9 kesalahan dirinci daftar isi | Apa Itu [KW]? 9 Kesalahan + Cara Kerja |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu Canonical Tag? 9 Kesalahan + Cara Kerja (sapuan pra-PUT refresh slug apa-itu-canonical-tag, belum PUT/live, HOLD screenshot bukti) | definisi canonical tag: pengertian, penyebab duplikat, cara Google memilih versi kanonis, kapan dipakai, cara memasang, PDF/header, beda redirect/noindex/robots.txt, 9 kesalahan, Search Console, toko online, hreflang, sinyal tautan, checklist | Cara Kerja (bank H definisi) + 9 Kesalahan (bank K kesalahan; angka 9 = sembilan butir daftar kesalahan isi; judul 47 karakter, keyword canonical tag verbatim sesudah Apa Itu; Ampuh/Terbukti dicabut karena terlarang definisi + jenuh sejak 14 Des 2026; Terbaru/Terbaik/Rahasia tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai pada judul terpilih gelombang ini.
+
+## Definisi metrik keramaian tautan / Citation Flow (ide gelombang sapuan pra-PUT apa-itu-citation-flow, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Fungsi | definisi metrik dengan fungsi + batas + cara membaca dirinci | fungsi meteran keramaian dan batas kualitas tidak dinilai ada isi | Apa Itu [KW]? Fungsi + 7 Cara Membacanya |
+| Ramai Bukan Dipercaya | definisi metrik kuantitas berpasangan metrik kepercayaan | beda keramaian vs kepercayaan dirinci isi | Apa Itu [KW]? Ramai Bukan Dipercaya |
+| yang Diukur, yang Tidak | definisi alat ukur dengan keterbatasan eksplisit | yang diukur dan yang tidak dinilai sama-sama tertulis | Apa Itu [KW]? yang Diukur, yang Tidak |
+| Meteran, Bukan Sinyal Google | definisi metrik pihak ketiga sering disangka sinyal Google | kepemilikan metrik dan bukan sinyal Google dijelaskan isi | Apa Itu [KW]? Meteran, Bukan Sinyal Google |
+| dari Ramai ke Rasio | definisi dengan rasio pasangan sebagai alat audit | rasio TF/CF + ambang audit rumusan penulis dinyatakan jujur isi | Apa Itu [KW]? dari Ramai ke Rasio |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu Citation Flow? Fungsi + 7 Cara Membacanya (sapuan pra-PUT refresh slug apa-itu-citation-flow, belum PUT/live, HOLD screenshot bukti) | definisi metrik kuantitas tautan Majestic: fungsi, pasangan Trust Flow, cara hitung, skala, level, rasio, beda metrik lain, bukan sinyal Google, 7 cara | Fungsi (bank H definisi; angka 7 = tujuh cara <ol> isi; judul 49 karakter, keyword Citation Flow verbatim sesudah Apa Itu; Ampuh/Terbukti dicabut, terlarang definisi + jenuh sejak 14 Des 2026; Terbaru/Terbaik/Rahasia tidak dipakai, bebas batas bersyarat isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai pada judul terpilih gelombang ini.
+
+## Fakta perusahaan / sejarah teknologi (ide Gelombang 1 #14 Fakta Google, 15 Des 2026)
+
+| Power word | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Mengejutkan | daftar fakta perusahaan tak umum | fakta jarang dibahas utuh dirinci + bersumber isi | [N] Fakta Unik [KW] Mengejutkan: Sejarah + Data [tahun] |
+| yang Jarang Dibahas Utuh | daftar fakta dengan rincian lengkap | tiap fakta dirinci, bukan sekilas | [N] Fakta [KW] yang Jarang Dibahas Utuh |
+| dari Garasi ke Raksasa | sejarah perusahaan rintisan | awal kecil + skala kini berbukti angka isi | Fakta [KW]: dari Garasi ke Raksasa |
+| Bukan Sekadar Mesin Pencari | perusahaan yang meluas ke ekosistem | produk di luar inti dirinci isi | Fakta [KW], Bukan Sekadar Mesin Pencari |
+| Angka di Balik Namanya | asal nama + data keuangan | etimologi + angka resmi bertahun isi | Fakta [KW]: Angka di Balik Namanya |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | 9 Fakta Unik Google Mengejutkan: Sejarah + Data 2025 (refresh Gelombang 1 #14 slug fakta-unik-google-dan-sejarahnya, belum instal) | daftar fakta perusahaan teknologi: BackRub, googol, garasi 1998, PageRank, YouTube, Android, Alphabet, pendapatan 2025, AI | Mengejutkan (ide fresh konteks fakta perusahaan/sejarah teknologi; angka 9 = sembilan H3 fakta isi; judul 52 karakter, keyword Fakta Unik Google verbatim; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026 dan tidak relevan daftar fakta; rahasia/terbaik/terbaru tidak dipakai, bebas batas tetapi syarat isi/janji konkret Data 2025 lebih spesifik) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Mengejutkan pemakaian pertama tercatat konteks ini, belum jenuh. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku.
+
+## Wisata pantai desa nelayan (ide gelombang koreksi re-gate1 Pantai Linau Citizen, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| 5 Daya Tarik, Rute, Sate Gurita | panduan pantai desa nelayan kuliner khas | lima daya tarik dienumerasi badan + rute + kuliner bernama dirinci isi | [KW] Kaur: 5 Daya Tarik, Rute, Sate Gurita |
+| Teluk Batu Balok | pantai teluk berbatu khas | batu balok + teluk nelayan dirinci isi | [KW]: Teluk Batu Balok |
+| Benteng Tanah di Teluk Nelayan | wisata pantai bersejarah | jejak benteng bersumber + desa nelayan dibahas isi | [KW], Benteng Tanah di Teluk Nelayan |
+| Singgah di Lintas Barat | pantai persinggahan jalur antarprovinsi | posisi lintas + susunan singgah dirinci isi | [KW]: Singgah di Lintas Barat |
+| Tiketnya Cek Warga Dulu | panduan wisata tarif belum terverifikasi | ketiadaan tarif resmi dinyatakan + anjuran cek setempat | [KW], Tiketnya Cek Warga Dulu |
+Log pemakaian tambahan:
+| 15 Des 2026 | Pantai Linau Kaur: 5 Daya Tarik, Rute, Sate Gurita (koreksi re-gate1 Citizen slug ternyata-pantai-linau-tak-ubahnya-seperti-pantai-kuta-bali, BELUM instal) | panduan wisata pantai desa nelayan Kaur: lima daya tarik ul, rute Lintas Barat, sate gurita, keamanan berenang jujur | 5 Daya Tarik, Rute, Sate Gurita (ide segar konteks wisata pantai desa nelayan; judul lama tanpa angka ditolak standar judul 15 Des 2026; angka 5 = lima butir ul badan; ampuh/terbukti tidak dipakai, terlarang wisata/daftar dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, syarat isi tidak terpenuhi; judul 50 karakter, keyword pantai linau verbatim di depan; audit CTR: kinerja judul lama tidak tersedia, tidak dikarang) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini.
+
+## Wisata air terjun dua nama (ide gelombang koreksi Air Terjun Pondok Suguh Citizen, 15 Des 2026)
+
+| Istilah | Konteks | Syarat bukti isi | Pola ≤60 |
+|---|---|---|---|
+| 2 Nama, Satu Desa | objek wisata sebutan ganda satu desa | kedua nama dirinci daftar dua butir, hubungan belum jelas dinyatakan | [KW]: 2 Nama, Satu Desa |
+| Mandi Angin di Air Berau | air terjun nama resmi daerah beda dari nama kecamatan | nama resmi + desa dirinci bersumber pemkab di isi | [KW]: 2 Nama Mandi Angin di Air Berau |
+| Basah dari Jauh | air terjun percikan jauh | jarak percikan bersumber resmi dirinci di isi | [KW]: Basah dari Jauh |
+| Rute Panjang, Tiket Belum Pasti | panduan wisata akses jauh tarif belum terverifikasi | waktu tempuh + ketiadaan tarif resmi dinyatakan apa adanya | [KW]: Rute Panjang, Tiket Belum Pasti |
+| Turun Tebing ke Telaga | wisata alam tahap jalan kaki sesudah kendaraan | tahap turun + waktu dilaporkan dirinci jujur | [KW]: Turun Tebing ke Telaga |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Air Terjun Pondok Suguh: 2 Nama Mandi Angin di Air Berau (koreksi-regate1 Citizen dari gate live refresh9) | wisata air terjun dua nama Desa Air Berau Pondok Suguh Mukomuko | Mandi Angin di Air Berau + angka 2 = dua nama daftar dua butir badan (ampuh/terbukti tidak dipakai: terlarang untuk wisata/daftar dan jenuh; terbaru/terbaik/rahasia tidak dipakai, bebas batas bersyarat isi; kandidat lain dicatat di paket §1) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut jenuh 3x/hari diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini. Mandi Angin di Air Berau pemakaian ulang artikel yang sama pada koreksi, belum jenuh.
+
+## Definisi pertanyaan alami / conversational keyword (ide gelombang sapuan pra-PUT apa-itu-conversational-keyword, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Tanpa Jargon | definisi istilah SEO dengan istilah teknis diglos bahasa sehari-hari | BERT/RankBrain/neural matching/query fan-out dijelaskan plain + contoh pertanyaan nyata isi | Apa Itu [KW]? 7 Cara Tanpa Jargon |
+| dengan Contoh Nyata | definisi dengan contoh kueri utuh | contoh pertanyaan pelanggan dirinci isi | Apa Itu [KW]? 7 Cara dengan Contoh Nyata |
+| Bedanya dengan Long Tail | definisi yang membedakan istilah mirip | tabel perbandingan tiga bentuk kata kunci ada isi | Apa Itu [KW]? Bedanya dengan Long Tail |
+| yang Ditanya Pelanggan | definisi bersumber bahasa pelanggan | riset dari obrolan/ulasan/kueri nyata dirinci isi | Apa Itu [KW]? yang Ditanya Pelanggan |
+| Dijawab, Bukan Ditebak | definisi dengan pengukuran kueri nyata | cara mengukur pertanyaan pencari dirinci isi | Apa Itu [KW]? Dijawab, Bukan Ditebak |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu Conversational Keyword? 7 Cara Tanpa Jargon (sapuan pra-PUT refresh slug apa-itu-conversational-keyword, belum PUT/live, HOLD screenshot bukti) | definisi conversational keyword: pengertian, ciri, beda long tail, jenis niat, cara Google memahami kalimat, suara/AI, riset, 7 cara, struktur, kesalahan, ukur, checklist | Tanpa Jargon (bank H definisi; angka 7 = tujuh cara <ol> isi; judul 51 karakter, keyword Conversational Keyword verbatim sesudah Apa Itu; Ampuh/Terbukti tidak dipakai, terlarang definisi + jenuh sejak 14 Des 2026; Terbaru/Terbaik/Rahasia tidak dipakai, bebas batas bersyarat isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Tanpa Jargon pemakaian pertama tercatat konteks ini, belum jenuh. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini.
+
+## Definisi jadwal konten / content calendar (ide gelombang sapuan pra-PUT apa-itu-content-calendar, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Contoh Nyata | definisi jadwal konten dengan contoh jadwal sebulan | contoh ritme sebulan dirinci tabel isi, dinyatakan pola bukan janji hasil | Apa Itu [KW]? 9 Kolom dan Contoh Nyata |
+| 9 Kolom Intinya | definisi alat kerja dengan kolom inti terhitung | tepat 9 kolom dirinci tabel isi | Apa Itu [KW]? Fungsi dan 9 Kolom Intinya |
+| dari Rencana ke Tanggal | definisi yang membedakan rencana dan jadwal | beda content plan vs calendar dirinci isi | Apa Itu [KW]? dari Rencana ke Tanggal |
+| yang Mengunci Tenggat | definisi penekanan pemilik + tenggat draf | kolom pemilik/tenggat/status dirinci isi | Apa Itu [KW]? yang Mengunci Tenggat |
+| Tanpa Jadwal Dadakan | definisi konsistensi terbit | ritme + slot fleksibel dibahas isi | Apa Itu [KW]? Tanpa Jadwal Dadakan |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu Content Calendar? 9 Kolom dan Contoh Nyata (sapuan pra-PUT refresh slug apa-itu-content-calendar, belum PUT/live, HOLD screenshot bukti) | definisi content calendar: pengertian, fungsi konsistensi, 9 kolom inti, jenis menurut kanal, beda istilah serupa, 7 langkah, contoh jadwal sebulan UMKM, alat, ritme, ukuran hasil, kesalahan, checklist | Contoh Nyata (bank H definisi dengan Contoh Nyata; angka 9 = sembilan kolom Tabel 1 isi, contoh nyata = contoh jadwal sebulan Tabel 2; judul 50 karakter, keyword content calendar verbatim sesudah Apa Itu; Ampuh dicabut karena terlarang definisi + jenuh sejak 14 Des 2026, Terbukti tidak dipakai; Terbaru/Terbaik/Rahasia tidak dipakai, bebas batas bersyarat isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Contoh Nyata tercatat dipakai Advertiser + varian Contoh Nyatanya Display Advertising pada 15 Des 2026, pemakaian ini yang ketiga hari ini sehingga batas harian 3x/situs tercapai — jangan dipakai lagi hari ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini.
+
+## Wisata sejarah lokal / monumen ibu kota (ide gelombang koreksi re-gate1 Tugu Amanah Citizen, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| 5 Peristiwa Tonggak Ibu Kota | monumen pemindahan ibu kota dengan linimasa terhitung | tepat lima peristiwa dienumerasi di tabel isi | [KW]: 5 Peristiwa Tonggak Ibu Kota |
+| Nama yang Ditegaskan Pendiri | monumen dengan julukan populer yang diluruskan | kesaksian pendiri/tokoh lokal bersumber di isi | [KW]: Nama yang Ditegaskan Pendiri |
+| dari Tonggak ke Taman Kota | monumen yang berubah fungsi jadi ruang publik | fungsi taman kini + renovasi dirinci isi | [KW]: dari Tonggak ke Taman Kota |
+| Tanggal Pindah, Nama Amanah | sejarah lokal dua penanda khas | tanggal pemindahan + asal nama dibedakan isi | [KW]: Tanggal Pindah, Nama Amanah |
+| Jejak Ibu Kota Baru | kota hasil pemindahan pusat pemerintahan | dasar hukum + pertumbuhan kota dirinci isi | [KW]: Jejak Ibu Kota Baru |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Tugu Amanah Arga Makmur: 5 Peristiwa Tonggak Ibu Kota (koreksi re-gate1 slug tugu-amanah-merupakan-tonggak-sejarah-berdirinya-arga-makmur, live 2018-12-14 penulis tampil kosong alt featured judul varian 112012 B) | wisata sejarah lokal monumen pemindahan ibu kota Bengkulu Utara: lima peristiwa 1967/1976/1982/2018/2023 di tabel linimasa, nama Amanah vs Seksi, taman renovasi, alun-alun, rute, tiket belum terverifikasi | 5 Peristiwa Tonggak Ibu Kota (ide fresh konteks wisata sejarah lokal; judul lama tanpa angka diganti, angka 5 = lima baris peristiwa isi, posisi angka di tengah sesudah kata kunci; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026 dan terlarang untuk sejarah/wisata; terbaru/terbaik/rahasia tidak dipakai; judul 53 karakter, keyword tugu amanah arga makmur verbatim di depan) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai pada judul terpilih gelombang ini.
+
+## Definisi halaman hilang dari indeks / de-indexing (ide gelombang sapuan pra-PUT apa-itu-de-indexing, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Kenapa Penting | definisi istilah indeks dengan dampak peringkat dirinci | akibat tanpa catatan indeks dibuktikan isi + penyebab terhitung | Apa Itu [KW]? Kenapa Penting + 9 Penyebab |
+| Hilang Bukan Turun | definisi yang membedakan penghapusan indeks vs turun peringkat | tiga keadaan dibandingkan isi | Apa Itu [KW]? Hilang Bukan Turun |
+| Catatan yang Dikeluarkan | definisi mekanisme penghapusan catatan indeks | proses pengeluaran alamat dirinci isi | Apa Itu [KW]? Catatan yang Dikeluarkan |
+| Labelnya yang Menjawab | definisi dengan diagnosis label laporan pengindeksan | makna label + tindakan awal ditabelkan isi | Apa Itu [KW]? Labelnya yang Menjawab |
+| Blokir Bukan Hapus | definisi rawan mitos robots.txt | beda blokir rayapan vs hapus indeks dibuktikan isi | Apa Itu [KW]? Blokir Bukan Hapus |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu De-indexing? Kenapa Penting + 9 Penyebab (sapuan pra-PUT refresh slug apa-itu-de-indexing, belum PUT/live, HOLD screenshot bukti) | definisi de-indexing: pengertian, beda belum terindeks/turun peringkat, 4 jenis, 9 penyebab, mitos robots.txt, diagnosis, label laporan, pemulihan, hapus sengaja, pencegahan | Kenapa Penting (bank H definisi; angka 9 = sembilan penyebab <ol> isi; judul 48 karakter, keyword de-indexing verbatim sesudah Apa Itu; Ampuh dicabut dari judul lama karena terlarang definisi + jenuh sejak 14 Des 2026, Terbukti tidak dipakai; Terbaru/Terbaik/Rahasia tidak dipakai, bebas batas bersyarat isi; Kenapa Penting pemakaian ke-2 hari ini sesudah Branded Keyword, batas 3x/hari belum tercapai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini.
+
+## Definisi dedicated server / infrastruktur hosting (ide gelombang sapuan pra-PUT apa-itu-dedicated-server, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Cara Kerja | definisi infrastruktur dengan mekanisme + isi mesin dirinci | prosesor/memori/disk/akses/lokasi dirinci isi | Apa Itu [KW]? 7 Uji + Cara Kerja |
+| Satu Mesin, Satu Penyewa | definisi penekanan pengkhususan fisik | beda shared/VPS/cloud dirinci isi | Apa Itu [KW]? Satu Mesin, Satu Penyewa |
+| Tanpa Tetangga di Mesin | definisi isolasi fisik | nol penyewa lain + isolasi dibahas isi | Apa Itu [KW]? Tanpa Tetangga di Mesin |
+| yang Mengurus Tengah Malam | definisi dengan managed/unmanaged | pembagian tanggung jawab gangguan dirinci isi | Apa Itu [KW]? yang Mengurus Tengah Malam |
+| Sebelum Tanda Tangan Sewa | definisi dengan uji keputusan | uji beban/biaya/SLA tertulis isi | Apa Itu [KW]? 7 Uji Sebelum Tanda Tangan Sewa |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu Dedicated Server? 7 Uji + Cara Kerja (sapuan pra-PUT refresh slug apa-itu-dedicated-server, belum PUT/live, HOLD screenshot bukti) | definisi dedicated server: pengertian satu mesin satu penyewa, beda shared/VPS/cloud, cara kerja dan isi mesin, kelebihan, risiko, managed/unmanaged, spesifikasi, biaya, enam kesalahan, tujuh uji | Cara Kerja (bank H definisi; angka 7 = tujuh uji <ol> seksi Sebelum Memutuskan isi; judul 44 karakter, keyword apa itu dedicated server verbatim di depan; Ampuh/Terbukti dicabut, terlarang definisi + jenuh sejak 14 Des 2026; Terbaru/Terbaik/Rahasia tidak dipakai, bebas batas bersyarat isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Cara Kerja tercatat dipakai juga pada sapuan canonical tag 15 Des 2026, pemakaian konteks definisi infrastruktur ini belum mencapai batas harian 3x/situs menurut log tercatat. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini.
+
+## Definisi desain visual / tampilan (ide gelombang sapuan pra-PUT apa-itu-desain-visual, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Fungsi | definisi desain visual dengan fungsi + elemen terhitung | fungsi dibahas + tepat 7 elemen ditabelkan isi | Apa Itu [KW]? Fungsi + 7 Elemen |
+| yang Terbaca Sekilas | definisi penekanan keterbacaan pesan | uji lima detik dirinci isi | Apa Itu [KW]? yang Terbaca Sekilas |
+| Bukan Sekadar Cantik | definisi yang membedakan estetika dan kejelasan | mitos cantik=efektif dibahas isi | Apa Itu [KW]? Bukan Sekadar Cantik |
+| dari Garis sampai Tekstur | definisi elemen lengkap berurutan | ketujuh elemen dirinci isi | Apa Itu [KW]? dari Garis sampai Tekstur |
+| yang Menuntun Mata | definisi hierarki visual | urutan mata membaca dirinci isi | Apa Itu [KW]? yang Menuntun Mata |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu Desain Visual? Fungsi + 7 Elemen (sapuan pra-PUT refresh slug apa-itu-desain-visual, belum PUT/live, HOLD screenshot bukti) | definisi desain visual: pengertian, fungsi, sejarah, 7 elemen, 5 prinsip, warna/tipografi, 7 jenis, beda desain grafis/UI/UX, contoh, 6 langkah, alat/sistem, kesalahan, checklist | Fungsi (bank H definisi; angka 7 = tujuh elemen Tabel 1 isi; judul 40 karakter, keyword desain visual verbatim sesudah Apa Itu; Terbukti dicabut dari judul lama karena terlarang definisi + jenuh sejak 14 Des 2026, Ampuh tidak dipakai; Terbaru/Terbaik/Rahasia tidak dipakai, bebas batas bersyarat isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Fungsi pemakaian konteks definisi ini belum mencapai batas harian 3x/situs menurut log tercatat. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini.
+
+## Kuliner desa / definisi mimpi / kata gaul daerah (koreksi re-gate1 refresh10 Citizen, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Empat Menu, Satu Serambi | desa kuliner penanda masjid menu terhitung | menu dienumerasi + masjid penanda dibahas | [KW]: Empat Menu, Satu Serambi |
+| Nilai Kiosnya Dua Versi | ikon kuliner nilai pembangunan tidak seragam | dua versi nilai bersumber apa adanya | [KW], Nilai Kiosnya Dua Versi |
+| Berhenti untuk Megono | rest area menu penanda tunggal | menu + alasan berhenti dirinci | [KW]: Berhenti untuk Megono |
+| Oleh-Oleh Serambi Masjid | pusat oleh-oleh menempel masjid | isi kios + fungsi singgah dirinci | [KW], Oleh-Oleh Serambi Masjid |
+| Sepi Hari Biasa, Ramai Mudik | ikon kuliner musiman tepi jalan | kontras mudik vs hari biasa bersumber | [KW]: Sepi Hari Biasa, Ramai Mudik |
+| Tanpa Kamus Simbol | definisi mimpi anti tafsir tetap | simbol tidak berarti tetap dibahas | Apa Itu [KW]? Tanpa Kamus Simbol |
+| yang Sering Disalahartikan | definisi mimpi mitos umum | kesalahpahaman dirinci isi | Apa Itu [KW]? yang Sering Disalahartikan |
+| Baca Polanya, Bukan Pertandanya | langkah membaca mimpi | pola berulang dirinci langkah | [KW]: Baca Polanya, Bukan Pertandanya |
+| Kapan Cukup Dicatat, Kapan Perlu Bantuan | mimpi buruk berulang | ambang bantuan profesional tertulis | [KW]: Kapan Dicatat, Kapan Dibantu |
+| dari REM sampai Jurnal | definisi mimpi sains tidur | REM + jurnal dibahas isi | Apa Itu [KW]? dari REM sampai Jurnal |
+| yang Sering Tertukar Asalnya | kata gaul daerah asal diperdebatkan | asal bahasa dikualifikasi isi | [KW] yang Sering Tertukar Asalnya |
+| Entek-entekan, Bukan Sekadar Sedih | kata gaul makna habis total | makna harfiah + gaul dibedakan | [KW]: Bukan Sekadar Sedih |
+| Dari Meme ke Istana | kata gaul viral sampai acara resmi | jejak viral + resmi bersumber | [KW]: Dari Meme ke Istana |
+| Kata Gaul, Akar Serius | kata gaul berakar bahasa daerah | etimologi dikualifikasi isi | [KW]: Kata Gaul, Akar Serius |
+| Jangan untuk Bencana | kata gaul batas canda | batas pemakaian sensitif dibahas | [KW]: Jangan untuk Bencana |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Desa Kandeman: 4 Menu Khas di Ikon Kuliner Pantura (koreksi re-gate1 Citizen, BELUM instal) | kuliner desa rest area Pantura Batang | Ikon Kuliner; angka 4 = empat menu ul isi; judul 50 karakter keyword verbatim di depan; ampuh/terbukti tidak dipakai terlarang+jenuh; terbaru/terbaik/rahasia tidak dipakai syarat isi tidak terpenuhi |
+| 15 Des 2026 | Apa Itu Interpretasi Mimpi? 9 Langkah Praktis Tanpa Ramalan (koreksi re-gate1 Citizen, BELUM instal) | definisi interpretasi mimpi sains tidur | Praktis bank B cara/langkah; angka 9 = sembilan langkah ol isi; judul 59 karakter; ampuh/terbukti tidak dipakai; terbaru/terbaik/rahasia tidak dipakai |
+| 15 Des 2026 | Arti Rungkad: 6 Contoh Kalimat, Makna, Batas Candanya (koreksi re-gate1 Citizen, BELUM instal) | definisi kata gaul daerah/bahasa Jawa | Batas Candanya + Makna; angka 6 = enam contoh kalimat ol isi; judul 53 karakter keyword verbatim di depan; ampuh/terbukti tidak dipakai terlarang definisi+jenuh; terbaru/terbaik/rahasia tidak dipakai |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan bersyarat isi, tidak dipakai gelombang ini.
+
+## Definisi FAQ / tanya-jawab pembaca (ide gelombang sapuan pra-PUT apa-itu-faq, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Tanpa Jargon | definisi FAQ dengan istilah teknis diglos bahasa sehari-hari | SEO/schema/FAQPage/QAPage/JSON-LD/akordion dijelaskan plain + contoh harga/ongkir nyata isi | Apa Itu [KW]? 7 Cara Tanpa Jargon |
+| Jawaban Resminya | definisi FAQ menekankan jawaban pemilik situs | beda jawaban resmi vs jawaban komunitas QAPage dibahas isi | Apa Itu [KW]? Jawaban Resminya |
+| dari Pertanyaan Nyata | definisi FAQ anti karangan pemasaran | sumber pertanyaan pelanggan + validasi dirinci isi | Apa Itu [KW]? 7 Cara dari Pertanyaan Nyata |
+| Bukan Karangan Pemasaran | definisi FAQ kesalahan pertanyaan palsu | pertanyaan karangan dibahas sebagai kesalahan isi | Apa Itu [KW]? Bukan Karangan Pemasaran |
+| yang Sering Ditanyakan Pembaca | definisi FAQ bahasa pembaca | redaksi pertanyaan pembaca dicontohkan isi | Apa Itu [KW]? yang Sering Ditanyakan Pembaca |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Apa Itu FAQ? 7 Cara Tanpa Jargon (sapuan pra-PUT refresh slug apa-itu-faq, belum PUT/live, HOLD screenshot bukti) | definisi FAQ: pengertian, fungsi, memilih pertanyaan nyata, menulis jawaban, penempatan, penataan, beda QAPage/basis pengetahuan, schema FAQPage, kesalahan, 7 cara | Tanpa Jargon (bank H definisi; angka 7 = tujuh cara <ol> seksi Keputusan isi; judul 32 karakter, keyword FAQ verbatim sesudah Apa Itu; Ampuh dicabut karena terlarang definisi + jenuh sejak 14 Des 2026, Terbukti tidak dipakai; Terbaru/Terbaik/Rahasia tidak dipakai, bebas batas bersyarat isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Tanpa Jargon pemakaian ke-3 tercatat 15 Des 2026 (sesudah Analisis SWOT + Conversational Keyword), mencapai batas maks 3x/hari/situs — jangan dipakai lagi hari ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini.
