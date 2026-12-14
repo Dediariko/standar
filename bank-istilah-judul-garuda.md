@@ -3153,3 +3153,173 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 Log pemakaian tambahan:
 | 15 Des 2026 | Setting Target Location Google Ads: 6 Langkah Tepat Titik (refresh slug setting-target-location-google-ads, modified live read-only 2022-12-08T20:18:59+07:00, penulis Franky Adinegoro) | cara iklan berbayar evergreen: enam langkah dienumerasi ol pembuka (panel Locations, kota+negara, radius minimum 1 km, Presence vs Presence or Interest, pengecualian, cek peta lalu Save) tuntas sebelum H2 kedua; beda niat dari Optimasi Lokasi yang menilai laporan geografis | Tepat Titik (ide fresh konteks setting target lokasi; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 57 karakter, keyword setting target location google ads verbatim, angka 6 = enam langkah isi) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tepat Titik pemakaian pertama tercatat, belum jenuh.
+
+## Jumlah kata kunci iklan / tema grup (ide gelombang refresh Jumlah Kata Kunci Google Ads, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Anti Anggaran Bocor | jumlah kata kunci google ads cara | lima cek dienumerasi tema-riset-niat-iklan-istilah pencarian + kebocoran klik tak relevan dirinci isi | [KW]: 5 Cek Anti Anggaran Bocor |
+| Tema Dulu, Jumlah Kemudian | struktur grup iklan | tema sempit sebelum jumlah + batas resmi dirinci isi | [KW]: Tema Dulu, Jumlah Kemudian |
+| Tanpa Angka Ajaib | miskonsepsi jumlah ideal | tidak ada angka ideal resmi + penentu relevansi dirinci isi | [KW] Tanpa Angka Ajaib |
+| Plafon Bukan Target | batas akun resmi | batas 20.000/5 juta dibedakan dari anjuran isi | [KW]: Plafon Bukan Target |
+| Satu Tema, Satu Janji | relevansi grup iklan | tema-iklan-halaman tujuan satu garis dirinci isi | [KW]: Satu Tema, Satu Janji |
+Log pemakaian tambahan:
+| 15 Des 2026 | Jumlah Kata Kunci Google Ads: 5 Cek Anti Anggaran Bocor (refresh slug jumlah-kata-kunci-google-ads, modified live read-only 2022-12-08T20:17:26+07:00, penulis Franky Adinegoro) | cara iklan berbayar evergreen: tidak ada angka ajaib, tema grup relevan, batas akun/kampanye resmi tuntas pembuka sebelum H2 kedua, lima cek berurutan | Anti Anggaran Bocor (turunan bank agar Anggaran Tidak Bocor, dipadatkan agar judul ≤60; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, syarat isi tidak terpenuhi; judul 55 karakter, keyword jumlah kata kunci google ads verbatim, angka 5 = lima cek isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Anti Anggaran Bocor pemakaian pertama tercatat, belum jenuh.
+
+## Setting bid strategy Google Ads / sesuai tujuan dan data konversi (ide gelombang refresh Setting Bid Strategy Google Ads, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Sesuai Tujuan | setting bid strategy google ads cara | empat strategi dienumerasi tujuan klik-hasil-biaya-nilai + syarat data tuntas pembuka sebelum H2 kedua | [KW]: 4 Pilihan Sesuai Tujuan |
+| Tujuan Dulu | urutan memilih strategi bid | tujuan ditentukan sebelum nama strategi, dirinci isi | [KW]: Tujuan Dulu |
+| Data Konversi Jadi Kompas | syarat data Smart Bidding | pelacakan Primary + volume 30 hari dirinci isi | [KW], Data Konversi Jadi Kompas |
+| Tanpa Tebak Bid | target tCPA/tROAS realistis | target dari riwayat, bukan harapan, dirinci isi | [KW] Tanpa Tebak Bid |
+| Klik atau Hasil | beda Maximize Clicks vs Conversions | peralihan sesudah pelacakan terbukti dirinci isi | [KW]: Klik atau Hasil |
+Log pemakaian tambahan:
+| 15 Des 2026 | Setting Bid Strategy Google Ads: 4 Pilihan Sesuai Tujuan (refresh slug setting-bid-strategy-google-ads, modified live terverifikasi read-only 2022-12-08T20:20:01 post 31280, penulis Franky Adinegoro) | cara iklan berbayar evergreen: empat strategi dienumerasi pembuka (Maximize Clicks, Maximize Conversions, tCPA, tROAS) + syarat pelacakan Primary dan tROAS 15 konversi/30 hari tuntas sebelum H2 kedua | Sesuai Tujuan (ide fresh konteks setting bid strategy; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 56 karakter, keyword setting bid strategy google ads verbatim, angka 4 = empat strategi isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Sesuai Tujuan pemakaian pertama tercatat, belum jenuh.
+
+## Indikator Quality Score / baca status per indikator (ide gelombang refresh Indikator Quality Score, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Baca Statusnya, Perbaiki Tepat | diagnosis tiga indikator quality score | tiga indikator + tiga status + perbaikan per indikator dirinci isi, beda dari definisi skor gabungan | [N] [KW]: Baca Statusnya, Perbaiki Tepat |
+| Statusnya yang Dibaca | label relatif per indikator | status di bawah/rata-rata/di atas rata-rata dienumerasi pembuka | [N] [KW], Statusnya yang Dibaca |
+| Di Bawah Rata-rata, Itu Petunjuknya | prioritas indikator terlemah | urutan penapisan biaya + indikator terlemah dirinci isi | [KW]: Di Bawah Rata-rata, Itu Petunjuknya |
+| Tiga Label, Tiga Perbaikan | perbaikan berbeda per indikator | CTR/relevansi/halaman landing masing-masing perbaikan bullet isi | [KW]: Tiga Label, Tiga Perbaikan |
+| Rata-rata Belum Aman | status setara masih peluang | label Rata-rata sebagai peluang naik dibahas isi | [KW], Rata-rata Belum Aman |
+Log pemakaian tambahan:
+| 15 Des 2026 | 3 Indikator Quality Score: Baca Statusnya, Perbaiki Tepat (refresh slug indikator-quality-score, modified live read-only 2022-12-08T20:20:42 post 31297, penulis Franky Adinegoro) | informasional Google Ads evergreen: CTR harapan/relevansi iklan/pengalaman halaman landing + status Di bawah rata-rata/Rata-rata/Di atas rata-rata tuntas pembuka sebelum H2 kedua, perbaikan per indikator bullet, beda niat dari Quality Score Google Ads definisi skor gabungan | Baca Statusnya, Perbaiki Tepat (ide fresh konteks indikator quality score; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 57 karakter, keyword indikator quality score verbatim, angka 3 = tiga indikator isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Baca Statusnya, Perbaiki Tepat pemakaian pertama tercatat, belum jenuh.
+
+## Konteks wisata pulau terluar (ditambah 15 Des 2026, Gelombang 1 #10 Pulau Enggano)
+| Istilah | Konteks | Syarat bukti | Pola |
+|---|---|---|---|
+| 6 Desa, Bak Blau, Pulau Dua | wisata pulau terluar daftar daya tarik | enam desa + laguna + pulau kecil dirinci isi | [KW]: 6 Desa, Bak Blau, Pulau Dua |
+| Feri 12 Jam | akses pulau terluar jalur laut | lama penyeberangan bersumber + status jadwal isi | [KW], Feri 12 Jam dari Bengkulu |
+| Laguna di Meok | daya tarik laguna desa | lokasi desa + karakter air dirinci isi | [KW]: Laguna di Meok |
+| Burung Endemik | wisata alam pulau isolasi | spesies endemik bernama dirinci isi | [KW] dan Burung Endemik |
+| Enam Desa Pesisir | struktur permukiman pulau | nama enam desa dienumerasi isi | [KW]: Enam Desa Pesisir |
+Log pemakaian tambahan:
+| 15 Des 2026 | Wisata Pulau Enggano: 6 Desa, Bak Blau, Pulau Dua (refresh slug wisata-pulau-enggano-surga-tersembunyi-di-laut-bengkulu, modified live terverifikasi read-only 2019-03-15T19:58:57 post 18951) | wisata pulau terluar evergreen: enam desa, Bak Blau, Koomang, Pulau Dua, feri 12 jam dan pesawat 45 menit tuntas pembuka + tabel/daftar | 6 Desa, Bak Blau, Pulau Dua (ide fresh konteks wisata pulau terluar; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 49 karakter, keyword Wisata Pulau Enggano verbatim, angka 6 = enam desa isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku.
+
+## Ekstensi iklan Google Ads / kini bernama aset (ide gelombang refresh Ekstensi Iklan, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Pasang yang Relevan | daftar jenis ekstensi iklan/aset google ads | tujuh jenis dienumerasi pembuka + tabel H2 pertama, pilihan menurut sasaran dirinci isi | [KW]: 7 Aset Google Ads Pasang yang Relevan |
+| Kini Bernama Aset | perubahan nama ekstensi menjadi aset | tanggal pengumuman resmi + fungsi tetap dibuktikan isi | [KW]: 7 Jenis Kini Bernama Aset Google Ads |
+| Gratis Ditambah | biaya aset google ads | gratis menambah + klik berbayar biasa + batas dua klik dirinci isi | [KW], Gratis Ditambah |
+| Empat Jenis atau Lebih | anjuran jumlah jenis aset | anjuran resmi empat jenis + contoh kombinasi dirinci isi | [KW]: Empat Jenis atau Lebih |
+| Muncul Bila Relevan | syarat tampil aset | prediksi performa + Peringkat Iklan + posisi dirinci isi | [KW], Muncul Bila Relevan |
+Log pemakaian tambahan:
+| 15 Des 2026 | Ekstensi Iklan: 7 Aset Google Ads Pasang yang Relevan (refresh slug ekstensi-iklan, modified live read-only 2022-12-08T20:26:39+07:00, penulis Franky Adinegoro) | informasional Google Ads evergreen: sitelink, callout, snippet terstruktur, panggilan, lokasi, promosi, harga tuntas pembuka + tabel H2 pertama sebelum H2 kedua; perubahan nama aset 15 Sep 2022 dijelaskan | Pasang yang Relevan (ide fresh konteks ekstensi iklan/aset; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 53 karakter, keyword ekstensi iklan verbatim, angka 7 = tujuh jenis isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Pasang yang Relevan pemakaian pertama tercatat, belum jenuh.
+
+## Tolok ukur CTR iklan / beda jaringan (ide gelombang refresh CTR yang Bagus untuk Google Ads, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| 2 Jaringan, Beda Nilai | tolok ukur CTR google ads informasional | Search vs Display dienumerasi + angka tolok ukur bersumber tahun tuntas pembuka sebelum H2 kedua | [KW]: 2 Jaringan, Beda Nilai |
+| Bukan Satu Angka | miskonsepsi angka universal | tidak ada patokan tunggal + rentang industri dirinci isi | [KW], Bukan Satu Angka |
+| Baca per Jaringan | cara menilai CTR | pemisahan laporan Search/Display dirinci isi | [KW]: Baca per Jaringan |
+| Tanpa Angka Ajaib | target CTR realistis | target dari industri + tren akun sendiri dirinci isi | [KW] Tanpa Angka Ajaib |
+| Klik Bukan Kemenangan | CTR vs konversi | CTR tinggi tanpa konversi dibahas eksplisit isi | [KW]: Klik Bukan Kemenangan |
+Log pemakaian tambahan:
+| 15 Des 2026 | CTR yang Bagus untuk Google Ads: 2 Jaringan, Beda Nilai (refresh slug ctr-yang-bagus-untuk-google-ads, modified live read-only 2022-12-08T20:29:28 post 31563, penulis Franky Adinegoro) | informasional iklan berbayar evergreen: tidak ada angka universal, Search 6,64% LocaliQ 2026 vs Display 0,12-0,40% WordStream/LocaliQ 2026, tolok ukur konteks industri, CTR tinggi tanpa konversi bukan menang tuntas pembuka sebelum H2 kedua | 2 Jaringan, Beda Nilai (ide fresh konteks tolok ukur CTR; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, syarat isi tidak terpenuhi; judul 55 karakter, keyword ctr yang bagus untuk google ads verbatim, angka 2 = dua jaringan isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. 2 Jaringan, Beda Nilai pemakaian pertama tercatat, belum jenuh.
+
+## Mengedit bid Google Ads / manual tepat sasaran (ide gelombang refresh Mengedit Bid Google Ads, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Manual Tepat Sasaran | mengedit bid google ads cara | enam langkah dienumerasi cek strategi-default grup-CPC maks kata kunci-penyesuaian perangkat/lokasi/jadwal tuntas pembuka sebelum H2 kedua | [KW]: 6 Langkah Manual Tepat Sasaran |
+| Manual, Bukan Otomatis | batas Smart Bidding | beda Manual CPC/Enhanced CPC vs strategi otomatis dirinci isi | [KW]: Manual, Bukan Otomatis |
+| Persen dari Bid Dasar | penyesuaian bid | penyesuaian perangkat/lokasi/jadwal sebagai persen dirinci isi | [KW], Persen dari Bid Dasar |
+| Kosongkan, Kembali Default | mengembalikan bid kata kunci | cara kosongkan CPC maks dirinci isi | [KW]: Kosongkan, Kembali Default |
+| Tiga Sisi Penyesuaian | perangkat lokasi jadwal | tiga penyesuaian dienumerasi bullet isi | [KW]: Tiga Sisi Penyesuaian |
+Log pemakaian tambahan:
+| 15 Des 2026 | Mengedit Bid Google Ads: 6 Langkah Manual Tepat Sasaran (refresh slug mengedit-bid-google-ads, modified live read-only 2022-12-08T20:30:14 post 31585, penulis Franky Adinegoro) | cara iklan berbayar evergreen: kapan bid bisa diedit manual vs Smart Bidding, enam langkah edit manual + penyesuaian perangkat/lokasi/jadwal tuntas pembuka sebelum H2 kedua; beda niat dari Setting Bid Strategy yang memilih strategi otomatis | Manual Tepat Sasaran (ide fresh konteks mengedit bid manual; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 55 karakter, keyword mengedit bid google ads verbatim, angka 6 = enam langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Manual Tepat Sasaran pemakaian pertama tercatat, belum jenuh.
+
+## Pasang analitik / verifikasi tag (ide gelombang refresh Cara Memasang Google Analytics, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Langkah Tuntas | cara memasang alat analitik berurutan | enam langkah dienumerasi tuntas pembuka sampai verifikasi + peristiwa utama isi | [KW]: 6 Langkah Tuntas |
+| Satu Jalur Tag | pilihan jalur pemasangan tag | gtag/CMS/GTM dirinci + larangan ganda isi | [KW], Satu Jalur Tag |
+| Uji Dulu, Percaya | verifikasi pemasangan | Realtime + DebugView dibahas isi | [KW]: Uji Dulu, Percaya |
+| dari Properti ke Peristiwa | rentang pasang analitik | properti awal + peristiwa utama akhir dirinci isi | [KW] dari Properti ke Peristiwa |
+| Tanpa Data Ganda | kesalahan pemasangan tag | jalur ganda + akibat dobel dibahas isi | [KW] Tanpa Data Ganda |
+Log pemakaian tambahan:
+| 15 Des 2026 | Cara Memasang Google Analytics di Website: 6 Langkah Tuntas (refresh slug cara-memasang-google-analytics-di-website, modified live read-only 2022-12-08T20:38:52+07:00, penulis Dedi Ariko) | cara/langkah pasang analitik evergreen: properti GA4, aliran data Web, ID pengukuran, satu jalur tag gtag/CMS/GTM, verifikasi Realtime+DebugView, peristiwa utama tuntas pembuka sebelum H2 kedua | Langkah Tuntas (bank kelompok B cara/panduan; Runtut tidak dipakai karena jenuh/diturunkan 7 hari mulai 15 Des 2026; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 59 karakter, keyword cara memasang google analytics di website verbatim, angka 6 = enam langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut jenuh 3x/14 Des 2026 diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Langkah Tuntas pemakaian tercatat hari ini, belum jenuh.
+
+## Tracking konversi Google Ads / uji tag (ide gelombang refresh Tracking Konversi, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Uji Tag Dulu | cara tracking konversi google ads | enam langkah dienumerasi pembuka + uji Preview/Tag Assistant dirinci isi | [KW]: 6 Langkah, Uji Tag Dulu |
+| Aksi Dulu, Tag Kemudian | urutan menentukan konversi | aksi Primary/Secondary ditentukan sebelum pemasangan tag dirinci isi | [KW]: Aksi Dulu, Tag Kemudian |
+| Sekali Tembak, Nilai Benar | verifikasi tag konversi | uji sekali tembak + nilai/ID transaksi dirinci isi | [KW]: Sekali Tembak, Nilai Benar |
+| Tanpa Angka Menipu | kesalahan tracking konversi | konversi ganda/tag semua halaman dirinci isi | [KW] Tanpa Angka Menipu |
+| Consent Dihormati | consent mode tracking | banner vs consent mode + mode dasar/lanjutan dirinci isi | [KW], Consent Dihormati |
+Log pemakaian tambahan:
+| 15 Des 2026 | Tracking Konversi: 6 Langkah, Uji Tag Dulu (refresh slug tracking-konversi, modified live terverifikasi read-only 2022-12-08T20:31:35 post 31646, penulis Franky Adinegoro) | cara iklan berbayar evergreen: apa diukur, tag/GTM, enhanced conversions, consent, uji tuntas pembuka sebelum H2 kedua | Uji Tag Dulu (ide fresh konteks tracking konversi; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 42 karakter, keyword tracking konversi verbatim, angka 6 = enam langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Uji Tag Dulu pemakaian pertama tercatat, belum jenuh.
+
+## Alasan bisnis mobile friendly (ide gelombang refresh Website Mobile Friendly, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| agar Pembeli HP Bertahan | alasan bisnis mobile friendly | alasan bisnis dienumerasi + cek ponsel di isi, bukan janji penjualan | 7 Alasan [KW] agar Pembeli HP Bertahan |
+| Tanpa Melawan Layar | pengalaman ponsel | geser samping/cubit/salah tekan dibahas di isi | [KW] Tanpa Melawan Layar |
+| Sekali Sentuh, Selesai | tombol aksi ponsel | ukuran + ruang pisah target sentuh bersumber di isi | [KW]: Sekali Sentuh, Selesai |
+| Harga Tak Hilang di HP | kesetaraan isi seluler | paritas harga/syarat mobile-first dibahas di isi | [KW], Harga Tak Hilang di HP |
+| Cek di Ponsel Asli | cek responsif | langkah cek ponsel sungguhan dirinci di isi | [KW]: Cek di Ponsel Asli |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | 7 Alasan Website Mobile Friendly agar Pembeli HP Bertahan (refresh belum tersentuh, modified 2022-12-09, penulis Mansur Hafiz) | alasan bisnis website mobile friendly + cek responsif | agar Pembeli HP Bertahan (ide fresh; Cek HP paket Faktor 14 Des tidak diulang; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 57 karakter, keyword website mobile friendly verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
+
+## Konteks wisata pantai/selancar (ditambah 15 Des 2026, Gelombang 1 #11 Pantai Watu Karung)
+| Istilah | Konteks | Syarat bukti | Pola |
+|---|---|---|---|
+| Ombak 4 Meter, Rute, dan Tiket | wisata pantai selancar daftar jawaban | tinggi ombak bersumber + rute berurutan + kisaran tiket berlabel dirinci isi | [KW]: Ombak 4 Meter, Rute, dan Tiket |
+| Reef Break Segmen Barat | spot selancar karang | karakter pecah karang + zona barat dirinci isi | [KW]: Reef Break Segmen Barat |
+| Pasir Putih, Pulau Karang | daya tarik pantai teluk | panjang pasir + gugusan karang dirinci isi | [KW]: Pasir Putih, Pulau Karang |
+| Geosite Karst Gunung Sewu | wisata geologi pantai selatan | formasi batuan + takik laut dirinci isi | [KW], Geosite Karst Gunung Sewu |
+| Senja di Balik Tanjung | wisata pantai sore hari | titik senja + arah hadap dirinci isi | [KW]: Senja di Balik Tanjung |
+Log pemakaian tambahan:
+| 15 Des 2026 | Pantai Watu Karung: Ombak 4 Meter, Rute, dan Tiket (refresh slug pantai-watu-karung-pacitan, modified live terverifikasi read-only 2016-09-05T10:58:52 post 19309) | wisata pantai selancar evergreen: Desa Watukarung Pringkuku, 35–40 km dari Kota Pacitan, reef break hingga 4 meter, kisaran tiket laporan 2025 Rp10.000–Rp15.000, minimum order satu orang, cara pesan di loket, kontak listing wajib konfirmasi tuntas pembuka + tabel sebelum H2 pertama | Ombak 4 Meter, Rute, dan Tiket (ide fresh konteks wisata pantai/selancar; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 50 karakter, keyword Pantai Watu Karung verbatim, angka 4 = tinggi ombak bersumber) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku.
+
+## Tampilan website modern / elemen rapi (ide gelombang refresh Tampilan Website Modern, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| yang Terasa Rapi | elemen tampilan website modern | enam elemen hero-tipografi-ruang-CTA-responsif-aksesibilitas dienumerasi tuntas pembuka isi | [KW]: 6 Elemen yang Terasa Rapi |
+| Sekali Lihat, Langsung Paham | hero website modern | janji hero + sasaran terbaca sekali lihat dirinci isi | [KW], Sekali Lihat, Langsung Paham |
+| Ruang Lega, Tombol Jelas | ruang kosong + CTA | fungsi jarak + satu CTA utama dirinci isi | [KW]: Ruang Lega, Tombol Jelas |
+| Rapi di Ponsel Juga | tampilan responsif | uji layar kecil + target sentuh dirinci isi | [KW] Rapi di Ponsel Juga |
+| Tanpa Hiasan Berlebihan | pangkasan elemen modern | animasi/hiasan tanpa tugas dibahas eksplisit isi | [KW] Tanpa Hiasan Berlebihan |
+Log pemakaian tambahan:
+| 15 Des 2026 | Tampilan Website Modern: 6 Elemen yang Terasa Rapi (refresh slug tampilan-website-modern, modified live terverifikasi read-only 2022-12-09T13:09:43 post 32146, penulis Mansur Hafiz) | tampilan website modern evergreen: enam elemen hero/tipografi/ruang/CTA/responsif/aksesibilitas dienumerasi + tabel cek/kesalahan tuntas sebelum H2 kedua + kontras/target W3C + LCP web.dev | yang Terasa Rapi (ide fresh konteks elemen tampilan modern, beda dari Desain Website enam sinyal dan Desain Web lima faktor; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 50 karakter, keyword tampilan website modern verbatim, angka 6 = enam elemen isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. yang Terasa Rapi pemakaian pertama tercatat, belum jenuh.
+
+## Foto profil / avatar WordPress (ide gelombang refresh Cara Pasang Foto Profil, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Tanpa Salah Email | cara pasang foto profil wordpress | dua cara Gravatar vs plugin lokal + kunci email sama dienumerasi tuntas pembuka isi | 2 Cara [KW] Tanpa Salah Email |
+| Email Sama, Foto Ikut | gravatar lintas situs | foto mengikuti email ke situs lain dirinci isi | [KW]: Email Sama, Foto Ikut |
+| Lokal Saja, Tanpa Gravatar | plugin avatar lokal | unggah di profil + simpan di server sendiri dirinci isi | [KW], Lokal Saja, Tanpa Gravatar |
+| Satu Email Satu Wajah | pencocokan gravatar | beda email beda avatar dibahas isi | [KW]: Satu Email Satu Wajah |
+| Privasi Tetap di Situs | avatar lokal privasi | penyimpanan server sendiri + persetujuan foto dirinci isi | [KW], Privasi Tetap di Situs |
+Log pemakaian tambahan:
+| 15 Des 2026 | 2 Cara Pasang Foto Profil di WordPress Tanpa Salah Email (refresh slug cara-pasang-foto-profil-di-wordpress, modified live read-only 2022-12-28T17:03:55+07:00 post 32490, penulis Mansur Hafiz) | cara WordPress evergreen: Gravatar mengikuti email vs plugin avatar lokal Simple Local Avatars, langkah kedua cara + privasi tuntas pembuka sebelum H2 kedua | Tanpa Salah Email (ide fresh konteks foto profil/avatar; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 56 karakter, keyword cara pasang foto profil di wordpress verbatim, angka 2 = dua cara isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut jenuh 3x/hari diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tanpa Salah Email pemakaian pertama tercatat, belum jenuh.
+
+## Memulai bisnis online / peluang usaha pemula (ide gelombang refresh Garuda, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| dari Nol | cara memulai usaha pemula | langkah mulai prasyarat nol sampai pesanan pertama tertulis | 7 Langkah [KW] dari Nol |
+| Validasi Dulu | cara memulai usaha | uji penawaran ke pembeli nyata dirinci sebelum stok | [KW]: Validasi Dulu, Stok Kemudian |
+| Satu Kanal Dulu | cara membuka etalase | pilihan kanal awal dibandingkan di isi | [KW], Satu Kanal Dulu |
+| Izinnya Jelas | panduan usaha + legalitas | NIB/izin dasar dibahas bersumber resmi | [KW] yang Izinnya Jelas |
+| Sampai Pesanan Pertama | panduan pemula | langkah berakhir di uji jual nyata | [KW] Sampai Pesanan Pertama |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | 7 Langkah Cara Memulai Bisnis Online dari Nol (refresh Garuda) | cara/panduan peluang usaha pemula | dari Nol (bank kelompok Cara/langkah; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
