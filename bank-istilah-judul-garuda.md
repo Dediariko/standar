@@ -3009,3 +3009,147 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 Log pemakaian tambahan:
 | 15 Des 2026 | Cara Membuat Forum di Blog: 7 Langkah Siap Moderasi (refresh Garuda) | cara/langkah forum komunitas | Siap Moderasi (ide fresh gelombang ini; moderasi/spam dirinci isi, ampuh/terbukti tidak dipakai: jenuh sejak 14 Des 2026) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; Runtut jenuh 3x/hari diturunkan 7 hari mulai 15 Des 2026; tidak dipakai gelombang ini.
+
+## Pesan otomatis WhatsApp bisnis / contoh chat tinggal sesuaikan (ide gelombang refresh Contoh Pesan Otomatis Whatsapp Bisnis, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Tinggal Sesuaikan | contoh pesan otomatis whatsapp bisnis | sepuluh contoh buatan per situasi + placeholder kurung siku dirinci isi | [N] [KW] Tinggal Sesuaikan |
+| Sapa, Arahkan, Tutup | pola teks chat bisnis | rumus sapa + satu langkah berikutnya dirinci isi | [KW]: Sapa, Arahkan, Tutup |
+| Jelas Jam Balasnya | pesan di luar jam layanan | jam buka dan urutan balas jujur dirinci isi | [KW], Jelas Jam Balasnya |
+| Tanpa Kaku | gaya bahasa chat pelanggan | teks pendek natural + placeholder dirinci isi | [N] [KW] Tanpa Kaku |
+| Siap Tempel di Fitur | cara pasang salam/balas cepat | langkah tab Fitur + pintasan dirinci isi | [KW] Siap Tempel di Fitur |
+Log pemakaian tambahan:
+| 15 Des 2026 | 10 Contoh Pesan Otomatis Whatsapp Bisnis Tinggal Sesuaikan (refresh slug contoh-pesan-otomatis-whatsapp-bisnis, modified live terverifikasi read-only 2022-10-07T18:23:08 post 29148, penulis Ryen Meikendi) | contoh chat bisnis evergreen: sepuluh contoh buatan salam/di luar jam/katalog/pembayaran/pengiriman + placeholder + cara pasang tab Fitur tuntas sebelum H2 kedua | Tinggal Sesuaikan (bank C Contoh/templat; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 58 karakter, keyword contoh pesan otomatis whatsapp bisnis verbatim, angka 10 = sepuluh contoh isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tinggal Sesuaikan pemakaian tercatat konteks pesan otomatis WhatsApp bisnis, belum jenuh.
+
+## Tradisi daerah / budaya Sunda (ide gelombang refresh Tradisi Sumedang, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Kuda Renggong hingga Ngalaksa | tradisi daerah evergreen | ikon kuda menari + upacara panen dirinci isi | [KW]: Kuda Renggong hingga Ngalaksa |
+| Puseur Budaya Sunda | identitas budaya kabupaten | dasar peraturan daerah + warisan takbenda dirinci isi | [KW], Puseur Budaya Sunda |
+| Kuda Menari, Padi Disyukuri | tradisi agraris dan kariaan | kuda renggong + syukur panen dibuktikan isi | [KW]: Kuda Menari, Padi Disyukuri |
+| Dari Kariaan ke Lumbung | hajat khitanan dan panen | arak-arakan anak + padi masuk leuit dirinci isi | [KW] dari Kariaan ke Lumbung |
+| Dogdog, Tarawangsa, Umbul | kesenian rakyat Sunda | tiga kesenian dienumerasi isi | [KW]: Dogdog, Tarawangsa, Umbul |
+Log pemakaian tambahan:
+| 15 Des 2026 | Tradisi Kebudayaan Sumedang: Kuda Renggong hingga Ngalaksa (refresh Gelombang 1 #8 slug tradisi-kebudayaan-sumedang, modified live terverifikasi read-only 2016-07-27T19:36:46 post 18170, penulis Admin) | tradisi budaya Sunda evergreen: Kuda Renggong Sipan 1910-an dan kariaan, Reog dogdog, Seren Taun, Ngalaksa Rancakalong, Tarawangsa, Tari Umbul, tari wayang, warisan takbenda 2014-2023, museum dan Makuta Binokasih tuntas pembuka sebelum H2 kedua | Kuda Renggong hingga Ngalaksa (ide fresh konteks tradisi daerah; ampuh/terbukti tidak dipakai, terlarang untuk budaya/sejarah dan jenuh sejak 14 Des 2026 diturunkan 7 hari; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 58 karakter, keyword Tradisi Kebudayaan Sumedang verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Kuda Renggong hingga Ngalaksa pemakaian pertama tercatat, belum jenuh.
+
+## Program afiliasi / tanpa janji fantastis (ide gelombang refresh Program Afiliasi, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Tanpa Janji Fantastis | daftar program afiliasi | komisi pesanan sah, tarif cek dasbor, tanpa janji penghasilan dirinci isi | [N] [KW] Tanpa Janji Fantastis |
+| Komisi Pesanan Sah | mekanisme komisi afiliasi | klik vs pesanan tervalidasi dibedakan isi | [KW]: Komisi Pesanan Sah |
+| Disclosure Dulu | kewajiban pengungkapan afiliasi | disclosure sebelum tautan pertama dirinci isi | [N] [KW], Disclosure Dulu |
+| Syarat Tiap Jalur | beda ambang program | syarat pengikut/identitas per program di tabel isi | [KW]: Syarat Tiap Jalur |
+| Cek Dasbor Dulu | tarif komisi berubah | larangan mengutip tarif basi, cek dasbor dirinci isi | [N] [KW], Cek Dasbor Dulu |
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 Program Afiliasi Tanpa Janji Fantastis (refresh slug program-afiliasi, modified live terverifikasi read-only 2022-10-23T20:14:45 post 30941, penulis Aura Rico) | informasional strategi e-commerce evergreen: enam program dienumerasi tabel H2 pertama (Shopee, Tokopedia, TikTok Shop by Tokopedia, LazAffiliates, Blibli, Amazon Associates) + kategori/komisi kualitatif tanpa angka karangan/syarat/disclosure tuntas sebelum H2 kedua | Tanpa Janji Fantastis (ide fresh konteks program afiliasi; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaik/terbaru tidak dipakai karena kriteria pembanding/edisi tidak diklaim; judul 40 karakter, keyword program afiliasi verbatim, angka 6 = enam program isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tanpa Janji Fantastis pemakaian pertama tercatat, belum jenuh.
+
+## Pasang iklan Google Ads / konversi sebelum tayang (ide gelombang refresh Cara Pasang Iklan di Google Ads, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Konversi Dulu | cara pasang iklan google ads berurutan | pelacakan konversi dipasang dan diuji sebelum kampanye diaktifkan, dirinci isi | [N] [KW], Konversi Dulu |
+| Anggaran Contoh Jelas | anggaran harian pemula | contoh rupiah buatan diberi label ilustrasi + aturan 30,4 dirinci isi | [N] [KW], Anggaran Contoh Jelas |
+| Search Saja Dulu | kampanye pertama pemula | jenis Penelusuran dipilih, jaringan lain dimatikan/ditunda dirinci isi | [N] [KW]: Search Saja Dulu |
+| Kata Kunci Sempit | grup iklan pertama | kata kunci spesifik + negatif awal dirinci isi | [N] [KW], Kata Kunci Sempit |
+| Tanpa Klik Buta | evaluasi kampanye | konversi + istilah penelusuran diperiksa sebelum anggaran dinaikkan | [N] [KW] Tanpa Klik Buta |
+Log pemakaian tambahan:
+| 15 Des 2026 | 7 Cara Pasang Iklan di Google Ads, Konversi Dulu (refresh slug cara-pasang-iklan-di-google-ads, modified live terverifikasi read-only 2022-11-18T11:11:20 post 29115, penulis Franky Adinegoro) | cara/langkah iklan berbayar evergreen: tujuh langkah dienumerasi ol pembuka (akun, kampanye Search, wilayah/jadwal, kata kunci+negatif, iklan responsif, anggaran contoh buatan, konversi sebelum tayang) tuntas sebelum H2 kedua | Konversi Dulu (ide fresh konteks pasang iklan Google Ads; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 48 karakter, keyword cara pasang iklan di google ads verbatim, angka 7 = tujuh langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Konversi Dulu pemakaian pertama tercatat, belum jenuh.
+
+## Desain website / komunikasi dengan pengunjung (ide gelombang refresh Desain Website, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Sinyal yang Dibaca Pengunjung | desain website komunikasi halaman | enam sinyal dienumerasi janji-judul-urutan visual-kata tombol-bukti-umpan balik tuntas pembuka isi | [KW]: 6 Sinyal yang Dibaca Pengunjung |
+| Janji Terbaca Sekali Lihat | layar pertama website | judul/subjudul/tombol layar pertama dirinci isi | [KW]: Janji Terbaca Sekali Lihat |
+| Kata Tombol yang Jelas | microcopy tombol/tautan | kata tombol menyebut hasil tindakan dirinci isi | [KW], Kata Tombol yang Jelas |
+| Tanpa Membuat Pengunjung Menebak | label formulir dan galat | label selalu terlihat + pesan galat berkalimat dirinci isi | [KW] Tanpa Membuat Pengunjung Menebak |
+| Bukti, Bukan Kata Sifat | kepercayaan halaman website | bukti nyata vs klaim kosong dibedakan isi | [KW]: Bukti, Bukan Kata Sifat |
+Log pemakaian tambahan:
+| 15 Des 2026 | Desain Website: 6 Sinyal yang Dibaca Pengunjung (refresh slug desain-website, modified live terverifikasi read-only 2022-12-06T16:54:12 post 3014, penulis Mansur Hafiz) | desain website komunikasi evergreen: enam sinyal dienumerasi + tabel cek/kesalahan tuntas sebelum H2 kedua + layar pertama/kata tombol/bukti-umpan balik + kontras-kepala label-galat WCAG W3C | Sinyal yang Dibaca Pengunjung (ide fresh konteks komunikasi desain website, beda dari Desain Web lima faktor; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 47 karakter, keyword desain website verbatim, angka 6 = enam sinyal isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Sinyal yang Dibaca Pengunjung pemakaian pertama tercatat, belum jenuh.
+
+## Riset pasar Google Trend / banding istilah indeks relatif (ide gelombang refresh Riset Pasar dengan Google Trend, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Banding Istilah Dulu | riset pasar dengan google trend cara | enam langkah dienumerasi banding istilah-wilayah/waktu-musiman-indeks relatif tuntas pembuka dan isi | [N] [KW]: Banding Istilah Dulu |
+| Satu Layar, Satu Skala | perbandingan istilah tren | normalisasi satu layar vs terpisah dirinci isi | [KW]: Satu Layar, Satu Skala |
+| Indeksnya Relatif | batas data tren | 0-100 relatif bukan volume dibuktikan isi | [KW], Indeksnya Relatif |
+| Musimnya Kembali Lagi | pola musiman pencarian | puncak berulang 5 tahun dirinci isi | [KW]: Musimnya Kembali Lagi |
+| Wilayah Dikunci Dulu | minat per wilayah | wilayah sasaran + peringkat relatif dirinci isi | [KW], Wilayah Dikunci Dulu |
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 Riset Pasar dengan Google Trend: Banding Istilah Dulu (refresh slug riset-pasar-dengan-google-trend, modified live read-only 2022-12-08T20:08:24+07:00, penulis Aura Rico) | cara strategi digital marketing evergreen: enam langkah dienumerasi ol pembuka (istilah pembanding, kunci wilayah/waktu, satu layar, musiman, wilayah/kueri terkait, uji kecil) + batas indeks relatif bukan volume sebelum H2 kedua | Banding Istilah Dulu (ide fresh konteks riset pasar Google Trend; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 55 karakter, keyword riset pasar dengan google trend verbatim, angka 6 = enam langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Banding Istilah Dulu pemakaian pertama tercatat, belum jenuh.
+
+## Jenis pencocokan kata kunci Google Ads / kontrol lawan jangkauan (ide gelombang refresh Jenis Pencocokan Kata Kunci, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Kontrol vs Jangkauan | perbandingan tiga jenis pencocokan | tabel luas/frasa/persis + risiko klik nyasar dirinci isi | [N] [KW]: Kontrol vs Jangkauan |
+| Luas, Frasa, Persis | daftar tiga jenis pencocokan | ketiga jenis dienumerasi tabel H2 pertama | [N] [KW]: Luas, Frasa, Persis |
+| Tanda Tulisnya Beda | sintaksis kata kunci Google Ads | tanpa tanda/kutip/kurung siku dirinci isi | [N] [KW], Tanda Tulisnya Beda |
+| Tanpa Klik Nyasar | pengendalian pencocokan luas | negatif + istilah penelusuran + konversi dirinci isi, tanpa janji mutlak di badan | [N] [KW] Tanpa Klik Nyasar |
+| Mulai dari Persis | urutan memilih jenis pencocokan | langkah persis ke frasa ke luas dienumerasi isi | [N] [KW], Mulai dari Persis |
+Log pemakaian tambahan:
+| 15 Des 2026 | 3 Jenis Pencocokan Kata Kunci: Kontrol vs Jangkauan (refresh slug jenis-pencocokan-kata-kunci, modified live terverifikasi read-only 2022-12-08T20:11:38 post 31091, penulis Franky Adinegoro) | informasional Google Ads evergreen: tiga jenis dienumerasi tabel H2 pertama (luas tanpa tanda, frasa tanda kutip, persis kurung siku) + contoh jasa servis AC + risiko klik nyasar tuntas sebelum H2 kedua | Kontrol vs Jangkauan (ide fresh konteks jenis pencocokan kata kunci; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 51 karakter, keyword jenis pencocokan kata kunci verbatim, angka 3 = tiga jenis isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Kontrol vs Jangkauan pemakaian pertama tercatat, belum jenuh.
+
+## Jadwal iklan Google Ads / tepat jam dari data konversi (ide gelombang refresh Optimasi Jadwal Iklan di Google Ads, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Tepat Jam | optimasi jadwal iklan google ads cara | tujuh langkah dienumerasi data konversi-jadwal tampil-bid per jam-zona waktu-uji tuntas pembuka sebelum H2 kedua | [KW]: 7 Langkah Tepat Jam |
+| Konversi per Jam Dulu | data sebelum memangkas jam | laporan Jam dan Hari + biaya per konversi dirinci isi | [KW], Konversi per Jam Dulu |
+| Bid Naik di Jam Sehat | penyesuaian bid jadwal | naik jam terbaik turun jam lemah dirinci isi | [KW]: Bid Naik di Jam Sehat |
+| Tanpa Mati Sepihak | jam lemah tidak langsung dimatikan | turun bid dulu, matikan pola kosong berulang dirinci isi | [KW] Tanpa Mati Sepihak |
+| Zona Waktu Dicek | jebakan jadwal bergeser | zona waktu akun vs pelanggan dirinci isi | [KW], Zona Waktu Dicek |
+Log pemakaian tambahan:
+| 15 Des 2026 | Optimasi Jadwal Iklan di Google Ads: 7 Langkah Tepat Jam (refresh slug optimasi-jadwal-iklan-di-google-ads, modified live terverifikasi read-only 2022-12-08T20:16:19, penulis Franky Adinegoro) | cara iklan berbayar evergreen: tujuh langkah dienumerasi ol pembuka (data konversi per jam, pisah klik vs pelanggan, hari/jam tampil, penyesuaian bid per jam, zona waktu akun, uji satu perubahan, nilai biaya per konversi) tuntas sebelum H2 kedua | Tepat Jam (ide fresh konteks jadwal iklan Google Ads; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 56 karakter, keyword optimasi jadwal iklan di google ads verbatim, angka 7 = tujuh langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tepat Jam pemakaian pertama tercatat, belum jenuh.
+
+## Skor diagnostik iklan penelusuran / bukan masukan lelang (ide gelombang refresh Quality Score Google Ads, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| 3 Komponen, Bukan Target | definisi quality score google ads diagnostik | tiga komponen + bukan masukan lelang/target dibuktikan sumber resmi di pembuka | [KW]: 3 Komponen, Bukan Target |
+| Baca Status Komponennya | diagnosis label Di bawah rata-rata | tiga label status + prioritas perbaikan dirinci isi | [KW]: Baca Status Komponennya |
+| Skornya Diagnostik | beda skor laporan vs peringkat lelang | kualitas iklan lelang vs skor 1-10 dibedakan eksplisit isi | [KW], Skornya Diagnostik |
+| Di Bawah Rata-rata Dulu | prioritas perbaikan komponen terlemah | urutan perbaiki komponen terlemah dirinci isi | [KW]: Di Bawah Rata-rata Dulu |
+| Bukan Penentu Peringkat | miskonsepsi Ad Rank | Peringkat Iklan dihitung lelang, skor bukan masukan, dibuktikan resmi | [KW], Bukan Penentu Peringkat |
+Log pemakaian tambahan:
+| 15 Des 2026 | Quality Score Google Ads: 3 Komponen, Bukan Target (refresh slug quality-score-google-ads, modified live read-only 2022-12-08T20:13:39 post 31143, penulis Franky Adinegoro) | informasional definisi/diagnosis iklan penelusuran evergreen: CTR harapan, relevansi iklan, pengalaman halaman landing + beda skor diagnostik vs peringkat lelang tuntas pembuka sebelum H2 kedua | 3 Komponen, Bukan Target (ide fresh konteks skor diagnostik; ampuh/terbukti tidak dipakai, terlarang definisi dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, syarat isi tidak terpenuhi; judul 50 karakter, keyword quality score google ads verbatim, angka 3 = tiga komponen isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. 3 Komponen, Bukan Target pemakaian pertama tercatat, belum jenuh.
+
+## Konteks museum / wisata edukasi (ditambah 15 Des 2026, Gelombang 1 #9 Museum Bogor)
+| Istilah | Konteks | Syarat bukti | Pola |
+|---|---|---|---|
+| Zoologi, Herbarium, PETA, Etnobotani | daftar museum satu kota | tiap museum dirinci koleksi+lokasi isi | [KW]: Zoologi, Herbarium, PETA, Etnobotani |
+| Kerangka Paus Biru | museum zoologi ikon koleksi | kerangka nyata + kisah terdokumentasi isi | [KW] dan Kerangka Paus Biru |
+| Bank Data Flora | herbarium/koleksi spesimen | fungsi data spesimen dijelaskan isi | [KW], Bank Data Flora Nusantara |
+| Diorama Perjuangan | museum sejarah militer | jumlah diorama + urutan peristiwa isi | [KW]: Diorama Perjuangan |
+| Rute Sehari Museum | panduan kunjungan kota | rute urutan lokasi nyata isi | Rute Sehari [KW] |
+Log pemakaian tambahan:
+| 15 Des 2026 | Museum di Bogor: Zoologi, Herbarium, PETA, Etnobotani (refresh slug museum-di-bogor, modified live terverifikasi read-only 2016-07-29T09:02:11 post 18222) | museum wisata edukasi evergreen: empat museum dirinci koleksi/lokasi + tabel/daftar tuntas pembuka + rute sehari | Zoologi, Herbarium, PETA, Etnobotani (ide fresh konteks museum/wisata edukasi; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 53 karakter, keyword Museum di Bogor verbatim) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku.
+
+## Lokasi iklan Google Ads / tepat wilayah dari laporan geografis (ide gelombang refresh Optimasi Lokasi di Google Ads, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Tepat Wilayah | optimasi lokasi google ads cara | tujuh langkah dienumerasi laporan geografis-radius-kehadiran-pengecualian-bid lokasi-uji tuntas pembuka sebelum H2 kedua | [KW]: 7 Langkah Tepat Wilayah |
+| Kehadiran, Bukan Minat | opsi lokasi lanjutan presence | beda Kehadiran vs Kehadiran atau Minat dirinci isi | [KW]: Kehadiran, Bukan Minat |
+| Radius Dicek Dulu | target radius sekitar titik usaha | radius + laporan geografis sebelum memperluas wilayah dirinci isi | [KW], Radius Dicek Dulu |
+| Wilayah Boros Dikecualikan | pengecualian lokasi | wilayah klik tanpa konversi dikecualikan dirinci isi | [KW]: Wilayah Boros Dikecualikan |
+| Laporan Geografis Dulu | data sebelum mengubah target | laporan geografis dibaca sebelum target diubah dirinci isi | [KW], Laporan Geografis Dulu |
+Log pemakaian tambahan:
+| 15 Des 2026 | Optimasi Lokasi di Google Ads: 7 Langkah Tepat Wilayah (refresh slug optimasi-lokasi-di-google-ads, modified live read-only 2022-12-08T20:14:53+07:00, penulis Franky Adinegoro) | cara iklan berbayar evergreen: tujuh langkah dienumerasi ol pembuka (laporan geografis, target/radius, Kehadiran vs Kehadiran atau Minat, pengecualian, bid lokasi, pisah kampanye, uji biaya per konversi) tuntas sebelum H2 kedua | Tepat Wilayah (ide fresh konteks lokasi Google Ads; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 54 karakter, keyword optimasi lokasi di google ads verbatim, angka 7 = tujuh langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tepat Wilayah pemakaian pertama tercatat, belum jenuh.
+
+## Setting target lokasi Google Ads / tepat titik dari panel Locations (ide gelombang refresh Setting Target Location Google Ads, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Tepat Titik | setting target location google ads cara | enam langkah dienumerasi panel Locations-kota+negara-radius-presence/interest-pengecualian-cek peta tuntas pembuka sebelum H2 kedua | [KW]: 6 Langkah Tepat Titik |
+| Kota Plus Negara | jebakan kota bernama sama | nama kota beserta negara + cek peta dirinci isi | [KW], Kota Plus Negara |
+| Presence Dicek Dulu | opsi kehadiran vs minat | beda Presence vs Presence or Interest dirinci isi | [KW]: Presence Dicek Dulu |
+| Radius Satu Kilometer | batas bawah radius | radius minimum 1 km + risiko sasaran sempit dirinci isi | [KW], Radius Satu Kilometer |
+| Peta Dicek Sebelum Save | cek akhir sebelum menyimpan | pengecualian + pemeriksaan peta sebelum Save dirinci isi | [KW]: Peta Dicek Sebelum Save |
+Log pemakaian tambahan:
+| 15 Des 2026 | Setting Target Location Google Ads: 6 Langkah Tepat Titik (refresh slug setting-target-location-google-ads, modified live read-only 2022-12-08T20:18:59+07:00, penulis Franky Adinegoro) | cara iklan berbayar evergreen: enam langkah dienumerasi ol pembuka (panel Locations, kota+negara, radius minimum 1 km, Presence vs Presence or Interest, pengecualian, cek peta lalu Save) tuntas sebelum H2 kedua; beda niat dari Optimasi Lokasi yang menilai laporan geografis | Tepat Titik (ide fresh konteks setting target lokasi; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas tetapi syarat isi tidak terpenuhi; judul 57 karakter, keyword setting target location google ads verbatim, angka 6 = enam langkah isi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Tepat Titik pemakaian pertama tercatat, belum jenuh.
