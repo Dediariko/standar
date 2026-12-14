@@ -714,9 +714,13 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 | Handy | makanan dibawa perjalanan | kemudahan bawa/makan di jalan dibahas di isi | 9 Handy [KW] |
 | Wallet-Friendly | kuliner murah | harga tiap butir di bawah batas terbukti di isi | 9 Wallet-Friendly [KW] |
 | Fresh | makanan segar | kesegaran/batas simpan dibuktikan isi, bukan klaim umum | 9 Fresh [KW] |
+| Crisp | gorengan/rumput laut renyah | kerenyahan butir bernama dibahas di isi, bukan klaim semua butir | 9 Crisp [KW] |
+| Hearty | bento/keranjang mengenyangkan | porsi tray/keranjang + harga dirinci di isi | 9 Hearty [KW] |
+| Chilled | dessert/onigiri dingin | butir dingin + batas simpan/kulkas dibahas di isi | 9 Chilled [KW] |
 
 Log pemakaian tambahan:
 | 14 Des 2026 | 9 Tasty best konbini food in japan under 500 yen, tax incl. (perbaikan draf Wow Konbini ronde 9) | daftar rekomendasi kuliner budget per jaringan | Tasty (Proven/ampuh/terbukti tidak dipakai: daftar kuliner judgement rasa, bukan metode teruji; judul 97→59 karakter, keyword verbatim) |
+| 15 Des 2026 | 9 Tasty best konbini food in japan under 500 yen, tax incl. (perbaikan draf Wow Konbini ronde 11, judul dipertahankan; kandidat "9 best konbini food in japan under 500 yen, tasty by region" 60 kar ditolak karena kehilangan janji tax incl.) | daftar rekomendasi kuliner budget per jaringan | Tasty pemakaian tercatat kedua untuk artikel yang sama (bukan artikel baru segelombang); ide fresh Crisp/Hearty/Chilled ditambah konteks ini; belum jenuh |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Tasty pemakaian tercatat gelombang ini, belum jenuh.
 
 ## Kuliner daring / peluang usaha makanan pemula (ide gelombang refresh Citizen, 14 Des 2026)
@@ -790,6 +794,13 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 Log pemakaian tambahan:
 | 14 Des 2026 | 6 Checked halal ramen in tokyo near senso-ji by Status (perbaikan draf Wow Halal Ramen ronde 9) | daftar lokal ramen halal dekat kuil, status sertifikasi bertingkat | Checked (judul lama dipertahankan, kini field formal; ampuh/terbukti/Proven tidak dipakai: daftar lokal status campuran, bukan metode yang dibuktikan uji; pemakaian Checked kedua hari ini di Wow Japan, di bawah batas 3×/hari/situs) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Checked pemakaian tercatat gelombang ini, belum jenuh.
+| By Tier | daftar status bertingkat yang tingkatnya dirinci di meta/isi | rincian tingkat (whole-menu/produk/operator/verify) jumlahnya = angka judul | 6 [KW], Checked by Tier |
+| Status-Tiered | daftar kuliner klaim campuran | tiap butir dilabeli tingkat buktinya apa adanya, tidak dinaikkan | 6 Status-Tiered [KW] |
+| Verify-First | daftar dengan satu entri belum terverifikasi | entri belum terverifikasi dinyatakan di judul/meta, bukan disembunyikan | [KW], Verify-First |
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 Checked halal ramen in tokyo near senso-ji, 1 to Verify (judul ronde 10, dicatat terlambat ronde 11) | daftar lokal ramen halal dekat kuil, status sertifikasi bertingkat | Checked (bacaan 6+1=7 mungkin; diganti ronde 11) |
+| 15 Des 2026 | 6 halal ramen in tokyo near senso-ji, Checked by Tier (perbaikan draf Wow Halal Ramen ronde 11) | daftar lokal ramen halal dekat kuil, status sertifikasi bertingkat | Checked + By Tier (angka 6 = 6 kedai; meta merinci 1 whole-menu + 1 product-only + 3 operator-stated + Sankyu to verify = 6; ampuh/terbukti/Proven tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Checked belum jenuh.
 
 ## Jendela bulan tarif penerbangan / snapshot agregator Inggris (ide gelombang perbaikan Wow Cheapest ronde 9, 14 Des 2026)
 
@@ -2846,6 +2857,17 @@ Log pemakaian tambahan:
 | 15 Des 2026 | how much rupiah for 7 days in japan: Honest shared-room sum (perbaikan draf Wow ronde 10) | biaya rupiah 7 hari/6 malam per orang kamar berbagi sebelum tiket, kurs jual BI 14 Des 2026 | Honest (bank daftar Honest; Itemised dicabut karena sudah dipakai Trip Cost segelombang, ampuh/terbukti tidak dipakai; judul 59 karakter, keyword verbatim huruf kecil, angka 7 = tujuh hari isi, kualifikasi shared-room) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Itemised tetap milik Trip Cost segelombang ini, tidak dipakai ulang di artikel ini. Honest pemakaian tercatat konteks biaya rupiah, belum jenuh.
 
+### Biaya rupiah 7 hari ronde 11 — ide fresh + log (15 Des 2026)
+| Power word | Konteks | Syarat | Pola ≤60 |
+|---|---|---|---|
+| Honest, before flights | total darat tanpa tiket | pengecualian tiket + contoh aritmetika tiket dinyatakan isi | [KW]: Honest, before flights |
+| Ground Total, Counted | total biaya di darat | kategori darat dienumerasi, tiket di luar total | [KW]: Ground Total, Counted |
+| Reserve Without Double Tax | cadangan + pajak keberangkatan | pajak di tiket vs cadangan kontingensi dibedakan isi | [KW]: Reserve Without Double Tax |
+| Sell-Side, Six Nights | kurs jual + durasi malam | sisi jual bertanggal + enam malam dirinci isi | [KW]: Sell-Side, Six Nights |
+Log pemakaian tambahan:
+| 15 Des 2026 | how much rupiah for 7 days in japan: Honest, before flights (perbaikan draf Wow ronde 11) | biaya rupiah 7 hari/6 malam per orang kamar berbagi sebelum tiket, kurs jual BI 14 Des 2026 | Honest (bank daftar Honest; judul 59 karakter, keyword verbatim huruf kecil di depan, angka 7 = tujuh hari isi, kualifikasi before flights di judul dan shared-room/per person/6 nights/kurs/planning lengkap di meta; kandidat ditolak: "Honest shared-room sum" 59 kar kualifikasi tiket absen, "Before Flights, Counted" 60 kar power word Honest hilang, "Honest per-person sum" 58 kar tiket absen, "Six Nights, Six Lines" 58 kar tiket+power word lemah; Itemised tidak dipakai ulang sebab saudara segelombang, Proven/ampuh/terbukti tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Honest pemakaian tercatat konteks biaya rupiah ronde 11, belum jenuh.
+
 ## Jurnalistik 5W1H / unsur, contoh, lead (ide gelombang koreksi Rumus 5W 1H, 15 Des 2026)
 | Power word | Konteks | Syarat | Pola |
 |---|---|---|---|
@@ -2952,6 +2974,7 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 | Hotel Desk to Departures | titik serah ke lantai keberangkatan | serah hotel/konbini + ambil sebelum security dirinci isi | [KW]: Hotel Desk to Departures |
 | Receipt in Hand | ambil koper dengan resi pengirim | resi ditukar di counter + cadangan foto dirinci isi | [KW], Receipt in Hand |
 Log pemakaian tambahan:
+| 15 Des 2026 | 5 easy send luggage to narita airport takkyubin 2 days early (perbaikan draf Wow Narita ronde 11, judul dipertebal kualifikasi tenggat, 60 karakter) | cara/langkah kirim koper ke Narita: lima langkah ol, tenggat 2/3 hari, Size 160 Kanto ¥3.680/¥3.674, serah hotel/konbini, counter T1 4F/T2 3F/T3 1F | easy dipertahankan (pemakaian kedua klaster koper dicatat terbuka: easy juga tercatat pada Luggage antarhotel 14 Des 2026, bukan diklaim tunggal; ampuh/terbukti tidak dipakai) |
 | 15 Des 2026 | 5 easy send luggage to narita airport takkyubin, 2 days (perbaikan draf Wow Narita ronde 10, judul dipertahankan) | cara/langkah kirim koper ke Narita: lima langkah ol, tenggat 2/3 hari, Size 160 Kanto ¥3.680/¥3.674, serah hotel/konbini, counter T1 4F/T2 3F/T3 1F | easy (pemakaian tercatat konteks cara bandara; easy juga tercatat pada Luggage antarhotel gelombang perbaikan Wow 14 Des 2026 — dicatat jujur sebagai pemakaian kedua klaster koper, bukan diklaim tunggal; ampuh/terbukti tidak dipakai) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku. Easy pemakaian klaster koper kedua tercatat, pantau jenuh gelombang berikut.
 
@@ -5708,3 +5731,189 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 Log pemakaian tambahan:
 | 15 Des 2026 | 5 best onsen town near tokyo overnight: Times Compared (perbaikan draf Wow Japan slug best-onsen-town-near-tokyo-overnight, penulis Noah Bennett, ronde 10, BELUM instal) | perbandingan/pilihan redaksi lima kota onsen dekat Tokyo satu malam: Atami/Hakone/Kinugawa/Ikaho/Kusatsu menurut waktu riding stasiun Tokyo-area bernama transfer wait excluded, kecocokan, harga per orang contoh bernama | Compared + Times Compared (frasa persis Times Compared 0x dan Compared 0x di bank sebelum pencatatan ini menurut grep, pemakaian pertama tercatat <3x/hari/situs; angka 5 = lima H2 kota = lima butir <ol> In Short = lima baris Tabel 1 = lima kartu infografik isi nyata urutan sama; judul 54 karakter, kata kunci best onsen town near tokyo overnight verbatim huruf kecil sesudah angka; janji konkret Times Compared ditepati pembuka/daftar/Tabel 1/infografik; kandidat Picks Compared 53 kar ditolak janji kurang spesifik, kandidat angka sesudah kata kunci 54 kar ditolak angka kurang menonjol; Proven/ampuh/terbukti tidak dipakai di judul sendiri, perbandingan/pilihan redaksi bukan pembuktian + ampuh/terbukti jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai sebagai power word, best hanya di dalam kata kunci verbatim dengan kriteria pembanding tertulis) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai sebagai power word gelombang ini. Times Compared pemakaian pertama tercatat Wow Japan ronde 10, belum jenuh.
+
+## Biaya perjalanan 10 hari / rentang nyata Inggris (ide gelombang perbaikan Wow Rupiah ronde 11, 15 Des 2026)
+| Power word | Konteks | Syarat bukti/isi | Pola ≤60 |
+|---|---|---|---|
+| Real Ranges | biaya perjalanan beberapa gaya | rentang tiap gaya dihitung dari komponen bernama + kualifikasi pengecualian tertulis isi/meta | [KW]: 5 Real Ranges |
+| Sell-Side Ranges | biaya valuta asing pembeli | kurs jual vs beli vs acuan dibedakan bertanggal + turunan konsisten isi | [KW]: 5 Sell-Side Ranges |
+| Nine Nights, Priced | total perjalanan bermalam terhitung | malam, asal, musim dan cakupan tiket dinyatakan isi | [KW]: Nine Nights, Priced |
+| Extras Named, Not Hidden | total dengan pengecualian material | belanja/asuransi/visa di luar total disebut meta/pembuka dan dihargai terpisah isi | [KW]: Extras Named, Not Hidden |
+| Nearest Million, Honestly | rentang rupiah dibulatkan | kaidah pembulatan seragam dinyatakan + angka eksak/dolar pra-pembulatan tersedia isi | [KW]: Nearest Million, Honestly |
+| Sharing Changes the Sum | biaya per orang kamar berbagi | solo vs berbagi dihitung/dinyatakan isi, bukan diasumsikan diam-diam | [KW]: Sharing Changes the Sum |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | japan 10 day trip cost from indonesia: 5 Real Ranges (perbaikan draf Wow Japan slug japan-10-day-trip-cost-from-indonesia, penulis Sophie Laurent, ronde 11, BELUM instal) | biaya perjalanan 10 hari/9 malam dari Jakarta per orang berbagi musim biasa, lima rentang Backpacker Rp19–25 jt s.d. Luxury Rp110–187 jt tiket/shinkansen/transfer termasuk, belanja/asuransi/visa berbayar di luar, kurs jual BI 14 Des 2026, pembulatan juta terdekat seragam | Real Ranges (padanan Inggris Kisaran Nyata bank kelompok G biaya/harga, frasa persis 0x di bank sebelum pencatatan ini menurut grep, pemakaian pertama <3x/hari/situs; angka 5 = lima butir In Short = lima baris Tabel 1 = lima H3 Plan = lima kartu infografik, angka 10 pada kata kunci = sepuluh hari isi; judul 52 karakter, kata kunci verbatim huruf kecil di depan; kandidat 5 Plans, Visa Extra 58 kar ditolak deskriptif bukan power word bank, 5 Honest Ranges 54 kar ditolak Honest dipakai saudara segelombang How Much Rupiah, 5 Ranges, Extras Out 59 kar ditolak janji rentang nyata hilang; Itemised tidak dipakai milik saudara Trip Cost segelombang; Proven/ampuh/terbukti tidak dipakai, terlarang biaya + jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini. Real Ranges pemakaian pertama tercatat Wow Japan ronde 11, belum jenuh.
+
+## Daftar fasilitas tato kota Inggris (ide gelombang perbaikan Wow Osaka ronde 10, 15 Des 2026)
+| Power word | Konteks | Syarat bukti/isi | Pola ≤60 |
+|---|---|---|---|
+| Real | daftar fasilitas nyata bernama | tiap butir bernama + lokasi/harga/jam/kontak isi, bukan peringkat | 6 Real [KW], 3 Sticker-Only |
+| Sticker-Only | kualifikasi sebagian fasilitas stiker-saja | hitungan stiker-saja dirinci per fasilitas isi/meta/pembuka | [Angka] [KW], 3 Sticker-Only |
+| No Cover, Published Wording | status tanpa tutup menurut rumusan operator | rumusan terbit dikutip apa adanya, tidak dinaikkan | [KW]: No Cover, Published Wording |
+| Half Need Stickers | separuh daftar bersyarat stiker | separuh benar-benar stiker-saja di isi | [KW], Half Need Stickers |
+| Cover Rules Named | aturan tutup per fasilitas | batas segel/jumlah dirinci per fasilitas | [Angka] [KW]: Cover Rules Named |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 Real tattoo friendly onsen in osaka city, 3 Sticker-Only (perbaikan draf Wow Japan slug tattoo-friendly-onsen-in-osaka-city, penulis Noah Bennett, ronde 10, BELUM instal) | daftar komersial enam fasilitas Osaka City untuk pembaca bertato: 3 sento tanpa tutup rumusan terbit, 3 stiker-saja (Solaniwa tanpa batas jumlah, Umekita maks 4 segel bacaan sekunder, Hinata bacaan sekunder), lokasi/harga/jam/kontak/cara pesan | Real dipertahankan dari judul ronde 9 (bukan pemakaian baru; enam fasilitas nyata bernama terbukti isi, peringkat terbaik tidak dibuktikan) + kualifikasi konkret 3 Sticker-Only mengganti Secondary Marked agar stiker-saja 3/6 disebut di judul; angka 6 = enam butir ol In Short = enam baris tabel = enam subseksi = enam butir ol Summary; judul 58 karakter, kata kunci tattoo friendly onsen in osaka city verbatim huruf kecil sesudah angka+power word; kandidat judul lama 60 kar ditolak tanpa stiker-saja, kandidat kata kunci di depan 59 kar ditolak angka kurang menonjol; Proven/ampuh/terbukti tidak dipakai judul/meta, daftar bukan pembuktian + ampuh/terbukti jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan sepanjang relevan; tidak dipakai judul ini. Real dipertahankan, bukan pemakaian baru.
+
+## Optimasi suara / jawaban dibacakan (ide gelombang perbaikan Voice Search Optimization, 15 Des 2026)
+| Power word | Konteks | Syarat bukti/isi | Pola ≤60 |
+|---|---|---|---|
+| agar Dibacakan | cara optimasi pencarian suara | langkah memilih jawaban dan membacakannya dirinci berurutan di isi | [KW]: 9 Langkah agar Dibacakan |
+| Satu Jawaban | perebutan jawaban tunggal asisten | mekanisme satu pemenang dan cara merebutnya dibahas isi | [KW]: Merebut Satu Jawaban |
+| Siap Didengar | jawaban ringkas untuk text-to-speech | panjang jawaban, kalimat berdiri sendiri, dan uji dengar dirinci isi | [KW] Siap Didengar |
+| Tanpa Mengarang | pengukuran tanpa laporan resmi | sinyal tidak langsung dan batas data dinyatakan jujur isi | [KW] Tanpa Mengarang |
+| Bukan Mayoritas | pelurusan porsi cuplikan | angka porsi dan sisa sumber lain dihitung konsisten isi | [KW]: Cuplikan Bukan Mayoritas |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Voice Search Optimization: 9 Langkah Runtut agar Dibacakan (perbaikan live Garuda slug voice-search-optimization, penulis Dedi Ariko; judul existing dipertahankan, bukan judul baru) | cara sembilan langkah berurutan kumpulkan pertanyaan sampai ukur hasil, jawaban nyata H2 pertama | Runtut + agar Dibacakan (Runtut pemakaian judul existing dicatat retroaktif 15 Des 2026 karena log sebelumnya tidak ditemukan; Runtut jenuh 3x/14 Des 2026 diturunkan 7 hari mulai 15 Des 2026 sehingga tidak dipakai untuk judul baru berikutnya; agar Dibacakan ide fresh konteks suara pemakaian pertama tercatat; angka 9 = sembilan langkah ol isi; judul 58 karakter, kata kunci voice search optimization verbatim di depan; ampuh/terbukti tidak dipakai dan jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Runtut jenuh diturunkan 7 hari mulai 15 Des 2026, judul existing Voice Search dipertahankan dan dicatat, tidak dipakai judul baru. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini. agar Dibacakan, Satu Jawaban, Siap Didengar, Tanpa Mengarang, Bukan Mayoritas ide fresh konteks optimasi suara tercatat.
+
+## Rental bak privat per jam Inggris (ide gelombang perbaikan Wow Hakone ronde 10, 15 Des 2026)
+| Power word | Konteks | Syarat bukti/isi | Pola ≤60 |
+|---|---|---|---|
+| frank | daftar rental dengan status belum terkonfirmasi + konflik jam operator | kualifikasi not confirmed/conflict tampil judul/meta/In Short/tabel/infografik | [Angka] frank [KW], 1 not confirmed |
+| clear-eyed | daftar perbandingan dengan keterbatasan sumber | keterbatasan dinyatakan permukaan ringkas, bukan badan saja | [Angka] clear-eyed [KW], 1 unconfirmed |
+| Hours Conflict, Named | daftar dengan konflik jam antarhalaman operator | kedua jendela jam + perintah konfirmasi tertulis isi/meta | [KW]: Hours Conflict, Named |
+| Confirm the Cut-Off | daftar dibatasi last admission bertentangan | dua angka cut-off + kualifikasi tertulis isi/tabel | [Angka] [KW], Confirm the Cut-Off |
+| No Phone, Still Bookable | daftar sebagian tanpa pemesanan telepon | rute pesan nyata tiap pick tertulis In Short/tabel | [KW]: No Phone, Still Bookable |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 frank private onsen per hour in hakone, 1 not confirmed (perbaikan draf Wow Japan slug private-onsen-per-hour-in-hakone, penulis Noah Bennett, ronde 10, BELUM instal) | daftar/perbandingan sewa bak privat per jam enam penyedia Hakone, Tenseien not confirmed, konflik jam Fujiya/Yuryo di meta/In Short/tabel/infografik, 3 tanpa pemesanan telepon | frank (ide fresh konteks daftar keterbatasan sumber, frasa persis 0x di bank sebelum pencatatan ini; angka 6 = enam pick In Short/Table 1/kartu infografik/seksi fasilitas isi nyata; judul 57 karakter, keyword private onsen per hour in hakone verbatim huruf kecil sesudah angka+power word; janji konkret 1 not confirmed ditepati semua permukaan, konflik jam ditebalkan di meta 154 kar; kandidat "6 honest … 1 not confirmed" 58 kar ditolak honest jenuh segelombang Wow, kandidat "6 clear-eyed … 1 unconfirmed" 60 kar ditolak mepet batas + frasa not confirmed menipis; Proven/ampuh/terbukti tidak dipakai di judul sendiri, terlarang daftar/perbandingan + jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Honest jenuh segelombang Wow Japan 15 Des 2026 (beberapa judul saudara), diganti frank di artikel ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini. frank pemakaian pertama tercatat Wow Japan ronde 10, belum jenuh.
+
+## Perbandingan bak privat pasangan / kualifikasi penentu Inggris (ide gelombang perbaikan Wow Couples ronde 10, 15 Des 2026)
+| Power word | Konteks | Syarat bukti/isi | Pola ≤60 |
+|---|---|---|---|
+| weekday/ink/capacity | daftar day-use pasangan dibelah basis harga hari kerja, kebijakan tato, kapasitas ruang | total weekday + pengecualian weekend/budget, status tato tiap fasilitas, kapasitas dinyatakan/tidak dinyatakan tertulis isi/tabel | [Angka] [KW] weekday/ink/capacity |
+| Capacity First | pilihan yang kapasitasnya mayoritas tidak dinyatakan operator | fasilitas tanpa pernyataan kapasitas disebut eksplisit, yang menyatakan dirinci | [Angka] [KW]: Capacity First |
+| Check Capacity, Ink | daftar dengan dua gerbang verifikasi sebelum berangkat | pertanyaan kapasitas + tato ada di seksi booking isi | [Angka] [KW]: Check Capacity, Ink |
+| Weekday Totals, Ink Rules | total berdua hari kerja + aturan tato per fasilitas | total berdua terhitung + status tato tiap baris tabel | [Angka] [KW]: Weekday Totals, Ink Rules |
+| Two-Person Capacity | ruang privat untuk tepat dua orang | kapasitas dua orang hanya diklaim fasilitas yang menyatakannya, sisanya tidak dinyatakan | [Angka] [KW]: 2-Person Capacity |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 private onsen near tokyo for couples weekday/ink/capacity (perbaikan draf Wow Japan slug private-onsen-near-tokyo-for-couples, penulis Noah Bennett, ronde 10, BELUM instal) | perbandingan enam bak privat day-use dekat Tokyo untuk pasangan: total weekday berdua (Hakone weekend, Ito budget dibedakan meta/badan), tato ditolak/stiker/ask-first/dicabut, kapasitas hanya Hakone ruang terkecil dua orang dan lima tidak dinyatakan | weekday/ink/capacity (frasa persis 0x di bank sebelum pencatatan ini menurut grep, pemakaian pertama tercatat <3x/hari/situs; angka 6 = enam fasilitas daftar pembuka = enam butir Summary = enam baris Table 1 = enam kartu infografik 3+3 isi nyata urutan sama; judul 59 karakter, kata kunci private onsen near tokyo for couples verbatim huruf kecil sesudah angka; janji konkret tiga kualifikasi ditepati pembuka/Summary/Table 1/infografik/meta; kandidat capacity, tattoos 57 kar ditolak kehilangan basis weekday, weekday, capacity 57 kar ditolak kehilangan tato, weekday, ink, capacity bertitik dua 62 kar melebihi 60; Proven/ampuh/terbukti tidak dipakai di judul sendiri, terlarang daftar/perbandingan + ampuh/terbukti jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini. weekday/ink/capacity pemakaian pertama tercatat Wow Japan ronde 10, belum jenuh.
+
+## Urutan haji / manasik sebelas langkah (ide gelombang refresh Citizen #23, 15 Des 2026)
+| Power word | Konteks | Syarat bukti/isi | Pola ≤60 |
+|---|---|---|---|
+| 11 Langkah, Ihram sampai Tawaf Wada | urutan manasik awal-akhir | sebelas butir ol + garis waktu infografik dirinci isi | Urutan Haji 11 Langkah, Ihram sampai Tawaf Wada |
+| dari Miqat ke Wada | rentang tempat awal-akhir | miqat dan tawaf wada dibahas sebagai ujung rangkaian isi | Urutan Haji 11 Langkah dari Miqat ke Wada |
+| agar Tak Salah Hari Manasik | kekeliruan tanggal amalan | tanggal 8-13 Dzulhijjah tiap amalan dirinci isi | 11 Urutan Haji agar Tak Salah Hari Manasik |
+| 11 Tahap Manasik tanpa Terlewat | kelengkapan tahapan | sebelas tahap terhitung dan kesalahan umum dirinci isi | Urutan Haji: 11 Tahap Manasik tanpa Terlewat |
+| Wukuf di Tengahnya | wukuf sebagai poros rangkaian | wukuf 9 Dzulhijjah rukun penentu dibahas isi | Urutan Haji 11 Langkah, Wukuf di Tengahnya |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Urutan Haji 11 Langkah, Ihram sampai Tawaf Wada (refresh Citizen Gelombang 1 #23 slug urutan-pelaksanaan-ibadah-haji-dari-awal-sampai-akhir, BELUM instal) | urutan haji evergreen: sebelas langkah manasik tuntas ol pembuka, rukun/wajib, ihram, Mina-Arafah, Muzdalifah, 10 Dzulhijjah, tawaf ifadah dan sa'i, hari tasyrik, tawaf wada, kesalahan umum | 11 Langkah, Ihram sampai Tawaf Wada (ide fresh konteks awal-akhir manasik; frasa persis 0x di bank sebelum pemakaian ini, pemakaian pertama <3x/hari/situs; angka 11 = sebelas butir ol pembuka + sebelas kartu infografik isi nyata; judul 47 karakter, kata kunci Urutan Haji verbatim di depan, angka di tengah sesudah kata kunci; janji konkret ihram sampai tawaf wada ditepati ol pembuka dan garis waktu; Ampuh/Terbukti tidak dipakai, terlarang daftar/urutan + jenuh sejak 14 Des 2026; Terbaru/Terbaik/Rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini. 11 Langkah, Ihram sampai Tawaf Wada pemakaian pertama tercatat, belum jenuh.
+
+## Harga tiket kereta per kanal/deadline Inggris (ide gelombang perbaikan Wow Shinkansen ronde 10, 15 Des 2026)
+| Power word | Konteks | Syarat bukti/isi | Pola ≤60 |
+|---|---|---|---|
+| Exact | biaya/harga tarif terperinci per kereta/kelas/kanal | tarif itemised bersumber + syarat per harga di badan | [Angka] Exact [KW] Facts |
+| Itemised | daftar tarif dirinci per komponen | rincian per kereta/kelas/kanal tertulis tabel isi | [Angka] Itemised [KW] |
+| Deadline-Priced | fare advance bertenggat jam/hari | tenggat + limited seats + pengecualian hari sibuk per harga | [KW]: Deadline-Priced Fares |
+| By Channel | harga beda kanal beli online vs stasiun | perbandingan kanal bersumber, kualitatif bila angka stasiun tak terbukti | [KW] By Channel |
+| Season-Priced | fare bergerak menurut musim | selisih musim bersumber dirinci isi | [KW], Season-Priced |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 Exact tokyo to kyoto shinkansen ticket price 2026 Facts (perbaikan draf Wow Japan slug tokyo-to-kyoto-shinkansen-ticket-price, penulis Daniel Okafor, ronde 10, BELUM instal) | komersial harga tiket Tokyo–Kyoto 2026 per kereta/kelas/kanal, Hayatoku bertenggat berkualifikasi penuh | Exact dipertahankan dari judul ronde 9 (bukan pemakaian baru; adaptasi bank biaya/harga untuk tarif terperinci, Proven dibuang sebagai klaim metode jenuh; angka 6 = enam Fact isi; judul 57 karakter, kata kunci tokyo to kyoto shinkansen ticket price 2026 verbatim huruf kecil sesudah angka+power word; janji Facts ditepati enam fakta harga bersyarat; ampuh/terbukti/proven tidak dipakai judul/meta, terlarang biaya/harga + ampuh/terbukti jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan sepanjang relevan; tidak dipakai judul ini. Exact dipertahankan, bukan pemakaian baru; Itemised/Deadline-Priced/By Channel/Season-Priced ide fresh konteks harga tiket tercatat.
+
+## Daftar bersyarat per operator Inggris (ide gelombang perbaikan Wow Tattoo Tokyo ronde 10, 15 Des 2026)
+| Power word | Konteks | Syarat bukti/isi | Pola ≤60 |
+|---|---|---|---|
+| Split | daftar bersyarat terbelah per kategori tamu/operator | kategori yang diterima/ditolak + batas stiker dieja meta/pembuka/caption/alt isi | [Angka] [KW]: Hakone Out, Split |
+| Guest-Split | satu pilihan terbelah per kategori tamu | kategori tamu dirinci per fasilitas, status tidak dinaikkan | [Angka] [KW], Guest-Split |
+| Rules Checked Bath by Bath | daftar aturan per fasilitas dicek satu-satu | aturan tiap fasilitas bernama bersumber operator/secondary berlabel | [KW]: 7 Rules Checked |
+| Sticker Limit Spelled Out | sebagian fasilitas stiker-saja berbatas ukuran | jumlah + ukuran stiker maksimum tertulis semua permukaan ringkas | [Angka] [KW], Sticker Limit Spelled Out |
+| Welcome-or-Refused | daftar campuran sambutan dan penolakan | hitungan welcome/conditional/sticker-only konsisten isi | [Angka] [KW], Welcome-or-Refused |
+| Category by Category | aturan berbeda per kategori tamu | tiap kategori + syaratnya dirinci, bukan label umum | [KW]: Category by Category |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | 7 tattoo friendly onsen in tokyo day trip: Hakone Out, Split (perbaikan draf Wow Japan slug tattoo-friendly-onsen-in-tokyo-day-trip, penulis Noah Bennett, ronde 10, BELUM instal) | daftar tujuh pilihan bersyarat per operator: 4 welcome (3 sento Tokyo + Hakone di luar Tokyo), Thermae-Yu conditional per kategori tamu, 2 sticker-only maks dua stiker 11×20 cm, harga/stasiun/aturan per operator | Split dipertahankan dari judul ronde 9 dan dicatat retroaktif sebagai istilah konteks daftar bersyarat Inggris (frasa persis Split sebagai power word belum ada di bank sebelum pencatatan ini; pemakaian tercatat <3x/hari/situs untuk judul ini); angka 7 = 7 butir In Short = 7 baris Table 1 = 7 kartu infografik = 7 H2 fasilitas; judul 60 karakter, kata kunci tattoo friendly onsen in tokyo day trip verbatim huruf kecil sesudah angka; janji konkret Hakone Out + Split ditepati isi/meta 160 kar; kandidat Guest-Split 54 kar ditolak kehilangan Hakone Out, 2 Sticker-Only 57 kar ditolak kehilangan kategori Thermae-Yu + Hakone, 7 Rules Checked 56 kar ditolak janji generik, Split, Hakone Out 60 kar ditolak tanpa gain; Proven/ampuh/terbukti tidak dipakai judul/meta, daftar bukan pembuktian uji + ampuh/terbukti jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini. Split, Guest-Split, Rules Checked Bath by Bath, Sticker Limit Spelled Out, Welcome-or-Refused, Category by Category ide fresh konteks daftar bersyarat Inggris tercatat.
+
+## Daftar bak bertato kota / konfirmasi loket Inggris (ide gelombang perbaikan Wow Tattoo Kyoto ronde 10, 15 Des 2026)
+| Power word | Konteks | Syarat bukti/isi | Pola ≤60 |
+|---|---|---|---|
+| Checked, Confirm First | daftar fasilitas status bertingkat listed/privat/confirm-first | tiap butir status sumber bernama + kualifikasi konfirmasi di judul/meta/tabel/infografik | [Angka] Checked [KW]: Confirm First |
+| Counter-Checked | daftar sento listed yang wajib konfirmasi loket | daftar bertanggal + halaman operator sunyi dinyatakan apa adanya | [Angka] Counter-Checked [KW] |
+| Listed, Not Guaranteed | daftar dari daftar resmi tanpa jaminan masuk | kualifikasi listed bukan jaminan tampil semua permukaan | [Angka] [KW]: Listed, Not Guaranteed |
+| Confirm at Counter | daftar bak kota gerbang loket | cara konfirmasi + telepon tiap butir tertulis isi | [Angka] [KW], Confirm at Counter |
+| Three Evidence Levels | daftar dibelah tingkat bukti status | tiga tingkat dirinci pembuka/tabel/infografik | [Angka] [KW]: Three Evidence Levels |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 Checked tattoo friendly onsen in kyoto city: Confirm First (perbaikan draf Wow Japan slug tattoo-friendly-onsen-in-kyoto-city, penulis Noah Bennett, ronde 10, BELUM instal) | daftar komersial enam bak Kyoto City: 4 sento listed tattoo OK konfirmasi loket, 1 bak privat tamu menginap/makan, 1 Kurama confirm-first; status/tarif/jam/hari tutup/telepon/cara konfirmasi di pembuka + Table 1 | Checked dipertahankan dari judul ronde 9 (bukan pemakaian baru; status diperiksa daftar bertanggal + halaman operator, bukan klaim izin masuk; angka 6 = enam bak H3 = enam baris Table 1 = enam kartu infografik isi nyata; judul 60 karakter, kata kunci tattoo friendly onsen in kyoto city verbatim huruf kecil sesudah angka+power word; janji/kualifikasi Confirm First ditepati meta/pembuka/tabel/infografik; kandidat Counter-Checked dan Listed, Not Guaranteed dicatat bank ronde ini tidak dipakai agar judul stabil; Proven/ampuh/terbukti tidak dipakai judul sendiri, terlarang daftar + ampuh/terbukti jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Checked judul existing dipertahankan dan dicatat, tidak dihitung pemakaian baru ronde 10. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini. Counter-Checked, Listed Not Guaranteed, Confirm at Counter, Three Evidence Levels ide fresh konteks bak bertato tercatat.
+
+## Daftar tempat salat komposisi campuran Inggris (ide gelombang perbaikan Wow Prayer Rooms ronde 11, 15 Des 2026)
+| Power word | Konteks | Syarat bukti/isi | Pola ≤60 |
+|---|---|---|---|
+| Floor-and-Hours | daftar tempat dengan lantai + jam per butir | lantai/exit dan jam ruang-vs-gedung dibedakan tiap butir | [Angka] [KW], Floor-and-Hours |
+| Wudu-Stated | daftar dengan status wudu dinyatakan/tidak | hitungan wudu dinyatakan konsisten judul/meta/isi/infografik | [Angka] [KW], Wudu-Stated |
+| Area-by-Area | daftar tempat per kawasan | urutan area sama pembuka/ringkasan/tabel/badan | [KW] Area-by-Area: [Angka] |
+| Before-Security | daftar ruang bandara dua sisi keamanan | sisi sebelum/sesudah keamanan dirinci per terminal | [Angka] [KW], Before-Security |
+| Hours-or-Unstated | daftar jam sebagian tidak dinyatakan | jam tak dinyatakan ditulis apa adanya, tidak dinaikkan | [Angka] [KW], Hours-or-Unstated |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | 6+1+1 Checked prayer rooms in tokyo for muslim travellers (perbaikan draf Wow Japan slug prayer-rooms-in-tokyo-for-muslim-travellers, penulis Sophie Laurent, ronde 11, BELUM instal) | daftar tempat salat/panduan praktis Inggris: 6 ruang Tokyo + 1 masjid Tokyo Camii + 1 Narita Chiba, jam/wudu sebagian tidak dinyatakan | Checked dipertahankan dari judul ronde 10 (bukan pemakaian baru; kedelapan tempat dicek halaman operator/badan wisata bernama 13 Des 2026, yang tidak dinyatakan ditulis apa adanya; angka 6+1+1 = 8 butir pembuka/In Short/tabel/H3/infografik; judul 57 karakter, kata kunci prayer rooms in tokyo for muslim travellers verbatim huruf kecil sesudah angka+power word; kandidat keyword-depan 58 kar ditolak komposisi tenggelam di akhir, 8 Checked 53 kar ditolak menyiratkan 8 ruang Tokyo, 6+1+1 Honest 56 kar ditolak janji sifat bukan bukti cek, by Area 58 kar ditolak tanpa status cek; Proven/ampuh/terbukti tidak dipakai, daftar bukan pembuktian uji + ampuh/terbukti jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Checked judul existing dipertahankan dan dicatat, tidak dihitung pemakaian baru ronde 11. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini. Floor-and-Hours, Wudu-Stated, Area-by-Area, Before-Security, Hours-or-Unstated ide fresh konteks daftar tempat salat komposisi campuran tercatat.
+
+## Daftar lokal halal Kyoto / certifier unnamed Inggris (ide gelombang perbaikan Wow Halal Kyoto ronde 11, 15 Des 2026)
+| Power word | Konteks | Syarat bukti/isi | Pola ≤60 |
+|---|---|---|---|
+| Status-Clear | daftar tempat tingkat bukti/status berbeda | status tiap butir dibedakan apa adanya di judul/meta/infografik; bukan janji halal menyeluruh | 6 Status-Clear [KW], 3 unnamed |
+| Unnamed-Flagged | daftar status campuran sebagian tanpa badan bernama | hitungan unnamed di judul = jumlah operator-stated certifier not named di badan | 6 Unnamed-Flagged [KW] |
+| Tier-Split | rincian tier sertifikasi di permukaan | rincian 2/3/1 konsisten judul/meta/tabel/infografik | [KW]: Tier-Split 2/3/1 |
+| Registry-Not-Certified | listing registri dibedakan dari sertifikasi | status registry-listed tidak dinaikkan jadi certified di permukaan mana pun | [KW], Registry-Not-Certified |
+| Book-Three-Days | reservasi tiga hari penentu pilihan | aturan pesan tiap butir dirinci, yang tanpa reservasi dinyatakan | 6 [KW], Book-Three-Days |
+| Cash-at-Ayam-Ya | konter tunai-saja dalam daftar | pembayaran tiap butir dirinci apa adanya | [KW], Cash-at-Ayam-Ya |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 Status-Clear halal food in kyoto near station, 3 unnamed (perbaikan draf Wow Japan slug halal-food-in-kyoto-near-station, penulis Maya Chen, ronde 11, BELUM instal) | daftar lokal enam tempat dekat Kyoto Station: 2 certified badan bernama, 3 operator-stated certifier not named, 1 registry-listed; nama/wilayah/jam/harga/telepon/email/minimum order/cara pesan tuntas pembuka | Status-Clear dipertahankan dari bank konteks daftar lokal halal, janji judul ditebalkan 3 tiers → 3 unnamed agar kualifikasi certifier not named tercetak di judul setebal badan; angka 6 = enam tempat Tabel 1/H3/infografik/In Short, angka 3 = tiga operator-stated unnamed; judul 58 karakter, keyword verbatim huruf kecil sesudah angka+power word; kandidat 2 named 3 unnamed 1 listed 62 kar ditolak melebihi 60, kandidat tanpa power word bank ditolak, Certificate-First ditolak unnamed tidak terbaca; ampuh/terbukti/proven tidak dipakai, terlarang daftar + ampuh/terbukti jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan sepanjang relevan; tidak dipakai judul ini. Status-Clear pemakaian tercatat ronde 11, belum jenuh; Unnamed-Flagged/Tier-Split/Registry-Not-Certified/Book-Three-Days/Cash-at-Ayam-Ya ide fresh konteks daftar lokal halal Kyoto tercatat.
+
+## Tips logistik koper antarhotel Inggris ronde 11 (ide gelombang perbaikan Wow Luggage, 15 Des 2026)
+| Power word | Konteks | Syarat bukti/isi | Pola ≤60 |
+|---|---|---|---|
+| Desk to Desk | layanan antarhotel | serah-terima meja hotel ke meja hotel dirinci enam tip isi | [Angka] [KW], Desk to Desk |
+| Counter or Desk | pilihan titik serah kurir | beda meja hotel vs kantor penjualan/konbini + diskon drop-off dirinci isi | [Angka] [KW], Counter or Desk |
+| Two Hotels, One Case | kirim satu koper antar dua basis | minimum satu koper + harga per koper satu arah dirinci isi | [Angka] [KW], Two Hotels One Case |
+| Measure, Then Compare | band ukuran lalu banding operator | pengukuran menentukan band dan tabel tiga operator dirinci isi | [Angka] [KW]: Measure, Then Compare |
+| Warn Both Desks | konfirmasi hotel pengirim+penerima | aturan penerimaan hotel + waybill dirinci isi | [Angka] [KW], Warn Both Desks |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | 6 luggage forwarding hotel to hotel japan cost, Desk to Desk (perbaikan draf Wow Japan slug luggage-forwarding-hotel-to-hotel-japan-cost, penulis Daniel Okafor, ronde 11, BELUM instal) | tips/panduan tarif takkyubin antarhotel: enam H2 Tip, trio size160 Tokyo-Kyoto Dec2026 tax-incl Yamato cash/Sagawa/Japan Post maks170cm, kenaikan Sagawa 1Jan2027 secondary, Hands-Free Travel menolak size200 vs TA-Q-BIN umum menerima, kontak+minimum+cut-off di In Short | Desk to Desk (ide bank konteks layanan antarhotel 14 Des 2026, pemakaian pertama tercatat; Easy dicabut karena generik dan sudah tercatat pemakaian kedua klaster koper pada Narita; angka 6 = enam H2 Tip 1-6 isi nyata; judul 60 karakter, keyword luggage forwarding hotel to hotel japan cost verbatim huruf kecil sesudah angka; janji Desk to Desk ditepati serah-terima meja ke meja enam tip; kandidat judul lama 6 Easy Tips 60 karakter ditolak generik+pengulangan klaster, kandidat keyword+Desk to Desk 58 karakter ditolak tanpa angka padahal isi terhitung, kandidat 6 Desk-to-Desk+keyword 59 karakter ditolak kata benda tip hilang; Proven/ampuh/terbukti tidak dipakai, saran praktis bukan metode teruji + ampuh/terbukti jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini. Desk to Desk pemakaian pertama tercatat, belum jenuh; Counter or Desk, Two Hotels One Case, Measure Then Compare, Warn Both Desks ide fresh konteks logistik koper tercatat.
+
+## Ide segar konteks surat lamaran kerja bahasa Inggris (15 Des 2026, refresh Citizen Gelombang 1 #24)
+
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Siap Salin | contoh surat lamaran utuh | contoh lengkap benar-benar tertulis di badan, tanda kurung siku jelas | [Angka] Contoh [KW] Siap Salin |
+| Tinggal Ganti Data | templat surat dengan placeholder | placeholder nama/perusahaan/kontak eksplisit di tiap contoh | [Angka] [KW] Tinggal Ganti Data |
+| Heading sampai Closing | format surat enam bagian | keenam bagian dirinci berurutan di pembuka/infografik | [KW]: Heading sampai Closing |
+| Salam Berpasangan | kaidah salutation–sign-off | pasangan Dear bernama/Yours sincerely dan tanpa nama/Yours faithfully dijelaskan | [KW] + Salam Berpasangan |
+| Tanpa Salah Sapaan | kesalahan sapaan perekrut | kesalahan nyata dibahas, tanpa janji diterima kerja | [Angka] [KW] Tanpa Salah Sapaan |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | 5 Contoh Surat Lamaran Bahasa Inggris Siap Salin (refresh Garuda Citizen slug contoh-surat-lamaran-kerja-dalam-bahasa-inggris, penulis Admin, BELUM instal) | contoh/templat surat lamaran: lima contoh utuh admin, guru, customer service, marketing, fresh graduate | Siap Salin dari bank kelompok contoh/templat (kelima contoh utuh siap disalin di badan dengan tanda kurung siku; angka 5 = lima H3 contoh; judul 48 karakter, kata kunci Surat Lamaran Bahasa Inggris verbatim sesudah angka+Contoh; kandidat Surat Lamaran Bahasa Inggris: 5 Contoh Siap Salin 49 kar, 5 Surat Lamaran Bahasa Inggris Siap Salin Langsung 50 kar, Contoh Surat Lamaran Bahasa Inggris: 5 Siap Pakai 49 kar dipertimbangkan; ampuh/terbukti tidak dipakai, terlarang untuk contoh + jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Siap Salin pemakaian tercatat gelombang ini, belum jenuh. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini. Tinggal Ganti Data, Heading sampai Closing, Salam Berpasangan, Tanpa Salah Sapaan ide fresh konteks surat lamaran kerja bahasa Inggris tercatat.
+
+## Ide segar konteks daftar lokal kuliner halal status campuran (15 Des 2026, perbaikan draf Wow Halal Osaka ronde 11)
+
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| 2 Certified (jumlah certified eksplisit) | daftar lokal status campuran | jumlah registry-listed/bersertifikat persis di badan, tier lain di meta | [Angka] Checked [KW], [n] Certified |
+| Tier by Tier | daftar lokal tier bukti | tier tiap tempat dirinci pembuka/tabel | [Angka] [KW], Tier by Tier |
+| Labels Shown | daftar lokal label halal | label tiap tempat apa adanya tanpa dinaikkan | [Angka] Checked [KW], Labels Shown |
+| Prayer-Ready | daftar lokal + ruang salat | ruang salat/akses salat terverifikasi di badan | [Angka] [KW], Prayer-Ready |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | 7 Checked halal food in osaka dotonbori area, 2 Certified (perbaikan draf Wow Japan slug halal-food-in-osaka-dotonbori-area, penulis Maya Chen, ronde 11, BELUM instal) | daftar lokal kuliner halal Dotonbori/Namba/Shinsaibashi, status tiga tingkat bukti: 2 registry-listed, 3 operator-stated, 2 Muslim-friendly | Checked (tujuh tempat dicek 13 Des 2026 ke operator/Tabelog/registri Japan Halal Foundation, yang tidak dinyatakan ditulis apa adanya; judul ronde 10 "Finds" diganti janji/kualifikasi konkret "2 Certified" agar tier tidak menipis di permukaan; angka 7 = 7 tempat tabel/H3, judul 57 karakter, keyword verbatim huruf kecil; kandidat keyword-depan ": 7 Checked, 2 Certified" 58 kar, "Tiers Shown" 57 kar, "7 Checked by Tier" 53 kar dipertimbangkan dan ditolak kualifikasi lebih tipis; Proven/ampuh/terbukti tidak dipakai, daftar lokal status campuran bukan metode teruji + ampuh/terbukti jenuh sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh per putusan pemilik 14 Des 2026 23:19 WIB, syarat isi tetap berlaku; ketiganya tidak dipakai gelombang ini. Checked pemakaian tercatat ronde 11 untuk artikel ini; 2 Certified/Tier by Tier/Labels Shown/Prayer-Ready ide fresh konteks daftar lokal halal tercatat.
