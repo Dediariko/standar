@@ -8225,6 +8225,7 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 
 ## Koreksi YMYL / contoh nyata penerapan (15 Des 2026, Garuda Website)
 Log pemakaian 15 Des 2026: judul baru "Apa Itu YMYL? Contoh Nyata + 6 Penerapan di Situs Anda" (54 karakter, kata kunci verbatim di depan, definisi Apa Itu, power word Contoh Nyata kelompok definisi karena badan memuat contoh topik nyata dan contoh bukan-YMYL, angka 6 = 6 langkah daftar bernomor, janji penerapan di situs pembaca; kandidat 57/56 karakter + audit CTR tanpa data tercatat di paket, tanpa A/B judul live; ampuh/terbukti tidak dipakai, terlarang definisi + JENUH sejak 14 Des 2026; terbaru/terbaik/rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi). Ide segar konteks definisi YMYL/kepercayaan: Contoh yang Bukan YMYL, Uji Dampak Satu Pertanyaan, Enam Penerapan Tanpa Tim Besar, Topik Berisiko Standar Ketat, Kepercayaan Bukan Janji Peringkat. Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; Contoh Nyata pada artikel ini adalah pemakaian ke-4 pada 15 Des 2026 di Garuda Website (sesudah Advertiser, varian Contoh Nyatanya Display Advertising, dan Content Calendar yang mencapai batas 3x/hari/situs) — batas harian sudah tercapai sebelum artikel ini, jadi catatan lama "belum jenuh" dibetulkan: Contoh Nyata jenuh untuk hari itu dan jangan dipakai lagi pada 15 Des 2026; judul live dipertahankan, koreksi ini hanya membetulkan log.
+Koreksi re-gate YMYL 15 Des 2026: judul diganti live menjadi "Apa Itu YMYL? Uji Dampak + 6 Penerapan Tanpa Tim Besar" (54 karakter, kata kunci verbatim depan, definisi Apa Itu, angka 6 = 6 langkah daftar bernomor, power word ide segar konteks definisi "Uji Dampak" + "Tanpa Tim Besar" karena badan memuat pertanyaan uji dampak dan enam langkah tanpa tim besar; Contoh Nyata tidak lagi dipakai karena pemakaian ke-4 melewati batas 3x/hari/situs; ampuh/terbukti tidak dipakai, terlarang definisi + JENUH; terbaru/terbaik/rahasia tidak dipakai).
 
 ## Perbaikan QC trio gel1b — jasa bordir seragam damkar (15 Des 2026, Digital Bordir)
 | Istilah | Konteks | Syarat bukti | Pola ≤60 |
@@ -8376,3 +8377,78 @@ Log pemakaian tambahan:
 | 15 Des 2026 | Template Brief Bordir Seragam Pramuka: 9 Isian Siap Salin (perbaikan QC Trio gel2c/gel3a r10 Digital Bordir, judul tetap 57 karakter, admin TRIO, BELUM instal) | templat isian pemesanan bordir untuk atribut Pramuka, dibaca pembina sebelum menghubungi workshop | Siap Salin pemakaian artikel yang sama dicatat ulang r10 dengan konteks persis field Konteks draf r10; belum jenuh; ampuh/terbukti jenuh tidak dipakai |
 | 15 Des 2026 | Checklist Penerimaan Bordir Seragam Guru: 8 Cek Siap Pakai (perbaikan QC Trio gel2c/gel3a r10 Digital Bordir, judul tetap 58 karakter, admin TRIO, BELUM instal) | daftar pemeriksaan seragam guru saat tiba | Siap Pakai pemakaian artikel yang sama dicatat ulang r10 dengan konteks persis field Konteks draf r10; belum jenuh; ampuh/terbukti jenuh tidak dipakai |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai r10. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai r10. Nama di Dada Kanan, Nama Pembina Tercantum, Centang di Meja Guru, Satu Pesan Lengkap ide fresh konteks gelombang r10 tercatat, belum dipakai, belum jenuh.
+
+## Log penyempurnaan Teknik SEO Subdomain 15 Des 2026
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Satu Rumah | cara memilih subdomain vs subfolder | isi membuktikan satu host menampung root dan blog | [KW]: 7 Langkah Satu Rumah |
+| Root Ringan | arsitektur situs layanan + blog | root statis dan blog CMS dibahas terpisah | [KW] + Root Ringan, Blog Lincah |
+| Tanpa Pecah Sinyal | teknik SEO struktur alamat | konsolidasi sinyal satu host dirinci isi | [KW] Tanpa Pecah Sinyal |
+| Pintu atau Ruang | perbandingan subdomain vs subfolder | metafora pintu terpisah vs ruang subfolder dijelaskan | [KW]: Pintu atau Ruang? |
+Log pemakaian tambahan:
+| 15 Des 2026 | Teknik SEO Subdomain: 7 Langkah Aman + Contoh Garuda (penyempurnaan Garuda Website, 52 karakter) | cara/langkah teknik SEO subdomain dengan perbandingan subfolder dan contoh situs nyata | Aman dari bank kelompok B cara/langkah; isi membahas cara aman menata subdomain, contoh nyata root statis + blog WordPress subfolder Garuda, tanpa janji peringkat; ampuh/terbukti jenuh tidak dipakai; ide fresh: Satu Rumah, Root Ringan, Tanpa Pecah Sinyal, Pintu atau Ruang |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai penyempurnaan ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai penyempurnaan ini. Aman pemakaian artikel ini, belum jenuh (maks 1x segelombang, maks 3x/hari/situs).
+
+## Log r10 Trio gel2b 15 Des 2026
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Kardus Dibuka Dicek | checklist penerimaan sablon kaos raglan | pemeriksaan dimulai saat kardus dibuka sebelum dibagikan dirinci isi | [KW]: 8 Cek Kardus Dibuka Dicek |
+| Jahitan Diagonal Aman | checklist penerimaan sablon kaos raglan | posisi sablon dan benang jahitan diagonal raglan diperiksa dirinci isi | [KW]: 8 Cek Jahitan Diagonal Aman |
+| Label Ukuran Cocok | checklist penerimaan sablon kaos raglan | label kemasan dicocokkan dengan isi dan daftar ukuran dirinci isi | [KW]: 8 Cek Label Ukuran Cocok |
+| Foto Kekurangan Jelas | checklist penerimaan sablon kaos raglan | foto kekurangan dari dekat dan jauh sebelum kaos dipakai dirinci isi | [KW]: 8 Cek Foto Kekurangan Jelas |
+Log pemakaian tambahan:
+| 15 Des 2026 | Sablon Kaos Merchandise Konser: 6 Langkah Anti Mepet (perbaikan QC Trio gel2b r10 Digital Sablon, judul tetap 52 karakter, admin TRIO, BELUM instal) | transaksional sablon merchandise acara | Anti Mepet pemakaian artikel yang sama dicatat ulang r10, belum jenuh; ampuh/terbukti jenuh tidak dipakai |
+| 15 Des 2026 | Checklist Penerimaan Sablon Kaos Raglan: 8 Cek Satu per Satu (perbaikan QC Trio gel2b r10 Digital Sablon, judul tetap 60 karakter, admin TRIO, BELUM instal) | daftar pemeriksaan penerimaan sablon kaos raglan sesudah pemesanan, saat pesanan diterima sebelum dibagikan ke tim | Satu per Satu pemakaian artikel yang sama dicatat ulang r10, belum jenuh |
+| 15 Des 2026 | Template Brief Bordir Mukena: 9 Isian Anti Motif Terbalik (perbaikan QC Trio gel2b r10 Pusat Bordir, judul tetap 57 karakter, penulis pusat existing adjudikasi roster, BELUM instal) | contoh/templat brief bordir mukena komunitas pengajian yang diisi sebelum produksi | Anti Motif Terbalik pemakaian artikel yang sama dicatat ulang r10, belum jenuh |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai r10. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai r10. Kardus Dibuka Dicek, Jahitan Diagonal Aman, Label Ukuran Cocok, Foto Kekurangan Jelas ide fresh konteks raglan r10 tercatat, belum dipakai, belum jenuh.
+
+## Log r11 Trio gel2c/gel3a Guru 15 Des 2026
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Nama Tanpa Tertukar | checklist penerimaan bordir seragam guru | cek ejaan nama guru huruf demi huruf dirinci isi | [KW]: 8 Cek Nama Tanpa Tertukar |
+| Saku Kiri Terperiksa | checklist penerimaan bordir seragam guru | posisi lambang dekat saku kemeja guru diperiksa dirinci isi | [KW]: 8 Cek Saku Kiri Terperiksa |
+| Terima Sebelum Dibagikan | checklist penerimaan bordir seragam guru | urutan terima lalu bagi ke ruang guru ditepati isi | [KW]: 8 Cek Terima Sebelum Dibagikan |
+| Gelar Terbaca Jelas | checklist penerimaan bordir seragam guru | gelar di bawah nama guru terbaca saat diterima dirinci isi | [KW]: 8 Cek Gelar Terbaca Jelas |
+Log pemakaian tambahan:
+| 15 Des 2026 | Checklist Penerimaan Bordir Seragam Guru: 8 Cek Siap Pakai (perbaikan QC Trio gel2c/gel3a r11 Digital Bordir, judul tetap 58 karakter, admin TRIO, BELUM instal) | daftar pemeriksaan seragam guru saat tiba | Siap Pakai pemakaian artikel yang sama dicatat ulang r11 dengan konteks persis field Konteks draf r11; belum jenuh; ampuh/terbukti jenuh tidak dipakai |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai r11 Guru. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai r11 Guru. Nama Tanpa Tertukar, Saku Kiri Terperiksa, Terima Sebelum Dibagikan, Gelar Terbaca Jelas ide fresh konteks guru r11 tercatat, belum dipakai, belum jenuh.
+
+## Log penyempurnaan Setting Yoast SEO 15 Des 2026
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Sampai Beres | panduan instalasi plugin | langkah tuntas instal sampai cek editor dirinci isi | [KW]: 14 Langkah Praktis sampai Beres |
+| Sekali Jalan | panduan setting pemula | urutan menu tidak bolak-balik dirinci isi | [KW]: 9 Langkah Sekali Jalan |
+| Anti Dobel Plugin | setting plugin SEO | bahaya dua plugin SEO dibahas isi | [KW] Anti Dobel Plugin |
+| Centang Wizard | konfigurasi pertama | lima tahap wizard bercentang dirinci isi | [KW]: Centang Wizard Dulu |
+Log pemakaian tambahan:
+| 15 Des 2026 | Setting Yoast SEO: 14 Langkah Praktis sampai Beres (penyempurnaan Garuda Website, 50 karakter) | cara/langkah panduan instalasi dan setting plugin Yoast SEO untuk pemula | Praktis dari bank kelompok B cara/langkah; isi 14 langkah bernomor instal, wizard, tiap menu setting, sitemap, cek editor dengan tangkapan tiap langkah; ampuh/terbukti jenuh tidak dipakai; ide fresh: Sampai Beres, Sekali Jalan, Anti Dobel Plugin, Centang Wizard |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai penyempurnaan ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai penyempurnaan ini. Praktis pemakaian artikel ini, belum jenuh (maks 1x segelombang, maks 3x/hari/situs).
+
+## Log r11 Trio gel2c/gel3a Hotel/Pramuka 15 Des 2026
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Nama Resepsionis Rapi | templat brief bordir seragam hotel | nama resepsionis dada kanan dirinci isi | [KW]: 9 Isian Nama Resepsionis Rapi |
+| Logo Lobi Jelas | templat brief bordir seragam hotel | logo staf lobi terbaca dirinci isi | [KW]: 9 Isian Logo Lobi Jelas |
+| Lencana Regu Utuh | templat brief bordir seragam Pramuka | lencana regu tidak terlewat dirinci isi | [KW]: 9 Isian Lencana Regu Utuh |
+| Gugus Depan Tercatat | templat brief bordir seragam Pramuka | nomor gugus depan tertulis dirinci isi | [KW]: 9 Isian Gugus Depan Tercatat |
+Log pemakaian tambahan:
+| 15 Des 2026 | Template Brief Bordir Seragam Hotel: 9 Isian Satu Lembar (perbaikan QC Trio gel2c/gel3a r11 Pusat Bordir, judul tetap 56 karakter, penulis pusat existing adjudikasi roster, BELUM instal) | contoh/templat brief bordir seragam hotel satu lembar untuk resepsionis dan housekeeping sebelum produksi | Satu Lembar pemakaian artikel yang sama dicatat ulang r11 konteks persis field Konteks draf r11; belum jenuh; ampuh/terbukti jenuh tidak dipakai |
+| 15 Des 2026 | Template Brief Bordir Seragam Pramuka: 9 Isian Siap Salin (perbaikan QC Trio gel2c/gel3a r11 Digital Bordir, judul tetap 57 karakter, admin TRIO, BELUM instal) | templat isian pemesanan bordir untuk atribut Pramuka, dibaca pembina sebelum menghubungi workshop | Siap Salin pemakaian artikel yang sama dicatat ulang r11 konteks persis field Konteks draf r11; belum jenuh; ampuh/terbukti jenuh tidak dipakai |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai r11. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai r11. Nama Resepsionis Rapi, Logo Lobi Jelas, Lencana Regu Utuh, Gugus Depan Tercatat ide fresh konteks gelombang r11 tercatat, belum dipakai, belum jenuh. Log r11 Guru tercatat terpisah baris 8404–8413.
+
+## Log r11 Trio gel2b 15 Des 2026
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Sajadah Senada | contoh/templat brief bordir mukena komunitas pengajian yang diisi sebelum produksi | keserasian motif mukena dan sajadah pasangan dirinci isian brief | [KW]: 9 Isian Sajadah Senada |
+| Motif Tepi Rapi | contoh/templat brief bordir mukena komunitas pengajian yang diisi sebelum produksi | posisi motif tepi bawah mukena dan jarak dari pinggiran dirinci isi | [KW]: 9 Isian Motif Tepi Rapi |
+| Nama Jamaah Tercatat | contoh/templat brief bordir mukena komunitas pengajian yang diisi sebelum produksi | nama jamaah penerima dan ukuran tiap orang dicatat pada brief dirinci isi | [KW]: 9 Isian Nama Jamaah Tercatat |
+| Lingkar Wajah Pas | contoh/templat brief bordir mukena komunitas pengajian yang diisi sebelum produksi | ukuran lingkar wajah dan karet dagu ditulis pada brief dirinci isi | [KW]: 9 Isian Lingkar Wajah Pas |
+Log pemakaian tambahan:
+| 15 Des 2026 | Sablon Kaos Merchandise Konser: 6 Langkah Anti Mepet (perbaikan QC Trio gel2b r11 Digital Sablon, judul tetap 52 karakter, admin TRIO, BELUM instal) | transaksional sablon merchandise acara: rekomendasi metode dan bahan, harga resmi belum diterbitkan, pemesanan sebelum hari konser | Anti Mepet pemakaian artikel yang sama dicatat ulang r11 konteks persis field Konteks draf r11, belum jenuh; ampuh/terbukti jenuh tidak dipakai |
+| 15 Des 2026 | Checklist Penerimaan Sablon Kaos Raglan: 8 Cek Satu per Satu (perbaikan QC Trio gel2b r11 Digital Sablon, judul tetap 60 karakter, admin TRIO, BELUM instal) | daftar pemeriksaan penerimaan sablon kaos raglan sesudah pemesanan, saat pesanan diterima sebelum dibagikan ke tim | Satu per Satu pemakaian artikel yang sama dicatat ulang r11 konteks persis field Konteks draf r11, belum jenuh |
+| 15 Des 2026 | Template Brief Bordir Mukena: 9 Isian Anti Motif Terbalik (perbaikan QC Trio gel2b r11 Pusat Bordir, judul tetap 57 karakter, penulis pusat existing adjudikasi roster, BELUM instal) | contoh/templat brief bordir mukena komunitas pengajian yang diisi sebelum produksi | Anti Motif Terbalik pemakaian artikel yang sama dicatat ulang r11 konteks persis field Konteks draf r11, belum jenuh |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai r11. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai r11. Sajadah Senada, Motif Tepi Rapi, Nama Jamaah Tercatat, Lingkar Wajah Pas ide fresh konteks mukena r11 tercatat, belum dipakai, belum jenuh.
+
+### Log koreksi 15 Des 2026 — Setting Yoast SEO
+- Praktis DIBATALKAN untuk artikel ini: penanda jenuh konteks Garuda Website 15 Des 2026 di bank ini berlaku, klaim "belum jenuh" sebelumnya salah.
+- Pemakaian: "Setting Yoast SEO: 14 Langkah Sekali Jalan" — konteks cara/langkah, power word Sekali Jalan (ide fresh), kandidat Berurutan dan Anti Dobel Plugin.
