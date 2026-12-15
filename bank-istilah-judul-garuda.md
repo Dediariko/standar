@@ -8466,3 +8466,14 @@ Log pemakaian tambahan:
 | 15 Des 2026 | Checklist Penerimaan Bordir Seragam Guru: 8 Cek Siap Pakai (perbaikan QC Trio gel2c/gel3a r12 Digital Bordir, judul tetap 58 karakter, admin TRIO, BELUM instal) | daftar pemeriksaan seragam guru saat tiba | Siap Pakai pemakaian artikel yang sama dicatat ulang r12 konteks persis field Konteks draf r12; belum jenuh; ampuh/terbukti jenuh tidak dipakai |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai r12. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai r12. Isian Pangkalan Lengkap, Lencana Tak Terlewat, Nomor Gudep Tertulis, Kirim Sekali Beres ide fresh konteks gelombang r12 tercatat, belum dipakai, belum jenuh.
 - Koreksi lanjutan 15 Des 2026: baris log lama "Praktis belum jenuh" untuk Setting Yoast SEO DICORET/dibatalkan oleh log koreksi di atas; yang berlaku Sekali Jalan.
+
+## Backlink komentar aman (ide gelombang rapikan Backlink Komentar, 15 Des 2026)
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Tanpa Terlihat Spam | cara berkomentar di blog orang lain | moderasi, nama asli, dan komentar bernilai dirinci isi | [KW]: 5 Langkah Tanpa Terlihat Spam |
+| yang Aman Dicoba | cara menghasilkan tautan dari komentar etis | batas spam + atribut nofollow/ugc bersumber di isi | 5 Langkah [KW] yang Aman Dicoba |
+| Dikenali Pemilik Blog | cara berkomentar reguler membangun relasi | langkah reguler + Gravatar + balasan dirinci isi | [KW] agar Dikenali Pemilik Blog |
+| Kunjungan, Bukan Peringkat | cara menilai hasil komentar jujur | angka kunjungan bersumber + vonis peringkat di isi | [KW]: Kunjungan, Bukan Peringkat |
+Log pemakaian:
+| 15 Des 2026 | Backlink Komentar untuk SEO: 5 Langkah Aman Tanpa Spam (rapikan live Garuda Blog slug backlink-komentar-untuk-seo, penulis Dedi Ariko) | cara/langkah backlink komentar aman | Aman (bank kelompok cara; lima langkah menjaga komentar manusiawi jauh dari pola spam; angka 5 = 5 langkah ol H2 pertama; judul 54 karakter, kata kunci verbatim di depan; ampuh/terbukti jenuh tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Aman pemakaian tercatat gelombang ini, belum jenuh. Tanpa Terlihat Spam, yang Aman Dicoba, Dikenali Pemilik Blog, Kunjungan Bukan Peringkat ide fresh konteks backlink komentar tercatat.
