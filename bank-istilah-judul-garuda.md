@@ -8529,3 +8529,36 @@ Log pemakaian:
 | 15 Des 2026 | 7 Cara Menulis Berita Media Online Fakta Dulu Akurat (audit infografis live Garuda Website slug cara-menulis-berita, penulis Endar Julian) | cara/langkah menulis berita media online: tujuh langkah, nilai berita, lead, verifikasi, judul/SEO | Fakta Dulu Akurat (ide fresh konteks fakta sebelum gaya; frasa persis 0x di bank sebelum pemakaian ini, pemakaian pertama <3x/hari/situs; angka 7 = tujuh langkah ol isi; judul 52 karakter, keyword cara menulis berita media online verbatim; Praktis dicabut karena jenuh gelombang 15 Des 2026; Ampuh/Terbukti tidak dipakai, jenuh sejak 14 Des 2026; Terbaru/Terbaik/Rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi) |
 | 15 Des 2026 | Apa Itu 101 Switching Protocols? 7 Fakta Anti Galat (audit infografis live Garuda Website slug 101-switching-protocols, penulis Mansur Hafiz) | definisi protokol teknis: arti 101, upgrade, WebSocket, penolakan, proxy, HTTP/2-3, pemeriksaan | Anti Galat (ide fresh konteks 101 disangka error padahal persetujuan; frasa persis 0x di bank sebelum pemakaian ini, pemakaian pertama <3x/hari/situs; angka 7 = tujuh butir ringkasan isi; judul 51 karakter, keyword 101 switching protocols verbatim sesudah Apa Itu; Cara Kerja dihindari karena jenuh gelombang 15 Des 2026; Ampuh/Terbukti tidak dipakai, terlarang definisi + jenuh sejak 14 Des 2026; Terbaru/Terbaik/Rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan, syarat isi tetap; tidak dipakai gelombang ini. Fakta Dulu Akurat dan Anti Galat pemakaian pertama tercatat, belum jenuh. Tanpa Berputar, Ganti Bahasa ide fresh tercatat.
+
+## Definisi TrustRank perbaikan10 (ide fresh + penegasan log, 15 Des 2026)
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Dekat Benih Jauh dari Spam | definisi TrustRank mekanisme benih | penyebaran skor + cincin spam tanpa benih dirinci isi | Apa Itu TrustRank? Dekat Benih Jauh dari Spam |
+| Skor Menyusul | definisi TrustRank benih dulu skor kemudian | urutan benih terperiksa lalu skor dirinci isi | Apa Itu TrustRank? Benih Dulu, Skor Menyusul |
+| Kelayakan Ditaut | definisi TrustRank praktik membangun kepercayaan | delapan cara kelayakan ditaut dirinci isi | Apa Itu TrustRank? 8 Cara Kelayakan Ditaut |
+| Siapa yang Menaut Itu Nilainya | definisi TrustRank pertanyaan penaut | audit penaut + lingkungan spam dirinci isi | Apa Itu TrustRank? Siapa yang Menaut Itu Nilainya |
+Log pemakaian: judul live Apa Itu TrustRank? Benih Baik + 8 Cara Dipercaya tidak diubah pada perbaikan10; pemakaian Benih Baik tetap entri log 15 Des 2026 bagian Definisi TrustRank/Voice Search Optimization, tidak dihitung ulang. Kandidat 46/47 karakter tercatat di paket perbaikan10. Ampuh/Terbukti jenuh sejak 14 Des 2026 tidak dipakai; Terbaru/Terbaik/Rahasia bebas batas bersyarat isi, tidak dipakai.
+
+## Komersial investigasi tools SEO (pilot Tools SEO Terbaik, 15 Des 2026)
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Kekurangan Jujur | perbandingan alat berbayar | kekurangan tiap alat ditulis seragam + disclosure afiliasi/uji | 18 [KW] 2026: Harga & Kekurangan Jujur |
+| Vonis per Kebutuhan | daftar alat multi-segmen | vonis awal bersyarat per kebutuhan + syarat melewati | [KW]: Vonis per Kebutuhan + Harga |
+| Kapan Cukup yang Gratis | komersial investigasi ada opsi gratis | jalan keluar tidak membeli dibahas nyata di isi | [KW]: Kapan Cukup yang Gratis? |
+| Harga Dicek, Bukan Klaim | perbandingan harga berubah-ubah | harga bertanggal dari halaman resmi + varian diperingatkan | [KW] 2026: Harga Dicek, Bukan Klaim |
+| Lewati Bila | rekomendasi bersyarat | tiap pilihan memuat syarat melewatinya | 18 [KW]: Pilih Ini, Lewati Bila |
+Log pemakaian:
+| 15 Des 2026 | 18 tools SEO terbaik 2026: Harga & Kekurangan Jujur (pilot komersial investigasi Garuda Website slug seo-tools-terbaik, penulis Dedi Ariko, 51 karakter, BELUM instal) | perbandingan/daftar komersial investigasi tools SEO | Terbaik 1x di dalam kata kunci (bebas batas pengulangan/kejenuhan, kriteria penilaian tertulis di isi) + Jujur 1x (kekurangan 18 alat seragam + disclosure tanpa afiliasi/tanpa uji akun berbayar ditepati isi); ampuh/terbukti jenuh dan terlarang konteks daftar/perbandingan, tidak dipakai; ide fresh: Kekurangan Jujur, Vonis per Kebutuhan, Kapan Cukup yang Gratis, Harga Dicek Bukan Klaim, Lewati Bila |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai pilot ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; Terbaik dipakai pilot ini dengan kriteria tertulis. Jujur pemakaian tercatat pilot ini, belum jenuh.
+
+## Contoh content plan / landing page (ide gelombang audit infografis, 15 Des 2026)
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Tujuh Hari Terisi | contoh content plan seminggu | tabel tujuh hari terisi penuh di pembuka | 7 Contoh [KW] Tujuh Hari Terisi |
+| Tinggal Ganti Topik | templat content plan adaptasi | topik contoh diganti produk pembaca di isi | 7 Contoh [KW] Tinggal Ganti Topik |
+| Hero Langsung Salin | contoh copywriting landing page | headline+sub+CTA templat di pembuka | 7 Contoh [KW] Hero Langsung Salin |
+| Satu Halaman, Satu CTA | susunan landing page | satu ajakan per halaman dirinci isi | [KW]: Satu Halaman, Satu CTA |
+Log pemakaian:
+| 15 Des 2026 | 7 Contoh Content Plan Siap Pakai untuk Strategi Konten (audit infografis live Garuda Website slug contoh-content-plan, penulis Aura Rico, 54 karakter, judul dipertahankan) | contoh/templat content plan tujuh hari | Siap Pakai (bank kelompok C contoh/templat; angka 7 = tujuh baris tabel + tujuh langkah ol isi; keyword contoh content plan verbatim; janji untuk Strategi Konten ditepati tabel+kolom+langkah; Ampuh/Terbukti tidak dipakai, jenuh sejak 14 Des 2026; bukan definisi sehingga tanpa Apa Itu) |
+| 15 Des 2026 | 7 Contoh Copywriting Landing Page Siap Pakai yang Menjual (audit infografis live Garuda Website slug contoh-copywriting-landing-page, penulis Mansur Hafiz, 57 karakter, judul dipertahankan) | contoh/templat copywriting landing page | Siap Pakai + yang Menjual (bank kelompok C; angka 7 = tujuh templat H3 isi; keyword contoh copywriting landing page verbatim; janji yang Menjual ditepati headline/sub/CTA tiap templat; Ampuh/Terbukti tidak dipakai, jenuh; bukan definisi sehingga tanpa Apa Itu) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan, syarat isi tetap; tidak dipakai gelombang ini. Siap Pakai/yang Menjual judul lama 14 Des dipertahankan pada audit ini, bukan pemakaian baru. Tujuh Hari Terisi, Tinggal Ganti Topik, Hero Langsung Salin, Satu Halaman Satu CTA ide fresh tercatat.
