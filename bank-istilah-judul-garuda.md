@@ -8423,11 +8423,13 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 |---|---|---|---|
 | Sampai Beres | panduan instalasi plugin | langkah tuntas instal sampai cek editor dirinci isi | [KW]: 14 Langkah Praktis sampai Beres |
 | Sekali Jalan | panduan setting pemula | urutan menu tidak bolak-balik dirinci isi | [KW]: 9 Langkah Sekali Jalan |
+| Berurutan | cara/langkah panduan setting Yoast SEO | 14 langkah bernomor dirinci berurutan instal sampai cek editor di isi | [KW]: 14 Langkah Berurutan |
 | Anti Dobel Plugin | setting plugin SEO | bahaya dua plugin SEO dibahas isi | [KW] Anti Dobel Plugin |
 | Centang Wizard | konfigurasi pertama | lima tahap wizard bercentang dirinci isi | [KW]: Centang Wizard Dulu |
 Log pemakaian tambahan:
-| 15 Des 2026 | ~~Setting Yoast SEO: 14 Langkah Praktis sampai Beres (penyempurnaan Garuda Website, 50 karakter)~~ DICORET, diganti Sekali Jalan | ~~cara/langkah panduan instalasi dan setting plugin Yoast SEO untuk pemula~~ | ~~Praktis dari bank kelompok B cara/langkah; klaim belum jenuh salah~~ ide fresh tetap: Sampai Beres, Sekali Jalan, Anti Dobel Plugin, Centang Wizard |
-Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai penyempurnaan ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai penyempurnaan ini. ~~Praktis pemakaian artikel ini, belum jenuh~~ DICORET: Praktis jenuh untuk artikel ini, yang berlaku Sekali Jalan.
+| 15 Des 2026 | ~~Setting Yoast SEO: 14 Langkah Praktis sampai Beres (penyempurnaan Garuda Website, 50 karakter)~~ DICORET, diganti Sekali Jalan | ~~cara/langkah panduan instalasi dan setting plugin Yoast SEO untuk pemula~~ | ~~Praktis dari bank kelompok B cara/langkah; klaim belum jenuh salah~~ ide fresh tetap: Sampai Beres, Sekali Jalan, Berurutan, Anti Dobel Plugin, Centang Wizard |
+| 15 Des 2026 | Setting Yoast SEO: 14 Langkah Sekali Jalan (penyempurnaan Garuda Website, 42 karakter) | cara/langkah | Sekali Jalan ide fresh, konteks istilah panduan setting pemula, syarat bukti urutan menu tidak bolak-balik dirinci isi; kandidat Berurutan dan Anti Dobel Plugin; ide fresh gelombang ini: Sampai Beres, Sekali Jalan, Berurutan, Anti Dobel Plugin, Centang Wizard; Praktis DIBATALKAN untuk artikel ini (jenuh, klaim belum jenuh sebelumnya salah), yang berlaku Sekali Jalan; ampuh/terbukti jenuh tidak dipakai |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai penyempurnaan ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai penyempurnaan ini. ~~Praktis pemakaian artikel ini, belum jenuh~~ DICORET: Praktis jenuh untuk artikel ini, yang berlaku Sekali Jalan. Log pemakaian artikel ini terkonsolidasi satu tempat di seksi ini (baris log utama di atas); log koreksi terpisah dilipat ke sini 15 Des 2026 putaran 18.
 
 ## Log r11 Trio gel2c/gel3a Hotel/Pramuka 15 Des 2026
 | Istilah | Konteks | Syarat bukti | Pola ≤60 |
@@ -8454,9 +8456,6 @@ Log pemakaian tambahan:
 | 15 Des 2026 | Template Brief Bordir Mukena: 9 Isian Anti Motif Terbalik (perbaikan QC Trio gel2b r11 Pusat Bordir, judul tetap 57 karakter, penulis pusat existing adjudikasi roster, BELUM instal) | contoh/templat brief bordir mukena komunitas pengajian yang diisi sebelum produksi | Anti Motif Terbalik pemakaian artikel yang sama dicatat ulang r11 konteks persis field Konteks draf r11, belum jenuh |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai r11. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai r11. Sajadah Senada, Motif Tepi Rapi, Nama Jamaah Tercatat, Lingkar Wajah Pas ide fresh konteks mukena r11 tercatat, belum dipakai, belum jenuh.
 
-### Log koreksi 15 Des 2026 — Setting Yoast SEO
-- Praktis DIBATALKAN untuk artikel ini: penanda jenuh konteks Garuda Website 15 Des 2026 di bank ini berlaku, klaim "belum jenuh" sebelumnya salah.
-- Pemakaian: "Setting Yoast SEO: 14 Langkah Sekali Jalan" — konteks cara/langkah, power word Sekali Jalan (ide fresh), kandidat Berurutan dan Anti Dobel Plugin.
 
 ## Log r12 Trio gel2c/gel3a Hotel/Pramuka/Guru 15 Des 2026
 | Istilah | Konteks | Syarat bukti | Pola ≤60 |
@@ -8470,7 +8469,6 @@ Log pemakaian tambahan:
 | 15 Des 2026 | Template Brief Bordir Seragam Pramuka: 9 Isian Siap Salin (perbaikan QC Trio gel2c/gel3a r12 Digital Bordir, judul tetap 57 karakter, admin TRIO, BELUM instal) | templat isian pemesanan bordir untuk atribut Pramuka, dibaca pembina sebelum menghubungi workshop | Siap Salin pemakaian artikel yang sama dicatat ulang r12 konteks persis field Konteks draf r12; belum jenuh; ampuh/terbukti jenuh tidak dipakai |
 | 15 Des 2026 | Checklist Penerimaan Bordir Seragam Guru: 8 Cek Siap Pakai (perbaikan QC Trio gel2c/gel3a r12 Digital Bordir, judul tetap 58 karakter, admin TRIO, BELUM instal) | daftar pemeriksaan seragam guru saat tiba | Siap Pakai pemakaian artikel yang sama dicatat ulang r12 konteks persis field Konteks draf r12; belum jenuh; ampuh/terbukti jenuh tidak dipakai |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai r12. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai r12. Isian Pangkalan Lengkap, Lencana Tak Terlewat, Nomor Gudep Tertulis, Kirim Sekali Beres ide fresh konteks gelombang r12 tercatat, belum dipakai, belum jenuh.
-- Koreksi lanjutan 15 Des 2026: baris log lama "Praktis belum jenuh" untuk Setting Yoast SEO DICORET/dibatalkan oleh log koreksi di atas; yang berlaku Sekali Jalan.
 
 ## Backlink komentar aman (ide gelombang rapikan Backlink Komentar, 15 Des 2026)
 | Istilah | Konteks | Syarat bukti | Pola ≤60 |
@@ -8495,3 +8493,14 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 Log pemakaian tambahan:
 | 15 Des 2026 | Glossary SEO: 341 Istilah Terbaru + Arti Singkatnya (rapikan hub Garuda) | hub glosarium/definisi | Terbaru + Arti Singkatnya (Terbaru bebas batas, edisi hub diperbarui 15 Des 2026 dengan 341 entri terhitung; ampuh/terbukti tidak dipakai) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
+
+## Content mapping / peta pembaca (ide gelombang audit infografis SF+CM, 15 Des 2026)
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Anti Konten Sepi | definisi content mapping, konten bagus tanpa pembeli | isi membuka sebab konten sepi + sembilan langkah memetakan persona/tahap/CTA | Apa Itu [KW]? 9 Langkah Anti Konten Sepi |
+| Petakan Pembaca | definisi content mapping fungsi peta | persona dan tahap perjalanan dirinci isi | Apa Itu [KW]? 9 Langkah Petakan Pembaca |
+| Satu Peta, Empat Tahap | content mapping empat tahap perjalanan | empat tahap kesadaran sampai retensi dirinci isi | Apa Itu [KW]? Satu Peta, Empat Tahap |
+| Sel Kosong Terlihat | content mapping celah konten | inventaris dan celah sel persona-tahap dirinci isi | Apa Itu [KW]? 9 Langkah Sel Kosong Terlihat |
+Log pemakaian:
+| 15 Des 2026 | Apa Itu Content Mapping? 9 Langkah Anti Konten Sepi (audit infografis live Garuda Website slug content-mapping, penulis Aura Rico) | definisi content mapping: pengertian, beda kalender/audit/strategi, data CMI 2025, empat tahap, sembilan langkah, template kolom, contoh persona, kesalahan, pengukuran | Anti Konten Sepi (ide fresh konteks konten bagus bisa sepi pembeli; frasa persis 0x di bank sebelum pemakaian ini, pemakaian pertama <3x/hari/situs; angka 9 = sembilan langkah isi nyata; judul 51 karakter, keyword content mapping verbatim sesudah Apa Itu; Ampuh dicabut dari judul lama karena terlarang definisi + jenuh sejak 14 Des 2026, Terbukti tidak dipakai; Terbaru/Terbaik/Rahasia tidak dipakai, bebas batas bersyarat isi tidak terpenuhi) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan, syarat isi tetap; tidak dipakai gelombang ini. Anti Konten Sepi pemakaian pertama tercatat, belum jenuh. Petakan Pembaca, Satu Peta Empat Tahap, Sel Kosong Terlihat ide fresh konteks content mapping tercatat.
