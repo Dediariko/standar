@@ -231,6 +231,7 @@ Salah satu dari lima ini harus ada — dan harus bisa ditunjuk letaknya di artik
 4.9.2 Judul sumber menjadi teks tautan (anchor text); URL TIDAK ditampilkan sebagai teks. URL mentah yang panjang meluber keluar layar HP 360px.
 4.9.3 Nama merek di Referensi berita = teks polos tanpa tautan.
 4.9.4 Sumber hanya lewat daftar Referensi; nama sumber tidak dipromosikan di intro, badan, caption, atau Metodologi.
+4.9.5 **Tampilan Referensi lebih kecil (putusan pemilik 15 Des 2026, menyukai tampilan Majestic SEO).** Seksi Referensi Garuda blog tampil lebih kecil dari badan artikel, rapi dan tetap terbaca di HP: judul `h2#referensi` (juga `#references`/`#daftar-pustaka`) 1rem, daftar/paragraf entrinya 0,75em dengan line-height 1,6, warna abu-abu `#525252`, tautan entrinya sewarna dan bergaris bawah. Aturan ini hidup sekali di CSS kustom blog (Customizer, blok "Referensi kecil + abu-abu"), bukan gaya inline per artikel; isi dan tautan Referensi tidak diubah demi tampilan. Paket wajib menulis heading persis `<h2 id="referensi">Referensi</h2>` diikuti langsung `<ul>`/`<ol>` entri (atau paragraf entri berurutan) agar selektor baku mengenainya; verifikasi live/HP 360 memeriksa ukuran ter-render Referensi lebih kecil dari badan dan tanpa overflow.
 
 ### 4.10 "Apa yang Data Ini Tidak Katakan" (artikel statistik, wajib)
 
@@ -805,7 +806,7 @@ Aturan §11.5.2–§11.5.6 di atas adalah ATURANNYA. Resep di bawah ini adalah C
 - [ ] Aturan gabung diterapkan; kalimat >25 kata dipecah di batas alami
 - [ ] Tautan internal kontekstual; anchor tanpa kalimat alami = tidak dipasang; tujuan tautan relevan dengan topik artikel; tidak ada kalimat yang dibuat/disisipkan hanya demi tautan internal/istilah definisi/kata kunci — frasa pemicu tidak muncul alami = artikel tanpa tautan itu; kalimat tempelan dipaksakan = temuan wajib, perbaiki dengan menghapus/merombak kalimatnya bukan mempertahankan tautannya, lalu sapu artikel segelombang/refresh sejenis (§9.1.5)
 - [ ] Tidak ada tautan antar-situs PBN; tidak ada tautan ke situs uang tanpa keputusan pemilik
-- [ ] Referensi 0 yatim; jangkar = judul halaman tujuan; bukti sitasi per entri di CATATAN
+- [ ] Referensi 0 yatim; jangkar = judul halaman tujuan; bukti sitasi per entri di CATATAN; heading `h2#referensi` + daftar entri langsung sesudahnya, tampil lebih kecil dari badan (judul 1rem, entri 0,75em/1,6 abu-abu) dan terbaca rapi HP 360 (§4.9.5)
 - [ ] Baris `YMYL:` terisi di header draf (level yang benar, atau `-` bila bukan YMYL)
 - [ ] Artikel YMYL memuat disclaimer template §10.2 di penutup (satu kalimat)
 - [ ] Media lengkap + md5 cocok; featured relevan; foto nyata didahulukan; semua media WebP <100 KB dan bersih dari jejak AI (pemindaian byte independen)

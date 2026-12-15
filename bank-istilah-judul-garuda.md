@@ -8311,3 +8311,29 @@ Log pemakaian tambahan:
 | 15 Des 2026 | Template Brief Bordir Seragam Pramuka: 9 Isian Siap Salin (perbaikan QC trio gel2c/gel3a r7 Digital Bordir, judul tetap 57 karakter, admin TRIO, BELUM instal) | templat isian pemesanan bordir atribut Pramuka | Siap Salin pemakaian gelombang r7 dicatat nyata; belum jenuh; ampuh/terbukti jenuh tidak dipakai |
 | 15 Des 2026 | Checklist Penerimaan Bordir Seragam Guru: 8 Cek Siap Pakai (perbaikan QC trio gel2c/gel3a r7 Digital Bordir, judul tetap 58 karakter, admin TRIO, BELUM instal) | daftar pemeriksaan seragam guru saat tiba | Siap Pakai pemakaian gelombang r7 dicatat nyata; belum jenuh; Praktis tetap ditolak jenuh konteks Garuda Website |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai r7. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai r7. Brief Sekali Kirim, Isian Tak Tertebak, Meja Terima Siap, Lolos Sebelum Dibagikan ide fresh konteks gelombang r7 tercatat, belum dipakai, belum jenuh.
+
+## Log r8 Trio gel2c/gel3a 15 Des 2026
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Logo Tak Bergeser | templat brief bordir seragam hotel | posisi logo diukur dari kerah dan contoh disetujui dirinci isi | [KW]: 9 Isian Logo Tak Bergeser |
+| Nama Regu Tertera | templat brief bordir seragam Pramuka | nama regu dan lambang ditulis tiap pangkalan dirinci isi | [KW]: 9 Isian Nama Regu Tertera |
+| Meja Guru Rapi | checklist penerimaan bordir seragam guru | delapan cek di meja terima sebelum dibagikan dirinci isi | [KW]: 8 Cek Meja Guru Rapi |
+| Lencana Tak Tertukar | templat brief bordir seragam Pramuka | lencana tiap regu dibedakan gambar dan warna dirinci isi | [KW]: 9 Isian Lencana Tak Tertukar |
+Log pemakaian tambahan:
+| 15 Des 2026 | Template Brief Bordir Seragam Hotel: 9 Isian Satu Lembar (perbaikan QC Trio gel2c/gel3a r8 Pusat Bordir, judul tetap 56 karakter, penulis pusat existing adjudikasi roster, BELUM instal) | contoh/templat brief bordir seragam hotel satu lembar untuk resepsionis dan housekeeping sebelum produksi | Satu Lembar pemakaian artikel yang sama dicatat ulang r8, belum jenuh; ampuh/terbukti jenuh tidak dipakai; terbaru/terbaik/rahasia bebas relevan tidak dipakai |
+| 15 Des 2026 | Template Brief Bordir Seragam Pramuka: 9 Isian Siap Salin (perbaikan QC Trio gel2c/gel3a r8 Digital Bordir, judul tetap 57 karakter, admin TRIO, BELUM instal) | templat isian pemesanan bordir untuk atribut Pramuka, dibaca pembina sebelum menghubungi workshop | Siap Salin pemakaian artikel yang sama dicatat ulang r8, belum jenuh; kandidat kata jenuh konteks Garuda dicabut dari draf r8 |
+| 15 Des 2026 | Checklist Penerimaan Bordir Seragam Guru: 8 Cek Siap Pakai (perbaikan QC Trio gel2c/gel3a r8 Digital Bordir, judul tetap 58 karakter, admin TRIO, BELUM instal) | daftar pemeriksaan seragam guru saat tiba | Siap Pakai pemakaian artikel yang sama dicatat ulang r8 dengan konteks persis field Konteks draf; belum jenuh |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai r8. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai r8. Logo Tak Bergeser, Nama Regu Tertera, Meja Guru Rapi, Lencana Tak Tertukar ide fresh konteks gelombang r8 tercatat, belum dipakai, belum jenuh.
+
+## Log r8 Trio gel2b 15 Des 2026
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Desain Tur Siap | sablon kaos merchandise konser | desain, bahan, metode, tenggat konser dirinci isi | [KW]: 6 Langkah Desain Tur Siap |
+| Lengan Kanan Kiri Sama | checklist penerimaan sablon kaos raglan | warna kedua lengan kontras dicocokkan dirinci isi | [KW]: 8 Cek Lengan Kanan Kiri Sama |
+| Motif Menghadap Benar | template brief bordir mukena | arah motif ditandai gambar mukena dirinci isi | [KW]: 9 Isian Motif Menghadap Benar |
+| Ukuran Tengah Disiapkan | sablon kaos merchandise konser | susunan ukuran dari perkiraan penonton dirinci isi | [KW]: 6 Langkah Ukuran Tengah Disiapkan |
+Log pemakaian tambahan:
+| 15 Des 2026 | Sablon Kaos Merchandise Konser: 6 Langkah Anti Mepet (perbaikan QC Trio gel2b r8 Digital Sablon, judul tetap 52 karakter, admin TRIO, BELUM instal) | transaksional sablon merchandise acara | Anti Mepet pemakaian artikel yang sama dicatat ulang r8, belum jenuh; ampuh/terbukti jenuh tidak dipakai |
+| 15 Des 2026 | Checklist Penerimaan Sablon Kaos Raglan: 8 Cek Satu per Satu (perbaikan QC Trio gel2b r8 Digital Sablon, judul tetap 60 karakter, admin TRIO, BELUM instal) | daftar pemeriksaan penerimaan sablon kaos raglan sesudah pemesanan, saat pesanan diterima sebelum dibagikan ke tim | Satu per Satu pemakaian artikel yang sama dicatat ulang r8, belum jenuh |
+| 15 Des 2026 | Template Brief Bordir Mukena: 9 Isian Anti Motif Terbalik (perbaikan QC Trio gel2b r8 Pusat Bordir, judul tetap 57 karakter, penulis pusat existing adjudikasi roster, BELUM instal) | contoh/templat brief bordir mukena komunitas pengajian yang diisi sebelum produksi | Anti Motif Terbalik pemakaian artikel yang sama dicatat ulang r8, belum jenuh |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai r8. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai r8. Desain Tur Siap, Lengan Kanan Kiri Sama, Motif Menghadap Benar, Ukuran Tengah Disiapkan ide fresh konteks gelombang r8 tercatat, belum dipakai, belum jenuh.
