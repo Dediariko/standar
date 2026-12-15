@@ -5926,6 +5926,11 @@ Log pemakaian tambahan perbaikan5:
 Ide fresh konteks definisi keamanan website (15 Des 2026): Kunci Bocor, Data Terbuka (akibat kunci bocor dirinci isi) · Gembok Perjalanan Saja (batas https hanya perjalanan data dibahas) · Resep Terbuka, Kunci Rahasia (prinsip Kerckhoffs dibahas) · Encoding Bukan Enkripsi (mitos Base64 diluruskan) · Algoritma Usang Ditolak (tabel pakai/hindari terhitung isi).
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas bersyarat isi, tidak dipakai judul ini.
 
+Log pemakaian tambahan perbaikan7:
+| 15 Des 2026 | Apa Itu Cryptographic? Fungsi, Jenis + 9 Kunci Anti Bocor (perbaikan7 re-gate perbaikan6 post 37502, penulis Mansur Hafiz, judul dipertahankan) | definisi keamanan website/infrastruktur | Anti Bocor dipertahankan bukan pemakaian baru (judul 57 karakter, keyword Cryptographic verbatim, angka 9 = sembilan butir ol + HowTo 9 langkah, janji ditepati checklist); kandidat alternatif sama dengan paket perbaikan5/7 tertulis; Ampuh/Terbukti tidak dipakai, terlarang definisi + jenuh; Terbaru/Terbaik/Rahasia tidak dipakai |
+Ide fresh konteks definisi keamanan website perbaikan7 (15 Des 2026): Sidik Jari Bukan Sandi (hashing satu arah dirinci) · Kunci Bocor, Isi Terbuka (akibat kebocoran kunci dirinci) · Sembilan Kunci, Satu Checklist (poster terhitung isi) · Sandi Lama Ditolak (tabel hindari terhitung isi) · Kuantum Belum Tentu Kapan (ketidakpastian tanggal dibahas jujur).
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas bersyarat isi, tidak dipakai judul ini.
+
 ## Macam haji / beda niat dam urutan (ide gelombang refresh Citizen #22, 15 Des 2026)
 | Power word | Konteks | Syarat bukti/isi | Pola ≤60 |
 |---|---|---|---|
@@ -8421,8 +8426,8 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 | Anti Dobel Plugin | setting plugin SEO | bahaya dua plugin SEO dibahas isi | [KW] Anti Dobel Plugin |
 | Centang Wizard | konfigurasi pertama | lima tahap wizard bercentang dirinci isi | [KW]: Centang Wizard Dulu |
 Log pemakaian tambahan:
-| 15 Des 2026 | Setting Yoast SEO: 14 Langkah Praktis sampai Beres (penyempurnaan Garuda Website, 50 karakter) | cara/langkah panduan instalasi dan setting plugin Yoast SEO untuk pemula | Praktis dari bank kelompok B cara/langkah; isi 14 langkah bernomor instal, wizard, tiap menu setting, sitemap, cek editor dengan tangkapan tiap langkah; ampuh/terbukti jenuh tidak dipakai; ide fresh: Sampai Beres, Sekali Jalan, Anti Dobel Plugin, Centang Wizard |
-Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai penyempurnaan ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai penyempurnaan ini. Praktis pemakaian artikel ini, belum jenuh (maks 1x segelombang, maks 3x/hari/situs).
+| 15 Des 2026 | ~~Setting Yoast SEO: 14 Langkah Praktis sampai Beres (penyempurnaan Garuda Website, 50 karakter)~~ DICORET, diganti Sekali Jalan | ~~cara/langkah panduan instalasi dan setting plugin Yoast SEO untuk pemula~~ | ~~Praktis dari bank kelompok B cara/langkah; klaim belum jenuh salah~~ ide fresh tetap: Sampai Beres, Sekali Jalan, Anti Dobel Plugin, Centang Wizard |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai penyempurnaan ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai penyempurnaan ini. ~~Praktis pemakaian artikel ini, belum jenuh~~ DICORET: Praktis jenuh untuk artikel ini, yang berlaku Sekali Jalan.
 
 ## Log r11 Trio gel2c/gel3a Hotel/Pramuka 15 Des 2026
 | Istilah | Konteks | Syarat bukti | Pola ≤60 |
@@ -8477,3 +8482,16 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 Log pemakaian:
 | 15 Des 2026 | Backlink Komentar untuk SEO: 5 Langkah Aman Tanpa Spam (rapikan live Garuda Blog slug backlink-komentar-untuk-seo, penulis Dedi Ariko) | cara/langkah backlink komentar aman | Aman (bank kelompok cara; lima langkah menjaga komentar manusiawi jauh dari pola spam; angka 5 = 5 langkah ol H2 pertama; judul 54 karakter, kata kunci verbatim di depan; ampuh/terbukti jenuh tidak dipakai) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Aman pemakaian tercatat gelombang ini, belum jenuh. Tanpa Terlihat Spam, yang Aman Dicoba, Dikenali Pemilik Blog, Kunjungan Bukan Peringkat ide fresh konteks backlink komentar tercatat.
+
+## Glossary / hub definisi (ide gelombang rapikan hub Glossary SEO, 15 Des 2026)
+| Power word | Konteks | Syarat | Pola |
+|---|---|---|---|
+| Arti Singkatnya | hub glosarium/daftar istilah | tiap entri memang memuat arti ringkas di halaman hub | Glossary [KW]: [N] Istilah Terbaru + Arti Singkatnya |
+| Tanpa Jargon | hub istilah untuk pemula | arti ditulis bahasa sederhana, istilah asing diglos | Glossary [KW]: [N] Istilah Tanpa Jargon |
+| Cari, Klik, Paham | hub rujukan cepat | entri tertaut artikel penjelas, cara pakai dinyatakan di pembuka | [KW]: Cari, Klik, Paham [N] Istilah |
+| per Kategori | hub berkelompok | kategori nyata dienumerasi di isi | [KW]: [N] Istilah per Kategori |
+| yang Sering Dicari | hub istilah populer | hanya bila data pencarian/permintaan dinyatakan | [KW] yang Sering Dicari: [N] Istilah |
+
+Log pemakaian tambahan:
+| 15 Des 2026 | Glossary SEO: 341 Istilah Terbaru + Arti Singkatnya (rapikan hub Garuda) | hub glosarium/definisi | Terbaru + Arti Singkatnya (Terbaru bebas batas, edisi hub diperbarui 15 Des 2026 dengan 341 entri terhitung; ampuh/terbukti tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini.
