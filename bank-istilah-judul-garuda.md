@@ -8839,3 +8839,40 @@ Log pemakaian:
 | 16 Des 2026 | 10 Franchise Kesehatan: Modal Jelas, Kontak Nyata (audit infografis live Garuda Website slug franchise-kesehatan-terbaik, penulis Dinda Riko, 49 karakter, judul diganti dari Praktis karena Praktis jenuh 15 Des 2026) | daftar sepuluh franchise kesehatan: tabel modal, kontak/wilayah/cara daftar, syarat lokasi/tenaga, royalti, cara memilih | Modal Jelas, Kontak Nyata (ide fresh konteks ini, frasa persis 0x di bank sebelum pencatatan; angka 10 = sepuluh brand Tabel 1 isi; keyword franchise kesehatan verbatim; janji Modal Jelas, Kontak Nyata ditepati tabel modal + kontak terverifikasi K-24/Farmakita/Kimaya; Ampuh/Terbukti tidak dipakai, jenuh sejak 14 Des 2026 dan terlarang konteks daftar; Praktis dicabut karena jenuh) |
 | 16 Des 2026 | 10 Franchise Laundry Siap Cek: Modal, Kontak, Syarat (audit infografis live Garuda Website slug franchise-laundry-terbaik, penulis Dinda Riko, 52 karakter, judul diganti dari Praktis karena Praktis jenuh 15 Des 2026) | daftar sepuluh franchise laundry: tabel modal/wilayah/kontak, profil, syarat lokasi/listrik/air, cara daftar, biaya sesudah buka | Siap Cek (ide fresh konteks ini, frasa persis 0x di bank sebelum pencatatan; angka 10 = sepuluh merek Tabel 1 isi; keyword franchise laundry verbatim; janji Siap Cek ditepati modal + kontak + syarat dirinci isi; Ampuh/Terbukti tidak dipakai, jenuh sejak 14 Des 2026 dan terlarang konteks daftar; Praktis dicabut karena jenuh) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Praktis jenuh 15 Des 2026 dicabut dari kedua judul. Terbaru/Terbaik/Rahasia bebas batas bersyarat isi; tidak dipakai sebagai klaim judul gelombang ini. Modal Jelas Kontak Nyata/Siap Cek pemakaian pertama tercatat, belum jenuh. Pintu Resmi Terbuka, Izin Dulu Gerai Kemudian, Cucian Bersih Hitungan Jelas, Titik Ramai Mesin Siap ide fresh tercatat.
+
+## Kata Promosi Thrift + Beli Ball Thrift (ide gelombang audit infografis, 16 Desember 2026)
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Auto Laris | daftar contoh promosi thrift | 25+ contoh delapan kelompok + kanal dirinci isi | 25+ Kata-Kata Promosi [KW] yang Bikin Auto Laris |
+| Satu Potong, Cepat Habis | promosi thrift urgensi jujur | stok satu potong + contoh urgensi dirinci isi | 25+ Kata Promosi Thrift: Satu Potong Cepat Habis |
+| Hemat, Mudah + Menguntungkan | panduan beli ball thrift | enam langkah + biaya contoh dirinci isi, larangan impor disebut | 6 Cara Beli Ball Thrift Import: Hemat + Untung |
+| Sampel Dulu, Baru Banyak | beli ball kehati-hatian | langkah sampel + daftar periksa dirinci isi | 6 Cara Beli Ball Thrift: Sampel Dulu |
+Log pemakaian:
+| 16 Des 2026 | 25+ Kata-Kata Promosi Thrift Shop yang Bikin Auto Laris (audit infografis live Garuda Website slug kata-kata-promosi-thrift-shop, penulis Admin, 55 karakter, judul dipertahankan) | daftar 25+ contoh delapan kelompok + kanal Instagram/WhatsApp | Auto Laris (angka 25+ = contoh terhitung isi; keyword kata-kata promosi thrift shop verbatim; janji Auto Laris ditepati contoh siap salin per kelompok dan kanal; Ampuh/Terbukti tidak dipakai, jenuh sejak 14 Des 2026) |
+| 16 Des 2026 | 6 Cara Beli Ball Thrift Import: Hemat, Mudah + Menguntungkan (audit infografis live Garuda Website slug cara-beli-ball-thrift-import, penulis Admin, 60 karakter, judul dipertahankan) | panduan enam langkah + biaya + aturan impor | Hemat, Mudah + Menguntungkan (angka 6 = enam langkah isi; keyword cara beli ball thrift import verbatim; janji ditepati langkah, biaya contoh, dan peringatan larangan impor; Ampuh/Terbukti tidak dipakai, jenuh sejak 14 Des 2026) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas bersyarat isi; tidak dipakai gelombang ini. Auto Laris/Hemat Mudah Menguntungkan tercatat pemakaian gelombang ini. Satu Potong Cepat Habis, Sampel Dulu Baru Banyak ide fresh tercatat.
+
+## CTR + Product Listing Optimization (ide gelombang audit infografis, 16 Desember 2026)
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Tanpa Clickbait | definisi CTR + cara menaikkan jujur | isi menolak judul menipu + ukur klik sesudah perubahan dirinci | Apa Itu CTR? Rumus + 9 Cara Tanpa Clickbait |
+| Penyebut Dulu, Klik Kemudian | definisi CTR audit penyebut | penyebut saluran + checklist audit dirinci isi | Apa Itu CTR? 9 Cara Penyebut Dulu |
+| Janji Dipilih, Bukan Dipancing | CTR judul/cuplikan jujur | janji judul ditepati isi + konversi dipasangkan | Apa Itu CTR? 9 Cara Janji Dipilih |
+| Kartu Dipilih, Bukan Tenggelam | definisi product listing optimization | kartu katalog + sembilan cara dirinci isi | Apa Itu [KW]? 9 Cara Kartu Dipilih |
+| Etalase Rapi, Klik Datang | listing katalog marketplace | judul foto atribut harga stok dirinci isi | Apa Itu [KW]? 9 Cara Etalase Rapi |
+Log pemakaian:
+| 16 Des 2026 | Apa Itu CTR? Rumus + 9 Cara Tanpa Clickbait (audit infografis live Garuda Website slug ctr-adalah, penulis Dedi Ariko, 43 karakter, judul diperbaiki dari definisi tanpa angka) | definisi CTR + sembilan cara | Tanpa Clickbait (bank CTR/klik organik; angka 9 = sembilan butir ol cara isi; keyword CTR verbatim sesudah Apa Itu; janji Tanpa Clickbait ditepati larangan janji palsu, uji satu perubahan, dan konversi; Ampuh/Terbukti tidak dipakai, jenuh sejak 14 Des 2026 dan terlarang konteks definisi; definisi memakai Apa Itu) |
+| 16 Des 2026 | Apa Itu Product Listing Optimization? 9 Cara Dipilih (audit infografis live Garuda Website slug apa-itu-product-listing-optimization, penulis Dedi Ariko, 51 karakter, judul dipertahankan) | definisi product listing optimization + sembilan cara | Cara Dipilih (bank definisi listing/produk, log awal 15 Des 2026; angka 9 = sembilan butir ol cara isi sesudah penomoran diperbaiki; keyword product listing optimization verbatim sesudah Apa Itu; Ampuh/Terbukti tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan, syarat isi tetap; tidak dipakai gelombang ini. Tanpa Clickbait/Cara Dipilih tercatat pemakaian gelombang ini, belum jenuh. Penyebut Dulu, Janji Dipilih, Kartu Dipilih, Etalase Rapi ide fresh tercatat.
+
+## Penulis online / blogging klien pertama (ide gelombang audit infografis, 16 Desember 2026)
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Paling Realistis | cara/langkah tanpa janji instan | langkah praktis + batas data dirinci isi | 7 Cara [KW] Paling Realistis Dapat Klien |
+| Bukti Dulu, Pitch Kemudian | penulis lepas portofolio | sampel sebelum pitch dirinci isi | 7 Cara [KW] Bukti Dulu Dapat Klien |
+| Sampel Dulu, Tarif Kemudian | penulis lepas tarif | sampel + hitung waktu tarif dirinci isi | 7 Cara [KW] Sampel Dulu Naik Tarif |
+| Tiga Sampel Pembuka Pintu | portofolio penulis pemula | tiga jenis sampel dienumerasi isi | 7 Cara [KW] Tiga Sampel Pembuka Pintu |
+| Pitch Spesifik, Bukan Massal | pitch penulis lepas | contoh pitch spesifik ada di isi | 7 Cara [KW] Pitch Spesifik Dapat Klien |
+Log pemakaian:
+| 16 Des 2026 | 7 Cara Menjadi Penulis Online Paling Realistis Dapat Klien (audit infografis live Garuda Website slug cara-menjadi-penulis-online-yang-menghasilkan-uang, penulis Risa Deninta, 58 karakter, judul dipertahankan) | cara/langkah blogging menuju klien pertama | Paling Realistis (bank cara: Realistis; angka 7 = tujuh butir ol langkah isi; keyword cara menjadi penulis online verbatim; janji Dapat Klien ditepati niche, tiga sampel, portofolio, tarif, pitch, proyek kecil, testimoni; Ampuh/Terbukti tidak dipakai, jenuh sejak 14 Des 2026) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas bersyarat isi; tidak dipakai gelombang ini. Paling Realistis tercatat pemakaian gelombang ini, belum jenuh. Bukti Dulu, Sampel Dulu, Tiga Sampel, Pitch Spesifik ide fresh tercatat.
