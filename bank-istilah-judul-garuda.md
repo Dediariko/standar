@@ -8286,3 +8286,28 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 ## Log r6 Trio gel2c/gel3a 15 Des 2026
 | 15 Des 2026 | Template Brief Bordir Seragam Pramuka: 9 Isian Siap Salin (r6, Digital Bordir) | templat brief Pramuka | Siap Salin pemakaian gelombang r6 dicatat, belum jenuh; ide fresh: Nama Regu Tak Tertukar, Posisi Atribut Jelas, Contoh Terisi Pangkalan, Tenggat Disepakati |
 | 15 Des 2026 | Checklist Penerimaan Bordir Seragam Guru: 8 Cek Siap Pakai (r6, Digital Bordir, 58 karakter) | checklist penerimaan seragam guru | Siap Pakai mengganti Praktis yang jenuh konteks Garuda Website 15 Des 2026; ide fresh: Ejaan Dicek Huruf, Logo Sama Contoh, Jumlah Per Ukuran, Temuan Hari Sama |
+
+## Log r7 Trio gel2a 15 Des 2026 — Pramuka (penyelarasan konteks Teliti)
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Di Meja Serah Terima | checklist penerimaan bordir seragam | pemeriksaan di meja serah terima sebelum dibagikan dirinci isi | [KW]: 8 Cek Di Meja Serah Terima |
+| Sebelum Dibagikan ke Regu | checklist penerimaan bordir seragam | delapan cek tuntas sebelum seragam dibagikan ke regu dirinci isi | [KW]: 8 Cek Sebelum Dibagikan ke Regu |
+| Lencana Urut Benar | checklist penerimaan bordir seragam | urutan lencana regu jadi butir cek tersendiri dirinci isi | [KW]: 8 Cek, Lencana Urut Benar |
+| Satu Regu Tanpa Kurang | checklist penerimaan bordir seragam | hitungan per ukuran mencegah kekurangan satu regu dirinci isi | [KW]: 8 Cek Satu Regu Tanpa Kurang |
+| Ejaan Gelar Dicek | checklist penerimaan bordir seragam | ejaan gelar dan nomor regu dicek tersendiri dirinci isi | [KW]: 8 Cek, Ejaan Gelar Dicek |
+Log pemakaian tambahan:
+| 15 Des 2026 | Checklist Penerimaan Bordir Seragam Pramuka: 8 Cek Teliti (perbaikan QC Trio gel2a r7 Digital Bordir, 57 karakter, BELUM instal) | checklist penerimaan bordir seragam | Teliti tetap, pemakaian artikel yang sama (bukan artikel baru); konteks log r7 ini persis field Konteks draf dan entri bank baris 6907, menyelaraskan redaksi konteks log lama baris 6917 "checklist penerimaan seragam sekolah" yang dipertahankan sebagai sejarah; angka 8 = delapan butir <ol> = 8 H2 bernomor = 8 kartu; ide fresh konteks gelombang: Di Meja Serah Terima, Sebelum Dibagikan ke Regu, Lencana Urut Benar, Satu Regu Tanpa Kurang, Ejaan Gelar Dicek |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai perbaikan ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai perbaikan ini. Teliti pemakaian artikel yang sama, belum jenuh (maks 1x segelombang, maks 3x/hari/situs).
+
+## Log r7 Trio gel2c/gel3a 15 Des 2026
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Brief Sekali Kirim | templat brief bordir seragam | sembilan isian terkirim satu pesan dirinci isi | [KW]: 9 Isian Brief Sekali Kirim |
+| Isian Tak Tertebak | templat brief bordir seragam | isian lengkap mencegah tebakan workshop dirinci isi | [KW]: 9 Isian Tak Tertebak |
+| Meja Terima Siap | checklist penerimaan bordir seragam | cek dijalankan di meja penerimaan dirinci isi | [KW]: 8 Cek Meja Terima Siap |
+| Lolos Sebelum Dibagikan | checklist penerimaan bordir seragam | temuan dilaporkan hari yang sama dirinci isi | [KW]: 8 Cek, Lolos Sebelum Dibagikan |
+Log pemakaian tambahan:
+| 15 Des 2026 | Template Brief Bordir Seragam Hotel: 9 Isian Satu Lembar (perbaikan QC trio gel2c/gel3a r7 Pusat Bordir, judul tetap 56 karakter, penulis pusat existing adjudikasi roster, BELUM instal) | contoh/templat brief bordir seragam hotel satu lembar | Satu Lembar pemakaian gelombang r7 dicatat nyata (log r5 baris 8283 adalah sejarah, bukan satu-satunya log); belum jenuh; ampuh/terbukti jenuh tidak dipakai; terbaru/terbaik/rahasia bebas relevan tidak dipakai |
+| 15 Des 2026 | Template Brief Bordir Seragam Pramuka: 9 Isian Siap Salin (perbaikan QC trio gel2c/gel3a r7 Digital Bordir, judul tetap 57 karakter, admin TRIO, BELUM instal) | templat isian pemesanan bordir atribut Pramuka | Siap Salin pemakaian gelombang r7 dicatat nyata; belum jenuh; ampuh/terbukti jenuh tidak dipakai |
+| 15 Des 2026 | Checklist Penerimaan Bordir Seragam Guru: 8 Cek Siap Pakai (perbaikan QC trio gel2c/gel3a r7 Digital Bordir, judul tetap 58 karakter, admin TRIO, BELUM instal) | daftar pemeriksaan seragam guru saat tiba | Siap Pakai pemakaian gelombang r7 dicatat nyata; belum jenuh; Praktis tetap ditolak jenuh konteks Garuda Website |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai r7. Terbaru/Terbaik/Rahasia bebas batas pengulangan dan tidak pernah ditandai jenuh, syarat isi tetap; tidak dipakai r7. Brief Sekali Kirim, Isian Tak Tertebak, Meja Terima Siap, Lolos Sebelum Dibagikan ide fresh konteks gelombang r7 tercatat, belum dipakai, belum jenuh.
