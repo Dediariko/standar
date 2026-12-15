@@ -402,6 +402,9 @@ pola + keyword nyata wajib tetap ≤60 karakter.
 | 14 Des 2026 | TrustRank | cara/konsep | Praktis (terbukti dicabut, sapuan D) |
 | 14 Des 2026 | Franchise Dum Dum Thai Drink | franchise/biaya | Terbaru (terbukti dicabut, sapuan F; panduan pemilik utamakan Terbaru/terkini untuk franchise/biaya yang diperbarui) |
 | 14 Des 2026 | Status Code 204 | definisi | Apa Itu …? Arti Jawaban Kosong yang Berhasil (terbukti dicabut, sapuan G; definisi murni tanpa Terbaru/terkini) |
+| 16 Des 2026 | Trafik Organik Turun 28%: Data Terbaru, AI Ganti 2/100 | berita/statistik | Data Terbaru (bank I statistik; judul lama 88 karakter dipangkas ≤60) |
+| 16 Des 2026 | Google Gugat SerpApi: yang Berubah untuk Anda, 23 Bukti | berita/update | yang Berubah untuk Anda (bank Berita/update; angka 23 contoh halaman) |
+| 16 Des 2026 | Opt-out jawaban AI Bing Berlaku Mulai Kapan? 2 Tenggat | berita/update | Berlaku Mulai Kapan (bank Berita/update; judul lama 80 karakter dipangkas ≤60) |
 
 ## Ide segar gelombang sapuan D 14 Des 2026
 
@@ -8876,3 +8879,15 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 Log pemakaian:
 | 16 Des 2026 | 7 Cara Menjadi Penulis Online Paling Realistis Dapat Klien (audit infografis live Garuda Website slug cara-menjadi-penulis-online-yang-menghasilkan-uang, penulis Risa Deninta, 58 karakter, judul dipertahankan) | cara/langkah blogging menuju klien pertama | Paling Realistis (bank cara: Realistis; angka 7 = tujuh butir ol langkah isi; keyword cara menjadi penulis online verbatim; janji Dapat Klien ditepati niche, tiga sampel, portofolio, tarif, pitch, proyek kecil, testimoni; Ampuh/Terbukti tidak dipakai, jenuh sejak 14 Des 2026) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas bersyarat isi; tidak dipakai gelombang ini. Paling Realistis tercatat pemakaian gelombang ini, belum jenuh. Bukti Dulu, Sampel Dulu, Tiga Sampel, Pitch Spesifik ide fresh tercatat.
+
+## Google Sandbox + Franchise Raja Steak (ide gelombang audit infografis, 16 Desember 2026)
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Cara Dipercaya | definisi situs baru lambat + cara membangun kepercayaan | pernyataan resmi, data halaman baru, diagnosis, tujuh cara ol dirinci isi | Apa Itu Google Sandbox? Tanda + 7 Cara Dipercaya |
+| Belum Dipercaya, Bukan Dihukum | definisi pola situs baru | bukti resmi menolak timer hukuman dirinci isi | Apa Itu [KW]? Belum Dipercaya, Bukan Dihukum |
+| Kontak Diuji Dulu | franchise paket tercatat, kontak resmi belum terverifikasi | enam paket tabel + kontak terdekat + cara daftar verifikasi dirinci isi | Franchise [KW]: 6 Paket, Kontak Diuji Dulu |
+| Jangan Transfer Dulu | franchise kontak belum terbukti resmi | peringatan identitas badan usaha/prospektus dirinci isi | Franchise [KW]: 6 Paket, Jangan Transfer Dulu |
+Log pemakaian:
+| 16 Des 2026 | Apa Itu Google Sandbox? Tanda + 7 Cara Dipercaya (audit infografis live Garuda Website slug apa-itu-google-sandbox, penulis Dedi Ariko, 48 karakter, judul dipertahankan) | definisi Google Sandbox: bukti resmi, asal paten, data Ahrefs, diagnosis, tanda, tujuh cara, kesalahan, domain tua, konteks Indonesia | Cara Dipercaya (bank kepercayaan; angka 7 = tujuh butir ol cara isi sesudah penomoran diperbaiki; keyword Google Sandbox verbatim sesudah Apa Itu; janji Dipercaya ditepati tujuh cara membangun bukti kepercayaan; Ampuh/Terbukti tidak dipakai, jenuh sejak 14 Des 2026 dan terlarang konteks definisi) |
+| 16 Des 2026 | Franchise Raja Steak: 6 Paket, Kontak Diuji Dulu (audit infografis live Garuda Website slug franchise-raja-steak, penulis Dinda Riko, 49 karakter, judul diganti dari 6 Paket Praktis, Cek Kontaknya karena Praktis jenuh 15 Des 2026) | franchise Raja Steak enam paket tercatat, syarat, cara daftar, royalti/bumbu, nama mirip, potensi | Kontak Diuji Dulu (ide fresh konteks ini, frasa persis 0x di bank sebelum pencatatan; angka 6 = enam paket Tabel 1 isi; keyword franchise Raja Steak verbatim di depan; janji Kontak Diuji Dulu ditepati kontak terdekat belum terbukti franchisor + langkah verifikasi identitas/prospektus; Ampuh/Terbukti tidak dipakai, jenuh sejak 14 Des 2026 dan terlarang konteks franchise; Praktis dicabut karena jenuh) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Praktis jenuh 15 Des 2026 dicabut dari judul Raja Steak. Terbaru/Terbaik/Rahasia bebas batas bersyarat isi; tidak dipakai gelombang ini. Cara Dipercaya/Kontak Diuji Dulu tercatat pemakaian gelombang ini, belum jenuh. Belum Dipercaya Bukan Dihukum, Jangan Transfer Dulu ide fresh tercatat.
