@@ -1019,6 +1019,7 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 
 Log pemakaian tambahan:
 | 14 Des 2026 | Persiapan Membuat Website: 9 Langkah Siap Bangun (refresh belum tersentuh, modified 2021-10-22) | cara/langkah persiapan website | Siap Bangun (9 Langkah kelompok cara; ampuh/terbukti tidak dipakai, jenuh sejak 14 Des 2026; judul 48 karakter, keyword persiapan membuat website verbatim) |
+| 16 Des 2026 | Persiapan Membuat Website: 9 Langkah Siap Bangun (pilot refresh gaya khas Garuda) | cara/langkah persiapan website | Siap Bangun dipertahankan (judul 48 karakter, keyword persiapan membuat website verbatim di depan, angka 9 = sembilan langkah badan, janji siap bangun ditepati daftar periksa; ampuh/terbukti tidak dipakai) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Siap Bangun pemakaian pertama tercatat, belum jenuh.
 
 ## Media sosial / IG Story (ide gelombang refresh Cara Promosi di IG Story, 14 Des 2026)
