@@ -177,7 +177,7 @@ Salah satu dari lima ini harus ada — dan harus bisa ditunjuk letaknya di artik
 
 ### 4.1 Urutan baku
 
-4.1.1 Artikel definisi/pilar: Pembuka → Ringkasan → Daftar Isi → Definisi → Cara Kerja → (SEO di Era AI, bila relevan) → Mengapa Lebih Kompleks Hari Ini → Strategi/Cara → Pengantar Dasar-Dasar/Daftar cluster → Sebelum Memutuskan → Kesimpulan → FAQ → Metodologi → Referensi. Panduan dan tips boleh memangkas bagian yang tidak relevan, tapi tidak boleh membalik urutannya.
+4.1.1 Artikel definisi/pilar: Pembuka → Ringkasan → Daftar Isi → Definisi → Cara Kerja → (SEO di Era AI, bila relevan) → Mengapa Lebih Kompleks Hari Ini → Strategi/Cara → Pengantar Dasar-Dasar/Daftar cluster → Sebelum Memutuskan → Kesimpulan → FAQ → Referensi. Artikel non-statistik tidak memakai seksi Metodologi (revisi pemilik 16 Des 2026: Metodologi hanya artikel statistik). Panduan dan tips boleh memangkas bagian yang tidak relevan, tapi tidak boleh membalik urutannya.
 4.1.2 Artikel statistik (varian): Ringkasan → bagian temuan → tabel → "Apa yang Data Ini Tidak Katakan" → Metodologi → FAQ → Referensi.
 4.1.3 Artikel panduan langkah demi langkah: lihat §4.6.
 4.1.4 AI Overview: jawaban langsung di awal (definisi 1–2 kalimat), Ringkasan 3–4 butir setelah pembuka, heading berupa pertanyaan bila wajar, jawaban langsung di bawah tiap heading, data terstruktur (tabel, daftar, FAQ), klaim faktual bersumber, kalimat pendek dan jelas.
@@ -227,10 +227,11 @@ Salah satu dari lima ini harus ada — dan harus bisa ditunjuk letaknya di artik
 4.7.1 FAQ: 5 pertanyaan, pola Rank Math; jawaban langsung di awal tiap jawaban; pertanyaan dari kebingungan nyata pembaca, bukan variasi kata kunci.
 4.7.2 Cermin JSON-LD FAQ SELALU teks polos — JANGAN PERNAH menaruh `<a>` di dalam cermin JSON-LD FAQ (tanda kutip href mentah merusak JSON yang disajikan). Verifikasi JSON-LD dengan JSON.parse atas blok yang disajikan.
 
-### 4.8 Metodologi
+### 4.8 Metodologi (hanya artikel statistik)
 
-4.8.1 Metodologi memuat cara data dikumpulkan/diverifikasi + batasannya + tanggal verifikasi fakta kunci.
-4.8.2 Kerangka Metodologi (rangka) boleh dipakai ulang verbatim antar-artikel — ia kelas bukan-temuan dalam sapuan, bukan retensi. Yang harus baru adalah isi Metodologi yang spesifik untuk artikel itu (sumber, angka ditolak, selisih antar-sumber).
+4.8.0 **Seksi Metodologi hanya untuk artikel statistik (revisi pemilik 16 Des 2026).** Artikel non-statistik — definisi, panduan, perbandingan, komersial investigasi, transaksional/lokal, hub/cluster, dan berita — tidak memakai seksi Metodologi; berita juga tanpa Ringkasan dan FAQ. Paket non-statistik yang masih memuat seksi Metodologi menyesuaikan sebelum disebut selesai.
+4.8.1 Metodologi artikel statistik memuat cara data dikumpulkan/diverifikasi + batasannya + tanggal verifikasi fakta kunci.
+4.8.2 Kerangka Metodologi (rangka) boleh dipakai ulang verbatim antar-artikel statistik — ia kelas bukan-temuan dalam sapuan, bukan retensi. Yang harus baru adalah isi Metodologi yang spesifik untuk artikel itu (sumber, angka ditolak, selisih antar-sumber).
 4.8.3 Pernyataan metodologi yang umum tentang cara angka disumberkan ("Setiap angka dalam artikel ini ditulis hanya bila sumber primernya menyebutkannya...") BUKAN dapur redaksi — boleh ditulis.
 
 ### 4.9 Referensi
@@ -274,7 +275,7 @@ Salah satu dari lima ini harus ada — dan harus bisa ditunjuk letaknya di artik
 5.3.2 Pola "Buktinya:": setiap klaim ditutup bukti penguasaan yang konkret dan terukur, bukan klaim kosong. Bila tidak ada bukti yang bisa dicek, jangan tulis klaimnya — tulis kejujurannya.
 5.3.3 Paragraf pukulan 1–2 kata itu SAH dan DIHARAPKAN: "Fondasi." "Rapuh." "Besar." "Seni." "Basi." "Jelas." — pilihan lengkapnya di Bank Variasi Frasa Pemadatan kelompok E; jangan memakai pukulan yang sama pada artikel berurutan/segelombang.
 5.3.4 Humor cerdas secukupnya, terkait topik. Jangan definisi kaku; jangan klaim tanpa "Buktinya:"; jangan tutupi celah data dengan angka dari sumber sekunder yang tidak bisa dikutip.
-5.3.5 Celah data diungkap, bukan ditutup-tutupi — diungkap di FAQ DAN Metodologi. Ketiadaan sumber adalah jawaban yang sah, dan harus ditulis sebagai jawaban.
+5.3.5 Celah data diungkap, bukan ditutup-tutupi — diungkap di FAQ (dan di Metodologi khusus artikel statistik). Ketiadaan sumber adalah jawaban yang sah, dan harus ditulis sebagai jawaban.
 
 ### 5.4 Dua rezim suara — jangan dicampur
 
@@ -358,7 +359,7 @@ Salah satu dari lima ini harus ada — dan harus bisa ditunjuk letaknya di artik
 7.1.3 Satu klaim = satu contoh konkret yang terukur. Setiap klaim penting disertai angka, harga, rasio, atau contoh bernama yang bisa diperiksa pembaca. Klaim tanpa contoh konkret dikembalikan ke drafter.
 7.1.4 Minimal 3 angka konkret per artikel. Kepadatan data: minimal ~3 angka per 100 kata untuk artikel evergreen/panduan. Berita harian tidak dinilai dengan ambang ini.
 7.1.5 Angka antar-tahun hanya dibandingkan bila panel/metodenya sama; bila panelnya berbeda, tulis "arah, bukan nilai mutlak".
-7.1.6 Setiap artikel mencantumkan tanggal verifikasi fakta kuncinya di Metodologi.
+7.1.6 Setiap artikel statistik mencantumkan tanggal verifikasi fakta kuncinya di Metodologi. Artikel non-statistik tidak memakai seksi Metodologi (revisi pemilik 16 Des 2026); tanggal verifikasi fakta kuncinya dicatat di paket, bukan sebagai seksi artikel.
 7.1.7 Data dan fakta dari halaman Statistik kita bila ada yang relevan (§2.4).
 7.1.8 Dalam SATU paragraf, penyebutan sumber + tahun yang sama ("menurut Google 2012") cukup SEKALI — jangan berulang (putusan pemilik 13 Des 2026, temuan Semantic SEO; pola ini sering terjadi di berbagai artikel). Kalimat kedua dalam paragraf yang sama yang bersandar pada sumber + tahun yang sama tidak mengulang labelnya; label diulang hanya bila paragraf berganti atau sumber/tahunnya berbeda. Ini tidak melonggarkan 7.1.2: angka tetap bersumber + bertahun, labelnya yang tidak diduplikasi dalam satu paragraf. Checker kanonik menandai pengulangan ini sebagai temuan pra-gate.
 7.1.9 Label sumber + tahun HANYA untuk angka atau klaim spesifik yang membutuhkannya (putusan pemilik 14 Des 2026, temuan Organic Search — "menurut Google 2026" berulang sebagai tempelan; pemilik sudah berulang kali memperingatkan pola ini): statistik, harga/tarif, tanggal perubahan kebijakan, hasil studi, dan klaim yang belum terverifikasi independen (§7.2.4). Klaim umum, definisi, mekanisme yang sudah mapan, dan saran praktis TANPA angka tidak memakai label sumber + tahun — sumbernya cukup hidup di Referensi. Menempelkan "menurut Google 2026" di akhir kalimat umum adalah temuan gate, bukan ketelitian.
@@ -391,7 +392,7 @@ Salah satu dari lima ini harus ada — dan harus bisa ditunjuk letaknya di artik
 
 ### 7.4 Selisih antar-sumber dan temuan negatif
 
-7.4.1 Selisih antar-sumber diungkap, bukan disembunyikan. Bila dua penerbit berbeda atas angka yang sama, selisihnya dilaporkan di badan + Metodologi — selisihnya sendiri bisa jadi temuan.
+7.4.1 Selisih antar-sumber diungkap, bukan disembunyikan. Bila dua penerbit berbeda atas angka yang sama, selisihnya dilaporkan di badan (dan di Metodologi khusus artikel statistik) — selisihnya sendiri bisa jadi temuan.
 7.4.2 Temuan negatif dilaporkan apa adanya (§4.5.5).
 7.4.3 Batas yang paling memengaruhi klaim utama TIDAK BOLEH menunggu Metodologi — disebut di paragraf yang sama dengan klaim itu.
 
@@ -873,7 +874,7 @@ Aturan §11.5.2–§11.5.6 di atas adalah ATURANNYA. Resep di bawah ini adalah C
 - [ ] md5 draf + CATATAN dihitung dari disk di giliran yang sama dengan permohonan gate
 - [ ] Judul/slug dicek vs daftar posting live sebelum melengkapi/memasang
 - [ ] Instal urutan pilar → cluster → sub-cluster; penanda TERBIT.md ditulis sesudah URL live terverifikasi 200
-- [ ] Metodologi memuat cara verifikasi + batasan + tanggal verifikasi fakta kunci
+- [ ] Metodologi hanya artikel statistik (revisi pemilik 16 Des 2026): artikel statistik memuat cara verifikasi + batasan + tanggal verifikasi fakta kunci di Metodologi; artikel non-statistik tanpa seksi Metodologi
 - [ ] FAQ 5 pertanyaan menjawab kebingungan nyata; jawaban langsung di awal; cermin JSON-LD teks polos tanpa `<a>`
 - [ ] Larangan pola AI 0 (§11.2): tanpa pembuka definisi, tanpa penutup template, tanpa klise, tanpa label meta, tanpa kalimat pengungkap bantuan AI, tanpa dapur redaksi
 - [ ] 11 uji manusiawi (§11.3) dijawab manual dengan bukti kalimat

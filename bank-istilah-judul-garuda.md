@@ -8935,3 +8935,7 @@ Log pemakaian:
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia tidak dipakai.
 
 Log pemakaian pendalaman 16 Des 2026: Cara Riset Pasar dengan Google Trends: 7 Langkah Anti Boncos (refresh slug riset-pasar-dengan-google-trend, Franky Adinegoro, 60 karakter) — Anti Boncos dipakai ulang pada artikel yang sama sesudah pendalaman cakupan; keyword cara riset pasar verbatim di depan; angka 7 = tujuh butir ol; Ampuh/Terbukti tidak dipakai.
+
+## Log pilot gaya khas 16 Des 2026
+| 16 Des 2026 | Cara Menulis Puisi: 7 Langkah Praktis dari Momen ke Larik (pilot gaya khas Garuda) | cara/langkah menulis | Praktis (bank B cara/langkah; angka 7 = tujuh langkah isi; ampuh/terbukti tidak dipakai) |
+Ide segar konteks menulis puisi: dari Momen ke Larik (janji alur momen konkret menjadi larik, isi memuat contoh orisinal) · Tanpa Memaksa Rima (isi membahas rima bukan kewajiban) · Baca Nyaring Dulu (revisi telinga dirinci) · Satu Benda, Satu Puisi (latihan momen benda tunggal ada di isi).
