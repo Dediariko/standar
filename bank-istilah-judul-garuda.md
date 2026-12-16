@@ -8940,3 +8940,7 @@ Log pemakaian pendalaman 16 Des 2026: Cara Riset Pasar dengan Google Trends: 7 L
 ## Log pilot gaya khas 16 Des 2026
 | 16 Des 2026 | Cara Menulis Puisi: 7 Langkah Praktis dari Momen ke Larik (pilot gaya khas Garuda) | cara/langkah menulis | Praktis (bank B cara/langkah; angka 7 = tujuh langkah isi; ampuh/terbukti tidak dipakai) |
 Ide segar konteks menulis puisi: dari Momen ke Larik (janji alur momen konkret menjadi larik, isi memuat contoh orisinal) · Tanpa Memaksa Rima (isi membahas rima bukan kewajiban) · Baca Nyaring Dulu (revisi telinga dirinci) · Satu Benda, Satu Puisi (latihan momen benda tunggal ada di isi).
+
+## Log refresh 17 Des 2026
+| 17 Des 2026 | Contoh Direct Response Copywriting: 12 Bedah + Template (refresh slug contoh-direct-response-copywriting, Aura Rico) | contoh/bedah | Bedah + Template (angka 12 = dua belas contoh ol terbagi empat kelompok; keyword verbatim di depan; judul 55 karakter; ampuh/terbukti tidak dipakai) |
+Ide segar konteks copywriting: Bedah + Template (contoh dibongkar lalu rangka isi sendiri) · Satu Aksi Saja (isi menekankan satu CTA) · Janji yang Bisa Diperiksa (isi membahas bukti klaim) · Tanpa Teriakan Diskon (isi contoh tanpa diskon).
