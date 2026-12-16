@@ -8901,3 +8901,37 @@ Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari;
 Log pemakaian:
 | 16 Des 2026 | Apa Itu SEO Off Page? 5 Teknik Reputasi yang Dirawat (hub Garuda Website slug seo-off-page, penulis Dedi Ariko, 52 karakter, judul diperbaiki dari definisi tanpa angka) | definisi SEO off page + lima teknik + peta 103 cluster | Reputasi yang Dirawat (bank optimasi SEO off page 14 Des 2026; angka 5 = lima teknik isi; keyword SEO Off Page verbatim sesudah Apa Itu; janji Reputasi yang Dirawat ditepati link building, content marketing, lokal, review, event + peta cluster; Ampuh/Terbukti tidak dipakai, jenuh sejak 14 Des 2026 dan terlarang konteks definisi) |
 Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026 diturunkan 7 hari; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia bebas batas pengulangan, syarat isi tetap; tidak dipakai gelombang ini. Reputasi yang Dirawat tercatat pemakaian gelombang ini, belum jenuh. Peta Reputasi Luar Situs, Disebut Diulas Ditautkan ide fresh tercatat.
+
+## Refresh SEO/Link Building gelombang 13 (16 Desember 2026)
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Anti Boncos | riset pasar/iklan | kesalahan boncos + uji anggaran kecil dirinci isi | Riset Pasar dengan Google Trends: 7 Langkah Anti Boncos |
+| Tanpa Beli View | cara menambah viewers YouTube | isi menolak view beli/bot + cara organik dirinci | 11 Cara Menambah Viewers YouTube Tanpa Beli View |
+| yang Menentukan | perbedaan strategi vs taktik SEO | tabel perbedaan penentu keputusan dirinci isi | Strategi vs Taktik SEO: 7 Perbedaan yang Menentukan |
+| agar Halaman Penting Naik | strategi link internal | halaman penting/pilar + 10 strategi dirinci isi | 10 Strategi Link Internal agar Halaman Penting Naik |
+| Tren Bukan Target | riset pasar Trends | batas data Trends dirinci isi | Riset Pasar: 7 Langkah Tren Bukan Target |
+| Klik yang Pantas | viewers YouTube thumbnail/judul | thumbnail+judul jujur dirinci isi | 11 Cara Menambah Viewers YouTube: Klik yang Pantas |
+Log pemakaian:
+| 16 Des 2026 | Riset Pasar dengan Google Trends: 7 Langkah Anti Boncos (refresh Garuda Website slug riset-pasar-dengan-google-trend, penulis Franky Adinegoro, 55 karakter) | cara/langkah riset pasar untuk pengiklan | Anti Boncos (ide fresh konteks iklan; angka 7 = tujuh butir ol; keyword riset pasar dengan Google Trends verbatim di depan; janji ditepati seksi kesalahan boncos + uji kecil; Ampuh/Terbukti tidak dipakai) |
+| 16 Des 2026 | 11 Cara Menambah Viewers YouTube Tanpa Beli View (refresh slug menambah-viewers-youtube, penulis Aura Rico) | cara menambah viewers organik | Tanpa Beli View (ide fresh; angka 11 = sebelas H3 cara; keyword menambah viewers YouTube verbatim; janji ditepati penolakan view beli + cara organik; Ampuh/Terbukti tidak dipakai) |
+| 16 Des 2026 | Strategi vs Taktik SEO: 7 Perbedaan yang Menentukan (refresh slug strategi-vs-taktik-seo, penulis Risa Deninta) | perbedaan strategi vs taktik | yang Menentukan (bank perbedaan; angka 7 = tujuh baris tabel perbedaan; keyword strategi vs taktik SEO verbatim; Ampuh/Terbukti tidak dipakai) |
+| 16 Des 2026 | 10 Strategi Link Internal agar Halaman Penting Naik (refresh slug strategi-link-internal, penulis Risa Deninta) | strategi link internal | agar Halaman Penting Naik (ide fresh; angka 10 = sepuluh H3 strategi; keyword strategi link internal verbatim; janji ditepati seksi halaman penting/pilar; Ampuh/Terbukti tidak dipakai) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026; tidak dipakai gelombang ini. Anti Boncos/Tanpa Beli View/yang Menentukan/agar Halaman Penting Naik pemakaian pertama tercatat, belum jenuh.
+
+## Refresh 5 artikel SEO/Link Building (gelombang 13, 16 Desember 2026)
+| Istilah | Konteks | Syarat bukti | Pola ≤60 |
+|---|---|---|---|
+| Paling Penting yang Wajib Dilacak | daftar KPI SEO | 13 KPI terhitung isi | 13 KPI SEO Paling Penting yang Wajib Dilacak |
+| Kunci Utama yang Wajib Anda Kuasai | faktor penentu SEO | 3 kunci dirinci isi | 3 Faktor Penentu SEO: Kunci Utama yang Wajib Anda Kuasai |
+| Menghipnotis | tips thumbnail YouTube | 7 tips dirinci isi | 7 Tips Membuat Thumbnail YouTube yang Menghipnotis |
+| PageRank Internal | SEO e-commerce | 7 cara aliran otoritas isi | SEO e-Commerce: 7 Cara Memanfaatkan PageRank Internal |
+| 5 Penyebab + Cara Memperbaikinya | definisi link rot | 5 penyebab ol isi | Apa Itu Link Rot? 5 Penyebab + Cara Memperbaikinya |
+Log pemakaian:
+| 16 Des 2026 | 13 KPI SEO Paling Penting yang Wajib Dilacak (refresh Garuda Website slug kpi-seo, penulis Dedi Ariko, 44 karakter, judul dipertahankan) | daftar 13 KPI | Paling Penting yang Wajib Dilacak (angka 13 = 13 butir ol isi; keyword KPI SEO verbatim; Ampuh/Terbukti tidak dipakai) |
+| 16 Des 2026 | 3 Faktor Penentu SEO: Kunci Utama yang Wajib Anda Kuasai (refresh slug faktor-penentu-seo, penulis Dedi Ariko, 56 karakter, judul diperbaiki) | 3 kunci isi otoritas teknis | Kunci Utama yang Wajib Anda Kuasai (angka 3 = 3 kunci isi; keyword faktor penentu SEO verbatim di depan) |
+| 16 Des 2026 | 7 Tips Membuat Thumbnail YouTube yang Menghipnotis (refresh slug thumbnail-youtube, penulis Franky Adinegoro, 50 karakter, tanda seru dicabut) | 7 tips thumbnail | Menghipnotis (angka 7 = 7 tips ol isi; keyword thumbnail YouTube verbatim) |
+| 16 Des 2026 | SEO e-Commerce: 7 Cara Memanfaatkan PageRank Internal (refresh slug seo-e-commerce, penulis Dedi Ariko, 53 karakter, judul diperbaiki dari Advance menggantung) | 7 cara PageRank internal | PageRank Internal (angka 7 = 7 cara ol isi; keyword SEO e-Commerce verbatim di depan) |
+| 16 Des 2026 | Apa Itu Link Rot? 5 Penyebab + Cara Memperbaikinya (refresh slug link-rot, penulis Risa Deninta, 50 karakter, judul definisi diperbaiki) | definisi + 5 penyebab | 5 Penyebab + Cara Memperbaikinya (angka 5 = 5 penyebab ol isi; keyword link rot verbatim sesudah Apa Itu) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026; tidak dipakai gelombang ini. Terbaru/Terbaik/Rahasia tidak dipakai.
+
+Log pemakaian pendalaman 16 Des 2026: Cara Riset Pasar dengan Google Trends: 7 Langkah Anti Boncos (refresh slug riset-pasar-dengan-google-trend, Franky Adinegoro, 60 karakter) — Anti Boncos dipakai ulang pada artikel yang sama sesudah pendalaman cakupan; keyword cara riset pasar verbatim di depan; angka 7 = tujuh butir ol; Ampuh/Terbukti tidak dipakai.
