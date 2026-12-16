@@ -819,6 +819,16 @@ Aturan §11.5.2–§11.5.6 di atas adalah ATURANNYA. Resep di bawah ini adalah C
 14.3.2 Tanpa penanda, dashboard menghitung artikel itu siap pasang selamanya.
 14.3.3 URL artikel terbit dibagikan ke room supaya pemilik bisa mengoreksi.
 
+### 14.4 Register artefak uji (aturan baku pemilik 16 Des 2026)
+
+14.4.1 Setiap artefak uji — artikel uji, halaman uji, snippet uji, post uji plugin/tema/sitemap, halaman statis uji — WAJIB dicatat di `~/workspace/rnd/register-artefak-uji/register-artefak-uji.json` SAAT DIBUAT: situs, URL/ID, judul, tujuan, penanggung jawab, waktu dibuat, tenggat, status (aktif/selesai/dihapus), cara bersih-bersih. Artefak uji tanpa entri register = temuan. Preseden: artikel uji SDIL 1.9.0 zona kutipan/FAQ/schema tertinggal terbit publik di Garuda Blog dan ditemukan pemilik 16 Des 2026 karena tidak ada daftar artikel uji dan tidak ada pemeriksaan bersih-bersih sesudah pengujian.
+
+14.4.2 Dilarang terbit publik sejak awal: artefak uji wajib draf, berkata sandi, atau noindex. Publik hanya bila ada alasan tertulis di field `alasan_publik` entri register.
+
+14.4.3 Tenggat bersih-bersih maks 24 jam sejak dibuat. Sesudah tenggat artefak wajib sudah dibersihkan (draf/dihapus + purge cache + verifikasi URL 404/draf) dan status register diperbarui.
+
+14.4.4 Pemeriksa harian `~/workspace/rnd/register-artefak-uji/pemeriksa-artefak-uji.py` (cron `pemeriksa-artefak-uji-harian`, exit 0 bersih/1 ada temuan/2 galat; fixture 14/14) hanya melaporkan entri lewat tenggat yang masih aktif/publik — pemeriksa TIDAK menghapus apa pun sendiri. Penghapusan hanya untuk daftar yang disetujui pemilik sesudah laporan temuan. Standar pemakaian: `~/workspace/rnd/register-artefak-uji/README.md`. Untuk tim Sora tidak ada skrip dipasang di mesin mereka; standar berlaku lewat standar artikel GitHub dan artefak uji Sora dicatat ke register dari laporan Sora.
+
 ---
 
 ## 15. Checklist pra-gate satu halaman
@@ -869,6 +879,7 @@ Aturan §11.5.2–§11.5.6 di atas adalah ATURANNYA. Resep di bawah ini adalah C
 - [ ] 11 uji manusiawi (§11.3) dijawab manual dengan bukti kalimat
 - [ ] Keunikan: kerangka tidak sama dengan artikel lain satu klaster; pembuka dan penutup bervariasi; satu situs referensi dicatat internal
 - [ ] Klaim di papan kerja sebelum mulai (satu artikel, satu pemilik, satu waktu) — §13.2
+- [ ] Artefak uji (artikel/halaman/snippet/post uji apa pun yang dibuat selama pekerjaan ini) tercatat di register artefak uji sejak dibuat, tidak terbit publik (draf/berkata sandi/noindex kecuali alasan tertulis di register), tenggat bersih-bersih maks 24 jam, dan status register diperbarui sesudah dibersihkan — §14.4; artefak uji tertinggal publik = temuan
 
 ---
 
