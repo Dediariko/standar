@@ -8944,3 +8944,5 @@ Ide segar konteks menulis puisi: dari Momen ke Larik (janji alur momen konkret m
 ## Log refresh 17 Des 2026
 | 17 Des 2026 | Contoh Direct Response Copywriting: 12 Bedah + Template (refresh slug contoh-direct-response-copywriting, Aura Rico) | contoh/bedah | Bedah + Template (angka 12 = dua belas contoh ol terbagi empat kelompok; keyword verbatim di depan; judul 55 karakter; ampuh/terbukti tidak dipakai) |
 Ide segar konteks copywriting: Bedah + Template (contoh dibongkar lalu rangka isi sendiri) · Satu Aksi Saja (isi menekankan satu CTA) · Janji yang Bisa Diperiksa (isi membahas bukti klaim) · Tanpa Teriakan Diskon (isi contoh tanpa diskon).
+| 17 Des 2026 | Strategi Link Internal: 10 Cara Naik Rank Tanpa Spam (refresh slug strategi-link-internal, Dedi Ariko) | cara/strategi | Naik Rank Tanpa Spam (angka 10 = sepuluh strategi ol isi; keyword strategi link internal verbatim di depan; judul 52 karakter; ampuh/terbukti tidak dipakai) |
+Ide segar konteks link internal: Tanpa Spam (isi menolak semua-ke-semua) · Jalan Pulang ke Pilar (hub cluster dua arah) · Bereskan Yatimnya (audit halaman yatim) · Anchor yang Jujur (anchor deskriptif alami).
