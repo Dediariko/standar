@@ -186,7 +186,7 @@ Internal link hub memakai dua lapis yang saling melengkapi: tautan kontekstual d
 
 - Bila hub berada di bawah hub yang lebih besar, hub menaut kontekstual ke hub induk dan hub induk memasukkannya ke peta cluster.
 - Hub Garuda memuat satu tautan kontekstual relevan ke root Garuda atau halaman layanan yang paling relevan dengan topik hub. Bila ada layanan spesifik yang relevan, tautkan ke halaman layanan itu; bila tidak ada layanan spesifik, tautkan ke root https://www.garuda.website/ . Jangkar deskriptif dan menyatu dengan kalimat yang memang wajar, misalnya pada checklist, penutup cara menerapkan, atau Ringkasan. Jangan memakai jangkar “klik di sini”, jangan mengulang tautan root/layanan berkali-kali, jangan menaut ke /services/, dan jangan membuat kalimat tempelan hanya untuk menampung tautan.
-- Angka yang disebut di hub menaut ke artikel statistik relevan bila artikelnya sudah live.
+- Angka pasar/statistik yang disebut di hub wajib nyata bersumber + tahun dan menaut kontekstual ke artikel statistik relevan kita bila artikelnya sudah live. Artikel statistik kita adalah rujukan data internal hub/cluster; jangkar alami pada kalimat angka/data, kalimat tidak dipaksakan, celah artikel statistik dicatat di paket.
 - Frasa pemicu Internal Link Juicer boleh disiapkan hanya bila muncul alami dalam kalimat relevan. Frasa yang dipaksakan dilarang.
 
 ## 8. Kepemilikan Topik dan Anti-Kanibalisasi
