@@ -2,6 +2,8 @@
 
 **Aturan baku pemilik, 17 Desember 2026.** Berlaku untuk artikel hub baru dan refresh hub. Gaya tulisan khas Garuda dan standar internal link tetap diterapkan penuh; standar ini tidak menggantikannya.
 
+Pilot patokan hub: **Apa Itu Buzz Marketing? 6 Jenis, Contoh, dan Cara Kerjanya** — https://www.garuda.website/blog/apa-itu-buzz-marketing/ . Hub menjawab tuntas dulu, memakai bedah contoh nyata bermedia nyata/video, lalu peta cluster bullet berkelompok berketerangan singkat, dengan tautan kontekstual dua arah dan satu tautan kontekstual relevan ke root/layanan Garuda.
+
 ## 1. Pengertian
 
 Artikel hub adalah artikel payung satu topik besar. Tugasnya ada dua:
@@ -109,6 +111,8 @@ Media hub mengikuti standar media artikel Garuda:
 
 - Gambar unggulan sinematik ultra realistis, relevan, subjek besar dan jelas, caption tampil menjelaskan subjek, alt deskriptif tidak generik.
 - Foto subjek nyata bila tersedia dan lisensinya jelas; bila tidak ada, slot foto nyata dibiarkan kosong, bukan diganti poster.
+- Bedah contoh nyata wajib dicarikan media nyatanya per contoh. Setiap contoh yang dibedah sebagai subjudul H3 dicari gambar nyata resmi/berlisensi terbuka atau video resmi/publik dari media sosial/YouTube yang relevan, lalu dipasang di bawah subjudul contoh itu pada titik yang membantu pembaca melihat buktinya. Preseden pilot Buzz Marketing: Blendtec dicarikan gambar nyata kampanye Will It Blend?, Tantangan Ember Es di-embed video media sosial/YouTube, Share a Coke dicarikan foto botol bernama atau video resmi.
+- Gambar nyata contoh memakai caption tampil subjek + sumber + lisensi + tanggal akses, alt deskriptif, WebP di bawah 102.400 byte, terbaca HP 360. Embed video responsif penuh lebar artikel, tanpa autoplay, tanpa overflow HP 360, caption tampil isi video + sumber + tanggal akses. Utamakan kanal resmi pemilik kampanye atau unggahan publik yang sumbernya jelas; jangan memakai unggahan ulang yang sumbernya kabur, video nama-sama, gambar AI, atau poster sebagai pengganti bukti nyata. Bila gambar/video nyata yang lisensi/sumbernya jelas tidak tersedia, slot dibiarkan kosong dan alasannya dicatat di paket, bukan dipaksakan.
 - Diagram untuk anatomi, hubungan, alur, dan hierarki hub–cluster bila membantu pembaca.
 - Infografis mengikuti jenis pesan: perbandingan batang, porsi donat, waktu garis, urutan garis waktu, keputusan pohon keputusan, aturan kartu, ringkasan poster, atau blok terstruktur gaya Notion.
 - Infografis mendukung isi dan menunjukkan relasi/perbandingan/urutan/keputusan di luar teks. Kartu teks yang mengulang paragraf adalah temuan wajib.
@@ -181,7 +185,7 @@ Internal link hub memakai dua lapis yang saling melengkapi: tautan kontekstual d
 ### 7.4 Hub induk dan layanan
 
 - Bila hub berada di bawah hub yang lebih besar, hub menaut kontekstual ke hub induk dan hub induk memasukkannya ke peta cluster.
-- Tautan layanan hanya ke halaman layanan yang relevan dengan topik dan jangkar. Bila tidak ada layanan yang relevan, jangan memaksakan tautan layanan.
+- Hub Garuda memuat satu tautan kontekstual relevan ke root Garuda atau halaman layanan yang paling relevan dengan topik hub. Bila ada layanan spesifik yang relevan, tautkan ke halaman layanan itu; bila tidak ada layanan spesifik, tautkan ke root https://www.garuda.website/ . Jangkar deskriptif dan menyatu dengan kalimat yang memang wajar, misalnya pada checklist, penutup cara menerapkan, atau Ringkasan. Jangan memakai jangkar “klik di sini”, jangan mengulang tautan root/layanan berkali-kali, jangan menaut ke /services/, dan jangan membuat kalimat tempelan hanya untuk menampung tautan.
 - Angka yang disebut di hub menaut ke artikel statistik relevan bila artikelnya sudah live.
 - Frasa pemicu Internal Link Juicer boleh disiapkan hanya bila muncul alami dalam kalimat relevan. Frasa yang dipaksakan dilarang.
 
@@ -232,9 +236,11 @@ Hub adalah artikel hidup:
 - [ ] Judul sesuai standar judul dan janji angka judul dipenuhi isi.
 - [ ] Penulis spesialis existing, satu kategori, tag hub/cluster benar.
 - [ ] Media relevan dan mendukung: featured, foto nyata bila ada, diagram/infografis bukan pengulangan teks, screenshot per seksi/langkah yang bisa ditunjukkan, motion hanya bila perlu.
+- [ ] Setiap bedah contoh nyata H3 dicarikan gambar nyata resmi/berlisensi terbuka atau embed video resmi/publik media sosial/YouTube yang relevan; caption sumber/lisensi/tanggal akses tampil, foto WebP di bawah 102.400 byte, embed responsif tanpa autoplay dan tanpa overflow HP 360. Bila tidak tersedia yang jelas sumber/lisensinya, alasan tercatat dan slot tidak diganti AI/poster.
 - [ ] Peta cluster berkelompok; tiap kelompok berjudul + penjelasan singkat; tiap bullet judul tujuan persis tertaut + keterangan singkat tidak tertaut sesuai isi nyata tujuan.
 - [ ] Tidak ada duplikasi artikel tujuan di peta dan tidak ada artikel tangensial.
 - [ ] Hub→cluster kontekstual alami; cluster→hub ada dan jangkarnya bervariasi; tautan saudara hanya yang relevan.
+- [ ] Satu tautan kontekstual relevan ke root Garuda atau halaman layanan spesifik yang relevan; jangkar deskriptif alami, tidak berulang, tidak ke /services/, kalimat tidak dipaksakan.
 - [ ] “Baca juga” relevan, tidak dua berurutan, jangkar judul tujuan persis, dan mengarah ke cluster payung.
 - [ ] Kepemilikan topik hub/cluster tidak tumpang tindih dan tidak kanibalisasi.
 - [ ] Refresh tidak mengurangi nilai lama; data dan screenshot kekinian ditambah.
@@ -252,6 +258,8 @@ Hub dinyatakan gagal dan belum siap live bila:
 - Ada duplikasi tujuan, tautan mati, atau artikel tangensial di peta.
 - Cluster inti tidak menaut balik ke hub.
 - Tautan dibuat dengan kalimat tempelan yang dipaksakan.
+- Bedah contoh nyata dibiarkan teks saja padahal gambar/video nyata resmi atau berlisensi jelas tersedia, atau media contoh diganti AI/poster/unggahan sumber kabur.
+- Hub Garuda tidak mempunyai tautan kontekstual relevan ke root/layanan, tautannya berulang, jangkarnya generik, atau mengarah ke /services/.
 - Hub dan cluster berebut niat pencarian yang sama tanpa kepemilikan topik yang jelas.
 - Refresh menghapus isi, screenshot, data, atau media lama yang masih bernilai.
 - Gaya khas Garuda hilang dan artikel terasa seperti ensiklopedia atau daftar tautan.
