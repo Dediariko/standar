@@ -82,6 +82,7 @@ Hindari:
 - Pengumuman sikap seperti "Dalam artikel ini, kami akan membahas secara lengkap".
 - Kalimat dipaksakan demi tautan internal atau kata kunci.
 - Kalimat pengakuan bantuan AI di artikel mana pun.
+- Penjelasan dapur redaksional: proses verifikasi, screenshot sumber, "bukan rekaan penulis", dan cara artikel dibuat tidak perlu diketahui audiens. Tunjukkan buktinya, jangan ceritakan dapurnya.
 
 ## 5. Paragraf dan ritme khas Garuda
 

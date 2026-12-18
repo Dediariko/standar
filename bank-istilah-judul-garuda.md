@@ -9022,3 +9022,15 @@ Ide segar konteks ball thrift: Murah Tak Berarti Boleh (hukum diluruskan isi) ·
 Ide segar konteks contoh C2C: Murni vs Campuran B2C (klasifikasi jujur per platform dirinci) · Lapak atau Mal Raksasa (skala marketplace diluruskan isi) · Siapa Menanggung Sengketa (risiko transaksi dirinci) · Nama Besar Tidak Abadi (platform gugur dirinci).
 | 17 Des 2026 | Apa Itu Copywriting? 7 Elemen, Formula, dan Contohnya (refresh hub slug apa-itu-copywriting post 40937, Aura Rico) | hub definisi copywriting | 7 Elemen, Formula, dan Contohnya (janji konkret isi; angka 7 = tujuh elemen dienumerasi awal; keyword apa itu copywriting verbatim depan; judul 53 karakter; ampuh/terbukti tidak dipakai) |
 Ide segar konteks hub copywriting: Kata Keren Tidak Membayar Tagihan (riset audiens didahulukan isi) · Janji Dibayar Bukti (bukti di titik keraguan dirinci) · Satu Halaman Satu Tindakan (CTA tunggal dirinci).
+
+## Koreksi judul Ampuh tempelan definisi Internet Marketing (18 Des 2026)
+| Istilah | Konteks | Syarat bukti isi | Pola ≤60 |
+|---|---|---|---|
+| Cara Kerja Berizin | definisi email marketing, izin fondasi daftar | isi memuat aturan izin, larangan daftar beli, berhenti berlangganan | Apa Itu [KW]? [Angka] Jenis + Cara Kerja Berizin |
+| Tepat Momen | definisi mobile marketing, jenis dibedakan momen pembeli | isi memuat enam jenis + momen terbaiknya + sentuh pembeli di momen tepat | [KW]: [Angka] Jenis Tepat Momen + Cara Kerjanya |
+| Daftar Milik Sendiri | definisi email marketing, kanal milik sendiri | isi membedakan daftar sendiri vs sewa algoritma platform | Apa Itu [KW]? [Angka] Jenis, Daftar Milik Sendiri |
+| di Genggaman Pembeli | definisi mobile marketing, ponsel selalu dibawa | isi memuat data pengguna ponsel + momen genggaman | [KW]: [Angka] Jenis di Genggaman Pembeli |
+Log pemakaian:
+| 18 Des 2026 | Apa Itu Email Marketing? 6 Jenis + Cara Kerja Berizin (koreksi judul live Garuda Website slug apa-itu-email-marketing, penulis Ryen Meikendi, 53 karakter, Ampuh tempelan dicabut) | definisi email marketing: enam jenis, izin dulu baru kirim, segmentasi, pengukuran klik/penjualan | Cara Kerja Berizin (relevan konteks izin fondasi isi; angka 6 = enam jenis isi; keyword apa itu email marketing verbatim sesudah Apa Itu; Ampuh/Terbukti tidak dipakai, terlarang definisi + jenuh sejak 14 Des 2026) |
+| 18 Des 2026 | Mobile Marketing: 6 Jenis Tepat Momen + Cara Kerjanya (koreksi judul live Garuda Website slug mobile-marketing, penulis Aura Rico, 53 karakter, Paling Ampuh tempelan dicabut) | definisi mobile marketing: enam jenis dibedakan momen pembeli, cara kerja empat tahap, kesalahan, pengukuran layar kecil | Tepat Momen (ide segar konteks momen pembeli isi; angka 6 = enam jenis isi; keyword mobile marketing verbatim di depan; Ampuh/Terbukti tidak dipakai, terlarang definisi + jenuh sejak 14 Des 2026) |
+Penanda jenuh tetap: Ampuh + Terbukti JENUH sejak 14 Des 2026, diturunkan 7 hari; tidak dipakai gelombang ini. Cara Kerja Berizin/Tepat Momen pemakaian pertama tercatat gelombang ini, belum jenuh. Daftar Milik Sendiri/di Genggaman Pembeli ide segar tercatat.
