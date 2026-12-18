@@ -51,6 +51,7 @@ Hub Garuda ditulis dengan gaya khas Garuda Blog, bukan gaya ensiklopedia dan buk
 - Jujur soal batas data dan hal yang belum diketahui.
 - Kalimat hidup dan manusiawi; kalimat pemukul pendek dipakai secukupnya.
 - Paragraf maksimal dua kalimat, mayoritas 20–25 kata, satu paragraf satu gagasan.
+- Setiap H2 wajib paragraf pembuka ringkas (satu paragraf, ritme 20–25 kata, maks dua kalimat) sebelum H3/daftar/tabel/figure pertama, memuat kalimat pemukul bila seksi memungkinkan, relevan dan bukan mengulang judul H2 (aturan baku pemilik 18 Des 2026 ~08:53 WIB; preseden seksi "Contoh Nyata: Hotmail, Dropbox, Airbnb" langsung H3 Hotmail tanpa pembuka). H2 langsung H3 = temuan wajib, hub belum siap/tidak live sebelum diperbaiki. Pengecualian format baku: FAQ langsung H3 pertanyaan, Referensi langsung daftar, Ringkasan format baku. Termasuk H2 peta cluster: paragraf pembuka mengantar peta sebelum kelompok/bullet pertama.
 - Awalan kalimat prosa dan FAQ tidak berpola monoton; awalan yang sama maksimal dua kali.
 - Urutan memakai daftar bernomor `<ol>`; hal sejajar memakai bullet `<ul>`.
 - Tidak memakai pembuka definisi kaku, klise, penutup templat, atau kalimat yang dipaksakan demi tautan/kata kunci.
@@ -103,7 +104,7 @@ Kerangka baku:
 
 13. **Referensi**
 
-Bagian yang benar-benar tidak relevan boleh ditiadakan dengan alasan tertulis di paket. Urutan jawaban tuntas sebelum peta cluster tidak boleh dibalik.
+Bagian yang benar-benar tidak relevan boleh ditiadakan dengan alasan tertulis di paket. Urutan jawaban tuntas sebelum peta cluster tidak boleh dibalik. Setiap H2 kerangka ini dibuka paragraf pembuka ringkas berkalimat pemukul bila memungkinkan sebelum H3/daftar/tabel/figure pertama (§3); pengecualian hanya FAQ, Ringkasan, dan Referensi yang mengikuti format bakunya.
 
 ## 5. Media Hub
 
@@ -233,6 +234,7 @@ Hub adalah artikel hidup:
 - [ ] Field Artikel Hub, Topik Hub, Hub Induk, Klasifikasi, Pilot Patokan, Peta Cluster, dan Kepemilikan Topik terisi.
 - [ ] Hub menjawab tuntas sebelum peta cluster.
 - [ ] Gaya khas Garuda terasa: menyapa Anda, langsung, contoh nyata, angka bersumber+bertahun, paragraf ritmis, tanpa klise dan tanpa kalimat dipaksakan demi tautan.
+- [ ] Setiap H2 berparagraf pembuka ringkas berkalimat pemukul bila memungkinkan sebelum H3/daftar/tabel/figure pertama (§3, aturan baku pemilik 18 Des 2026); H2 langsung H3 = temuan wajib; pengecualian hanya FAQ/Ringkasan/Referensi format baku.
 - [ ] Judul sesuai standar judul dan janji angka judul dipenuhi isi.
 - [ ] Penulis spesialis existing, satu kategori, tag hub/cluster benar.
 - [ ] Media relevan dan mendukung: featured, foto nyata bila ada, diagram/infografis bukan pengulangan teks, screenshot per seksi/langkah yang bisa ditunjukkan, motion hanya bila perlu.
@@ -263,3 +265,4 @@ Hub dinyatakan gagal dan belum siap live bila:
 - Hub dan cluster berebut niat pencarian yang sama tanpa kepemilikan topik yang jelas.
 - Refresh menghapus isi, screenshot, data, atau media lama yang masih bernilai.
 - Gaya khas Garuda hilang dan artikel terasa seperti ensiklopedia atau daftar tautan.
+- Ada H2 (di luar FAQ/Ringkasan/Referensi) yang langsung diikuti H3/daftar/tabel/figure tanpa paragraf pembuka ringkas.
