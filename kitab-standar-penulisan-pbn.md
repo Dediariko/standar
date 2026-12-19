@@ -299,7 +299,7 @@ Bab ini ditulis lengkap di sini supaya penulis mana pun bisa menerapkannya dari 
 
 1. Refresh menaikkan kualitas, tidak menurunkan: hasil refresh setara atau lebih baik pada kelengkapan, bukti visual, data, dan tampil HP. Premis dicek dulu; screenshot lama yang masih akurat dipertahankan; menu yang berubah diganti tangkapan baru dengan alasan tercatat. [GitHub: gaya-khas-igameplay.md; standar-artikel-seo-pbn.md]
 2. Nilai baru wajib ditambah: data bersumber + tahun dan tren berjalan niche itu. [GitHub: gaya-khas-igameplay.md]
-3. **Tanggal (keputusan pemilik, 20 Desember 2026): tanggal diperbarui saat refresh substantif.** Artikel baru bertanggal hari pasang; refresh isi substantif memperbarui tanggal ke hari refresh. Tanggal baru tanpa perubahan isi substantif dilarang.
+3. **Tanggal (keputusan pemilik, 20 Desember 2026): tanggal diperbarui saat refresh substantif; untuk gelombang cluster, tanggal terbit dibuat variasi mundur bervariasi (hari dan jam tidak seragam/berpola) supaya alami, bukan semua hari yang sama (owner 20 Des 2026).** Artikel baru bertanggal hari pasang; refresh isi substantif memperbarui tanggal ke hari refresh. Tanggal baru tanpa perubahan isi substantif dilarang.
 4. Sapuan massal (tautan internal, metadata, kategori) tidak disebut refresh isi dan tidak mengubah tanggal tampil sebagai bukti kesegaran. [Praktik iGameplay; Usulan penyempurnaan]
 5. Perubahan material dicatat di halaman (tanggal pembaruan dan, untuk koreksi, catatan koreksi); penulisan ulang diam-diam yang menyembunyikan kesalahan dilarang. [Praktik iGameplay: Editorial Policy]
 6. Sapuan pra-gate refresh wajib mencakup teks lama artikel itu sendiri; retensi berlebihan terhadap teks lama adalah temuan. [GitHub: standar-artikel-seo-pbn.md]
@@ -353,7 +353,7 @@ Bab ini ditulis lengkap di sini supaya penulis mana pun bisa menerapkannya dari 
 4. ~~**Model pilar iGameplay**~~ — **diputuskan pemilik 20 Desember 2026: sembilan pilar hub iGameplay resmi; situs lain mengikuti gaya khasnya masing-masing.**
 5. ~~**Kategori**~~ — **diputuskan pemilik 20 Desember 2026: kategori mengikuti pilar, ditambah kategori standar News dan Statistics, satu per artikel.**
 6. ~~**Penulis**~~ — **diputuskan pemilik 20 Desember 2026: penulis spesialis/persona per situs, tidak pernah Admin.**
-7. ~~**Tanggal refresh**~~ — **diputuskan pemilik 20 Desember 2026: tanggal diperbarui saat refresh substantif.**
+7. ~~**Tanggal refresh**~~ — **diputuskan pemilik 20 Desember 2026: tanggal diperbarui saat refresh substantif; untuk gelombang cluster, tanggal terbit dibuat variasi mundur bervariasi (hari dan jam tidak seragam/berpola) supaya alami, bukan semua hari yang sama (owner 20 Des 2026).**
 8. ~~**Kredit ilustrasi AI di caption featured**~~ — **diputuskan pemilik 20 Desember 2026: tidak ada kredit AI; caption menyebutkan gambar mengilustrasikan apa dan memuat fokus keyword, begitu pula nama berkas dan alt gambar unggulan.**
 9. ~~**Halaman legal**~~ — **diputuskan pemilik 20 Desember 2026: identitas pengelola, yurisdiksi, pihak ketiga, dan cookie consent diputuskan per situs dari audit faktual saat halamannya dikerjakan; tidak ada templat legal seragam antar-situs.**
 10. ~~**Penetapan gaya khas per situs**~~ — **diputuskan pemilik 20 Desember 2026: setiap PBN memiliki ciri khas masing-masing, dan gaya khas per situs resmi sekarang** (bukan draf), termasuk iGameplay, 1420, dan Starting.
