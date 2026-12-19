@@ -101,3 +101,4 @@ Contoh Garuda yang sah: "Internal Link Building: 8 Aturan Anchor dan Cluster", "
 
 ## Aturan keras refresh (pemilik 20 Des 2026)
 Jika artikel hasil refresh tidak lebih baik dan lebih lengkap daripada artikel referensi peringkatnya — baik dari sisi teks maupun media — itu artinya GAGAL. Refresh wajib mengalahkan referensi: isi lebih lengkap, media tangkapan layar nyata versi kita per seksi seperti referensi, bukan mock asal jadi dan bukan infografik pengulang teks. Artikel yang di-refresh langsung bangun internal link-nya termasuk Baca juga, tidak ditunda.
+Screenshot adaptasi: tangkapan nyata ke situs kita sendiri (garuda.website), tidak perlu contoh.com (pemilik 20 Des 2026). Mockup digambar kode bukan tangkapan dan dilarang sebagai pengganti screenshot.
