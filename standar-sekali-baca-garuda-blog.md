@@ -70,7 +70,7 @@ Dokumen penuh: `seni-internal-link-building.md` di repo ini. Inti yang wajib dit
 - Landing page pemilik (Pasal 5): promosi sangat halus sebagai rujukan alami — pola kredensial (5.1), tanda tangan merek di cite blockquote (5.2), inline saat layanan adalah topiknya (5.3), penutup FAQ cara memulai (5.4), atribusi merek ke beranda (5.5), jangkar selalu divariasikan (5.6). Istilah peran SEO (pakar/ahli/praktisi/konsultan/spesialis SEO) → /jasa-seo/; kata "SEO" polos → definisi /blog/apa-itu-seo/ (5.1a). Anchor layanan divariasikan antar artikel dari bank variasi, sekali per artikel, dibungkus cerita pengalaman, bukan CTA.
 - Larangan (Pasal 7): tautan dipaksa, jangkar generik, duplikat tanpa alasan, rantai redirect internal, nofollow internal, tautan templat sebagai pengganti editorial, exact-match berulang, menaut kata bermakna lain.
 - QC (Pasal 8): hitung per seksi, uji pembaca, target hidup/judul verbatim/tanpa redirect, heading bersih, ejaan dan variasi jangkar, relevansi landing, target Baca juga paling relevan, target definisi, uji bagaimana, target peran SEO, yatim (orphan) diperiksa.
-- Artikel selesai di-refresh WAJIB dikecualikan dari plugin otomatis: centang "Finished manually — never auto-link this post", lalu verifikasi live tautan otomatis hilang dan tautan manual utuh. Plugin internal link otomatis diganti manual dalam program refresh.
+- Refresh konten saja TIDAK mengubah pengaturan tautan otomatis artikel (keputusan pemilik 20 Des 2026): artikel boleh tetap menaut otomatis sampai tautannya dikerjakan manual. Pengecualian dari plugin otomatis — centang "Finished manually — never auto-link this post", lalu verifikasi live tautan otomatis hilang dan tautan manual utuh — hanya dilakukan sesudah pekerjaan tautan manual artikel itu selesai, bukan otomatis karena artikelnya di-refresh.
 
 ## 9. Penerbitan
 - Penulis spesialis sesuai topik, tidak pernah Admin. Artikel SEO: Dedi Ariko.
@@ -91,5 +91,5 @@ Berkas: bank-data-variasi-artikel.md — selaan humor, rotasi anchor layanan, po
 - [ ] Tautan manual per seksi + Baca juga relevan verbatim; anchor layanan variasi baru
 - [ ] Metodologi hanya bila statistik; Ringkasan sebelum Referensi
 - [ ] Penulis spesialis, tanggal kekinian, excerpt = meta persis
-- [ ] Plugin otomatis dikecualikan dan terverifikasi live
+- [ ] Bila tautan manual dikerjakan: plugin otomatis dikecualikan dan terverifikasi live (refresh konten saja tidak mengubah pengaturan otomatis)
 - [ ] Variasi bank data dicatat; entri baru ditambahkan
