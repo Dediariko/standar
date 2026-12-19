@@ -268,6 +268,7 @@ Bab ini ditulis lengkap di sini supaya penulis mana pun bisa menerapkannya dari 
 3. Teks infografis terbaca di HP tanpa zoom; angka hanya dari sumber terverifikasi dan sumbernya ditulis di grafik. [GitHub: standar-artikel-seo-pbn.md]
 4. Tabel keputusan dipakai untuk vonis per usia/per kondisi, perbandingan, dan checklist berwaktu; tabel harus proporsional di HP 360 tanpa overflow. [Praktik iGameplay; GitHub: gaya-khas-igameplay.md]
 5. Blok embed/data yang bisa dikutip harus berbahasa sama dengan artikel; blok berbahasa Indonesia di artikel Inggris adalah temuan wajib perbaiki. [Praktik iGameplay: Roblox Controls; Usulan penyempurnaan]
+6. **Warna teks blok interaktif dikunci eksplisit** (keputusan pemilik dari temuan live, 20 Desember 2026): FAQ akordeon, checklist, tabel, dan blok embed tidak boleh mewarisi warna teks tema — teks gelap eksplisit di latar terang dan terverifikasi terbaca di mode terang maupun gelap sebelum dinyatakan selesai. Teks putih di atas putih adalah temuan wajib perbaiki.
 
 ---
 
