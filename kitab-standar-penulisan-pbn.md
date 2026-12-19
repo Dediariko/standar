@@ -181,17 +181,64 @@ Keputusan pemilik 20 Desember 2026 menyelesaikan konflik lama: **Metodologi hany
 
 ## Bab 8 — Internal Link
 
-**Standar internal link PBN mengikuti standar Garuda Website** (keputusan pemilik, 20 Desember 2026): Seni Internal Link Building (`seni-internal-link-building.md` di repo ini), diadaptasi ke bahasa situs — "Baca juga" menjadi "Read also" di situs Inggris, aturan lainnya sama.
+Bab ini ditulis lengkap di sini supaya penulis mana pun bisa menerapkannya dari kitab ini saja, tanpa harus mengenal standar situs lain. Di situs Inggris, baris "Baca juga:" ditulis "Read also:"; aturan lainnya sama.
 
-1. Peta tautan keluarga: pilar ↔ cluster dua arah; cluster → sub-cluster; sub-cluster → cluster induk + pilar; cluster/sub-cluster → artikel statistik bila menyebut angka; artikel statistik → pilar. [GitHub: standar-struktur-pilar-cluster.md]
-2. Tautan kontekstual di kalimat yang alami, di titik rasa penasaran pembaca; jangkar frasa alami yang menyebut topik tujuan, satu bentuk jangkar satu tautan per halaman, tidak pernah di dalam H2/H3. Anchor tanpa kalimat alami tidak dipasang dan dicatat alasannya. [GitHub: standar-artikel-seo-pbn.md; seni-internal-link-building.md]
-3. Kombinasi per seksi H2: satu tautan kontekstual di badan + satu baris "Baca juga: [judul tujuan persis verbatim]" ("Read also:" di situs Inggris) di akhir seksi, menuju halaman yang berbeda dari tautan kontekstual seksi itu. Baris Baca juga/Read also wajib relevan dengan seksi yang ditutupnya atau mendukung penjelasannya, bukan sekadar satu keluarga topik; bila tidak ada tujuan relevan, lewati dan catat alasannya, jangan memaksa. Istilah definisi menaut ke halaman definisinya. [GitHub: seni-internal-link-building.md, standar Garuda Website]
-4. Peta cluster di pilar: bullet berkelompok, judul tujuan persis tertaut, keterangan satu kalimat tidak tertaut. [GitHub: standar-artikel-hub.md; Praktik iGameplay]
-5. Jembatan dua pembaca dijaga di iGameplay: panduan game menaut ke keamanan game itu, artikel keamanan menaut ke panduan bermainnya. [GitHub: gaya-khas-igameplay.md; Praktik iGameplay]
-6. Semua tautan internal manual; tautan otomatis render-time tidak dihitung memenuhi aturan, dan halaman yang sudah di-refresh dikeluarkan dari aturan plugin tautan otomatis. [GitHub: seni-internal-link-building.md]
-7. Anti-kanibalisasi: satu kata kunci satu artikel pemilik; artikel klaster yang tumpang tindih berat dengan pilarnya (mis. panduan kontrol umum vs kontrol keyboard PC) harus dibedakan sudut dan kata kuncinya secara tegas atau digabung. [GitHub: standar-artikel-hub.md; standar-struktur-pilar-cluster.md; Praktik iGameplay]
-8. Aturan tanpa jejak PBN: tidak ada tautan antar-situs PBN, tidak ada tautan ke situs uang/klien tanpa keputusan pemilik tertulis per artikel, tidak menyebut situs lain dalam jaringan di badan artikel. [GitHub: standar-artikel-seo-pbn.md]
-9. Tautan keluar hanya ke otoritas yang memperkuat argumen; tautan afiliasi/berbayar memakai rel sponsored/nofollow dan tidak disembunyikan. [GitHub: standar-artikel-seo-pbn.md]
+### 8.1 Prinsip dasar
+
+1. **Tautan dibuat untuk pembaca, bukan untuk mesin.** Uji pertama setiap tautan: apakah pembaca bisa memakai halaman tujuan di titik itu? Bukan "apakah topiknya sama", melainkan "apakah halaman tujuan menjawab rasa penasaran pembaca di titik itu?"
+2. **Uji kedua: berani dibuat di depan tim Google.** Tautan yang lolos tidak bisa dibedakan dari tautan editorial alami — kontekstual, relevan, di dalam isi, dengan alasan yang bisa dijelaskan tiga bulan kemudian.
+3. **Tautan di dalam isi lebih berharga daripada tautan template.** Menu, sidebar, related posts, dan footer bukan tautan editorial; jangan menghitungnya sebagai tautan artikel.
+4. **Tidak ada halaman yatim.** Setiap artikel baru wajib punya minimal satu tautan masuk dari artikel lain yang relevan, dan wajib menaut keluar ke artikel lain yang relevan.
+5. **Yang disimpan adalah yang tampil.** Tidak ada tautan otomatis yang muncul saat render; tautan yang tidak ada di konten tersimpan tidak ada di halaman. Halaman yang sudah di-refresh dikeluarkan dari aturan plugin tautan otomatis.
+6. **Tidak ada jumlah tautan ideal.** Yang dinilai adalah tiap tautan lolos uji pembaca, bukan berapa banyaknya.
+7. Peta tautan keluarga: pilar ↔ cluster dua arah; cluster → sub-cluster; sub-cluster → cluster induk + pilar; cluster/sub-cluster → artikel statistik bila menyebut angka; artikel statistik → pilar. Di situs dua pembaca, jembatan dijaga: panduan menaut ke keamanan topik itu, artikel keamanan menaut ke panduan bermainnya.
+
+### 8.2 Kombinasi per seksi
+
+1. **Satu seksi H2, dua tautan:** (a) satu tautan kontekstual di badan, di titik keingintahuan tertinggi pembaca, dengan anchor yang menamai topik halaman tujuan; dan (b) satu baris "Baca juga:" / "Read also:" di akhir seksi.
+2. **Format persis:** `Baca juga: [judul halaman tujuan verbatim](tautan)` — anchor adalah judul halaman tujuan kata demi kata, termasuk angka dan tanda bacanya. Baris ini paragraf sendiri di akhir seksi.
+3. **Kontekstual dan Baca juga harus ke halaman berbeda.** Tidak pernah dua tautan dalam satu seksi menuju halaman yang sama; bila hanya ada satu halaman relevan, pakai satu tautan saja.
+4. **Keduanya lolos uji pembaca.** Bila tidak ada halaman yang benar-benar relevan untuk seksi itu, seksi itu tidak menaut; seksi tanpa tautan dicatat alasannya, bukan diisi tautan asal-asalan.
+5. **Tidak pernah menaut di dalam H2/H3.** Judul seksi bersih; tautan sumber diletakkan di kalimat badan di bawah judul.
+6. **Bila tidak ada anchor, tambah kalimat — jangan paksa tautan.** Tambahkan satu kalimat baru yang jujur tentang topik itu di seksi yang tepat, lalu tautkan frasa topikal di kalimat baru itu. Kalimat tambahan harus benar dan nyambung, bukan tempelan demi tautan.
+7. Artikel lama yang belum di-refresh tidak wajib dirombak hanya demi baris Baca juga; saat di-refresh, aturan bab ini berlaku penuh. Penunjuk lama "Baca:" diganti bentuk baku bila seksinya dirombak, dan tidak dicampur dalam satu artikel.
+
+### 8.3 Aturan anchor
+
+1. Anchor Baca juga/Read also = judul target verbatim, kata demi kata. Bila judul target berubah, anchor ikut diperbarui saat refresh; ejaan anchor diperiksa sebelum pasang.
+2. Anchor kontekstual = frasa topikal alami yang menyebut topik halaman tujuan di dalam kalimat yang mengalir. Bukan "klik di sini", bukan "baca selengkapnya", bukan URL polos.
+3. **Satu anchor teks = satu tautan per halaman.** Bentuk anchor yang berbeda boleh masing-masing satu tautan; duplikat bentuk yang sama adalah temuan. Satu halaman tujuan boleh ditaut lebih dari sekali hanya dengan bentuk anchor berbeda dan tiap kemunculan lolos uji pembaca.
+4. **Anchor harus menggambarkan halaman tujuan.** Uji: "bila pembaca mengklik ini, apakah ia mendapat halaman yang ia kira?" Anchor menyesatkan adalah temuan, berapa pun relevansi katanya.
+5. Anchor istilah definisi mengutamakan frasa definisi lengkap (istilah + kepanjangannya); bila frasa lengkap tidak ada di teks, baru bentuk pendeknya.
+6. Anchor boleh berbentuk klausa panjang deskriptif, utuh tidak dipotong di tengah, terbaca alami sebagai bagian kalimat. Frasa yang terputus kata penghubung diatur: ambil klausa utuhnya sekalian, atau susun ulang kalimatnya supaya frasa anchor utuh.
+7. Label tebal di awal butir daftar boleh ditautkan bila label itu menamai topik halaman tujuan dan tujuannya relevan dengan seksi.
+8. Periksa dulu apa yang sudah tertaut sebelum menambah; frasa yang sudah tertaut di halaman yang sama tidak ditaut lagi dengan bentuk yang sama.
+9. Jangan menaut ke diri sendiri, kecuali jangkar dalam halaman yang sama seperti daftar isi.
+
+### 8.4 Relevansi dan sasaran
+
+1. **Target Baca juga/Read also adalah halaman yang paling dibutuhkan pembaca sesudah seksi itu**, bukan artikel yang kebetulan terkait. Dasarnya tiga: relevan dengan niat pencarian pembaca seksi itu, relevan dengan topik yang diminati, atau berfungsi sebagai bukti/penguat data. Sub-cluster boleh menjadi target bila relevan dan menguatkan. Jangan memakai baris Baca juga untuk mendorong artikel yang topiknya bukan topik seksi itu.
+2. **Istilah definisi menaut ke halaman definisi.** Setiap istilah yang menyangkut definisi wajib menaut ke artikel definisinya, bukan ke sub-cluster atau panduan terkait, pada penyebutan pertama yang layak termasuk di pembuka. Bila halaman definisinya belum ada, jangan mengarang target: catat sebagai kesenjangan konten dan biarkan tidak tertaut sampai artikel definisinya ada.
+3. **Uji klik "bagaimana".** Bila kalimat menyajikan contoh atau hasil, pembaca yang mengklik hampir selalu bertanya "bagaimana caranya?" — targetnya halaman panduan/metode di balik contoh itu, bukan halaman tentang contoh itu sendiri. Bila anchornya istilah definisi, aturan definisi yang berlaku.
+4. **Angka menaut artikel statistik situs sendiri.** Artikel yang menyebut angka pasar/statistik memakai angka nyata bersumber + tahun, dan topik angkanya ditaut kontekstual ke artikel statistik relevan di situs yang sama bila sudah live; kalimat tidak dipaksakan, celah artikel statistik dicatat sebagai kandidat.
+5. **Kecocokan kata bukan kecocokan topik.** Periksa makna kata di kalimatnya; kata yang sama dengan arti berbeda tidak ditautkan.
+6. **Peta cluster di pilar:** bullet berkelompok, judul tujuan persis tertaut, keterangan satu kalimat tidak tertaut sesuai isi nyata tujuan.
+7. Anti-kanibalisasi: satu kata kunci satu artikel pemilik; artikel cluster yang tumpang tindih berat dengan pilarnya dibedakan sudut dan kata kuncinya secara tegas atau digabung.
+
+### 8.5 Batas jaringan dan tautan keluar
+
+1. Aturan tanpa jejak: tidak ada tautan antar-situs dalam jaringan, tidak ada tautan ke situs uang/klien tanpa keputusan pemilik tertulis per artikel, tidak menyebut situs lain dalam jaringan di badan artikel.
+2. Tautan keluar hanya ke otoritas yang memperkuat argumen; tautan afiliasi/berbayar memakai rel sponsored/nofollow dan tidak disembunyikan.
+
+### 8.6 Cara memeriksa (QC internal link)
+
+1. Hitungan per seksi: tiap H2 dihitung tautan kontekstual + baris Baca juga/Read also; seksi nol tautan dicatat alasannya.
+2. Uji pembaca per tautan: baca kalimatnya, tanyakan apakah pembaca di titik ini membutuhkan halaman tujuan; yang gagal dicabut.
+3. Verifikasi target live: publish, judul cocok dengan anchor verbatim, tidak redirect, tidak 404.
+4. Periksa judul seksi: tidak ada tautan di H2/H3.
+5. Periksa anchor: ejaan benar, Baca juga sama kata demi kata dengan judul target saat ini, satu bentuk anchor satu tautan, tidak ada anchor menyesatkan.
+6. Periksa sasaran: Baca juga paling relevan dengan seksi, istilah definisi ke halaman definisi, uji klik "bagaimana" untuk anchor contoh/hasil, angka ke artikel statistik.
+7. Periksa halaman yatim: artikel terbit punya minimal satu tautan masuk dari artikel relevan.
 
 ---
 
