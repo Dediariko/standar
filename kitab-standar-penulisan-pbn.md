@@ -249,7 +249,7 @@ Bab ini ditulis lengkap di sini supaya penulis mana pun bisa menerapkannya dari 
 1. **Warna hidup dan cerah, extreme close-up dengan detail mikro atau ultra realistis, subjek besar, jelas, dan relevan dengan artikel. Tanpa teks di gambar. Ilustrasi datar dan poster berteks dilarang.** [Keputusan pemilik 19 Des 2026; GitHub: gaya-khas-igameplay.md]
 2. Format WebP di bawah 102.400 byte; dimensi mengikuti tema situs (acuan umum 1200×675). **Gambar unggulan wajib memuat fokus keyword** (keputusan pemilik, 20 Desember 2026): nama berkas, alt, dan caption memuat fokus keyword secara alami — bukan teks yang ditempel di gambar. Alt deskriptif unik; caption tampil di live.
 3. Foto nyata didahulukan bila cocok; ilustrasi hanya bila tidak ada foto nyata yang relevan. Slot kosong lebih baik daripada gambar pengganti tidak relevan. [GitHub: standar-artikel-seo-pbn.md; standar-struktur-pilar-cluster.md]
-4. **Tidak ada kredit ilustrasi AI** (keputusan pemilik, 20 Desember 2026). Caption cukup menyebutkan gambar itu mengilustrasikan apa, memuat fokus keyword secara alami.
+4. **Tidak ada kredit ilustrasi AI** (keputusan pemilik, 20 Desember 2026). Caption cukup menyebutkan gambar itu mengilustrasikan apa, memuat fokus keyword secara alami. **Bila gambarnya foto/gambar asli dari sumber luar, sumbernya disebutkan di caption** (keputusan pemilik, 20 Desember 2026), misalnya "Photo: Pexels" atau nama sumber aslinya.
 5. Bila tema menampilkan hero di atas judul, gambar utama slot-only; salinan di badan tidak diduplikasi. Verifikasi dari halaman live per situs. [GitHub: standar-artikel-seo-pbn.md]
 
 ### 9.2 Gambar per seksi dan screenshot bukti
