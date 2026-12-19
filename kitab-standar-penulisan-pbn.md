@@ -181,9 +181,11 @@ Keputusan pemilik 20 Desember 2026 menyelesaikan konflik lama: **Metodologi hany
 
 ## Bab 8 — Internal Link
 
+**Standar internal link PBN mengikuti standar Garuda Website** (keputusan pemilik, 20 Desember 2026): Seni Internal Link Building (`seni-internal-link-building.md` di repo ini), diadaptasi ke bahasa situs — "Baca juga" menjadi "Read also" di situs Inggris, aturan lainnya sama.
+
 1. Peta tautan keluarga: pilar ↔ cluster dua arah; cluster → sub-cluster; sub-cluster → cluster induk + pilar; cluster/sub-cluster → artikel statistik bila menyebut angka; artikel statistik → pilar. [GitHub: standar-struktur-pilar-cluster.md]
 2. Tautan kontekstual di kalimat yang alami, di titik rasa penasaran pembaca; jangkar frasa alami yang menyebut topik tujuan, satu bentuk jangkar satu tautan per halaman, tidak pernah di dalam H2/H3. Anchor tanpa kalimat alami tidak dipasang dan dicatat alasannya. [GitHub: standar-artikel-seo-pbn.md; seni-internal-link-building.md]
-3. Kombinasi per seksi: satu tautan kontekstual di badan + satu baris "Baca juga:" di akhir seksi, target boleh berbeda topik, masing-masing harus lolos uji pembaca dan relevan dengan seksinya; yang tidak ada pasangannya tidak dipaksakan. [GitHub: standar-artikel-seo-pbn.md; seni-internal-link-building.md]
+3. Kombinasi per seksi H2: satu tautan kontekstual di badan + satu baris "Baca juga: [judul tujuan persis verbatim]" ("Read also:" di situs Inggris) di akhir seksi, menuju halaman yang berbeda dari tautan kontekstual seksi itu. Baris Baca juga/Read also wajib relevan dengan seksi yang ditutupnya atau mendukung penjelasannya, bukan sekadar satu keluarga topik; bila tidak ada tujuan relevan, lewati dan catat alasannya, jangan memaksa. Istilah definisi menaut ke halaman definisinya. [GitHub: seni-internal-link-building.md, standar Garuda Website]
 4. Peta cluster di pilar: bullet berkelompok, judul tujuan persis tertaut, keterangan satu kalimat tidak tertaut. [GitHub: standar-artikel-hub.md; Praktik iGameplay]
 5. Jembatan dua pembaca dijaga di iGameplay: panduan game menaut ke keamanan game itu, artikel keamanan menaut ke panduan bermainnya. [GitHub: gaya-khas-igameplay.md; Praktik iGameplay]
 6. Semua tautan internal manual; tautan otomatis render-time tidak dihitung memenuhi aturan, dan halaman yang sudah di-refresh dikeluarkan dari aturan plugin tautan otomatis. [GitHub: seni-internal-link-building.md]
