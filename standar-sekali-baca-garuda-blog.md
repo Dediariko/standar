@@ -93,3 +93,8 @@ Berkas: bank-data-variasi-artikel.md — selaan humor, rotasi anchor layanan, po
 - [ ] Penulis spesialis, tanggal kekinian, excerpt = meta persis
 - [ ] Bila tautan manual dikerjakan: plugin otomatis dikecualikan dan terverifikasi live (refresh konten saja tidak mengubah pengaturan otomatis)
 - [ ] Variasi bank data dicatat; entri baru ditambahkan
+
+## Pola judul dari artikel SEO peringkat (pemilik 20 Des 2026)
+Judul adalah janji yang harus dibuktikan dalam konten. Belajar dari judul peringkat di luar: "What is a URL slug? (Why it matters for SEO + best practices)", "Internal links and SEO: Best practices, examples and tips", "Anchor text: how to write links people understand", "Internal Linking Best Practices for SEO", "URL Slugs & Why They Matter for SEO".
+Pola: kata kunci verbatim di depan + janji isi spesifik yang benar-benar ada di artikel (praktik terbaik, contoh, tips, mengapa penting, cara menulis, aturan, bedanya, mana didahulukan). Dilarang power word tempelan tanpa isi: Terbukti, Ampuh, Jujur, dan "Terbaru [tahun]" yang sama di semua judul. Tahun hanya bila isi memang edisi tahun itu. Angka hanya bila isi memenuhi jumlahnya persis. Siapa pun yang menulis sesudah ini langsung pakai pola ini tanpa bertanya lagi.
+Contoh Garuda yang sah: "Internal Link Building: 8 Aturan Anchor dan Cluster", "Link Internal vs Link External: 7 Bedanya, Mana Didahulukan", "Apa Itu Slug: 8 Aturan agar URL Mudah Dibaca", "Berapa Banyak Internal Link dalam Satu Halaman yang Wajar?".
