@@ -254,7 +254,7 @@ Bab ini ditulis lengkap di sini supaya penulis mana pun bisa menerapkannya dari 
 
 ### 9.2 Gambar per seksi dan screenshot bukti
 
-1. Setiap seksi wajib gambar nyata atau ilustrasi ultra realistis/close-up micro detail yang relevan dengan seksi, warna hidup terang, tanpa teks, WebP di bawah 102.400 byte, alt deskriptif, caption tampil. [GitHub: gaya-khas-igameplay.md]
+1. **Setiap sub judul (H2 dan H3) wajib gambar pendukung yang relevan dengan topik seksinya** (keputusan pemilik, 20 Desember 2026): gambar nyata, screenshot layar/pengaturan yang relevan, atau ilustrasi ultra realistis extreme close-up micro detail, warna hidup terang, tanpa teks, WebP di bawah 102.400 byte, alt deskriptif, caption tampil menyebutkan gambar mengilustrasikan apa. Summary, FAQ, dan Referensi tidak wajib gambar.
 2. **Dilarang mendaur ulang featured image artikel lain sebagai pengisi seksi**, termasuk di halaman About/Contact/legal; halaman legal boleh tanpa gambar seksi atau memakai satu gambar khusus yang relevan. [Keputusan pemilik 19 Des 2026; Praktik iGameplay sebagai temuan]
 3. Tiap H2/H3 diuji: bisa ditunjukkan sebagai layar nyata? Pengaturan, harga, langkah, dan label wajib screenshot di seksinya sendiri, tangkapan nyata dulu. Bila tidak bisa ditangkap sendiri, screenshot relevan diedit-adaptasi bersih: identitas contoh, crop diperiksa tiga kali, caption sumber + tanggal akses, alt diawali "Tangkapan:" dalam bahasa artikel, terbaca di HP 360 tanpa zoom. [GitHub: gaya-khas-igameplay.md]
 4. Caption hanya mengklaim apa yang terlihat di piksel; tangkapan palsu dilarang; bila bukti tidak ada, slot dibiarkan kosong dan tabel dipakai sebagai ganti. [GitHub: standar-struktur-pilar-cluster.md; standar-artikel-seo-pbn.md]
