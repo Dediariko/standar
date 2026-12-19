@@ -1,6 +1,6 @@
 # Inventaris Kanibal Keyword Garuda Blog
 
-Metode: kemiripan token slug (kata inti sesudah membuang kata umum) dari 1.610 artikel inventaris 20 Des 2026. Pasangan kemiripan ≥0,60: **488 pasangan**. Ini kandidat kanibal, bukan vonis: perlu cek intent dan data Search Console sebelum gabung/redirect.
+Metode: kemiripan token slug (kata inti sesudah membuang kata umum) dari 1.610 artikel inventaris 20 Des 2026. Pasangan kemiripan ≥0,60: **488 pasangan**. Ini kandidat kanibal, bukan vonis: perlu cek intent dan data Search Console sebelum gabung/redirect. Pemilik 20 Des 2026: edisi tahunan memang begitu — 72 pasangan edisi tahunan statistik/data pengguna dikeluarkan dari kandidat, sisa kandidat nyata 416 pasangan.
 
 - 1.0 — [3 Faktor Penentu SEO: Tiga Babak yang Wajib Anda Kuasai 2027](https://www.garuda.website/blog/faktor-penentu-seo/) <> [9 Faktor Penentu SEO Terbaru 2027 di Era AI Search](https://www.garuda.website/blog/faktor-penentu-seo-terbaru/)
 - 1.0 — [Bisnis Online: 9 Jenis dan Cara Mulai Jualan](https://www.garuda.website/blog/bisnis-online/) <> [Cara Bisnis Online yang Terbukti Berhasil – 6 Syarat Sukses BO](https://www.garuda.website/blog/cara-bisnis-online/)
