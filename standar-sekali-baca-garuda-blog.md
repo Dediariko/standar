@@ -118,3 +118,4 @@ Baca juga: teks anchor = judul inti artikel tujuan tanpa tahun dan tanpa ekor ja
 Dilarang pola pembuka "Verdict saya:" (pemilik 20 Des 2026: mengapa selalu ada kata ini, ini pola). Verdict disampaikan tanpa label, bervariasi tiap artikel seperti pemukul acak.
 GERBANG LAPOR (pemilik 20 Des 2026): artikel dilarang dilaporkan selesai sebelum bukti QC mesin dilampirkan: hitungan paragraf maks, daftar Baca juga per H2, cek meta/judul, cek hotlink nol, cek FAQ/Ringkasan, cek tautan layanan sekali. Tanpa bukti itu statusnya belum selesai, bukan selesai. Kecepatan bukan bukti mutu.
 Paragraf terpola dilarang dua arah (pemilik 20 Des 2026): bukan cuma >30 kata, satu kalimat satu paragraf beruntun juga pola. Paragraf umumnya 20-25 kata dua kalimat, panjang bervariasi organik, pemukul pendek hanya sesekali acak.
+Satu paragraf jangan dua Anda (pemilik 20 Des 2026): pengulangan kata dalam satu paragraf dilarang, termasuk Anda. Variasikan atau hilangkan.
