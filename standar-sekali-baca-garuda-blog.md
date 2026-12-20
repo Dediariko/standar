@@ -115,3 +115,4 @@ Meta description: masukkan angka nyata dari isi dan power word yang terbukti isi
 Setiap refresh ganti gambar unggulan (pemilik 20 Des 2026): vivid warna hidup extreme close-up relevan topik, bukan screenshot, tidak diulang di body.
 QC paragraf wajib dihitung mesin sebelum lapor (pelajaran 20 Des 2026 paragraf 50 kata lolos): ekstrak semua paragraf artikel live, hitung kata tiap paragraf, nol paragraf >30 kata. QC gaya baca mata saja tidak cukup.
 Baca juga: teks anchor = judul inti artikel tujuan tanpa tahun dan tanpa ekor janji angka (pemilik 20 Des 2026, contoh "Baca juga: Apa Itu Thrift? Bedanya Thrifting & Thrift Shop").
+Dilarang pola pembuka "Verdict saya:" (pemilik 20 Des 2026: mengapa selalu ada kata ini, ini pola). Verdict disampaikan tanpa label, bervariasi tiap artikel seperti pemukul acak.
