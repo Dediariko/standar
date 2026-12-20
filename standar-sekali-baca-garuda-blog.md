@@ -112,3 +112,4 @@ Screenshot panel: cari di internet yang relevan lalu edit sesuaikan materi kita 
 Meta description clickable (pemilik 20 Des 2026): iklan mini bukan ringkasan. Kata kunci persis di awal, satu janji spesifik terbukti isi, satu alasan klik yang tidak dimiliki pesaing, ketegangan/pertanyaan di akhir yang dijawab artikel, 150 karakter pertama menentukan, suara Garuda bukan brosur, excerpt sama persis meta.
 FAQ Garuda: judul FAQs, pertanyaan tebal, jawaban paragraf biasa. Tanpa akordeon/kotak.
 Meta description: masukkan angka nyata dari isi dan power word yang terbukti isi (pemilik 20 Des 2026). Angka/power word tempelan kosong dilarang, sama seperti judul janji.
+Setiap refresh ganti gambar unggulan (pemilik 20 Des 2026): vivid warna hidup extreme close-up relevan topik, bukan screenshot, tidak diulang di body.
