@@ -111,3 +111,4 @@ Anchor layanan sekali per artikel; hitung jumlah tautan layanan saat QC — bebe
 Screenshot panel: cari di internet yang relevan lalu edit sesuaikan materi kita (pemilik 20 Des 2026). Bukan panel buatan sendiri. Contoh.com hanya bila email/domain tampil. Unggah WebP sendiri, tanpa hotlink, crop rapat terbaca HP.
 Meta description clickable (pemilik 20 Des 2026): iklan mini bukan ringkasan. Kata kunci persis di awal, satu janji spesifik terbukti isi, satu alasan klik yang tidak dimiliki pesaing, ketegangan/pertanyaan di akhir yang dijawab artikel, 150 karakter pertama menentukan, suara Garuda bukan brosur, excerpt sama persis meta.
 FAQ Garuda: judul FAQs, pertanyaan tebal, jawaban paragraf biasa. Tanpa akordeon/kotak.
+Meta description: masukkan angka nyata dari isi dan power word yang terbukti isi (pemilik 20 Des 2026). Angka/power word tempelan kosong dilarang, sama seperti judul janji.
