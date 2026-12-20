@@ -113,3 +113,4 @@ Meta description clickable (pemilik 20 Des 2026): iklan mini bukan ringkasan. Ka
 FAQ Garuda: judul FAQs, pertanyaan tebal, jawaban paragraf biasa. Tanpa akordeon/kotak.
 Meta description: masukkan angka nyata dari isi dan power word yang terbukti isi (pemilik 20 Des 2026). Angka/power word tempelan kosong dilarang, sama seperti judul janji.
 Setiap refresh ganti gambar unggulan (pemilik 20 Des 2026): vivid warna hidup extreme close-up relevan topik, bukan screenshot, tidak diulang di body.
+QC paragraf wajib dihitung mesin sebelum lapor (pelajaran 20 Des 2026 paragraf 50 kata lolos): ekstrak semua paragraf artikel live, hitung kata tiap paragraf, nol paragraf >30 kata. QC gaya baca mata saja tidak cukup.
