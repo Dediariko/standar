@@ -109,3 +109,5 @@ FAQ biasa saja (pemilik 20 Des 2026): satu H2 FAQ, pertanyaan H3, jawaban paragr
 QC gambar wajib cek tampilan mobile: turunan srcset bisa 404 di HP walau berkas asli ada (kejadian anchor-text 20 Des 2026). Bila turunan tidak andal, src langsung berkas asli WebP tanpa srcset, no-lazy, lalu verifikasi ulang lebar mobile.
 Anchor layanan sekali per artikel; hitung jumlah tautan layanan saat QC — beberapa anchor berbeda ke halaman layanan yang sama dalam satu artikel adalah gagal QC, bukan variasi.
 Screenshot panel: cari di internet yang relevan lalu edit sesuaikan materi kita (pemilik 20 Des 2026). Bukan panel buatan sendiri. Contoh.com hanya bila email/domain tampil. Unggah WebP sendiri, tanpa hotlink, crop rapat terbaca HP.
+Meta description clickable (pemilik 20 Des 2026): iklan mini bukan ringkasan. Kata kunci persis di awal, satu janji spesifik terbukti isi, satu alasan klik yang tidak dimiliki pesaing, ketegangan/pertanyaan di akhir yang dijawab artikel, 150 karakter pertama menentukan, suara Garuda bukan brosur, excerpt sama persis meta.
+FAQ Garuda: judul FAQs, pertanyaan tebal, jawaban paragraf biasa. Tanpa akordeon/kotak.
