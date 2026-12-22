@@ -25,6 +25,7 @@ Untuk siapa pun yang menulis: baca dokumen ini sekali, lalu kerjakan. Detail len
 - Humor ringan secukupnya dari bank variasi (Hohoho, Hmmm..., Nah ini dia, Tunggu dulu, dll). Tiap artikel beda selaan.
 - Pertanyaan retoris sebagai jembatan antar seksi, beberapa tempat saja.
 - Berani mengambil sikap, bukan "tergantung" hambar. Jujur soal risiko dan batas: tidak ada jalan pintas, tidak ada jaminan.
+- Prinsip statement layanan sendiri (pemilik 23 Des 2026 03:54–03:55 WIB, preseden Backlink Gratis): layanan Garuda menjual tautan, jadi artikel tidak menghakimi jalur berbayar sebagai manipulasi/link spam dan tidak menembak layanan sendiri. Berbayar dinyatakan sebagai pilihan waktu, anggaran, dan risiko yang dikelola: hubungan dagang berlabel sponsored atau nofollow, sumber relevan, ritme wajar, yang dibeli waktu/kurasi/pengerjaan bukan jaminan peringkat. Risiko yang jujur tetap disebut pada polanya (massal, anchor berulang, janji peringkat), bukan pada berbayarnya; artikel pendalaman keputusan ditaut (mis. haruskah membeli backlink).
 - Penutup "Sebelum Memutuskan" = akhir keputusan pembaca, bukan ringkasan templat.
 - Awal kalimat yang sama maksimal dua kali seartikel. Langkah berurutan = daftar bernomor, butir sejajar = bullet.
 - Dilarang: narasi dapur redaksi/riwayat refresh, pengakuan bantuan AI, seksi keterbatasan (di luar statistik), kalimat dipaksa demi tautan/kata kunci.
