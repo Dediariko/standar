@@ -6,7 +6,7 @@ Untuk siapa pun yang menulis: baca dokumen ini sekali, lalu kerjakan. Detail len
 1. Cari artikel bahasa Inggris yang peringkat untuk kata kunci yang sama. Ambil peringkat 1+2+3 (yang paling komprehensif boleh peringkat di bawahnya).
 2. Pahami search intent-nya. Adaptasi untuk audiens Indonesia — jangan diterjemahkan.
 3. Gabungkan yang terbaik dari sumber-sumber itu; hasil akhir harus lebih baik dari sumbernya.
-4. Inventaris dan ukur artikel lama dulu, sebelum menulis apa pun: jumlah kata, media per seksi, infografis dan aset uniknya. Pada penggabungan kanibal, artikel kalah diukur dengan cara yang sama — isi, media, dan infografisnya adalah bahan yang wajib diserap, bukan dibuang. Artikel yang sudah kuat: refresh menambah nilai, bukan menulis ulang. Kualitas tidak boleh turun di sisi mana pun (aturan keras refresh di bawah).
+4. Inventaris dan ukur artikel lama dulu, sebelum menulis apa pun: jumlah kata, media per seksi, infografis dan aset uniknya. Pada penggabungan kanibal, artikel kalah diukur dengan cara yang sama — isi, media, dan infografisnya adalah bahan yang wajib diserap, bukan dibuang. Artikel yang sudah kuat: refresh menambah nilai, bukan menulis ulang. Kualitas tidak boleh turun di sisi mana pun (aturan keras refresh di bawah). Pemilihan pemenang penggabungan (pemilik 22 Des 2026 19:42 WIB): inventaris kandidat wajib mencatat jumlah komentar audiens tiap slug; salah satu kandidat pemenang adalah artikel yang sudah mendapat komentar audiens, dan slug berkomentar cenderung dipilih jadi pemenang agar percakapan audiens tidak hilang — ditimbang bersama search intent dan data, bukan satu-satunya penentu.
 5. Kata kunci utama tetap di judul/slug. Kata kunci sekunder bahasa Indonesia ditanam alami di pembuka/heading/badan, tidak dipaksa.
 
 ## 2. Judul
@@ -96,7 +96,7 @@ Berkas: bank-data-variasi-artikel.md — selaan humor, rotasi anchor layanan, po
 - [ ] Penulis spesialis; tanggal naik hanya untuk perubahan substansial tercatat (kosmetik = tanggal tetap), excerpt = meta persis
 - [ ] Bila tautan manual dikerjakan: plugin otomatis dikecualikan dan terverifikasi live (refresh konten saja tidak mengubah pengaturan otomatis)
 - [ ] Variasi bank data dicatat; entri baru ditambahkan
-- [ ] Refresh/penggabungan: angka lama (+kalah) vs baru vs referensi (kata + media) melampaui semuanya, aset lama/kalah bernilai utuh atau dibuat ulang lebih baik (konsep dipertahankan, rincian lengkap, garis halus, padding proporsional, rincian narrow, aset buatan pemilik ditunjukkan dulu), gerbang `--refresh` dengan angka lama/referensi exit 0
+- [ ] Refresh/penggabungan: jumlah komentar audiens tiap slug tercatat dan pemenang dipilih menimbang komentar + search intent + data; angka lama (+kalah) vs baru vs referensi (kata + media) melampaui semuanya, aset lama/kalah bernilai utuh atau dibuat ulang lebih baik (konsep dipertahankan, rincian lengkap, garis halus, padding proporsional, rincian narrow, aset buatan pemilik ditunjukkan dulu), gerbang `--refresh` dengan angka lama/referensi exit 0
 
 ## Pola judul dari artikel SEO peringkat (pemilik 20 Des 2026)
 Judul adalah janji yang harus dibuktikan dalam konten. Belajar dari judul peringkat di luar: "What is a URL slug? (Why it matters for SEO + best practices)", "Internal links and SEO: Best practices, examples and tips", "Anchor text: how to write links people understand", "Internal Linking Best Practices for SEO", "URL Slugs & Why They Matter for SEO".
