@@ -30,7 +30,7 @@ Untuk siapa pun yang menulis: baca dokumen ini sekali, lalu kerjakan. Detail len
 - Dilarang: narasi dapur redaksi/riwayat refresh, pengakuan bantuan AI, seksi keterbatasan (di luar statistik), kalimat dipaksa demi tautan/kata kunci.
 
 ## 4. Struktur per intent
-- Definisi: arti langsung + fungsi + contoh + cara kerja.
+- Definisi: arti langsung + fungsi + contoh + cara kerja. Kata kunci bisa saja punya niat memahami definisinya (pemilik 23 Des 2026, preseden jenis-backlink) — walau kata kuncinya bukan "apa itu", beri satu subjudul definisi di awal yang menjawab niat itu tuntas sebelum masuk daftar/langkah, jangan anggap pembaca sudah paham istilahnya. Tapi nilai niatnya per kata kunci, jangan dipola: bila niat pencariannya jelas bukan definisi (preseden anchor-text-pada-seo-off-page, pemilik 23 Des 2026), subjudul definisi tidak perlu; istilah cukup ditaut ke halaman definisinya.
 - Panduan: langkah lengkap urut sejak awal, satu screenshot per langkah.
 - Perbandingan: tabel nyata di awal. Komersial: verdict per kebutuhan, matriks sama, kelemahan jujur bersumber, tanpa skor karangan.
 - Statistik: data utama di awal, edisi tahunan beku, Ringkasan di awal, HANYA artikel statistik yang memakai seksi Metodologi.
