@@ -74,7 +74,7 @@ Dokumen penuh: `seni-internal-link-building.md` di repo ini. Inti yang wajib dit
 
 ## 9. Penerbitan
 - Penulis spesialis sesuai topik, tidak pernah Admin. Artikel SEO: Dedi Ariko.
-- Tanggal diperbarui ke tanggal refresh. Satu kategori, banyak tag, tanpa tag sekali pakai.
+- Tanggal hanya naik bila perubahannya substansial dan tercatat satu baris: data/angka baru, seksi baru, media/tabel/contoh/kasus baru, langkah atau sumber baru, harga berubah, FAQ baru, atau isi ditulis ulang/diperluas. Perubahan kosmetik saja (pecah paragraf, Baca juga, typo, alt/caption, srcset/lazy, meta/judul, tautan) tidak menaikkan tanggal. Refresh wajib lewat gerbang QC dengan `--refresh --tanggal-sebelum --tanggal-baru --yang-berubah`; tanggal naik tanpa catatan substansial ditolak mesin (exit 1). Satu kategori, banyak tag, tanpa tag sekali pakai.
 - Perubahan live hanya dengan persetujuan pemilik untuk artikel/gelombang itu. Standar bukan izin mengubah situs.
 
 ## 10. Bank variasi (wajib bergilir, terus ditambah)
@@ -90,7 +90,7 @@ Berkas: bank-data-variasi-artikel.md — selaan humor, rotasi anchor layanan, po
 - [ ] Elemen interaktif minimalis garis halus satu baris, fungsi teruji live
 - [ ] Tautan manual per seksi + Baca juga relevan judul inti tanpa tahun; anchor layanan variasi baru
 - [ ] Metodologi hanya bila statistik; Ringkasan sebelum Referensi
-- [ ] Penulis spesialis, tanggal kekinian, excerpt = meta persis
+- [ ] Penulis spesialis; tanggal naik hanya untuk perubahan substansial tercatat (kosmetik = tanggal tetap), excerpt = meta persis
 - [ ] Bila tautan manual dikerjakan: plugin otomatis dikecualikan dan terverifikasi live (refresh konten saja tidak mengubah pengaturan otomatis)
 - [ ] Variasi bank data dicatat; entri baru ditambahkan
 
