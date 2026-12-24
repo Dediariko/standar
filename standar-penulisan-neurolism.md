@@ -1,6 +1,6 @@
 # Standar Gaya Penulisan Neurolism — Sekali Baca
 
-Versi 1.3, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik, semuanya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
+Versi 1.4, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik; versi 1.4 menambah teknik mengingatkan pembaca dengan padanan istilah khas pasal 3a, semuanya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
 
 ## 1. Tujuan artikel Neurolism
 
@@ -27,6 +27,17 @@ Konsep pemilik harus hadir dan saling terhubung, bukan tempelan:
 - sejatine ingsun, hening/suwung, olah rasa bila topiknya menyentuh
 
 Istilah teknis dari luar (hipnosis, sugesti, induksi, trance) selalu dijelaskan lewat kacamata konsep di atas, bukan definisi kamus.
+
+## 3a. Mengingatkan pembaca dengan padanan istilah
+
+Pemilik mengajar tekniknya 2026-12-24: kadang-kadang ingatkan pembaca dengan padanan istilah khas yang lebih dekat dengan kesehariannya. Contoh persis pemilik:
+
+> Saat saya berkata tentang kondisi emosi dan mental. Dan dapat menyebutnya, kondisi batin. Itu sama saja. Dan mungkin lebih dekat dengan Anda.
+
+- Istilah khas Neurolism sesekali dipadankan dengan kata yang lebih dekat di telinga pembaca, lalu ditegaskan itu sama saja. Pembaca yang belum hafal istilah pemilik tetap merasa diajak bicara, bukan digurui.
+- Contoh padanan yang sah: kondisi emosi dan mental disebut kondisi batin; sistem keyakinan disebut program yang terinstal sejak kecil; hening disebut batin yang diam. Padanan baru boleh dibuat asal maknanya tidak bergeser dari konsep pemilik.
+- Teknik ini dipakai sesekali dan natural, di titik pembaca mungkin mulai jauh dari istilahnya. Tidak dipaksa di setiap seksi, tidak jadi pola kalimat yang sama berulang, dan tidak menggantikan istilah khasnya — istilah khas tetap yang memimpin, padanannya yang mendekatkan.
+- Nada mengingatkan, bukan mendefinisikan. Bukan "kondisi batin adalah...", melainkan sapaan langsung seperti contoh pemilik: itu sama saja, dan mungkin lebih dekat dengan Anda.
 
 ## 4. Struktur mengikuti pikiran, bukan template
 
@@ -91,7 +102,7 @@ Artikel belum selesai bila satu saja gagal:
 
 1. Paragraf pertama vonis pemilik, bukan definisi.
 2. Ada "saya" dari praktik nyata dan "Anda" yang disapa langsung.
-3. Istilah wajib pasal 3 hadir dan terhubung.
+3. Istilah wajib pasal 3 hadir dan terhubung; pembaca sesekali diingatkan padanan istilah yang lebih dekat pasal 3a, natural tidak dipaksa.
 4. Nol frasa terlarang pasal 5, nol judul pola AI.
 5. H2 bukan label generik berurutan, daftar hanya langkah praktik, FAQ hanya pertanyaan nyata.
 6. Sudut melawan arus terasa; artikel tidak bisa dipindah ke situs lain tanpa kehilangan makna.
