@@ -1,6 +1,6 @@
 # Standar Gaya Penulisan Neurolism — Sekali Baca
 
-Versi 1.6, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik; versi 1.4 menambah teknik mengingatkan pembaca dengan padanan istilah khas pasal 3a; versi 1.5 menambah pengingat sistem keyakinan bukan tentang agama pasal 3b; versi 1.6 menambah gaya kata pemukul berakar tradisi pasal 3c, semuanya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
+Versi 1.7, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik; versi 1.4 menambah teknik mengingatkan pembaca dengan padanan istilah khas pasal 3a; versi 1.5 menambah pengingat sistem keyakinan bukan tentang agama pasal 3b; versi 1.6 menambah gaya kata pemukul berakar tradisi pasal 3c; versi 1.7 menambah kalimat pembuka singkat sesudah H2 sebelum H3 pertama pasal 4b, semuanya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
 
 ## 1. Tujuan artikel Neurolism
 
@@ -97,6 +97,16 @@ Pemilik menegaskan 2026-12-24: paragraf Neurolism diatur seperti standar Garuda 
 - Pengecualian struktur yang memang beda — kutipan, daftar langkah praktik, jawaban FAQ — boleh menyimpang dari batas 30 kata, tetapi alasannya dicatat pemeriksa; pengecualian bukan celah untuk paragraf badan artikel.
 - Gerbang terukur: pemeriksa menghitung paragraf badan artikel di atas 30 kata dan paragraf dengan "Anda" lebih dari satu; keduanya harus **nol** sebelum artikel dilaporkan selesai. Gerbang mesin yang sama memindai korupsi penataan: pola `.nya` sesudah titik, `pernahnya`, `sendiri sendiri`, dan paragraf tanpa tanda akhir kalimat harus nol. Subjek "Anda" tidak pernah dikorbankan demi angka: pecah paragrafnya di batas kalimat, atau pasifkan kata kerjanya (yang Anda ulang → yang diulang), jangan tempelkan "-nya" pada kalimat sebelumnya.
 
+## 4b. Pembuka seksi: H2 tidak langsung H3
+
+Pemilik menegaskan 2026-12-24 dari artikel Hipnoterapi untuk Trauma: setiap ada H2 yang langsung dilanjut H3, buatkan kalimat pembuka singkat di antara H2 dan H3 pertama.
+
+- H2 adalah pintu seksi, bukan label yang langsung ditumpuk subjudul. Sesudah H2 selalu ada paragraf pembuka sebelum H3 pertama, tanpa kecuali.
+- Pembukanya singkat, satu-dua kalimat suara pemilik yang membuka seksi: vonis, pertanyaan yang menampar, atau jembatan dari seksi sebelumnya. Bukan pengulangan judul H2, bukan "berikut adalah", bukan ringkasan isi subbab.
+- Contoh dari seksi FAQ artikel trauma: sesudah H2 "Tiga Pertanyaan yang Harus Dijawab Terang", pembukanya berbunyi sejiwa "Tiga pertanyaan ini paling sering masuk ke ruang praktik saya. Jawabannya saya buat terang, tanpa dibungkus janji." baru H3 pertanyaan pertama.
+- Pembuka tunduk kerajinan paragraf pasal 4a: maksimal 30 kata, maksimal satu "Anda", ritme menyatu dengan paragraf sekitarnya, boleh jadi pemukul pendek bila titiknya memang butuh ruang.
+- Gerbang terukur: pemeriksa memindai badan artikel; pola H2 langsung diikuti H3 tanpa paragraf di antaranya harus **nol** sebelum artikel dilaporkan selesai.
+
 ## 5. Frasa terlarang (ciri tulisan AI)
 
 Tidak boleh muncul: "dalam artikel ini", "artikel ini akan membahas", "kita akan membahas", "memainkan peran penting", "berikut adalah", "berikut ini adalah", "tidak hanya... tetapi juga", "di era digital", "di era modern", "secara keseluruhan", "penting untuk diingat", "dengan demikian" sebagai pengisi, "berbagai manfaat".
@@ -140,7 +150,7 @@ Artikel belum selesai bila satu saja gagal:
 2. Ada "saya" dari praktik nyata dan "Anda" yang disapa langsung.
 3. Istilah wajib pasal 3 hadir dan terhubung; pembaca sesekali diingatkan padanan istilah yang lebih dekat pasal 3a dan, saat sistem keyakinan disebut, sesekali diingatkan itu bukan tentang agama pasal 3b disertai tautan Baca, natural tidak dipaksa; kata pemukul berakar tradisi pasal 3c, bila dipakai, dibedah maknanya dengan istilah Neurolism, bukan dibiarkan jadi aura mistis.
 4. Nol frasa terlarang pasal 5, nol judul pola AI.
-5. H2 bukan label generik berurutan, daftar hanya langkah praktik, FAQ hanya pertanyaan nyata.
+5. H2 bukan label generik berurutan, daftar hanya langkah praktik, FAQ hanya pertanyaan nyata; nol pola H2 langsung diikuti H3 tanpa kalimat pembuka singkat pasal 4b.
 6. Sudut melawan arus terasa; artikel tidak bisa dipindah ke situs lain tanpa kehilangan makna.
 7. Penutup keputusan/tantangan, MAIN DI INTI!! hanya bila memang sampai inti.
 8. Kerajinan paragraf pasal 4a lulus hitungan: nol paragraf di atas 30 kata, nol paragraf dengan "Anda" lebih dari satu, panjang bervariasi organik, pemukul acak.
