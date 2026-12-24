@@ -1,6 +1,6 @@
 # Standar Gaya Penulisan Neurolism — Sekali Baca
 
-Versi 1.2, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
+Versi 1.3, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik, semuanya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
 
 ## 1. Tujuan artikel Neurolism
 
@@ -63,6 +63,17 @@ Judul pola "Apa Itu X: Sejarah, Cara Kerja + Fakta Terbaru/FAQs" dilarang. Judul
 - Artikel mengalir ke halaman layanan/kelas yang relevan lewat cerita pengalaman, bukan promosi. Single post tidak memuat kotak kontak konsultasi; jalur WhatsApp ada di homepage dan halaman layanan.
 - Meta, schema, dan sitemap urusan plugin SEO; penulis tidak mengarangnya di badan artikel.
 
+## 6a. Tautan penguat klaim
+
+Pemilik menegaskan 2026-12-24: artikel tetap punya tautan ke luar, terutama untuk sesuatu yang membutuhkan penguat klaim. Suara pemilik tetap yang memvonis; risetnya yang menguatkan.
+
+- Klaim ilmiah atau efektivitas yang butuh penguat ditautkan kontekstual, di kalimat klaimnya sendiri, ke jurnal, riset ilmiah, atau situs otoritas luar negeri yang relevan. Contoh sumber yang sah: riset fMRI, meta-analisis, pedoman klinis, lembaga kesehatan resmi.
+- Nama peneliti atau institusi dan tahunnya disebut natural di teks, misalnya "Heidi Jiang dan David Spiegel di Stanford melihat perubahan itu lewat fMRI pada 2017." Pembaca tahu siapa yang meneliti tanpa membaca daftar pustaka.
+- Sumbernya primer dan terverifikasi hidup sebelum terbit. Blog generik, situs kompetitor layanan sejenis, dan saduran tanpa sumber asli dilarang jadi penguat.
+- Atribusi akurat, temuan tidak dibesar-besarkan. Nyeri eksperimental disebut nyeri eksperimental, "dianggap aman di tangan profesional terlatih" tidak ditulis "terbukti aman untuk semua orang". Presisi atribusi adalah bagian dari kredibilitas, bukan kelemahan vonis.
+- Tautan penguat tidak menggantikan pengalaman praktik "saya". Klaim dari praktik dibuktikan praktik; klaim ilmiah dibuktikan riset. Keduanya berdampingan, tidak saling menelan.
+- Pilot teladannya artikel Hipnoterapi (neurolism.web.id/hipnoterapi/): lima klaim ditambatkan ke fMRI Jiang dan Spiegel di Stanford 2017, pedoman American College of Gastroenterology 2021, meta-analisis Thompson 2019, meta-analisis Valentine 2019, dan NCCIH Amerika Serikat 2022, divonis pemeriksa terpisah lulus 5/5 dan disetujui pemilik 2026-12-24 untuk diterapkan semua.
+
 ## 7. Contoh teladan gaya asli
 
 Baca sebelum menulis, tiru suaranya bukan kalimatnya:
@@ -86,7 +97,8 @@ Artikel belum selesai bila satu saja gagal:
 6. Sudut melawan arus terasa; artikel tidak bisa dipindah ke situs lain tanpa kehilangan makna.
 7. Penutup keputusan/tantangan, MAIN DI INTI!! hanya bila memang sampai inti.
 8. Kerajinan paragraf pasal 4a lulus hitungan: nol paragraf di atas 30 kata, nol paragraf dengan "Anda" lebih dari satu, panjang bervariasi organik, pemukul acak.
-9. Dibaca keras-keras terdengar seperti Dedi Ariko bicara, bukan ensiklopedia.
+9. Klaim ilmiah/efektivitas yang butuh penguat tertaut kontekstual ke sumber primer pasal 6a, nama peneliti/institusi dan tahun disebut natural, atribusi akurat, tautan hidup terverifikasi.
+10. Dibaca keras-keras terdengar seperti Dedi Ariko bicara, bukan ensiklopedia.
 
 ## 9. Prioritas tulis ulang
 
