@@ -47,7 +47,7 @@ Pemilik menegaskan 2026-12-24: paragraf Neurolism diatur seperti standar Garuda 
 - Hindari pengulangan kata yang sama dalam satu paragraf; variasikan pilihan kata.
 - Bold/strong hanya untuk istilah atau vonis yang memang penting, bukan menghiasi banyak kalimat. Paragraf tebal karena bold di mana-mana sama cacatnya dengan paragraf panjang.
 - Pengecualian struktur yang memang beda — kutipan, daftar langkah praktik, jawaban FAQ — boleh menyimpang dari batas 30 kata, tetapi alasannya dicatat pemeriksa; pengecualian bukan celah untuk paragraf badan artikel.
-- Gerbang terukur: pemeriksa menghitung paragraf badan artikel di atas 30 kata dan paragraf dengan "Anda" lebih dari satu; keduanya harus **nol** sebelum artikel dilaporkan selesai.
+- Gerbang terukur: pemeriksa menghitung paragraf badan artikel di atas 30 kata dan paragraf dengan "Anda" lebih dari satu; keduanya harus **nol** sebelum artikel dilaporkan selesai. Gerbang mesin yang sama memindai korupsi penataan: pola `.nya` sesudah titik, `pernahnya`, `sendiri sendiri`, dan paragraf tanpa tanda akhir kalimat harus nol. Subjek "Anda" tidak pernah dikorbankan demi angka: pecah paragrafnya di batas kalimat, atau pasifkan kata kerjanya (yang Anda ulang → yang diulang), jangan tempelkan "-nya" pada kalimat sebelumnya.
 
 ## 5. Frasa terlarang (ciri tulisan AI)
 
