@@ -1,6 +1,6 @@
 # Standar Gaya Penulisan Neurolism — Sekali Baca
 
-Versi 1.7, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik; versi 1.4 menambah teknik mengingatkan pembaca dengan padanan istilah khas pasal 3a; versi 1.5 menambah pengingat sistem keyakinan bukan tentang agama pasal 3b; versi 1.6 menambah gaya kata pemukul berakar tradisi pasal 3c; versi 1.7 menambah kalimat pembuka singkat sesudah H2 sebelum H3 pertama pasal 4b, semuanya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
+Versi 1.8, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik; versi 1.4 menambah teknik mengingatkan pembaca dengan padanan istilah khas pasal 3a; versi 1.5 menambah pengingat sistem keyakinan bukan tentang agama pasal 3b; versi 1.6 menambah gaya kata pemukul berakar tradisi pasal 3c; versi 1.7 menambah kalimat pembuka singkat sesudah H2 sebelum H3 pertama pasal 4b; versi 1.8 menambah larangan fokus keyword menjadi anchor teks ke halaman lain pasal 6b, semuanya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
 
 ## 1. Tujuan artikel Neurolism
 
@@ -116,7 +116,7 @@ Judul pola "Apa Itu X: Sejarah, Cara Kerja + Fakta Terbaru/FAQs" dilarang. Judul
 ## 6. SEO tanpa kehilangan suara
 
 - Kata kunci dan maksud pencarian dijawab, tetapi dengan vonis pemilik di awal, bukan definisi.
-- Istilah penting yang punya artikel sendiri ditautkan kontekstual ke artikel itu.
+- Istilah penting yang punya artikel sendiri ditautkan kontekstual ke artikel itu, kecuali frasa itu adalah fokus keyword halaman ini sendiri (pasal 6b).
 - Artikel mengalir ke halaman layanan/kelas yang relevan lewat cerita pengalaman, bukan promosi. Single post tidak memuat kotak kontak konsultasi; jalur WhatsApp ada di homepage dan halaman layanan.
 - Meta, schema, dan sitemap urusan plugin SEO; penulis tidak mengarangnya di badan artikel.
 
@@ -130,6 +130,17 @@ Pemilik menegaskan 2026-12-24: artikel tetap punya tautan ke luar, terutama untu
 - Atribusi akurat, temuan tidak dibesar-besarkan. Nyeri eksperimental disebut nyeri eksperimental, "dianggap aman di tangan profesional terlatih" tidak ditulis "terbukti aman untuk semua orang". Presisi atribusi adalah bagian dari kredibilitas, bukan kelemahan vonis.
 - Tautan penguat tidak menggantikan pengalaman praktik "saya". Klaim dari praktik dibuktikan praktik; klaim ilmiah dibuktikan riset. Keduanya berdampingan, tidak saling menelan.
 - Pilot teladannya artikel Hipnoterapi (neurolism.web.id/hipnoterapi/): lima klaim ditambatkan ke fMRI Jiang dan Spiegel di Stanford 2017, pedoman American College of Gastroenterology 2021, meta-analisis Thompson 2019, meta-analisis Valentine 2019, dan NCCIH Amerika Serikat 2022, divonis pemeriksa terpisah lulus 5/5 dan disetujui pemilik 2026-12-24 untuk diterapkan semua.
+
+## 6b. Fokus keyword bukan anchor ke halaman lain
+
+Pemilik menegaskan 2026-12-24: fokus keyword artikel tidak boleh menjadi anchor teks untuk tautan ke halaman lain. Frasa yang sedang diperjuangkan halaman ini tidak boleh diserahkan sebagai papan nama halaman tetangga.
+
+- Anchor yang persis sama dengan fokus keyword halaman ini — beda huruf besar-kecil tetap dihitung sama — tidak boleh menaut ke halaman mana pun selain halaman ini sendiri. Ini berlaku walau halaman tujuannya relevan dan titik tautannya terasa natural.
+- Perbaikannya dua jalan. Lepas tautannya dan biarkan frasa fokus keyword berdiri sebagai teks biasa, atau ganti anchornya dengan frasa lain yang bukan fokus keyword halaman ini. Tautan ke halaman tujuan boleh dipertahankan lewat anchor pengganti itu bila titiknya memang layak ditautkan; kalau titiknya tidak layak, tautannya dibuang sekalian, bukan dipaksa pindah.
+- Contoh pelanggaran dari pemilik: di artikel `tanda-orang-terhipnotis`, frasa "Tanda orang terhipnotis" tertaut ke `/apa-itu-hipnosis/`. Fokus keyword halaman itu sendiri dipakai jadi anchor ke halaman lain — itu yang dilarang.
+- Perbaikan contoh itu: "Tanda orang terhipnotis" dilepas tautannya menjadi teks biasa, atau kalimatnya disusun ulang supaya yang tertaut ke `/apa-itu-hipnosis/` adalah frasa lain yang relevan, misalnya "apa itu hipnosis" atau "cara kerja hipnosis" — bukan fokus keyword halaman ini.
+- Aturan ini tidak melarang menautkan istilah penting lain (pasal 6) dan tidak melarang anchor fokus keyword halaman tujuan; yang dilarang hanya memakai fokus keyword halaman yang sedang ditulis sebagai anchor keluar.
+- Gerbang terukur: pemeriksa memindai semua anchor tautan internal di badan artikel dan membandingkannya dengan fokus keyword halaman ini; anchor persis fokus keyword sendiri yang menaut ke halaman lain harus **nol** sebelum artikel dilaporkan selesai.
 
 ## 7. Contoh teladan gaya asli
 
@@ -155,7 +166,8 @@ Artikel belum selesai bila satu saja gagal:
 7. Penutup keputusan/tantangan, MAIN DI INTI!! hanya bila memang sampai inti.
 8. Kerajinan paragraf pasal 4a lulus hitungan: nol paragraf di atas 30 kata, nol paragraf dengan "Anda" lebih dari satu, panjang bervariasi organik, pemukul acak.
 9. Klaim ilmiah/efektivitas yang butuh penguat tertaut kontekstual ke sumber primer pasal 6a, nama peneliti/institusi dan tahun disebut natural, atribusi akurat, tautan hidup terverifikasi.
-10. Dibaca keras-keras terdengar seperti Dedi Ariko bicara, bukan ensiklopedia.
+10. Nol anchor persis fokus keyword halaman ini sendiri yang menaut ke halaman lain pasal 6b; anchor fokus keyword dilepas tautannya atau diganti frasa lain yang bukan fokus keyword halaman ini.
+11. Dibaca keras-keras terdengar seperti Dedi Ariko bicara, bukan ensiklopedia.
 
 ## 9. Prioritas tulis ulang
 
