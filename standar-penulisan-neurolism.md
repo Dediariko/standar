@@ -1,6 +1,6 @@
 # Standar Gaya Penulisan Neurolism — Sekali Baca
 
-Versi 1.4, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik; versi 1.4 menambah teknik mengingatkan pembaca dengan padanan istilah khas pasal 3a, semuanya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
+Versi 1.5, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik; versi 1.4 menambah teknik mengingatkan pembaca dengan padanan istilah khas pasal 3a; versi 1.5 menambah pengingat sistem keyakinan bukan tentang agama pasal 3b, semuanya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
 
 ## 1. Tujuan artikel Neurolism
 
@@ -38,6 +38,24 @@ Pemilik mengajar tekniknya 2026-12-24: kadang-kadang ingatkan pembaca dengan pad
 - Contoh padanan yang sah: kondisi emosi dan mental disebut kondisi batin; sistem keyakinan disebut program yang terinstal sejak kecil; hening disebut batin yang diam. Padanan baru boleh dibuat asal maknanya tidak bergeser dari konsep pemilik.
 - Teknik ini dipakai sesekali dan natural, di titik pembaca mungkin mulai jauh dari istilahnya. Tidak dipaksa di setiap seksi, tidak jadi pola kalimat yang sama berulang, dan tidak menggantikan istilah khasnya — istilah khas tetap yang memimpin, padanannya yang mendekatkan.
 - Nada mengingatkan, bukan mendefinisikan. Bukan "kondisi batin adalah...", melainkan sapaan langsung seperti contoh pemilik: itu sama saja, dan mungkin lebih dekat dengan Anda.
+
+## 3b. Mengingatkan pembaca: sistem keyakinan bukan tentang agama
+
+Pemilik menegaskan 2026-12-24: saat menyebut sistem keyakinan, kadang-kadang ingatkan pembaca agar tidak salah tangkap. Contoh persis pemilik:
+
+> Saat saya menyebut sistem keyakinan.. Ini bukan tentang Agama Anda. Walaupun itu memang masuk dalam standar yang sama. Ini tentang sistem yang hidup dan berlaku dalam dimensi pikiran Anda. Baca: Apa itu sistem keyakinan
+
+- Pengingat ini dipakai sesekali dan natural, di titik pembaca mungkin mengira sistem keyakinan yang dimaksud adalah agama. Tidak dipaksa di setiap artikel atau setiap seksi, dan tidak jadi pola kalimat yang sama berulang.
+- Maksudnya diluruskan tanpa menyerang agama pembaca: agama memang masuk dalam standar yang sama, tetapi yang dibedah Neurolism adalah sistem yang hidup dan berlaku dalam dimensi pikiran Anda — program keyakinan yang mengemudikan kondisi emosi dan mental sehari-hari.
+- Pengingat disertai tautan Baca ke artikel sistem keyakinan di situs: [Apa itu sistem keyakinan](https://neurolism.web.id/bagaimana-sistem-keyakinan-bekerja/) (slug `bagaimana-sistem-keyakinan-bekerja`, artikel "Bagaimana sistem keyakinan itu bekerja"). Tautan diletakkan kontekstual di kalimat pengingatnya, bukan daftar bacaan tempelan di akhir.
+- Nada mengingatkan, bukan mendefinisikan dan bukan berdebat. Satu-dua kalimat cukup, lalu kembali ke vonis artikelnya.
+- Penyampaiannya divariasikan agar tidak sama persis antarartikel, intinya tetap: bukan agama, sistem yang hidup dalam dimensi pikiran. Contoh variasi yang sah, pilih dan ubah seperlunya mengikuti konteks artikel:
+  - "Jangan salah tangkap. Sistem keyakinan yang saya bedah bukan agama Anda, melainkan program yang hidup di pikiran Anda. Baca: [Apa itu sistem keyakinan](https://neurolism.web.id/bagaimana-sistem-keyakinan-bekerja/)"
+  - "Ini bukan soal agama. Walaupun agama masuk standar yang sama, yang bekerja di sini adalah sistem keyakinan dalam dimensi pikiran Anda sendiri."
+  - "Saya tidak sedang membahas agama Anda. Saya membedah sistem yang hidup dan berlaku di dalam pikiran, yang mengemudikan batin Anda tiap hari."
+  - "Bedakan dulu. Keyakinan yang saya maksud bukan label agama, tetapi sistem hidup yang menanam perintah ke kondisi emosi dan mental Anda."
+  - "Agama Anda urusan Anda. Yang saya bongkar sistem keyakinan yang berjalan di dimensi pikiran, sadar atau tidak sadar."
+- Variasi di atas contoh, bukan templat wajib. Penulis membuat penyampaian sendiri selama intinya sama dan nadanya mengingatkan, bukan menyerang.
 
 ## 4. Struktur mengikuti pikiran, bukan template
 
@@ -102,7 +120,7 @@ Artikel belum selesai bila satu saja gagal:
 
 1. Paragraf pertama vonis pemilik, bukan definisi.
 2. Ada "saya" dari praktik nyata dan "Anda" yang disapa langsung.
-3. Istilah wajib pasal 3 hadir dan terhubung; pembaca sesekali diingatkan padanan istilah yang lebih dekat pasal 3a, natural tidak dipaksa.
+3. Istilah wajib pasal 3 hadir dan terhubung; pembaca sesekali diingatkan padanan istilah yang lebih dekat pasal 3a dan, saat sistem keyakinan disebut, sesekali diingatkan itu bukan tentang agama pasal 3b disertai tautan Baca, natural tidak dipaksa.
 4. Nol frasa terlarang pasal 5, nol judul pola AI.
 5. H2 bukan label generik berurutan, daftar hanya langkah praktik, FAQ hanya pertanyaan nyata.
 6. Sudut melawan arus terasa; artikel tidak bisa dipindah ke situs lain tanpa kehilangan makna.
