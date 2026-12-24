@@ -1,6 +1,6 @@
 # Standar Gaya Penulisan Neurolism — Sekali Baca
 
-Versi 1.5, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik; versi 1.4 menambah teknik mengingatkan pembaca dengan padanan istilah khas pasal 3a; versi 1.5 menambah pengingat sistem keyakinan bukan tentang agama pasal 3b, semuanya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
+Versi 1.6, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik; versi 1.4 menambah teknik mengingatkan pembaca dengan padanan istilah khas pasal 3a; versi 1.5 menambah pengingat sistem keyakinan bukan tentang agama pasal 3b; versi 1.6 menambah gaya kata pemukul berakar tradisi pasal 3c, semuanya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
 
 ## 1. Tujuan artikel Neurolism
 
@@ -56,6 +56,24 @@ Pemilik menegaskan 2026-12-24: saat menyebut sistem keyakinan, kadang-kadang ing
   - "Bedakan dulu. Keyakinan yang saya maksud bukan label agama, tetapi sistem hidup yang menanam perintah ke kondisi emosi dan mental Anda."
   - "Agama Anda urusan Anda. Yang saya bongkar sistem keyakinan yang berjalan di dimensi pikiran, sadar atau tidak sadar."
 - Variasi di atas contoh, bukan templat wajib. Penulis membuat penyampaian sendiri selama intinya sama dan nadanya mengingatkan, bukan menyerang.
+
+## 3c. Kata pemukul berakar tradisi
+
+Pemilik mengajar gayanya 2026-12-24, soal batin: kata pemukul berakar tradisi, lalu dibedah maknanya dengan istilah Neurolism. Contoh persis pemilik:
+
+> Makanya, orang-orang jaman dulu sering menyebut istilah, olah kebatinan. Yang di olah itu, latihan membangun ulang kondisi emosi dan mental yang sudah rusak sejak lama.
+
+- Polanya dua gerakan. Pertama, angkat istilah yang sudah hidup di tradisi pembaca — olah kebatinan, olah rasa, hening, suwung, sejatine ingsun — sebagai pemukul yang terasa dekat dan tua. Kedua, bedah maknanya dengan istilah Neurolism: yang diolah itu kondisi emosi dan mental, sistem keyakinan, sistem saraf. Tradisi membuka pintu, Neurolism menjelaskan mesinnya.
+- Pemukul tradisi bukan hiasan mistis dan bukan klaim klenik. Istilah lama tidak dibiarkan menggantung sebagai aura; maknanya selalu ditarik ke kondisi batin yang bisa dilatih, dibangun ulang, dan diukur dari perubahan hidup pembaca.
+- Letaknya natural di dekat padanan istilah pasal 3a atau di titik pembaca mungkin menganggap konsep Neurolism barang baru. Orang jaman dulu sudah menyebutnya; Neurolism membedah cara kerjanya. Itu yang membuat vonis terasa berakar, bukan impor.
+- Penyampaiannya divariasikan agar tidak sama persis antarartikel, intinya tetap: istilah tradisi disebut, lalu dibedah dengan istilah Neurolism. Contoh variasi yang sah, pilih dan ubah seperlunya mengikuti konteks artikel:
+  - "Makanya orang jaman dulu menyebutnya olah kebatinan. Yang diolah bukan kesaktian, melainkan kondisi batin yang sudah lama rusak."
+  - "Leluhur kita menyebutnya olah rasa. Dalam bahasa saya: melatih sistem saraf sampai rasa kembali jujur membaca keadaan."
+  - "Istilah hening itu tua. Yang dilatih di dalamnya kesadaran yang berhenti dikejar pikirannya sendiri."
+  - "Orang dulu bilang batin harus diolah. Batin yang dimaksud itu kondisi emosi dan mental Anda, bukan benda gaib di dalam dada."
+  - "Suwung bukan kosong melompong. Itu kondisi batin yang berhenti dijejali program lama, lalu kehendak mengambil alih."
+- Variasi di atas contoh, bukan templat wajib. Penulis membuat penyampaian sendiri selama dua gerakannya utuh: pemukul tradisi dulu, bedah Neurolism sesudahnya. Satu pemukul tradisi per artikel biasanya cukup; menumpuknya mengubah artikel jadi ceramah budaya.
+- Paragraf pemukul tradisi tunduk pada kerajinan pasal 4a: pendek, acak penempatannya, maksimal satu Anda, boleh berdiri sendiri sebagai pemukul satu-dua kalimat.
 
 ## 4. Struktur mengikuti pikiran, bukan template
 
@@ -120,7 +138,7 @@ Artikel belum selesai bila satu saja gagal:
 
 1. Paragraf pertama vonis pemilik, bukan definisi.
 2. Ada "saya" dari praktik nyata dan "Anda" yang disapa langsung.
-3. Istilah wajib pasal 3 hadir dan terhubung; pembaca sesekali diingatkan padanan istilah yang lebih dekat pasal 3a dan, saat sistem keyakinan disebut, sesekali diingatkan itu bukan tentang agama pasal 3b disertai tautan Baca, natural tidak dipaksa.
+3. Istilah wajib pasal 3 hadir dan terhubung; pembaca sesekali diingatkan padanan istilah yang lebih dekat pasal 3a dan, saat sistem keyakinan disebut, sesekali diingatkan itu bukan tentang agama pasal 3b disertai tautan Baca, natural tidak dipaksa; kata pemukul berakar tradisi pasal 3c, bila dipakai, dibedah maknanya dengan istilah Neurolism, bukan dibiarkan jadi aura mistis.
 4. Nol frasa terlarang pasal 5, nol judul pola AI.
 5. H2 bukan label generik berurutan, daftar hanya langkah praktik, FAQ hanya pertanyaan nyata.
 6. Sudut melawan arus terasa; artikel tidak bisa dipindah ke situs lain tanpa kehilangan makna.
