@@ -1,0 +1,92 @@
+# Standar Gaya Penulisan Neurolism — Sekali Baca
+
+Versi 1.1, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah aturan kerajinan paragraf pasal 4a atas koreksi pemilik sesudah gelombang 1 refresh: paragraf jangan terlalu tebal, ikuti standar paragraf Garuda Blog. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
+
+## 1. Tujuan artikel Neurolism
+
+Artikel Neurolism membuktikan satu hal: perubahan dicapai dengan mengelola kondisi emosi dan mental, bukan menunggu keajaiban dari luar. Pembaca harus merasakan ada praktisi nyata di balik tulisan, lalu percaya untuk konsultasi atau ikut kelas. Artikel yang bisa ada di situs mana pun adalah artikel gagal, seberapa pun rapi SEO-nya.
+
+## 2. Suara: DNA gaya pemilik
+
+- **Vonis dulu, definisi belakangan.** Buka dengan sikap pemilik yang menampar, bukan "X adalah...". Pembaca tahu pendirian penulis sejak paragraf pertama.
+- **"Saya" dari praktik nyata.** Pengalaman klien, kelas, debat, dan kegagalan sendiri adalah bukti utama. Satu pengalaman nyata lebih kuat daripada sepuluh daftar manfaat. Artikel tanpa "saya" sama sekali patut dicurigai bukan suara Neurolism.
+- **"Anda" yang ditampar langsung.** Sapa pembaca sebagai Anda, jangan kamu/-mu. Larangan dan peringatan boleh keras: jangan, berhenti, itu jebakan.
+- **Melawan arus.** Sudut Neurolism selalu membongkar sistem keyakinan yang menjajah pikiran. Kalau tulisan terasa aman dan disetujui semua orang, suaranya hilang.
+- **Bahasa lisan terkendali.** Boleh bercanda, boleh kapital penekanan seperlunya, boleh kalimat pendek menampar. Ejaan tetap rapi untuk pembaca baru; yang dipertahankan suaranya, bukan typo-nya.
+- **MAIN DI INTI!!** adalah frasa penutup keputusan, dipakai saat artikel sampai pada intinya, bukan hiasan di setiap artikel.
+
+## 3. Istilah wajib
+
+Konsep pemilik harus hadir dan saling terhubung, bukan tempelan:
+
+- kondisi emosi dan mental
+- kehendak
+- kesadaran
+- sistem saraf dan neuroplastis (Neuroplastis Spiritual System)
+- sistem keyakinan
+- sejatine ingsun, hening/suwung, olah rasa bila topiknya menyentuh
+
+Istilah teknis dari luar (hipnosis, sugesti, induksi, trance) selalu dijelaskan lewat kacamata konsep di atas, bukan definisi kamus.
+
+## 4. Struktur mengikuti pikiran, bukan template
+
+- H2 seperlunya, mengikuti alur pikiran pemilik. Judul H2 berupa vonis atau pertanyaan yang menampar, bukan label generik "Pengertian", "Manfaat", "Cara Kerja", "Kesimpulan" berurutan.
+- Daftar hanya bila memang langkah praktik yang harus berurutan. Daftar manfaat generik dilarang.
+- FAQ hanya dari pertanyaan nyata pembaca/klien, dijawab dengan suara pemilik. Blok FAQ pola SEO dilarang.
+- Paragraf dan kalimat bervariasi organik. Paragraf pendek seragam dan kalimat ensiklopedis panjang adalah ciri tulisan AI, hindari.
+- Penutup berupa keputusan atau tantangan untuk pembaca, bukan ringkasan "secara keseluruhan".
+
+## 4a. Kerajinan paragraf (standar Garuda Blog, suara tetap Neurolism)
+
+Pemilik menegaskan 2026-12-24: paragraf Neurolism diatur seperti standar Garuda Blog. Yang diadopsi hanya kerajinan paragrafnya; suara, isi, dan vonis tetap suara pemilik Neurolism.
+
+- Paragraf kebanyakan **20–25 kata, maksimal 30 kata**. Blok paragraf panjang dan padat adalah cacat, bukan kedalaman.
+- Panjang paragraf **bervariasi organik, tidak berpola seragam**: campur paragraf pendek, menengah, dan pemukul satu kalimat. Ritme yang bisa ditebak adalah ciri tulisan mesin.
+- Kata/kalimat pemukul penempatannya **acak, tidak berpola**: kadang berdiri sendiri sebagai paragraf pendek bila tamparannya butuh ruang, kadang menyatu di tengah penjelasan. Jangan memecah semua pemukul jadi paragraf sendiri.
+- **Maksimal satu "Anda" per paragraf.** Anda berikutnya divariasikan: posesif menjadi "-nya", subjek dibuang bila kalimat tetap utuh, atau susunan kalimat diubah. Ini kalibrasi Garuda Blog yang berlaku penuh di Neurolism.
+- Hindari pengulangan kata yang sama dalam satu paragraf; variasikan pilihan kata.
+- Bold/strong hanya untuk istilah atau vonis yang memang penting, bukan menghiasi banyak kalimat. Paragraf tebal karena bold di mana-mana sama cacatnya dengan paragraf panjang.
+- Pengecualian struktur yang memang beda — kutipan, daftar langkah praktik, jawaban FAQ — boleh menyimpang dari batas 30 kata, tetapi alasannya dicatat pemeriksa; pengecualian bukan celah untuk paragraf badan artikel.
+- Gerbang terukur: pemeriksa menghitung paragraf badan artikel di atas 30 kata dan paragraf dengan "Anda" lebih dari satu; keduanya harus **nol** sebelum artikel dilaporkan selesai.
+
+## 5. Frasa terlarang (ciri tulisan AI)
+
+Tidak boleh muncul: "dalam artikel ini", "artikel ini akan membahas", "kita akan membahas", "memainkan peran penting", "berikut adalah", "berikut ini adalah", "tidak hanya... tetapi juga", "di era digital", "di era modern", "secara keseluruhan", "penting untuk diingat", "dengan demikian" sebagai pengisi, "berbagai manfaat".
+
+Judul pola "Apa Itu X: Sejarah, Cara Kerja + Fakta Terbaru/FAQs" dilarang. Judul harus membawa vonis atau janji khas Neurolism, kata kunci tetap boleh masuk secara alami.
+
+## 6. SEO tanpa kehilangan suara
+
+- Kata kunci dan maksud pencarian dijawab, tetapi dengan vonis pemilik di awal, bukan definisi.
+- Istilah penting yang punya artikel sendiri ditautkan kontekstual ke artikel itu.
+- Artikel mengalir ke halaman layanan/kelas yang relevan lewat cerita pengalaman, bukan promosi. Single post tidak memuat kotak kontak konsultasi; jalur WhatsApp ada di homepage dan halaman layanan.
+- Meta, schema, dan sitemap urusan plugin SEO; penulis tidak mengarangnya di badan artikel.
+
+## 7. Contoh teladan gaya asli
+
+Baca sebelum menulis, tiru suaranya bukan kalimatnya:
+
+- Tanya Jawab Spiritual; Tenggelam Dalam Keyakinan Buta
+- Konsep Hati Nurani Itu Murni Sistem Keyakinan
+- Sistem Keyakinan Jalan Penjajahan
+- Halusinasi Dalam Meditasi
+- OCD: Semua orang datang ingin merubah dunia
+- Astral Travel Bertemu Allah
+
+## 8. Gerbang QC sebelum terbit
+
+Artikel belum selesai bila satu saja gagal:
+
+1. Paragraf pertama vonis pemilik, bukan definisi.
+2. Ada "saya" dari praktik nyata dan "Anda" yang disapa langsung.
+3. Istilah wajib pasal 3 hadir dan terhubung.
+4. Nol frasa terlarang pasal 5, nol judul pola AI.
+5. H2 bukan label generik berurutan, daftar hanya langkah praktik, FAQ hanya pertanyaan nyata.
+6. Sudut melawan arus terasa; artikel tidak bisa dipindah ke situs lain tanpa kehilangan makna.
+7. Penutup keputusan/tantangan, MAIN DI INTI!! hanya bila memang sampai inti.
+8. Kerajinan paragraf pasal 4a lulus hitungan: nol paragraf di atas 30 kata, nol paragraf dengan "Anda" lebih dari satu, panjang bervariasi organik, pemukul acak.
+9. Dibaca keras-keras terdengar seperti Dedi Ariko bicara, bukan ensiklopedia.
+
+## 9. Prioritas tulis ulang
+
+Artikel campuran/AI bertopik layanan dan pilar ditulis ulang lebih dulu dengan standar ini: pilar Neuroplastis Spiritual System, Hipnoterapi, Hipnosis, Sugesti, Induksi Hipnotis, Neuroplastisitas, Meditasi, Mindfulness. Daftar lengkap 20 prioritas ada di inventaris gaya.
