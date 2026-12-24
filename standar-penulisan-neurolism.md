@@ -1,6 +1,6 @@
 # Standar Gaya Penulisan Neurolism — Sekali Baca
 
-Versi 1.1, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah aturan kerajinan paragraf pasal 4a atas koreksi pemilik sesudah gelombang 1 refresh: paragraf jangan terlalu tebal, ikuti standar paragraf Garuda Blog. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
+Versi 1.2, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
 
 ## 1. Tujuan artikel Neurolism
 
@@ -42,7 +42,8 @@ Pemilik menegaskan 2026-12-24: paragraf Neurolism diatur seperti standar Garuda 
 
 - Paragraf kebanyakan **20–25 kata, maksimal 30 kata**. Blok paragraf panjang dan padat adalah cacat, bukan kedalaman.
 - Panjang paragraf **bervariasi organik, tidak berpola seragam**: campur paragraf pendek, menengah, dan pemukul satu kalimat. Ritme yang bisa ditebak adalah ciri tulisan mesin.
-- Kata/kalimat pemukul penempatannya **acak, tidak berpola**: kadang berdiri sendiri sebagai paragraf pendek bila tamparannya butuh ruang, kadang menyatu di tengah penjelasan. Jangan memecah semua pemukul jadi paragraf sendiri.
+- **Ritme random, bukan seragam.** Pemilik menegaskan: jangan semua paragraf 20–25 kata seragam. Harus ada variasi acak yang hidup: beberapa **kalimat pendek satu paragraf untuk pemukul**, berdiri sendiri di titik yang butuh ruang, diselingi paragraf sedang 20–25 kata dan sesekali paragraf lebih panjang sampai 30 kata. Pemukul yang sudah ada di teks dipisah jadi paragraf pendek sendiri secara acak, tidak berpola, tidak wajib ada di setiap seksi, dan tidak semua pemukul dipisah — sebagian tetap menyatu di tengah penjelasan.
+- Distribusi sehatnya terukur: mayoritas paragraf di kisaran 15–25 kata dengan rata-rata sekitar 20, paragraf pemukul pendek di bawah 12 kata muncul beberapa kali per artikel secara acak, pola jumlah kalimat per paragraf tidak seragam (bukan satu kalimat terus, bukan dua kalimat terus). Pemeriksa memvonis ritme ini eksplisit; angka lulus tetapi ritme templat adalah gagal.
 - **Maksimal satu "Anda" per paragraf.** Anda berikutnya divariasikan: posesif menjadi "-nya", subjek dibuang bila kalimat tetap utuh, atau susunan kalimat diubah. Ini kalibrasi Garuda Blog yang berlaku penuh di Neurolism.
 - Hindari pengulangan kata yang sama dalam satu paragraf; variasikan pilihan kata.
 - Bold/strong hanya untuk istilah atau vonis yang memang penting, bukan menghiasi banyak kalimat. Paragraf tebal karena bold di mana-mana sama cacatnya dengan paragraf panjang.
