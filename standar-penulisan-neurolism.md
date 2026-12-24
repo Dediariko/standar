@@ -1,6 +1,6 @@
 # Standar Gaya Penulisan Neurolism — Sekali Baca
 
-Versi 1.8, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik; versi 1.4 menambah teknik mengingatkan pembaca dengan padanan istilah khas pasal 3a; versi 1.5 menambah pengingat sistem keyakinan bukan tentang agama pasal 3b; versi 1.6 menambah gaya kata pemukul berakar tradisi pasal 3c; versi 1.7 menambah kalimat pembuka singkat sesudah H2 sebelum H3 pertama pasal 4b; versi 1.8 menambah larangan fokus keyword menjadi anchor teks ke halaman lain pasal 6b, semuanya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
+Versi 1.9, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik; versi 1.4 menambah teknik mengingatkan pembaca dengan padanan istilah khas pasal 3a; versi 1.5 menambah pengingat sistem keyakinan bukan tentang agama pasal 3b; versi 1.6 menambah gaya kata pemukul berakar tradisi pasal 3c; versi 1.7 menambah kalimat pembuka singkat sesudah H2 sebelum H3 pertama pasal 4b; versi 1.8 menambah larangan fokus keyword menjadi anchor teks ke halaman lain pasal 6b; versi 1.9 menambah judul tesis pemilik sebagai pintu berpikir pasal 6c, semuanya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
 
 ## 1. Tujuan artikel Neurolism
 
@@ -142,6 +142,16 @@ Pemilik menegaskan 2026-12-24: fokus keyword artikel tidak boleh menjadi anchor 
 - Aturan ini tidak melarang menautkan istilah penting lain (pasal 6) dan tidak melarang anchor fokus keyword halaman tujuan; yang dilarang hanya memakai fokus keyword halaman yang sedang ditulis sebagai anchor keluar.
 - Gerbang terukur: pemeriksa memindai semua anchor tautan internal di badan artikel dan membandingkannya dengan fokus keyword halaman ini; anchor persis fokus keyword sendiri yang menaut ke halaman lain harus **nol** sebelum artikel dilaporkan selesai.
 
+## 6c. Judul tesis pemilik adalah pintu berpikir
+
+Pemilik menegaskan 2026-12-24 soal judul "DMT! Cara Rahasia Bertemu Tuhan": apa yang orang selama ini anggap bertemu Tuhan pada dasarnya tidak berbeda dengan berbagai fenomena yang beliau jelaskan, dan beliau ingin membawa audiens berpikir ke arah sana. Judul seperti itu adalah tesis dan pintu berpikir, bukan sekadar umpan klik dan bukan janji hasil.
+
+- Judul asli pemilik yang provokatif tidak diganti judul aman hanya demi kehati-hatian. Menggantinya membunuh tesisnya dan alasan audiens masuk; kehati-hatian dikerjakan di isi, bukan dengan menumpulkan pintunya.
+- Isi wajib memimpin dengan tesis judul itu: fenomena yang disebut judul dibedah sejajar fenomena lain yang dijelaskan pemilik — mimpi, halusinasi meditasi, pengalaman spiritual, dan sejenisnya — supaya audiens dibawa berpikir ke arah sana, bukan dibelokkan ke vonis aman yang tidak menjawab judul.
+- Pintu berpikir bukan izin menyesatkan. Batas bukti, risiko, dan hukum tetap dibentangkan terang di dalam artikel; untuk topik zat terlarang tidak ada instruksi atau anjuran pemakaian dalam bentuk apa pun.
+- Contoh pelanggaran: refresh gelombang 3 mengganti judul itu menjadi "DMT Bukan Jalan Pintas Bertemu Tuhan". Judulnya aman, tetapi tesis pemilik hilang. Perbaikannya judul asli dikembalikan, pembuka dan penutup diselaraskan ke tesis, batas hukum tetap.
+- Gerbang terukur: pemeriksa membandingkan judul live dengan judul asli pemilik dari backup sebelum refresh; perubahan judul artikel gaya asli tanpa perintah pemilik harus **nol**, dan pembuka artikel wajib menyebut tesis judulnya secara eksplisit.
+
 ## 7. Contoh teladan gaya asli
 
 Baca sebelum menulis, tiru suaranya bukan kalimatnya:
@@ -167,7 +177,8 @@ Artikel belum selesai bila satu saja gagal:
 8. Kerajinan paragraf pasal 4a lulus hitungan: nol paragraf di atas 30 kata, nol paragraf dengan "Anda" lebih dari satu, panjang bervariasi organik, pemukul acak.
 9. Klaim ilmiah/efektivitas yang butuh penguat tertaut kontekstual ke sumber primer pasal 6a, nama peneliti/institusi dan tahun disebut natural, atribusi akurat, tautan hidup terverifikasi.
 10. Nol anchor persis fokus keyword halaman ini sendiri yang menaut ke halaman lain pasal 6b; anchor fokus keyword dilepas tautannya atau diganti frasa lain yang bukan fokus keyword halaman ini.
-11. Dibaca keras-keras terdengar seperti Dedi Ariko bicara, bukan ensiklopedia.
+11. Judul tesis pemilik pasal 6c utuh: judul asli tidak diganti judul aman tanpa perintah pemilik, pembuka menyebut tesisnya, fenomena judul dibedah sejajar fenomena lain, batas bukti/risiko/hukum tetap terang.
+12. Dibaca keras-keras terdengar seperti Dedi Ariko bicara, bukan ensiklopedia.
 
 ## 9. Prioritas tulis ulang
 
