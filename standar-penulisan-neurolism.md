@@ -1,6 +1,6 @@
 # Standar Gaya Penulisan Neurolism — Sekali Baca
 
-Versi 1.9, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik; versi 1.4 menambah teknik mengingatkan pembaca dengan padanan istilah khas pasal 3a; versi 1.5 menambah pengingat sistem keyakinan bukan tentang agama pasal 3b; versi 1.6 menambah gaya kata pemukul berakar tradisi pasal 3c; versi 1.7 menambah kalimat pembuka singkat sesudah H2 sebelum H3 pertama pasal 4b; versi 1.8 menambah larangan fokus keyword menjadi anchor teks ke halaman lain pasal 6b; versi 1.9 menambah judul tesis pemilik sebagai pintu berpikir pasal 6c, semuanya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
+Versi 2.0, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik; versi 1.4 menambah teknik mengingatkan pembaca dengan padanan istilah khas pasal 3a; versi 1.5 menambah pengingat sistem keyakinan bukan tentang agama pasal 3b; versi 1.6 menambah gaya kata pemukul berakar tradisi pasal 3c; versi 1.7 menambah kalimat pembuka singkat sesudah H2 sebelum H3 pertama pasal 4b; versi 1.8 menambah larangan fokus keyword menjadi anchor teks ke halaman lain pasal 6b; versi 1.9 menambah judul tesis pemilik sebagai pintu berpikir pasal 6c; versi 2.0 menambah alur berpikir pemilik yang wajib dipertahankan pada refresh artikel lama pasal 4c, semuanya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
 
 ## 1. Tujuan artikel Neurolism
 
@@ -107,6 +107,43 @@ Pemilik menegaskan 2026-12-24 dari artikel Hipnoterapi untuk Trauma: setiap ada 
 - Pembuka tunduk kerajinan paragraf pasal 4a: maksimal 30 kata, maksimal satu "Anda", ritme menyatu dengan paragraf sekitarnya, boleh jadi pemukul pendek bila titiknya memang butuh ruang.
 - Gerbang terukur: pemeriksa memindai badan artikel; pola H2 langsung diikuti H3 tanpa paragraf di antaranya harus **nol** sebelum artikel dilaporkan selesai.
 
+## 4c. Refresh artikel lama: alur berpikir pemilik dipertahankan
+
+Pemilik menegaskan 2026-12-24: refresh artikel lama beliau wajib memakai alur tulisan lama. Yang dipertahankan bukan hanya judul dan suara (pasal 2 dan 6c), melainkan urutan bagaimana pemilik membawa audiens berpikir dari tahap ke tahap sampai kesimpulan. Alur itu cara pemilik mengajar; mengacaknya sama dengan mengganti cara berpikirnya.
+
+- Sebelum refresh, petakan alur tulisan lama tahap demi tahap dari backup atau versi sebelum refresh: pertanyaan pembuka, contoh, belokan, bantahan, penjelasan, sampai kesimpulan. Peta urutan ini pegangan penulis selama refresh dan pegangan pemeriksa sesudahnya.
+- Bahasa dirapikan, urutan tidak diubah. Ejaan, kalimat, kerajinan paragraf pasal 4a, padanan istilah pasal 3a, pengingat pasal 3b, pemukul tradisi pasal 3c, dan tautan penguat pasal 6a boleh diperbaiki atau disisipkan di tahap yang relevan. Urutan pertanyaan, contoh, belokan, dan kesimpulan tetap seperti tulisan lama.
+- Dilarang menyusun ulang demi template SEO. Definisi tidak dipindah ke pembuka, kesimpulan tidak ditarik ke depan menjadi vonis aman, tahap tengah tidak dibuang karena terasa lambat, dan H2 mengikuti tahap alur pemilik, bukan label generik pasal 4. Vonis dan tesis pembuka pasal 2 dan 6c mempertajam pintu masuk, bukan mengganti perjalanan berpikirnya.
+- Penambahan baru — riset, tautan, media, batas bukti, risiko, dan hukum — masuk sebagai penguat di tahap yang sedang dibahas, bukan bab baru yang memotong alur. Kalau penambahan tidak punya tahap yang cocok, jangan dipaksakan masuk.
+- Bagian yang tidak aman ditulis ulang konsepnya tanpa instruksi. Tahap yang menyentuh zat terlarang atau praktik berbahaya tetap dipertahankan tempatnya dalam alur sebagai konsep, fenomena, mekanisme tubuh, risiko, serta batas bukti dan hukum. Dosis, cara memakai, cara membuat, cara memperoleh, langkah memicu, dan anjuran mencoba harus nol, dalam bentuk apa pun, termasuk dibungkus kata alami, rahasia, atau tradisi.
+- Pasal ini berlaku untuk tulisan lama pemilik. Alur generik artikel AI atau campuran bukan alur berpikir pemilik dan tidak wajib dipertahankan atas nama pasal ini; artikel seperti itu dibangun ulang dengan suara pasal 2 mengikuti prioritas pasal 9.
+
+Contoh teladan dari pemilik adalah alur berpikir artikel DMT. Urutan tahapnya dipertahankan apa adanya saat refresh:
+
+1. Pengalaman bertemu Tuhan.
+2. Pertanyaan apa yang memungkinkan pengalaman itu.
+3. Kebijaksanaan kuno.
+4. Halusinasi sebagai fenomena.
+5. Kondisi otak.
+6. Hormon sakral.
+7. Ruang gelap.
+8. Definisi.
+9. Eksistensi.
+10. Struktur pineal.
+11. Sains.
+12. Penelitian.
+13. Cara rahasia.
+14. Pemicu alami.
+15. Tanpa stres.
+16. Apakah benar.
+17. Kesimpulan.
+
+Perhatikan cara alur itu bekerja. Definisi baru muncul di tahap kedelapan, sesudah audiens dibawa melewati pengalaman, fenomena, dan kondisi otak; jangan dipindah ke pembuka demi kebiasaan definisi dulu. Tahap "cara rahasia" dan "pemicu alami" adalah tahap pertanyaan dan konsep dalam alur, bukan izin memberi instruksi; keduanya ditulis ulang konsepnya tanpa langkah, dosis, atau anjuran. Tahap "apakah benar" tetap menjadi pertanyaan penguji sebelum kesimpulan, tidak dihapus demi kepastian palsu dan tidak dijawab di awal. Kesimpulan tetap di ujung, sebagai keputusan sesudah seluruh perjalanan berpikir dilewati.
+
+Urutan DMT itu milik artikel DMT, bukan template untuk artikel lain. Artikel lama lain dipetakan dari alur lamanya sendiri dan dipertahankan urutannya sendiri; memaksakan pola DMT ke artikel lain sama salahnya dengan mengacak alur artikel DMT.
+
+- Gerbang terukur: pemeriksa membandingkan peta alur tulisan lama dengan hasil refresh tahap demi tahap. Tahap yang hilang, tertukar, atau dipindah tempatnya harus **nol**, dan instruksi pada bagian yang tidak aman harus **nol**, sebelum artikel dilaporkan selesai.
+
 ## 5. Frasa terlarang (ciri tulisan AI)
 
 Tidak boleh muncul: "dalam artikel ini", "artikel ini akan membahas", "kita akan membahas", "memainkan peran penting", "berikut adalah", "berikut ini adalah", "tidak hanya... tetapi juga", "di era digital", "di era modern", "secara keseluruhan", "penting untuk diingat", "dengan demikian" sebagai pengisi, "berbagai manfaat".
@@ -178,7 +215,8 @@ Artikel belum selesai bila satu saja gagal:
 9. Klaim ilmiah/efektivitas yang butuh penguat tertaut kontekstual ke sumber primer pasal 6a, nama peneliti/institusi dan tahun disebut natural, atribusi akurat, tautan hidup terverifikasi.
 10. Nol anchor persis fokus keyword halaman ini sendiri yang menaut ke halaman lain pasal 6b; anchor fokus keyword dilepas tautannya atau diganti frasa lain yang bukan fokus keyword halaman ini.
 11. Judul tesis pemilik pasal 6c utuh: judul asli tidak diganti judul aman tanpa perintah pemilik, pembuka menyebut tesisnya, fenomena judul dibedah sejajar fenomena lain, batas bukti/risiko/hukum tetap terang.
-12. Dibaca keras-keras terdengar seperti Dedi Ariko bicara, bukan ensiklopedia.
+12. Alur berpikir pemilik pasal 4c utuh pada refresh artikel lama: urutan pertanyaan, contoh, belokan, dan kesimpulan sama dengan tulisan lama tahap demi tahap, bahasa saja yang dirapikan, penambahan hanya penguat di tahapnya, dan bagian yang tidak aman ditulis ulang konsepnya tanpa instruksi; tahap hilang atau tertukar nol, instruksi berbahaya nol.
+13. Dibaca keras-keras terdengar seperti Dedi Ariko bicara, bukan ensiklopedia.
 
 ## 9. Prioritas tulis ulang
 
