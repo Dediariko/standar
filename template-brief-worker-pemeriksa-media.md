@@ -67,3 +67,8 @@ kosong:
 - Laporan selesai wajib melampirkan: URL live, judul, meta, kata/media lama
   vs baru vs referensi, keluaran gerbang EXIT 0, tabel vonis art per gambar,
   screenshot mobile, dan sisa yang belum terbukti disebut apa adanya.
+
+## Penajaman format infografis (pemilik 25 Desember 2026 19:59 WIB)
+Penajaman pemilik 25 Des 2026 19:59 WIB: bentuk infografis menyesuaikan konteks dan menggunakan beberapa format — format dipilih dari konteks seksi dan hubungan data yang diajarkan (modul adegan, dua halaman berdampingan, panel/screenshot nyata, foto ultra realistis + panel, garis halus, tabel visual, peta, alur/langkah, perbandingan, corong, anatomi, sebab-akibat, kurva/data, dsb.), bukan satu templat seragam untuk semua media/artikel; variasi format antarmedia dalam satu artikel dan antarartikel adalah kewajiban, templat yang sama diulang-ulang tanpa alasan konteks = gagal. Namun standar kualitas tetap sangat tinggi tanpa kompromi: pilihan format bebas, mutu tidak — art/estetika/jeda, detail, komposisi, label terbaca desktop+HP342, gerbang QC EXIT 0, dan vonis art per gambar pemeriksa terpisah tetap gerbang mutlak untuk format apa pun.
+
+Brief worker wajib menyebut format terpilih per media beserta alasan konteks/hubungan datanya; pemeriksa memvonis kesesuaian format dan variasi antarmedia selain art/estetika/jeda/keterbacaan. Format seragam berulang tanpa alasan konteks = GAGAL, buat ulang dengan format yang tepat.
