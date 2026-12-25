@@ -134,7 +134,29 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
    laporan kerja, bukan di halaman). Tanggal akses dicantumkan.
 7. **Tidak ada baris "Sumber:" di bawah tabel.** Sumber hidup di Referensi
    bertanggal di akhir halaman (Statistik) atau ditaut di badan (News).
-8. **Bahasa audiens:** jangan menyuruh audiens mengutip. Tulis "membaca
+8. **Nama sumber wajib cocok dengan tautannya (QC nama sumber, pemilik
+   26 Desember 2026).** Media yang disebut sebagai pelapor — "X
+   melaporkan", "dilaporkan X", "menurut X", anchor persis nama media,
+   atau "via X" di meta sumber — wajib menaut ke domain media itu
+   sendiri. Menyebut ANTARA sambil menaut Validnews/Investor.id adalah
+   kegagalan, walau beritanya tentang hal yang sama; sebut media yang
+   benar-benar diterbitkan tautan itu, dan periksa tanggalnya di
+   halaman tujuan (bukan tanggal kejadian). Sindikasi ditulis
+   eksplisit: hub yang menerbitkan ulang media lain disebut di anchor,
+   mis. "ANTARA, via Jawawa, reported…" dan "CNBC Indonesia via
+   Jawawa" — nama asal tanpa hub-nya gagal QC. Pemilik data yang
+   tautannya ke media pelapor wajib menyebut keduanya: "estimasi
+   Sensor Tower yang dilaporkan PPC Land", "riset Jakpat yang
+   dilaporkan IndoTelko", bukan pemilik data saja. Sebelum publish
+   dan sebelum share URL, jalankan pemeriksa mesin
+   `cek-nama-sumber.py` di repo standar ini pada draf HTML
+   (`python3 cek-nama-sumber.py draf-id.html draf-en.html`); keluar 1
+   = gagal = tidak boleh publish. Peringatan pemilik-data wajib
+   dibaca pemeriksa terpisah dan dibetulkan atau dicatat alasannya.
+   Sapuan berkala: jalankan mode `--semua-json` pada inventaris REST
+   seluruh halaman; hasil 26 Desember 2026: 422 halaman, 11 gagal
+   dibetulkan live, tanggal terbit tidak berubah.
+9. **Bahasa audiens:** jangan menyuruh audiens mengutip. Tulis "membaca
    dengan benar", bukan "mengutip dengan benar". Label fitur boleh
    menyebut sitasi sebagai benda ("Kutipan siap tempel", "Salin sitasi"),
    bukan perintah. Jangan pernah mengklaim "jujur/honest" tentang diri
@@ -453,6 +475,10 @@ gelombang. Daftar periksa minimum:
       schema benar dan tunggal.
 - [ ] Angka cocok sumber primer hari bangun; label metrik + penyebut +
       periode + penerbit di setiap angka; nol headline kompetitor.
+- [ ] QC nama sumber lulus: `cek-nama-sumber.py` pada draf/HTML live
+      keluar 0; nama media pelapor cocok domain tautannya, sindikasi
+      menyebut hub-nya ("via Jawawa"), pemilik data menyebut media
+      pelapornya, meta "via X" cocok source_url (§2.8).
 - [ ] Kata kita vs referensi: lebih lengkap dalam teks **dan** media;
       refresh tidak mengurangi nilai versi lama (ukur lama vs baru vs
       referensi, aset lama bernilai dipulihkan/dibuat ulang lebih baik).
@@ -497,6 +523,9 @@ humor boleh, menutupi masalah tidak.
 ## 12. Larangan ringkas (cek sebelum publish)
 
 - Mengarang angka, kueri, baris tabel, foto, atau fakta kontak.
+- Menyebut nama media pelapor yang tidak cocok dengan domain tautannya
+  (mis. ANTARA menaut Validnews), sindikasi tanpa menyebut hub-nya,
+  atau meta sumber "via X" yang source_url-nya media lain (§2.8).
 - Headline dari kompetitor; panel tanpa label; metrik tertukar dicampur.
 - Stuffing long tail; News duplikat kluster; kanibalisasi kata kunci.
 - Kotak "Baca juga"; baris "Sumber:" bawah tabel; label "Ringkasan.";
@@ -522,3 +551,7 @@ humor boleh, menutupi masalah tidak.
   PDF, PDF komprehensif seperti artikelnya, edisi dua tahun sebelumnya,
   CSV + salin sitasi CC BY 4.0 disapu ke halaman Statistik, favicon sama
   Garuda Themes.
+- 26 Des 2026 — QC nama sumber (§2.8): pemilik menangkap penyebutan
+  ANTARA yang tautannya ke Validnews; sapuan 422 halaman menemukan 11
+  kegagalan sejenis, semua dibetulkan live. Pemeriksa mesin
+  `cek-nama-sumber.py` masuk repo standar dan gerbang QC §11.
