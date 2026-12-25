@@ -1,136 +1,524 @@
-# Standar Garuda /stat — News Long Tail Otomatis
+# Standar Garuda /stat — Sekali Baca untuk Agen Baru
 
-**Status: BERLAKU.** Ditetapkan pemilik 26 Desember 2026 ("Masukkan dalam standar stat di github"). Dokumen ini bagian dari standar Garuda /stat (stat.garuda.website); plan asalnya disusun dan disetujui di ruangan Garuda /stat pada tanggal yang sama. Setiap News long tail /stat wajib mengikuti mesin di bawah — tidak ada News di luar antrean.
+**Status: BERLAKU.** Disusun ulang atas perintah pemilik 26 Desember 2026:
+"Susun standar ini agar agen apa pun dapat menggunakan nya.. walaupun masih
+baru." Formatnya wajib dapat ditindaklanjuti agen lain nanti tanpa bertanya
+ulang hal yang sudah diputuskan di sini.
 
-Siap eksekusi. Sistem ini mengubah long tail keyword menjadi artikel News
-yang menjawab satu pertanyaan spesifik, lalu mengalirkan pembaca ke halaman
-statistik (kluster) dan, bila relevan, halaman layanan. News bukan duplikat
+Dokumen ini satu-satunya pintu masuk kerja Garuda /stat. Agen yang baru
+pertama kali menyentuh /stat cukup membaca dokumen ini dari atas ke bawah,
+lalu bisa mengerjakan tugasnya. Bila ada keputusan pemilik yang lebih baru
+dari dokumen ini, keputusan terbaru menang — dan dokumen ini wajib diperbarui
+di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
+/stat.
+
+---
+
+## 0. Mulai di sini (10 menit pertama agen baru)
+
+1. **Apa ini.** Garuda /stat adalah situs statistik dwibahasa di
+   `https://stat.garuda.website/` (kanonis tanpa `www`), bagian dari Garuda
+   Website (`garuda.website`, blog di `/blog/`, tema di
+   `themes.garuda.website`). Bukan Garuda Indonesia. Ruangan kerjanya
+   terpisah dari Garuda Blog, Garuda Citizen, Neurolism, bordir/sablon, dan
+   PBN — jangan campur merek, data, atau strategi antar-ruangan.
+2. **Tujuan utama: tautan pulang.** /stat dibangun agar orang mengutip dan
+   menyematkan (embed) data kita, dan setiap kutipan/embed membawa tautan
+   kembali ke halaman /stat dan ke root Garuda Website. Fitur embed, CSV,
+   sitasi siap salin, PDF edisi, dan arsip tahunan semua melayani tujuan
+   ini. Kualitas data adalah caranya: angka primer, label metrik jelas,
+   tanggal jelas — audiens tidak perlu disuruh mengutip; data yang penting
+   membuat mereka mau melakukannya sendiri.
+3. **Satu kalimat sistem.** News menangkap angka bertanggal; halaman
+   Statistik adalah halaman hidup yang selalu diperbarui; Top 10 adalah
+   peringkat satu metrik; payung (umbrella) merangkum angka utama dan
+   menaut turun ke kluster; edisi tahunan mengarsipkan keadaan tiap tahun
+   sebagai halaman online + PDF. Audiens melihat angka dan informasi, bukan
+   proses editorial kita.
+4. **Sebelum bekerja:** cek keadaan live dulu (URL polos, bukan hanya REST
+   atau cache-bust). Jangan percaya ingatan, ringkasan lama, atau laporan
+   agen lain tanpa verifikasi. Angka yang akan diterbitkan wajib dicek ke
+   sumber primer pada hari bangun.
+5. **Sesudah bekerja:** setiap pekerjaan live atau artikel sapuan wajib
+   dishare URL-nya di ruangan Garuda /stat per artikel begitu selesai,
+   untuk koreksi pemilik. Jangan menunggu seluruh gelombang selesai.
+   Laporan selesai wajib berisi bukti: URL live, judul, meta, hasil QC,
+   dan tangkapan mobile untuk pekerjaan visual. "Selesai" tanpa bukti live
+   bukan selesai.
+6. **Jangan berhenti di kegagalan pertama.** Satu rute login/akses/alat
+   gagal → otomatis pakai alternatif sah berikutnya, tanpa menunggu
+   diminta. Berhenti hanya bila semua alternatif sah sudah dicoba, lalu
+   laporkan penghalangnya persis. Sebaliknya: jangan mengklaim berhasil
+   yang belum terverifikasi — "belum terbukti" selalu lebih baik daripada
+   klaim percaya diri yang salah.
+
+### Glosarium (istilah yang dipakai di dokumen ini)
+
+- **Kluster** — halaman Statistik satu topik (mis. statistik TikTok).
+  Data lengkap, hidup, diperbarui terus.
+- **News** — artikel berita satu angka/pertanyaan, bertanggal, jurnalistik,
+  multi-sumber. Bukan duplikat kluster.
+- **Top 10** — halaman peringkat; satu peringkat = satu metrik yang sama
+  untuk semua baris.
+- **Pilar** — halaman payung topik besar (mis. website teratas di dunia).
+- **Payung tahunan** — laporan tahunan (mis. Digital Indonesia 2027):
+  angka utama saja, menaut turun ke kluster, tidak mengkanibal kluster.
+- **Edisi / arsip** — potret tahun tertentu dari kluster: halaman arsip
+  online + PDF komprehensif, kanonis sendiri, tetap online selamanya.
+- **Explorer** — penjelajah data interaktif di halaman (grafik/tabel yang
+  bisa disematkan).
+- **Metrik tertukar** — dua angka yang sering dikira sama padahal beda
+  penggaris (mis. jangkauan iklan vs pengguna bulanan). Selalu dilabeli
+  dan dipisahkan, tidak pernah dicampur jadi satu garis tren.
+- **Sumber primer** — penerbit asli angka: perusahaan pemilik platform,
+  BPS, APJII, Bank Indonesia, OJK, Kemendag, Kementerian UMKM, PANDI,
+  BSSN, BAKTI/Komdigi, laporan investor. Panel (StatCounter, Ookla,
+  Similarweb, GWI) boleh dipakai sebagai pelengkap **berlabel panel**.
+  Kompetitor statistik (DataReportal/We Are Social/Meltwater, GoodStats,
+  Databoks, dsb.) tidak pernah jadi sumber headline; disebut hanya untuk
+  menjelaskan perbedaan definisi.
+
+---
+
+## 1. Struktur situs dan bahasa
+
+- EN: home `/`, statistik `/statistics/`, News `/news/`, Top 10 `/top-10/`,
+  pilar `/best-websites-in-the-world/`.
+- ID: home `/id/`, statistik `/statistik/`, News `/berita/`, Top 10
+  `/10-teratas/`, pilar `/website-teratas-di-dunia/`.
+- Tanpa plugin multibahasa; pasangan bahasa diatur meta tema. Penukar
+  bahasa wajib menuju artikel pasangannya, tidak pernah ke homepage bahasa
+  lain. **Bila pasangan tidak ada, pilihan bahasa lain tidak tampil sama
+  sekali.**
+- Halaman Indonesia-spesifik boleh berdiri sendiri tanpa versi Inggris
+  (mis. domain `.id`, IMDI, pembelajaran online). Statistik global/
+  internasional berbahasa Inggris **wajib** punya pasangan Indonesia.
+- Versi global (EN) tidak berkepentingan dengan Indonesia: tidak ada seksi
+  daftar Indonesia terpisah di halaman EN, kecuali peringkat global yang
+  memang memuat Indonesia sebagai baris peringkat.
+- "Dampak bisnis Indonesia" hanya ada di News versi Indonesia, tidak
+  pernah di versi Inggris/global.
+- Homepage adalah payung juga: kartu statistik otomatis dari halaman
+  Statistik terbit sebahasa, angka hari ini/terbaru/naik-turun otomatis
+  dari meta News, baris Top 10 dari arsip. Judul/deskripsi situs wajib
+  menyebut apa situs ini — "situs statistik / statistics website" — bukan
+  frasa audiens atau frasa dapur ("setiap sumber disebut nama" dilarang).
+  Homepage tidak boleh mengkanibal kata kunci artikel.
+
+## 2. Sumber dan angka (aturan paling keras)
+
+1. **Satu level dengan kompetitor, lalu lebih baik.** Kalau kita mengutip
+   kompetitor, tidak ada alasan audiens lebih percaya kita. Headline wajib
+   dari sumber primer yang sama levelnya dengan yang dipakai kompetitor,
+   disajikan lebih jelas: label metrik, penyebut (denominator), periode,
+   tanggal rilis, penerbit.
+2. **Setiap angka membawa labelnya:** nilai, metrik persisnya, penyebut,
+   periode/tanggal data, penerbit. Angka tanpa label metrik tidak boleh
+   tampil. Contoh benar: "160 juta+ pengguna bulanan, klaim TikTok Q1
+   2025". Contoh salah: "pengguna TikTok 240 juta" tanpa menyebut itu
+   jangkauan iklan.
+3. **Bila perusahaan tidak menerbitkan angka Indonesia, katakan itu apa
+   adanya** di halaman, lalu beri angka terukur terdekat yang berlabel
+   (mis. survei APJII). Jangan mengarang angka negara.
+4. **Metrik berbeda tidak disambung.** Tren tahun-ke-tahun hanya dari
+   penggaris yang sama; bila penggaris berganti atau alat merevisi
+   hitungan, tampilkan sebagai bacaan terpisah berlabel per baris.
+5. **Registri metrik untuk payung:** setiap angka headline payung wajib
+   punya baris registri (nilai, penyebut, periode, tanggal rilis,
+   penerbit, URL primer, definisi, kluster tujuan, jadwal update,
+   pemeriksa). Tidak ada baris registri = angka tidak boleh masuk payung.
+6. **Referensi:** bernomor urut tanpa celah/kosong, tanpa nomor manual
+   ganda, tanpa kalimat dapur. **Setiap butir Referensi wajib bertautan
+   hidup ke sumbernya** (sumber primer; bila sumber persisnya tidak
+   publik, tautkan laporan bernama terdekat dan catat apa adanya di
+   laporan kerja, bukan di halaman). Tanggal akses dicantumkan.
+7. **Tidak ada baris "Sumber:" di bawah tabel.** Sumber hidup di Referensi
+   bertanggal di akhir halaman (Statistik) atau ditaut di badan (News).
+8. **Bahasa audiens:** jangan menyuruh audiens mengutip. Tulis "membaca
+   dengan benar", bukan "mengutip dengan benar". Label fitur boleh
+   menyebut sitasi sebagai benda ("Kutipan siap tempel", "Salin sitasi"),
+   bukan perintah. Jangan pernah mengklaim "jujur/honest" tentang diri
+   sendiri di /stat — biarkan angka, label, sumber, dan tanggal yang
+   bicara.
+
+## 3. Penulisan umum (semua jenis halaman)
+
+- **Verdict dulu.** Pembuka menjawab intent dan memberi vonis/angka utama
+  segera; tidak ada pembuka definisi kaku, tidak ada "Artikel ini
+  membahas…", tidak ada label "Ringkasan."/"Summary.".
+- **Paragraf maksimal 35 kata** di /stat. Variasi organik, tidak berpola
+  satu-kalimat-per-paragraf. Pengecualian: jawaban FAQ, butir Referensi,
+  tabel, caption.
+- **Long tail diriset dulu, lalu dioptimasi natural di badan artikel** —
+  termasuk halaman yang sudah live bila disapu. Tidak ada stuffing, tidak
+  ada kueri karangan. Setiap kueri target punya bukti panen (GSC, "Orang
+  lain juga menelusuri", People also ask, kalender rilis sumber primer).
+  Tiap maksud pencarian diberi rumah yang tepat: judul/meta, judul
+  bagian, tabel, FAQ, atau anchor internal — bukan frasa ditumpuk.
+- **Judul Statistik pola SERP:** `[Statistik/Data Pengguna + topik +
+  tahun]: [angka utama + metrik]`. Kata kunci fokus di depan, ada power
+  word/angka yang dipenuhi isi, tanpa clickbait murahan ("Mengejutkan",
+  "Wajib Tahu"), tanpa pembuka "Berapa". Meta description SEO + layak
+  klik, sedikit bombastis, ada power word.
+- **Judul News jurnalistik berisi angka, tanpa nama sumber di judul.**
+- **Slug dari kata kunci fokus.** Slug Top 10 tanpa angka "10" karangan di
+  tengah; slug edisi memuat tahunnya.
+- **Tanggal terbit mengikuti tanggal data/peristiwa dan divariasikan**
+  dalam gelombang agar tidak terlihat konten massal. Tidak memalsukan
+  tanggal peristiwa. Sapuan perbaikan (tautan, CSV, label) **tidak**
+  mengubah tanggal terbit; tanggal naik hanya untuk perubahan substansial
+  yang dicatat satu baris.
+- **Tautan internal kontekstual saja.** Tidak ada kotak "Baca juga/Read
+  also" di /stat. Angka menaut ke halaman Statistiknya; kluster dan pilar
+  menaut dua arah; penyebutan sumber menaut ke News lalu keluar ke sumber
+  asli. Tautan statistik tidak pernah menunjuk artikel statistik Blog
+  lama — selalu ke /stat. Satu tautan layanan alami per artikel hanya
+  bila relevan di titik ketertarikan pembaca, dibungkus konteks
+  pengalaman, tidak dipaksa, bukan promo recehan. Istilah penting yang
+  punya halaman sendiri wajib tertaut pada kemunculan pertamanya yang
+  bermakna.
+- **FAQ polos:** satu H2 "FAQ", pertanyaan H3, jawaban paragraf pendek.
+  Tanpa widget akordeon/shortcode, tanpa judul bawaan widget.
+
+## 4. Halaman Statistik (kluster)
+
+- Minimal **±1.500 kata** dengan kedalaman: angka kunci, demografi,
+  konteks bisnis, tesis/keputusan, tabel berlabel, FAQ, Referensi
+  bertautan hidup. Lebih lengkap dari halaman kompetitor untuk kata kunci
+  yang sama — adaptasi dulu, lalu lampaui dalam teks dan media.
+- Tabel angka kunci di awal; di bawahnya blok **Unduh CSV · Salin
+  sitasi** (lihat §8). Explorer grafik/tabel yang bisa disematkan.
+- Demografi wajib bila data ada (usia, jenis kelamin, kota/desa,
+  provinsi). Tabel provinsi Indonesia lengkap 38 provinsi bila sumbernya
+  menyediakan; bila hanya sebagian terverifikasi, tampilkan yang
+  terverifikasi saja — jangan mengarang baris.
+- Kartu edisi di halaman hidup menaut **arsip online tepat di dekat
+  tautan edisi PDF** (lihat §7).
+- Satu tautan layanan alami bila relevan; tautan naik ke payung tahunan
+  bila kluster termasuk bab payung.
+
+## 5. News (mesin long tail otomatis)
+
+News adalah ujung tombak long tail: satu News = satu long tail = satu
+angka utama, menjawab satu pertanyaan spesifik, lalu mengalirkan pembaca
+ke kluster dan, bila relevan, halaman layanan. News bukan duplikat
 kluster: kluster = data lengkap yang hidup; News = satu angka/pertanyaan,
 bertanggal, jurnalistik, multi-sumber.
 
-## Prinsip terkunci
+### Prinsip terkunci News
 
-- Satu News = satu long tail = satu angka utama. Pertanyaan lain yang
-  berdekatan dijawab di badan secukupnya, tidak diborong jadi daftar.
 - Long tail diriset dulu, natural di badan; tidak ada stuffing, tidak ada
-  kueri karangan. Setiap kueri target punya bukti sumber panen (di bawah).
-- News ±1.000 kata, jurnalistik, tidak pernah satu sumber: perusahaan/
+  kueri karangan. Setiap kueri target punya bukti sumber panen.
+- **±1.000 kata**, jurnalistik, **tidak pernah satu sumber**: perusahaan/
   lembaga resmi bilang X, sementara pihak bernama lain lewat media bernama
   mengungkap Y; sumber saling melengkapi atau berhadapan, disebut dan
-  ditautkan di badan. Tanpa FAQ, tanpa seksi Referensi duplikat.
-- Judul jurnalistik berisi angka, tanpa nama sumber di judul.
-- Paragraf ≤35 kata. "Dampak bisnis Indonesia" hanya versi Indonesia.
-- Foto nyata di badan berita bila memungkinkan, caption sumber; gambar
-  unggulan close-up ekstrem, tanpa teks raksasa, WebP <102.400 byte.
-- Tanggal terbit mengikuti tanggal data/peristiwa, bervariasi, tidak
-  terlihat konten massal. Tidak memalsukan tanggal peristiwa.
-- Angka utama menaut ke kluster statistiknya; kluster menaut balik ke News
-  pada konteks yang sama. Satu tautan layanan alami hanya bila relevan di
-  titik ketertarikan pembaca, tidak dipaksa.
-- EN global tanpa seksi Indonesia; global EN wajib pasangan ID;
-  Indonesia-spesifik boleh ID saja.
-- Setiap News live: URL dishare di ruangan Garuda /stat per artikel.
+  ditautkan di badan. **Tanpa FAQ, tanpa seksi Referensi duplikat.**
+- Struktur: judul angka → verdict → konteks/definisi metrik →
+  perbandingan sumber → tabel metrik tertukar bila relevan → dampak
+  bisnis Indonesia (ID saja) → keputusan/penutup.
+- Foto nyata di badan berita bila memungkinkan, caption menyebut sumber
+  dan lisensi; gambar unggulan close-up ekstrem (lihat §9). Embed grafik
+  angka utama; tangkapan panel sumber bila ada; kutipan langsung bila ada.
+- Angka utama menaut ke kluster; kluster menaut balik ke News pada konteks
+  yang sama.
 
-## Mesin otomatis: 6 tahap
+### Mesin otomatis 6 tahap (tidak ada News di luar antrean)
 
-### Tahap 1 — Panen kueri (harian, otomatis)
-Sumber panen, urut prioritas:
-1. GSC properti stat.garuda.website: kueri impresi tinggi klik rendah,
-   posisi 4–20, dan kueri yang mendarat di halaman yang salah intent.
-2. "Orang lain juga menelusuri" + penelusuran terkait di SERP topik kluster
-   (contoh nyata TikTok, 26 Des 2026, di antrean gelombang 1).
-3. Pertanyaan "People also ask" topik kluster.
-4. Kueri tahun lama ("…2024", "…2025", "dari tahun ke tahun") → diarahkan
-   ke halaman arsip edisi tahunan, bukan News baru, kecuali ada angka baru.
-5. Kalender rilis sumber primer: laporan kuartalan perusahaan, BPS, APJII,
-   BI, OJK, PANDI, BSSN, Kemendag — angka baru = calon News hari itu juga.
+1. **Panen kueri (harian).** Urut prioritas: (1) GSC properti
+   stat.garuda.website — impresi tinggi klik rendah, posisi 4–20, kueri
+   mendarat di halaman salah intent; (2) "Orang lain juga menelusuri" +
+   penelusuran terkait SERP topik kluster; (3) People also ask; (4) kueri
+   tahun lama ("…2024", "…2025", "dari tahun ke tahun") → arsip edisi,
+   bukan News baru, kecuali ada angka baru; (5) kalender rilis sumber
+   primer (laporan kuartalan, BPS, APJII, BI, OJK, PANDI, BSSN, Kemendag)
+   — angka baru = calon News hari itu juga. Keluaran: satu baris antrean
+   per kueri.
+2. **Skor dan saring (ambang tetap).** Skor 0–100: bukti permintaan 40,
+   kedekatan intent dengan kluster live 25, ketersediaan angka primer
+   bertanggal 25, nilai tautan 10. ≥70 masuk produksi; 50–69 simpan,
+   panen ulang minggu depan; <50 buang, catat alasan. Saringan keras
+   sebelum skor: duplikat intent dengan News/kluster live = tolak; tidak
+   ada angka primer = tolak; hanya panel tanpa label = tolak.
+3. **Keputusan bentuk (aturan tetap).** Angka/peristiwa baru bertanggal →
+   News baru. Kueri sama, angka lama, belum terjawab → seksi/FAQ kluster,
+   bukan News. Kueri tahun lama → arsip edisi tahunan + tautan kluster.
+   Perbandingan dua metrik tertukar → News tabel metrik-tertukar.
+4. **Produksi (pola tetap §5 di atas).** Pasangan EN/ID sesuai aturan
+   bahasa §1.
+5. **Gerbang QC (pemeriksa terpisah, bukan penulis)** — lihat §11. Satu
+   gagal = berhenti di artikel itu, perbaiki, baru lanjut.
+6. **Publish, taut, ukur.** Publish → taut dua arah News↔kluster → share
+   URL di ruangan /stat → catat registri antrean. Ukur 28 hari: impresi/
+   klik kueri target di GSC, posisi, klik ke kluster, domain perujuk baru.
+   Pola yang naik diperluas ke kluster tetangga; yang datar dua siklus
+   dihentikan dan dicatat, tidak dipaksa.
 
-Keluaran: baris antrean (skema di bawah), satu baris per kueri.
+Skema antrean (satu baris per kueri, satu-satunya sumber kebenaran):
 
-### Tahap 2 — Skor dan saring (otomatis, ambang tetap)
-Skor 0–100: bukti permintaan (impresi GSC / kemunculan SERP) 40,
-kedekatan intent dengan kluster yang sudah live 25, ketersediaan angka
-primer bertanggal 25, nilai tautan (kluster + layanan relevan) 10.
-- ≥70: masuk antrean produksi.
-- 50–69: simpan, panen ulang minggu depan.
-- <50: buang, catat alasan.
-Saringan keras sebelum skor: duplikat intent dengan News/kluster live =
-tolak; tidak ada angka primer = tolak; hanya panel tanpa label jujur = tolak.
-
-### Tahap 3 — Keputusan bentuk (otomatis, aturan tetap)
-- Ada angka/peristiwa baru bertanggal → **News baru**.
-- Kueri sama, angka lama, belum terjawab di kluster → **seksi/FAQ kluster**,
-  bukan News (hindari kanibalisasi).
-- Kueri tahun lama → **arsip edisi tahunan** + tautan dari kluster.
-- Kueri perbandingan dua metrik yang sering tertukar → News tabel
-  metrik-tertukar (format yang sudah terbukti di /stat).
-
-### Tahap 4 — Produksi (worker, pola tetap)
-Struktur News: judul angka → verdict → konteks/definisi metrik →
-perbandingan sumber → tabel metrik tertukar bila relevan → dampak bisnis
-Indonesia (ID saja) → keputusan/penutup. Embed grafik angka utama,
-foto nyata badan + caption, tautan kluster pada angka, satu tautan
-layanan alami bila relevan. Pasangan EN/ID sesuai aturan bahasa.
-
-### Tahap 5 — Gerbang QC (pemeriksa terpisah, bukan penulis)
-Angka cocok sumber primer hari bangun; dua sumber bernama minimum;
-paragraf ≤35; tanpa FAQ/Referensi duplikat; tanpa kata "jujur" tentang
-kita; tanpa perintah "kutip" ke audiens; gambar decode + <102.400 byte;
-mobile 390px terbaca, tabel proporsional; hreflang pasangan; tanggal
-mengikuti data. Satu gagal = berhenti di artikel itu, perbaiki, baru lanjut.
-
-### Tahap 6 — Publish, taut, ukur (otomatis + laporan)
-Publish → taut dua arah News↔kluster → share URL di ruangan /stat →
-catat di registri antrean (status live + URL). Ukur 28 hari: impresi/klik
-kueri target di GSC, posisi, klik ke kluster, domain perujuk baru.
-Kueri yang naik = pola diperluas ke kluster tetangga; yang datar dua
-siklus = berhenti, catat, jangan dipaksa.
-
-## Skema antrean (satu baris per kueri)
-
-`kueri | bahasa | kluster_tujuan | bukti_panen | angka_utama | sumber_primer |
-tanggal_data | skor | bentuk | status | url_live | hasil_28_hari`
+`kueri | bahasa | kluster_tujuan | bukti_panen | angka_utama |
+sumber_primer | tanggal_data | skor | bentuk | status | url_live |
+hasil_28_hari`
 
 Status: `panen → skor → produksi → qc → live → ukur → selesai/buang`.
-Registri ini satu-satunya sumber kebenaran antrean; tidak ada News di luar
-antrean.
 
-## Gelombang 1 — antrean awal siap eksekusi
+Ritme: harian panen GSC + kalender rilis; mingguan panen SERP 3–5
+kluster bergiliran dan produksi antrean skor ≥70 urut tertinggi satu per
+satu lewat QC; bulanan laporan 28 hari dan pembersihan antrean.
 
-Dari screenshot SERP pemilik 26 Des 2026 (TikTok) + pola yang sama:
+Yang tidak dilakukan sistem ini: News dari kueri karangan/volume tebakan;
+menduplikat kluster jadi News; DataReportal/kompetitor sebagai sumber
+headline; publish massal serentak.
 
-1. "Pengguna TikTok terbanyak di dunia 2026" — News peringkat negara,
-   angka primer/panel berlabel, taut kluster statistik TikTok.
-2. "Data pengguna TikTok di Indonesia 2026" — cek dulu: bila sudah
-   terjawab kluster, bentuknya seksi/FAQ kluster, bukan News duplikat.
-3. "Data statistik pengguna TikTok di Indonesia dari tahun ke tahun" —
-   arsip edisi tahunan + tabel tren di kluster.
-4. "Usia pengguna TikTok di Indonesia" (+ varian 2025) — News demografi
-   bila ada data usia bertanggal baru; varian tahun lama ke arsip.
-5. "Data pengguna TikTok We Are Social" — News perbandingan metrik:
-   jangkauan iklan vs pengguna bulanan perusahaan, dua penggaris dilabeli,
-   tanpa menjadikan kompetitor sumber headline.
-6. "Jurnal tentang TikTok" — bukan News angka; jawab di kluster dengan
-   seksi rujukan riset bertautan sumber primer, tangkap audiens kampus.
+## 6. Top 10, pilar, dan payung tahunan
 
-Lalu pola yang sama disapu ke kluster besar lain secara bergiliran:
-Instagram, YouTube, Facebook, WhatsApp, ChatGPT/AI, e-commerce,
-pinjaman online, QRIS — panen kueri tiap kluster, skor, antre.
+- **Top 10:** satu peringkat = satu metrik yang sama; urutan menurut
+  nilai; angka menaut ke kluster dan kluster menaut balik. Data hanya
+  4–5 nama tidak dipaksa jadi Top 10 — peringkat jujur lebih baik
+  daripada daftar karangan. Arsip Top 10 menampilkan 10 baris pertama,
+  sisanya di balik "Baca selengkapnya ↓ / Read more ↓" (tautan tetap di
+  HTML untuk crawler). Paket baru masuk urutan arsip berikutnya tanpa
+  mengubah urutan lama.
+- **Pilar:** payung topik; angka utama menaut turun ke kluster, kluster
+  menaut naik. Tidak mengkanibal kata kunci kluster.
+- **Payung tahunan** (mis. Digital Indonesia 2027): bab-bab angka utama
+  saja dari registri metrik (§2.5), nol headline kompetitor, tiap angka
+  menaut ke klusternya, kartu angka siap baca, CSV, PDF edisi, embed per
+  bab, FAQ polos, satu tautan layanan alami. YoY hanya dari sumber
+  primer yang sama. Ukur kanibalisasi terhadap kluster selama 28 hari.
+- Top 10/pilar/payung minimal ±1.500 kata, paragraf ≤35, Referensi
+  bertautan hidup, explorer/embed, PDF edisi.
 
-## Ritme jalan otomatis
+## 7. Edisi tahunan: arsip online + PDF komprehensif
 
-- Harian: panen GSC + kalender rilis; angka primer baru hari itu
-  langsung masuk skor.
-- Mingguan: panen SERP 3–5 kluster bergiliran; produksi antrean skor ≥70,
-  urut skor tertinggi, satu per satu lewat gerbang QC.
-- Bulanan: laporan 28 hari per News live; pola menang diperluas,
-  pola datar dihentikan; antrean dibersihkan.
-- Setiap live: URL dishare di ruangan /stat saat itu juga.
+Pemilik, 26 Des 2026: selain edisi PDF, buat halaman arsipnya yang masih
+online; tautan arsip di dekat tautan edisi PDF; PDF komprehensif seperti
+artikelnya dengan desain keren; buat juga edisi dua tahun sebelumnya agar
+situs tidak terlihat baru — Garuda Blog memang sudah rutin menerbitkan
+statistik, hanya belum tersistem seperti ini.
 
-## Yang tidak dilakukan sistem ini
+- Setiap kluster punya **satu halaman hidup** + **arsip edisi per tahun**:
+  halaman online berisi artikel penuh edisi itu + banner arsip, kanonis
+  sendiri, hreflang pasangan, tetap online dan terindeks. Arsip bukan
+  duplikat: intent-nya pencarian tahun itu ("data pengguna … 2024",
+  "usia pengguna … 2025", "dari tahun ke tahun").
+- **Edisi dua tahun sebelumnya** dibuat dari data tahun itu yang
+  terverifikasi sumber primer. Bila data tahun lama tidak ada/tidak bisa
+  diverifikasi, jangan mengarang — catat kekosongannya di laporan.
+- **PDF edisi komprehensif seperti artikelnya:** cover gelap navy
+  full-bleed GARUDA /stat, verdict, angka besar, label edisi, strip angka
+  kunci; seluruh isi artikel dirender (heading, paragraf, tabel palet
+  Garuda, daftar, quote, kartu, Referensi bertautan hidup); header/footer
+  nomor halaman + tautan halaman hidup dan `garuda.website`; outline PDF.
+  PDF ringkasan dua halaman tidak memenuhi standar ini.
+- Kartu edisi di halaman hidup: **"Arsip online ↗" tepat di dekat "Edisi
+  PDF · [Bulan Tahun] ↓"**. Dataset edisi menunjuk arsip online + PDF
+  komprehensif.
+- Redirect dari artikel statistik Blog lama menuju **satu halaman hidup**
+  tujuan; arsip tetap tertaut dari halaman hidup. Artikel Blog lama tidak
+  dihapus sebelum redirect terbukti 49/49 di URL polos dan pemilik
+  memerintahkan penghapusan secara terpisah.
 
-- Tidak membuat News dari kueri karangan atau volume tebakan.
-- Tidak menduplikat kluster jadi News, tidak mengkanibal kata kunci kluster.
-- Tidak memakai DataReportal/kompetitor sebagai sumber headline;
-  sumber primer setara atau lebih baik, panel dilabeli panel.
-- Tidak publish massal serentak; tanggal mengikuti data, ritme manusiawi.
+## 8. CSV, sitasi, dan embed (mesin tautan pulang)
+
+- **Setiap halaman Statistik wajib punya CSV + salin sitasi** di bawah
+  tabel angka kunci: blok "Unduh CSV · Salin sitasi" (EN: "Download CSV ·
+  Copy citation"). CSV dibangkitkan dari tabel angka kunci live itu
+  sendiri — tidak ada angka baru. Kolom:
+  `metric,value,unit,date,source,type,source_url,note`. `source_url`
+  hanya diisi bila cocok ketat ke Referensi halaman yang sama; kosong
+  lebih baik daripada salah. Lisensi kompilasi **CC BY 4.0** dengan
+  atribusi ke halaman; angka asli tetap milik sumbernya per baris.
+  Schema Dataset + DataDownload `text/csv` + license dari meta yang sama.
+  **CSV wajib dibangkitkan ulang setiap tabel berubah.** Halaman
+  Statistik baru belum selesai sebelum ber-CSV. Ukur unduhan/klik
+  salin/domain perujuk baru selama 28 hari.
+- **Embed adalah fitur utama, buat sebaik mungkin agar orang mau
+  menyematkan:** kontrol Embed terlihat, pilihan lebar/tinggi/tema,
+  pratinjau, tombol salin, iframe lazy berukuran tetap. Embed harus
+  terlihat seperti halamannya. Atribusi embed memuat judul menaut ke
+  artikel dan GARUDA /stat menaut ke home — dua tautan pulang sebagai
+  bagian dari embed.
+- Kartu angka siap baca: angka besar, label metrik, sumber/tanggal, salin
+  sitasi/embed satu klik.
+
+## 9. Media dan desain
+
+- **Gambar unggulan dan og:image:** close-up ekstrem dengan detail mikro
+  atau ultra-realistis, warna hidup cerah, subjek besar memenuhi bingkai
+  dan relevan, tanah gelap untuk News, **tanpa teks/angka raksasa**,
+  tidak pernah tangkapan layar. WebP **< 102.400 byte**. Caption dan alt
+  deskriptif, tanpa label dapur ("mockup ultra realistis", "ilustrasi
+  adaptasi", "fiktif" tidak diumumkan ke pembaca).
+- **Gambar badan mengajar, bukan sekadar menunjukkan:** elemen yang
+  dijelaskan disorot, panah/callout ke target/hasilnya, label besar
+  terbaca di HP tanpa zoom. Tangkapan panel nyata diedit seperlunya
+  (crop/sorot/identitas contoh) — bukan digambar ulang kasar, bukan
+  lapisan HTML di atas tangkapan. News: foto nyata di badan bila
+  memungkinkan, caption sumber + lisensi; bila terpaksa ilustrasi hasil
+  generate, caption menyebutnya apa adanya.
+- **Infografis:** garis halus, teks jelas besar terbaca di HP, ruang
+  kosong lega, palet tabel Garuda. Minimalis bukan asal jadi: infografis
+  mengajar hal sulit **dan** memperindah halaman — subjek relevan sebagai
+  art yang disengaja. Bentuk menyesuaikan konteks (modul adegan, panel
+  nyata, foto + panel, tabel visual, peta/alur/perbandingan/corong/
+  anatomi/sebab-akibat/kurva), bervariasi antar-media dan antar-artikel,
+  bukan satu templat seragam. Nol kartun ikon datar coretan.
+- **Desain tema terkunci:** navy gelap minimalis, whitespace lega, elemen
+  sedikit, tanpa kapsul/kotak berat, pembatas hairline. Logo GARUDA
+  /stat: GARUDA bold berjarak huruf, `/stat` teal `#6FD3CC` bobot 500.
+  Garis bawah tautan titik-titik teal adalah ciri khas — wajib tinggal.
+  Tabel tanpa outline/border vertikal, baris hairline, aksen kiri
+  berputar `#FFD400, #22D3EE, #F472B6, #8B5CF6, #FB923C, #28C840`.
+- **Mobile menentukan:** periksa di lebar 390px sebelum share. Tabel 3–4
+  kolom pas lebar layar dengan kolom proporsional persen, kolom kanan
+  tidak terpotong, kata panjang membungkus — kata tidak boleh pecah per
+  huruf, halaman tidak boleh geser horizontal. Kartu angka kunci kecil
+  dan kompak. Tombol go-top melayang kanan bawah muncul setelah gulir
+  600px, menghormati `prefers-reduced-motion`, aria label dwibahasa.
+- **Desktop:** hero gambar unggulan satu layar penuh, gradien gelap kiri,
+  judul/deskripsi rata kiri proporsional (judul panjang mengecil
+  otomatis), lebar artikel sempit 720px, homepage 980px, mobile tidak
+  berubah oleh aturan desktop.
+- **Favicon sama persis Garuda Themes** — itu standar: PNG 32 + 192 +
+  apple-touch + `favicon.ico` di root, deklarasi stabil tidak diganti
+  URL-nya. Favicon tampil di Google/GSC mengikuti crawl ulang homepage;
+  deklarasi benar + berkas 200 adalah bagian kita, tampilnya proses
+  Google — jangan mengklaim tampil sebelum terlihat.
+- Footer terkunci: logo, Jelajahi/Ekosistem (Garuda Website/Blog/Themes/
+  /stat)/Garuda/Legal, kredit "© tahun GARUDA /stat by Garuda Website"
+  menaut `https://garuda.website/`, tidak bisa dihapus dari Customizer.
+
+## 10. WordPress, tema, dan SEO teknis
+
+- **Standar WordPress bawaan:** posting editor biasa, meta hero
+  terstruktur, blok standar, nol `<style>`/`<script>`/inline styling di
+  konten, shortcode/meta explorer, meta box dasbor berlabel + bantuan +
+  contoh, pola blok (angka kunci/FAQ/metodologi/Referensi), kolom admin/
+  filter bahasa/widget/editor gelap/Customizer. Dasbor harus bisa
+  dipahami manusia tanpa kode. Checklist News yang mengunci tombol terbit
+  sampai lengkap adalah arah yang disepakati.
+- **Tanpa plugin SEO dan tanpa plugin multibahasa.** Meta, kanonis,
+  hreflang EN/ID + x-default, OG/Twitter, schema, sitemap, News sitemap,
+  robots — semua natif tema, otomatis, satu set per halaman, tanpa
+  JSON/tag manual. Schema otomatis: News = NewsArticle; Statistik =
+  Article+FAQPage (+Dataset bila ber-CSV); Pilar/Top 10 =
+  Article+ItemList+FAQPage; Home = WebSite+Organization; About =
+  AboutPage; Contact = ContactPage; legal = WebPage.
+- News sitemap hanya memuat News 48 jam terakhir; News /stat banyak yang
+  bertanggal mundur mengikuti data, jadi sitemap itu bisa kosong — itu
+  perilaku sistem, bukan kerusakan. Jangan mengklaim sitemap ter-fetch/
+  terindeks hanya dari dialog submit GSC; status "Tidak dapat mengambil
+  peta situs" berarti belum terbukti.
+- Tema wajib ringan dan lulus Core Web Vitals; ukur, jangan mengklaim
+  skor resmi dari API yang sedang rate-limit.
+- **Setiap perubahan tema:** naikkan versi, perbarui changelog, sinkronkan
+  GitHub `Dediariko/Garuda-stat` (termasuk release + zip tema sebagai
+  aset), sinkronkan halaman tema di Themes + zip unduhan, verifikasi
+  versi live di URL polos. Perubahan standar apa pun juga disubmit ke
+  repo `Dediariko/standar` dan ringkasannya dishare ke ruangan Garuda
+  /stat (standar baru dari ruangan mana pun dishare ke ruangan Garuda
+  Website juga).
+- Halaman About/Contact/legal dwibahasa komprehensif dan profesional;
+  fakta kontak diambil dari garuda.website/contact, tidak dikarang.
+  Klaim yang belum dikonfirmasi pemilik (alamat kantor, jumlah tim)
+  tidak diubah diam-diam — ditandai untuk konfirmasi.
+
+## 11. Akses, alur kerja, dan gerbang QC
+
+### Akses (tanpa mengarang, tanpa meminta ulang)
+
+- Urutan rute: **WordPress REST dulu** bila bisa; browser hanya bila
+  dasbor memang dibutuhkan. Login lewat Chromium SI dengan sesi tersimpan
+  dan egress Jakarta yang dicek segar; **jangan pernah logout** sesi yang
+  sudah masuk.
+- Sebelum meminta akses/data ke pemilik, cek dulu yang sudah pernah
+  diberikan: memori, email, Secure Vault, sesi SI, berkas kerja. Nilai
+  kredensial tidak pernah ditulis di chat, berkas, memori, atau laporan.
+- Satu rute gagal → rute sah berikutnya otomatis (§0.6). Unggahan paralel
+  ke halaman yang sama dilarang — tab/unggahan terisolasi dan berurutan,
+  verifikasi byte berkas live sama dengan lokal (pelajaran gambar rusak:
+  berkas korup bisa berstatus HTTP 200; decode setiap gambar).
+- Kerja live mengikuti kata pemilik: "eksekusi/gas/lanjut" = jalankan;
+  "tahan dulu/biarkan saja" = berhenti dan jangan dihidupkan lagi sendiri.
+  Perintah stop berarti verifikasi nol pekerjaan latar/terjadwal masih
+  jalan sebelum melaporkan berhenti.
+
+### Gerbang QC (pemeriksa terpisah, bukan penulis)
+
+Tidak ada artikel dilaporkan selesai tanpa bukti HTML live dan vonis
+pemeriksa yang bukan penulisnya. Satu artikel gagal menghentikan
+gelombang. Daftar periksa minimum:
+
+- [ ] URL polos 200; judul SEO, meta, kanonis, hreflang pasangan, OG,
+      schema benar dan tunggal.
+- [ ] Angka cocok sumber primer hari bangun; label metrik + penyebut +
+      periode + penerbit di setiap angka; nol headline kompetitor.
+- [ ] Kata kita vs referensi: lebih lengkap dalam teks **dan** media;
+      refresh tidak mengurangi nilai versi lama (ukur lama vs baru vs
+      referensi, aset lama bernilai dipulihkan/dibuat ulang lebih baik).
+- [ ] Paragraf ≤35 kata (di luar pengecualian); verdict di pembuka; suara
+      jurnalistik/praktisi, bukan datar; tanpa "jujur" tentang kita;
+      tanpa perintah "kutip" ke audiens.
+- [ ] News: ±1.000 kata, ≥2 sumber bernama ditaut di badan, tanpa FAQ/
+      Referensi duplikat, foto nyata badan atau caption jujur, dampak
+      bisnis hanya ID. Statistik/Top 10/pilar/payung: ≥±1.500 kata, FAQ
+      polos, Referensi bernomor tanpa celah dan semua bertautan hidup.
+- [ ] Long tail terbukti panen dan natural di badan; intent tiap kueri
+      punya rumah; tidak ada kanibalisasi kluster/arsip.
+- [ ] Tautan: internal kontekstual, angka→kluster, kluster↔News/payung,
+      istilah penting tertaut, satu tautan layanan alami bila relevan,
+      nol tautan statistik ke Blog lama, nol tautan rusak.
+- [ ] Media: gambar unggulan standar (close-up, tanpa teks, bukan
+      tangkapan layar) dicek terpisah; gambar badan mengajar dan layak
+      art; semua gambar decode live dan <102.400 byte; turunan mobile
+      (srcset) benar-benar termuat di lebar HP.
+- [ ] Mobile 390px: terbaca tanpa zoom, tabel proporsional tidak
+      terpotong, tidak ada geser horizontal; desktop hero/artikel
+      proporsional.
+- [ ] CSV + salin sitasi ada dan CSV cocok tabel live; embed berfungsi;
+      kartu edisi arsip online di dekat PDF; PDF komprehensif termuat.
+- [ ] Tanggal terbit mengikuti data dan tidak berubah oleh sapuan
+      perbaikan; pasangan bahasa benar atau memang berdiri sendiri.
+
+### Format laporan selesai (wajib, per artikel/pekerjaan)
+
+```
+[URL live]
+Judul: … | Meta: …
+QC: pemeriksa terpisah lulus (sebutkan bukti: kata, mobile 390px, gambar)
+Catatan apa adanya: … (kekurangan yang masih ada, jangan disembunyikan)
+```
+
+Share URL di ruangan Garuda /stat begitu selesai, tanpa menunggu diminta
+dan tanpa menunggu gelombang. Bila gagal: laporkan apa yang gagal, rute
+alternatif apa saja yang sudah dicoba, dan penghalang persisnya — sedikit
+humor boleh, menutupi masalah tidak.
+
+## 12. Larangan ringkas (cek sebelum publish)
+
+- Mengarang angka, kueri, baris tabel, foto, atau fakta kontak.
+- Headline dari kompetitor; panel tanpa label; metrik tertukar dicampur.
+- Stuffing long tail; News duplikat kluster; kanibalisasi kata kunci.
+- Kotak "Baca juga"; baris "Sumber:" bawah tabel; label "Ringkasan.";
+  kata "jujur" tentang kita; perintah mengutip ke audiens.
+- Gambar unggulan tangkapan layar/ber-teks raksasa; gambar badan asal
+  jadi/kartun ikon datar; label dapur di caption/alt/meta.
+- Plugin SEO/multibahasa; meta/schema manual; mengubah URL deklarasi
+  favicon; menghapus kredit footer.
+- Menghapus artikel statistik Blog sebelum redirect terbukti penuh +
+  perintah terpisah pemilik; menaut dari Garuda Blog untuk mengindeks
+  alat (tool) — alat menaut ke Garuda, bukan sebaliknya.
+- Mengklaim terindeks/tampil favicon/lulus CWV/selesai tanpa bukti live.
+- Menulis nilai kredensial di mana pun; meminta ulang akses yang sudah
+  pernah diberikan sebelum mengecek yang ada.
+
+## Riwayat
+
+- 26 Des 2026 — Mesin News long tail otomatis ditetapkan pemilik dan
+  dimasukkan ke standar /stat di GitHub.
+- 26 Des 2026 — Standar disusun ulang sekali-baca agar agen baru pun bisa
+  menggunakannya; format dapat ditindaklanjuti agen lain nanti. Memuat
+  keputusan pemilik hari yang sama: arsip edisi online di dekat tautan
+  PDF, PDF komprehensif seperti artikelnya, edisi dua tahun sebelumnya,
+  CSV + salin sitasi CC BY 4.0 disapu ke halaman Statistik, favicon sama
+  Garuda Themes.
