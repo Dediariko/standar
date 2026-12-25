@@ -10,6 +10,7 @@ Kumpulan standar penulisan, media, dan infografis untuk semua website yang dikel
 - `standar-nama-tanpa-kode-angka.md` — standar nama: artikel, tugas, dan temuan disebut dengan judul atau deskripsi dalam bahasa manusia, tanpa kode angka (berlaku semua, termasuk QC dan Sora).
 - `standar-pemilihan-jenis-infografik.md` — standar pemilihan jenis infografik: jenis dipilih dari jenis pesannya (porsi → donat, perbandingan → batang, perubahan waktu → garis, proses menyusut → corong, urutan → garis waktu, keputusan → pohon keputusan, aturan → kartu, ringkasan → poster); berlaku semua situs kecuali Sora.
 - `standar-artikel-seo-pbn.md` — standar artikel SEO untuk PBN: artikel bertopik SEO di situs PBN (struktur baku model hub "Apa Itu SEO?", fakta kunci wajib benar, kata kunci + search intent, judul/meta/URL, aturan tanpa-jejak PBN, pra-gate wajib + checklist 21 butir).
+- `standar-garuda-stat.md` — standar Garuda /stat (stat.garuda.website): mesin otomatis News long tail 6 tahap (panen kueri → skor ambang ≥70 → keputusan bentuk → produksi ±1.000 kata multi-sumber → gerbang QC pemeriksa terpisah → publish + ukur 28 hari), skema antrean satu baris per kueri, ritme harian/mingguan/bulanan. Ditetapkan pemilik 26 Des 2026.
 - `garuda-blog/` — standar artikel SEO & link building, standar media pendukung (berlaku semua situs), aturan artikel statistik, standar media artikel statistik, standar review SEO tools.
 - `garuda-website/` — standar refresh artikel SEO & link building.
 - `garuda-citizen/` — format artikel abadi, format opini gaya Dahlan.
@@ -30,4 +31,4 @@ Kumpulan standar penulisan, media, dan infografis untuk semua website yang dikel
 
 - Dokumen Sora adalah dokumen klien (Yudha yang memutuskan) — jangan diubah tanpa persetujuan klien.
 - Standar ini bukan izin untuk mengubah situs — perubahan live di website tetap butuh persetujuan user.
-- Terakhir diperbarui: 28 November 2026 (format penulisan v2 ditambahkan).
+- Terakhir diperbarui: 26 Desember 2026 (standar Garuda /stat — News long tail otomatis ditambahkan).
