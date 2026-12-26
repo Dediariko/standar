@@ -41,6 +41,24 @@ memenuhi template ini.
    selesai dan URL tidak di-share sebelum semua gambar lulus; gelombang
    berhenti pada artikel yang gagal.
 
+## Klausul bahasa wajib (salin ke brief worker + pemeriksa)
+
+Jangan pernah merendahkan profesi/pekerjaan (pemilik 26 Desember 2026).
+Setiap profesi, pekerjaan, karier, dan jalur masuknya digambarkan
+bermartabat; kemudahan akses disebut mudah/terbuka/ramah pemula, bukan
+rendah. Gagal: H2 "Menulis: Pintu Paling Rendah", "pintu masuk paling
+rendah", profesi/pekerjaan rendahan/hina/remeh/kelas bawah/kelas dua/
+tidak bergengsi, profesi/pekerjaan/karier/jabatan/jalur rendah/
+terendah/paling rendah. Lulus: "Menulis: Pintu Paling Mudah", "pintu
+masuk paling mudah diakses". "Rendah" untuk harga/biaya/modal/hambatan/
+risiko/penghasilan bukan pelanggaran ("harga paling rendah", "hambatan
+masuk rendah", "pekerjaan berisiko rendah", "profesi berpenghasilan
+rendah"). Berlaku judul/meta/excerpt/H2/H3/badan/tabel/caption/alt/Baca
+juga, tanpa pengecualian, kutipan merendahkan diparafrasekan. Gerbang QC
+(`gerbang-qc-garuda.py` + `cek-qc-garuda.py`) exit 1 untuk pola
+frasanya; pemeriksa terpisah memvonis nada merendahkan di luar pola
+mesin (mis. "hanya seorang penulis").
+
 ## Bukti wajib dari worker pembuat
 
 - [ ] Inventaris seluruh media lama per seksi + vonis pertahankan/buat ulang
@@ -64,6 +82,10 @@ kosong:
   dibuat ulang lalu diperiksa ulang sebelum publish/share.
 - Pemeriksa juga memvonis suara Garuda eksplisit, tautan renggang, istilah
   penting, Referensi resmi, dan unggulan terpisah dari media badan.
+- Pemeriksa juga memvonis nol merendahkan profesi/pekerjaan (pemilik
+  26 Desember 2026): pola mesin gerbang QC lulus DAN nada di luar pola
+  bersih; satu frasa merendahkan = artikel belum selesai, tulis ulang
+  frasanya (mis. "pintu paling mudah diakses") lalu periksa ulang.
 - Laporan selesai wajib melampirkan: URL live, judul, meta, kata/media lama
   vs baru vs referensi, keluaran gerbang EXIT 0, tabel vonis art per gambar,
   screenshot mobile, dan sisa yang belum terbukti disebut apa adanya.
