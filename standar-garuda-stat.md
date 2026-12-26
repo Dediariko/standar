@@ -71,6 +71,17 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
 - **Metrik tertukar** — dua angka yang sering dikira sama padahal beda
   penggaris (mis. jangkauan iklan vs pengguna bulanan). Selalu dilabeli
   dan dipisahkan, tidak pernah dicampur jadi satu garis tren.
+- **Kata kunci nyata** — frasa yang terbukti diketik orang di mesin
+  pencari: disarankan autocomplete (Google/Bing Suggest), tampil di
+  People Also Ask/"Orang lain juga bertanya", tampil di "Orang lain
+  juga menelusuri"/penelusuran terkait SERP, atau terlihat di tangkapan
+  SERP pemilik. Judul/frasa media atau kompetitor, kata kunci karangan
+  penulis, dan kueri GSC milik sendiri **bukan** bukti kata kunci
+  nyata (§5).
+- **Rumah intent** — satu-satunya halaman yang berhak menjawab satu
+  maksud pencarian: News untuk angka bertanggal spesifik, kluster
+  hidup untuk intent evergreen tahun berjalan, edisi arsip untuk
+  intent tahunnya (§5, gerbang kanibal).
 - **Sumber primer** — penerbit asli angka: perusahaan pemilik platform,
   BPS, APJII, Bank Indonesia, OJK, Kemendag, Kementerian UMKM, PANDI,
   BSSN, BAKTI/Komdigi, laporan investor. Panel (StatCounter, Ookla,
@@ -194,12 +205,24 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
 - **Paragraf maksimal 35 kata** di /stat. Variasi organik, tidak berpola
   satu-kalimat-per-paragraf. Pengecualian: jawaban FAQ, butir Referensi,
   tabel, caption.
-- **Long tail diriset dulu, lalu dioptimasi natural di badan artikel** —
-  termasuk halaman yang sudah live bila disapu. Tidak ada stuffing, tidak
-  ada kueri karangan. Setiap kueri target punya bukti panen (GSC, "Orang
-  lain juga menelusuri", People also ask, kalender rilis sumber primer).
-  Tiap maksud pencarian diberi rumah yang tepat: judul/meta, judul
-  bagian, tabel, FAQ, atau anchor internal — bukan frasa ditumpuk.
+- **Long tail = kata kunci nyata, diriset dulu, lalu dioptimasi natural
+  di badan artikel** — termasuk halaman yang sudah live bila disapu.
+  Pemilik, 27 Desember 2026 dini hari: "saya ingin kata kunci nyata di
+  ketik orang di mesin pencari". Setiap kueri target wajib terbukti
+  nyata dari autocomplete, People Also Ask/"Orang lain juga bertanya",
+  "Orang lain juga menelusuri"/penelusuran terkait SERP, atau tangkapan
+  SERP pemilik, dan buktinya dicatat (jenis bukti, seed/kueri pemicu,
+  frasa persis, tanggal panen, locale) — definisi, langkah panen, dan
+  contoh lulus/gagal lengkap di §5. **GSC bukan alat riset kata kunci
+  baru**: GSC hanya menunjukkan kueri yang sudah kita miliki, jadi GSC
+  hanya untuk pengukuran sesudah publish (28 hari). Judul/frasa media
+  atau kompetitor hanya petunjuk topik/angka, tidak pernah disebut
+  kata kunci target sebelum terbukti di autocomplete/PAA/terkait.
+  Tidak ada stuffing, tidak ada kueri karangan, tidak ada skor/volume
+  karangan. Tiap maksud pencarian diberi satu rumah intent (§5):
+  judul/meta, judul bagian, tabel, FAQ, atau anchor internal halaman
+  pemilik intent itu — bukan frasa ditumpuk dan bukan dua halaman
+  mengejar intent yang sama.
 - **Judul Statistik pola SERP:** `[Statistik/Data Pengguna + topik +
   tahun]: [angka utama + metrik]`. Kata kunci fokus di depan, ada power
   word/angka yang dipenuhi isi, tanpa clickbait murahan ("Mengejutkan",
@@ -288,8 +311,12 @@ bertanggal, jurnalistik, multi-sumber.
 
 ### Prinsip terkunci News
 
-- Long tail diriset dulu, natural di badan; tidak ada stuffing, tidak ada
-  kueri karangan. Setiap kueri target punya bukti sumber panen.
+- Long tail = kata kunci nyata (§5 di bawah), diriset dulu dari
+  autocomplete + People Also Ask + penelusuran terkait, natural di
+  badan; tidak ada stuffing, tidak ada kueri karangan. Setiap kueri
+  target punya bukti nyata tercatat di registri antrean sebelum
+  produksi. Tanpa bukti nyata, jangan produksi News atas nama long
+  tail.
 - **±1.000 kata**, jurnalistik, **tidak pernah satu sumber**: perusahaan/
   lembaga resmi bilang X, sementara pihak bernama lain lewat media bernama
   mengungkap Y; sumber saling melengkapi atau berhadapan, disebut dan
@@ -308,27 +335,193 @@ bertanggal, jurnalistik, multi-sumber.
   **tanpa** tautan layanan — jangan ditempeli jasa SEO atau layanan
   lain demi kuota, dan jangan memakai paragraf templat generik.
 
+### Kata kunci nyata (pemilik, 27 Desember 2026 dini hari)
+
+Pemicunya: News Instagram 127,4 juta November 2026 ternyata kata
+kuncinya belum terbukti diketik orang — riset gelombang sebelumnya
+memakai frasa judul media/kompetitor seolah itu kata kunci. Pemilik:
+"saya ingin kata kunci nyata di ketik orang di mesin pencari", riset
+long tail memakai autocomplete + People Also Ask. Aturan ini menutup
+celah itu untuk semua News dan kluster, bukan hanya Instagram.
+
+**Definisi.** Kata kunci nyata adalah frasa yang terbukti
+disarankan/ditampilkan mesin pencari dari perilaku pengetikan orang.
+Bukti yang sah hanya empat:
+
+1. **Autocomplete** — saran Google Suggest dan/atau Bing Suggest,
+   dipanen dari seed + variasinya (seed pendek, seed + kata tanya,
+   seed + tahun/bulan, seed + "di indonesia", huruf awalan a–z bila
+   perlu), locale Indonesia (`id`) untuk target Indonesia.
+2. **People Also Ask / "Orang lain juga bertanya"** — pertanyaan yang
+   ditampilkan SERP untuk kueri pemicu topik kluster.
+3. **"Orang lain juga menelusuri" / penelusuran terkait** — blok
+   related searches di SERP topik kluster.
+4. **Tangkapan SERP pemilik** — tangkapan layar SERP yang diberikan
+   pemilik (mis. related searches TikTok) diperlakukan sama: frasa
+   yang terlihat di tangkapan itu nyata.
+
+Setiap frasa yang dipanen dicatat apa adanya: **jenis bukti,
+seed/kueri pemicu, frasa persis seperti ditampilkan mesin pencari,
+tanggal panen, locale**. Frasa persis tidak "dirapikan" jadi bahasa
+penulis; penyesuaian kapitalisasi di judul boleh, frasa target di
+registri tetap persis.
+
+**Bukan bukti nyata — dilarang disebut kata kunci target:**
+
+- Judul atau frasa media/kompetitor. Frasa media hanya boleh jadi
+  petunjuk topik dan angka (ada peristiwa/angka baru), tidak pernah
+  jadi kata kunci target sebelum frasa yang sama atau terdekatnya
+  terbukti di autocomplete/PAA/terkait.
+- Kata kunci karangan penulis, termasuk frasa yang "kedengarannya
+  seperti dicari orang" tetapi belum pernah terlihat disarankan
+  mesin pencari.
+- Skor atau volume karangan/tebakan. Bila tidak ada data volume
+  terverifikasi, tulis apa adanya "volume tidak diketahui; bukti =
+  autocomplete/PAA/terkait tanggal …" — jangan mengarang angka.
+- **GSC.** Google Search Console menunjukkan kueri yang sudah
+  dimiliki halaman kita, bukan kueri baru yang diketik orang untuk
+  topik yang belum kita jawab. GSC dilarang dipakai riset kata kunci
+  baru; GSC hanya pengukuran sesudah publish (hasil 28 hari, tahap 6
+  mesin di bawah) dan diagnosis halaman yang sudah live.
+
+**Langkah panen (agen baru, urut):**
+
+1. Tentukan seed dari topik kluster (mis. "pengguna instagram",
+   "data pengguna instagram", "jumlah pengguna instagram indonesia").
+2. Ketik seed + variasi di autocomplete Google dan Bing, locale
+   Indonesia; catat setiap saran yang relevan persis seperti tampil,
+   beserta seed pemicunya.
+3. Buka SERP seed utama; catat semua People Also Ask/"Orang lain juga
+   bertanya" dan "Orang lain juga menelusuri"/penelusuran terkait
+   yang relevan, beserta kueri pemicunya.
+4. Saring: buang duplikat persis, buang frasa di luar topik/bahasa,
+   lalu jalankan gerbang kanibal di bawah untuk menentukan rumah
+   intent tiap frasa.
+5. Masukkan yang lulus ke registri antrean dengan kolom bukti lengkap
+   (jenis bukti, seed, frasa persis, tanggal panen, locale) sebelum
+   skor dan produksi. Baris antrean tanpa kolom bukti lengkap tidak
+   boleh masuk produksi.
+
+**Angka baru tanpa frasa nyata persis.** Angka bertanggal baru tetap
+boleh jadi News jurnalistik — berita tidak menunggu kata kunci.
+Tetapi target kata kunci News itu wajib frasa nyata terdekat yang
+terbukti (mis. frasa autocomplete/PAA topik yang sama), dicatat di
+registri antrean dengan kolom buktinya, dan judul/meta/H2 News
+menjawab frasa nyata itu dengan penanda tanggal/angkanya. Dilarang
+mengarang frasa target dari judul media lalu melaporkannya sebagai
+long tail.
+
+### Gerbang kanibal News ↔ kluster ↔ edisi (satu intent, satu rumah)
+
+Pemilik, 27 Desember 2026: periksa kanibal News Instagram terhadap
+klusternya. Aturan umumnya berlaku semua topik: **satu intent hanya
+punya satu rumah**, dan halaman lain hanya menaut ke rumah itu,
+tidak ikut mengejar intent yang sama di judul/meta/H2-nya.
+
+- **Kluster hidup** memiliki intent evergreen tahun berjalan:
+  "data pengguna X di Indonesia 2026", "berapa pengguna X",
+  usia/demografi pengguna X, "dari tahun ke tahun", dan pertanyaan
+  umum tanpa penanda bulan/peristiwa. Rumahnya seksi/FAQ/tabel
+  kluster.
+- **News** memiliki intent angka bertanggal spesifik: bulan/tahun +
+  angka atau peristiwa tertentu (mis. 127,4 juta November 2026).
+  Judul, meta, dan H2 News wajib membawa penanda tanggal/angka/
+  peristiwa itu.
+- **Edisi arsip** memiliki intent tahunnya ("data pengguna X 2024",
+  "usia pengguna X 2025"); arsip tahun berjalan dibuat di akhir
+  tahun (§7), bukan di tengah tahun menyaingi kluster hidup.
+
+**Larangan kanibal News:** News dilarang memakai judul/meta/H2
+generik intent kluster tanpa penanda tanggal/angka News-nya.
+Contoh gagal (kasus Instagram, 27 Desember 2026): H2 News "Berapa
+jumlah pengguna Instagram di Indonesia?" dan "Usia pengguna
+Instagram di Indonesia" tanpa penanda November/127,4 — dua-duanya
+intent kluster statistik Instagram, jadi News itu mengkanibal
+klusternya sendiri. Contoh lulus: H2 berpenanda News, mis. "127,4
+juta pada November 2026: naik atau turun dari bulan sebelumnya?"
+dan "Usia pengguna Instagram pada data November 2026" — intent
+bertanggal, rumahnya News, dan seksi demografi evergreen tetap
+milik kluster.
+
+**Anchor internal mengikuti rumah intent:** tautan kluster → News
+memakai anchor intent News bertanggal (menyebut bulan/angka/
+peristiwa), tautan News → kluster memakai anchor intent kluster
+(evergreen tahun berjalan). Anchor tidak boleh menjanjikan intent
+halaman lain.
+
+**Vonis pemeriksa:** pemeriksa terpisah (bukan penulis) memvonis
+kanibal secara eksplisit per kueri target sebelum publish dan
+sebelum share URL: sebutkan kueri targetnya, rumah pemenangnya
+(News/kluster/edisi), dan sinyal yang bertabrakan bila ada (judul,
+meta, H2, anchor yang mengejar intent rumah lain). Ada tabrakan =
+gagal QC; perbaikannya pindahkan intent ke rumahnya atau beri
+penanda tanggal/angka yang sah — bukan mengganti kata sinonim agar
+terlihat beda.
+
+### Contoh lulus / gagal kata kunci nyata
+
+- **Gagal — Instagram 127,4 juta (November 2026):** frasa target
+  diambil dari judul/frasa media dan kompetitor, belum terbukti
+  disarankan autocomplete/PAA/terkait; H2 generiknya ("Berapa jumlah
+  pengguna Instagram di Indonesia?", "Usia pengguna Instagram di
+  Indonesia") tanpa penanda November/127,4 mengkanibal kluster.
+  Perbaikan: panen autocomplete + PAA + terkait seed Instagram,
+  catat bukti di registri, targetkan frasa nyata terdekat, H2 diberi
+  penanda tanggal/angka News, intent evergreen dikembalikan ke
+  kluster.
+- **Lulus — TikTok dari tangkapan pemilik:** frasa related searches
+  yang terlihat di tangkapan SERP pemilik adalah bukti nyata;
+  frasa persis dari tangkapan itu boleh jadi kueri target, dicatat
+  jenis buktinya "tangkapan SERP pemilik" + kueri pemicu + tanggal,
+  lalu dipetakan rumah intentnya (News bertanggal / seksi-FAQ
+  kluster / edisi tahun lama) lewat gerbang kanibal.
+- **Gagal — riset dari GSC:** mengambil kueri GSC halaman yang sudah
+  live lalu menyebutnya kata kunci long tail baru. Itu kueri yang
+  sudah dimiliki; GSC hanya mengukur hasil 28 hari sesudah publish.
+- **Lulus — panen autocomplete:** seed "pengguna instagram" di
+  Google Suggest locale Indonesia menyarankan frasa tertentu pada
+  tanggal panen; frasa persis + seed + tanggal + locale dicatat di
+  registri, lulus saring duplikat dan gerbang kanibal, baru masuk
+  produksi.
+
 ### Mesin otomatis 6 tahap (tidak ada News di luar antrean)
 
-1. **Panen kueri (harian).** Urut prioritas: (1) GSC properti
-   stat.garuda.website — impresi tinggi klik rendah, posisi 4–20, kueri
-   mendarat di halaman salah intent; (2) "Orang lain juga menelusuri" +
-   penelusuran terkait SERP topik kluster; (3) People also ask; (4) kueri
-   tahun lama ("…2024", "…2025", "dari tahun ke tahun") → arsip edisi,
-   bukan News baru, kecuali ada angka baru; (5) kalender rilis sumber
-   primer (laporan kuartalan, BPS, APJII, BI, OJK, PANDI, BSSN, Kemendag)
-   — angka baru = calon News hari itu juga. Keluaran: satu baris antrean
-   per kueri.
+1. **Panen kata kunci nyata (harian).** Urut prioritas: (1)
+   autocomplete Google/Bing Suggest dari seed kluster + variasi,
+   locale Indonesia; (2) People Also Ask/"Orang lain juga bertanya"
+   SERP topik kluster; (3) "Orang lain juga menelusuri"/penelusuran
+   terkait SERP topik kluster; (4) tangkapan SERP pemilik bila ada;
+   (5) kalender rilis sumber primer (laporan kuartalan, BPS, APJII,
+   BI, OJK, PANDI, BSSN, Kemendag) — angka baru = calon News
+   jurnalistik hari itu juga, tetapi target kata kuncinya tetap
+   frasa nyata terdekat dari panen (1)–(4), bukan frasa judul media.
+   Kueri tahun lama ("…2024", "…2025", "dari tahun ke tahun") yang
+   terbukti nyata → arsip edisi, bukan News baru, kecuali ada angka
+   baru. **GSC tidak masuk tahap panen**: GSC adalah kueri yang sudah
+   dimiliki, hanya untuk pengukuran tahap 6. Keluaran: satu baris
+   antrean per kueri, kolom bukti lengkap (jenis bukti, seed/kueri
+   pemicu, frasa persis, tanggal panen, locale).
 2. **Skor dan saring (ambang tetap).** Skor 0–100: bukti permintaan 40,
    kedekatan intent dengan kluster live 25, ketersediaan angka primer
    bertanggal 25, nilai tautan 10. ≥70 masuk produksi; 50–69 simpan,
    panen ulang minggu depan; <50 buang, catat alasan. Saringan keras
-   sebelum skor: duplikat intent dengan News/kluster live = tolak; tidak
-   ada angka primer = tolak; hanya panel tanpa label = tolak.
-3. **Keputusan bentuk (aturan tetap).** Angka/peristiwa baru bertanggal →
-   News baru. Kueri sama, angka lama, belum terjawab → seksi/FAQ kluster,
-   bukan News. Kueri tahun lama → arsip edisi tahunan + tautan kluster.
-   Perbandingan dua metrik tertukar → News tabel metrik-tertukar.
+   sebelum skor: tidak ada bukti kata kunci nyata tercatat = tolak
+   (frasa media/kompetitor, karangan penulis, dan kueri GSC bukan
+   bukti); duplikat/kanibal intent dengan News/kluster/edisi live =
+   tolak atau pindahkan ke rumah intentnya (gerbang kanibal di atas);
+   tidak ada angka primer = tolak; hanya panel tanpa label = tolak.
+   Skor bukti permintaan hanya dari bukti nyata yang tercatat, bukan
+   volume karangan.
+3. **Keputusan bentuk = petakan rumah intent (aturan tetap).**
+   Frasa nyata intent angka bertanggal spesifik (bulan/tahun + angka/
+   peristiwa) → News baru. Frasa nyata intent evergreen tahun
+   berjalan ("data pengguna X di Indonesia 2026", "berapa pengguna
+   X", usia/demografi, dari tahun ke tahun) → seksi/FAQ/tabel
+   kluster hidup, bukan News. Frasa nyata intent tahun lama → arsip
+   edisi tahunan + tautan kluster. Perbandingan dua metrik tertukar
+   bertanggal → News tabel metrik-tertukar. Tanpa bukti nyata, jangan
+   produksi News atas nama long tail; angka baru tetap boleh News
+   jurnalistik dengan target frasa nyata terdekat yang tercatat.
 4. **Produksi (pola tetap §5 di atas).** Pasangan EN/ID sesuai aturan
    bahasa §1.
 5. **Gerbang QC (pemeriksa terpisah, bukan penulis)** — lihat §11. Satu
@@ -341,19 +534,30 @@ bertanggal, jurnalistik, multi-sumber.
 
 Skema antrean (satu baris per kueri, satu-satunya sumber kebenaran):
 
-`kueri | bahasa | kluster_tujuan | bukti_panen | angka_utama |
+`kueri | bahasa | kluster_tujuan | jenis_bukti | seed_pemicu |
+frasa_persis | tanggal_panen | locale | rumah_intent | angka_utama |
 sumber_primer | tanggal_data | skor | bentuk | status | url_live |
 hasil_28_hari`
 
+Kolom bukti (`jenis_bukti`, `seed_pemicu`, `frasa_persis`,
+`tanggal_panen`, `locale`) wajib lengkap sebelum status naik ke
+`produksi`; `jenis_bukti` hanya boleh: `autocomplete-google`,
+`autocomplete-bing`, `people-also-ask`, `penelusuran-terkait`, atau
+`tangkapan-serp-pemilik`. Nilai `gsc`, `judul-media`, `kompetitor`,
+atau `karangan` di kolom itu = baris tidak sah, kembalikan ke panen.
+
 Status: `panen → skor → produksi → qc → live → ukur → selesai/buang`.
 
-Ritme: harian panen GSC + kalender rilis; mingguan panen SERP 3–5
-kluster bergiliran dan produksi antrean skor ≥70 urut tertinggi satu per
-satu lewat QC; bulanan laporan 28 hari dan pembersihan antrean.
+Ritme: harian panen autocomplete/PAA/terkait + kalender rilis;
+mingguan panen SERP 3–5 kluster bergiliran dan produksi antrean skor
+≥70 urut tertinggi satu per satu lewat QC; bulanan laporan hasil GSC
+28 hari dan pembersihan antrean.
 
-Yang tidak dilakukan sistem ini: News dari kueri karangan/volume tebakan;
-menduplikat kluster jadi News; DataReportal/kompetitor sebagai sumber
-headline; publish massal serentak.
+Yang tidak dilakukan sistem ini: News dari kueri karangan/volume
+tebakan; kata kunci target dari judul/frasa media atau kompetitor;
+riset kata kunci baru dari GSC; menduplikat kluster jadi News;
+News ber-H2/judul/meta generik intent kluster; DataReportal/
+kompetitor sebagai sumber headline; publish massal serentak.
 
 ## 6. Top 10, pilar, dan payung tahunan
 
@@ -584,8 +788,23 @@ gelombang. Daftar periksa minimum:
       Referensi duplikat, foto nyata badan atau caption jujur, dampak
       bisnis hanya ID. Statistik/Top 10/pilar/payung: ≥±1.500 kata, FAQ
       polos, Referensi bernomor tanpa celah dan semua bertautan hidup.
-- [ ] Long tail terbukti panen dan natural di badan; intent tiap kueri
-      punya rumah; tidak ada kanibalisasi kluster/arsip.
+- [ ] Kata kunci nyata terbukti dan tercatat: tiap kueri target punya
+      jenis bukti sah (autocomplete Google/Bing, People Also Ask,
+      penelusuran terkait, tangkapan SERP pemilik), seed/kueri
+      pemicu, frasa persis, tanggal panen, dan locale di registri
+      antrean; nol target dari judul/frasa media/kompetitor, karangan
+      penulis, skor/volume karangan, atau GSC (GSC hanya ukur 28 hari
+      sesudah publish). Long tail natural di badan, tanpa stuffing
+      (§3, §5).
+- [ ] Gerbang kanibal News↔kluster↔edisi divonis eksplisit per kueri
+      target oleh pemeriksa terpisah: rumah pemenang disebut
+      (News bertanggal / kluster evergreen tahun berjalan / edisi
+      tahunnya) dan sinyal yang bertabrakan disebut bila ada. News
+      tanpa judul/meta/H2 generik intent kluster — H2 seperti "Berapa
+      jumlah pengguna Instagram di Indonesia?" tanpa penanda
+      November/127,4 = gagal; H2 berpenanda tanggal/angka News =
+      lulus. Anchor kluster→News berintent bertanggal, News→kluster
+      berintent kluster (§5).
 - [ ] Tautan: internal kontekstual, angka→kluster, kluster↔News/payung,
       istilah penting tertaut, nol tautan statistik ke Blog lama, nol
       tautan rusak.
@@ -637,6 +856,18 @@ humor boleh, menutupi masalah tidak.
   atau meta sumber "via X" yang source_url-nya media lain (§2.8).
 - Headline dari kompetitor; panel tanpa label; metrik tertukar dicampur.
 - Stuffing long tail; News duplikat kluster; kanibalisasi kata kunci.
+- Menyebut judul/frasa media atau kompetitor, kata kunci karangan
+  penulis, atau skor/volume karangan sebagai kata kunci target;
+  memproduksi News atas nama long tail tanpa bukti kata kunci nyata
+  tercatat (autocomplete/PAA/terkait/tangkapan SERP pemilik) di
+  registri antrean (§5).
+- Riset kata kunci baru dari GSC — GSC adalah kueri yang sudah
+  dimiliki, hanya untuk pengukuran 28 hari sesudah publish (§5).
+- News memakai judul/meta/H2 generik intent kluster tanpa penanda
+  tanggal/angka News (mis. "Berapa jumlah pengguna Instagram di
+  Indonesia?" / "Usia pengguna Instagram di Indonesia" tanpa
+  November/127,4), atau anchor internal yang menjanjikan intent
+  rumah lain; satu intent satu rumah (§5).
 - Tautan layanan memaksa di tempat tidak relevan, kuota
   tepat-satu-per-artikel, paragraf layanan templat generik (mis. pola
   "angka besar lalu berhenti di kagum … pintu masuk bersama klien"),
@@ -704,3 +935,34 @@ humor boleh, menutupi masalah tidak.
   artikel, tautan memaksa gagal QC dan diperbaiki dengan hapus/tulis
   ulang spesifik, bukan pindah tempat. Masuk §3, §4, §5, §6, §7,
   gerbang QC §11, dan larangan ringkas §12.
+- 27 Desember 2026 dini hari — Kata kunci nyata + gerbang kanibal
+  News↔kluster (§3, §5, §11, §12, glosarium): News Instagram 127,4
+  juta November 2026 ternyata kata kuncinya belum terbukti diketik
+  orang karena riset sebelumnya memakai frasa judul media/kompetitor.
+  Pemilik: "saya ingin kata kunci nyata di ketik orang di mesin
+  pencari" — long tail diriset dari autocomplete (Google/Bing
+  Suggest, seed + variasi, locale Indonesia), People Also Ask/"Orang
+  lain juga bertanya", "Orang lain juga menelusuri"/penelusuran
+  terkait SERP, dan tangkapan SERP pemilik (kasus related searches
+  TikTok = contoh lulus), dicatat jenis bukti + seed/kueri pemicu +
+  frasa persis + tanggal panen + locale di registri antrean. Judul/
+  frasa media atau kompetitor hanya petunjuk topik/angka, kata kunci
+  karangan dan skor/volume karangan dilarang, dan GSC dilarang untuk
+  riset kata kunci baru karena GSC adalah kueri yang sudah dimiliki
+  — GSC hanya pengukuran 28 hari sesudah publish. Alur mesin long
+  tail diperbarui: panen autocomplete+PAA+terkait → saring duplikat/
+  kanibal → petakan rumah intent (News angka bertanggal / seksi-FAQ
+  kluster / edisi tahun lama) → produksi → QC → ukur GSC; tanpa
+  bukti nyata tidak ada News atas nama long tail, angka baru tetap
+  boleh News jurnalistik dengan target frasa nyata terdekat tercatat.
+  Gerbang kanibal satu intent satu rumah: kluster hidup memiliki
+  intent evergreen tahun berjalan, News memiliki intent angka
+  bertanggal spesifik, edisi arsip memiliki intent tahunnya; contoh
+  gagal H2 News Instagram generik tanpa penanda November/127,4,
+  contoh lulus H2 berpenanda tanggal/angka; anchor mengikuti rumah
+  intent; pemeriksa terpisah memvonis kanibal eksplisit per kueri
+  target (rumah pemenang + sinyal bertabrakan). Standar lain tetap:
+  suara "kami", News ±1.000 kata multi-sumber tanpa FAQ/Referensi
+  duplikat, paragraf ≤35 kata, hero verdict bombastis berkata kunci,
+  tautan layanan hanya bila relevan, nama sumber terverifikasi,
+  arsip akhir tahun, share URL tiap live.
