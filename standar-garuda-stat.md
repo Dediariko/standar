@@ -65,6 +65,7 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
   angka utama saja, menaut turun ke kluster, tidak mengkanibal kluster.
 - **Edisi / arsip** — potret tahun tertentu dari kluster: halaman arsip
   online + PDF komprehensif, kanonis sendiri, tetap online selamanya.
+  Arsip tahun berjalan dibuat di akhir tahun (§7).
 - **Explorer** — penjelajah data interaktif di halaman (grafik/tabel yang
   bisa disematkan).
 - **Metrik tertukar** — dua angka yang sering dikira sama padahal beda
@@ -338,13 +339,31 @@ Pemilik, 26 Des 2026: selain edisi PDF, buat halaman arsipnya yang masih
 online; tautan arsip di dekat tautan edisi PDF; PDF komprehensif seperti
 artikelnya dengan desain keren; buat juga edisi dua tahun sebelumnya agar
 situs tidak terlihat baru — Garuda Blog memang sudah rutin menerbitkan
-statistik, hanya belum tersistem seperti ini.
+statistik, hanya belum tersistem seperti ini. Arsip tahun berjalan dibuat
+di akhir tahun.
 
 - Setiap kluster punya **satu halaman hidup** + **arsip edisi per tahun**:
   halaman online berisi artikel penuh edisi itu + banner arsip, kanonis
   sendiri, hreflang pasangan, tetap online dan terindeks. Arsip bukan
   duplikat: intent-nya pencarian tahun itu ("data pengguna … 2024",
   "usia pengguna … 2025", "dari tahun ke tahun").
+- **Arsip tahun berjalan dibuat di akhir tahun (pemilik, 26 Des 2026).**
+  Selama tahun berjalan, intent kata kunci tahun itu (mis. "data pengguna
+  TikTok di Indonesia 2026") dijawab **satu halaman hidup saja** — jangan
+  membuat halaman arsip tahun berjalan di tengah tahun, karena isinya
+  akan sama dengan halaman hidup dan mengkanibal kata kuncinya. Di
+  **akhir tahun** (Desember), bekukan keadaan halaman hidup menjadi arsip
+  edisi tahun itu: halaman arsip online + PDF komprehensif, banner arsip,
+  kanonis sendiri, judul/meta/hero memuat kata kunci + tahun arsip, dan
+  tautan "Arsip online ↗" tampil di kartu edisi halaman hidup tepat di
+  dekat tautan edisi PDF. Contoh yang sudah live: arsip Desember 2026.
+  - Sesudah dibekukan, arsip tahun itu **tidak diperbarui lagi**
+    mengikuti data baru; data baru masuk halaman hidup, yang lanjut ke
+    tahun berikutnya dengan judul/meta/hero tahun baru.
+  - Dengan begitu tidak ada duplikat/kanibal kata kunci: halaman hidup
+    menarget intent terbaru/tahun berjalan, arsip menarget intent
+    tahunnya ("… 2026", "… 2025", "dari tahun ke tahun") dan tertaut
+    dari halaman hidup.
 - **Edisi dua tahun sebelumnya** dibuat dari data tahun itu yang
   terverifikasi sumber primer. Bila data tahun lama tidak ada/tidak bisa
   diverifikasi, jangan mengarang — catat kekosongannya di laporan.
@@ -532,6 +551,10 @@ gelombang. Daftar periksa minimum:
       proporsional.
 - [ ] CSV + salin sitasi ada dan CSV cocok tabel live; embed berfungsi;
       kartu edisi arsip online di dekat PDF; PDF komprehensif termuat.
+- [ ] Arsip tahun berjalan hanya dibuat di akhir tahun (§7): sebelum
+      akhir tahun tidak ada halaman arsip tahun berjalan yang menarget
+      kata kunci sama dengan halaman hidup; arsip yang sudah dibekukan
+      tidak diperbarui mengikuti data baru.
 - [ ] Tanggal terbit mengikuti data dan tidak berubah oleh sapuan
       perbaikan; pasangan bahasa benar atau memang berdiri sendiri.
 
@@ -557,6 +580,9 @@ humor boleh, menutupi masalah tidak.
   atau meta sumber "via X" yang source_url-nya media lain (§2.8).
 - Headline dari kompetitor; panel tanpa label; metrik tertukar dicampur.
 - Stuffing long tail; News duplikat kluster; kanibalisasi kata kunci.
+- Membuat arsip tahun berjalan di tengah tahun yang menduplikasi/
+  mengkanibal halaman hidup, atau memperbarui arsip edisi yang sudah
+  dibekukan di akhir tahun mengikuti data baru (§7).
 - Kotak "Baca juga"; baris "Sumber:" bawah tabel; label "Ringkasan.";
   kata "jujur" tentang kita; perintah mengutip ke audiens.
 - Hero verdict datar/templat, kalimat patah karena dipadatkan, tanpa
@@ -593,3 +619,10 @@ humor boleh, menutupi masalah tidak.
   16–32 kata kalimat utuh, ketegangan/kontras/pertanyaan pemancing
   bervariasi, label metrik terjaga; contoh disetujui pemilik masuk §3,
   butir QC §11, dan larangan ringkas §12.
+- 26 Des 2026 — Arsip tahun berjalan di akhir tahun (§7): pemilik
+  menegaskan arsip edisi tahun berjalan dibuat di akhir tahun, bukan di
+  tengah tahun. Selama tahun berjalan kata kunci tahun itu dijawab satu
+  halaman hidup; di akhir tahun keadaannya dibekukan menjadi arsip
+  online + PDF komprehensif, lalu halaman hidup lanjut ke tahun
+  berikutnya — begitu duplikat dan kanibal kata kunci dicegah. Masuk
+  glosarium, gerbang QC §11, dan larangan ringkas §12.
