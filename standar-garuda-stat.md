@@ -168,6 +168,28 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
 - **Verdict dulu.** Pembuka menjawab intent dan memberi vonis/angka utama
   segera; tidak ada pembuka definisi kaku, tidak ada "Artikel ini
   membahas…", tidak ada label "Ringkasan."/"Summary.".
+- **Hero verdict bombastis (pemilik, 26 Desember 2026).** Kalimat di
+  bawah judul hero halaman Statistik/Top 10/pilar wajib lebih bombastis
+  dan mendorong orang ingin tahu lebih, dan mengandung kata kunci
+  halaman. Keluhan pemicunya: bahasa hero lama janggal karena dipadatkan
+  sampai kalimat patah. Aturan pakainya:
+  - **16–32 kata, kalimat utuh subjek-predikat.** Jangan memadatkan
+    sampai kalimat patah atau kata penghubung hilang demi ringkas; bila
+    tidak muat, tulis ulang kalimatnya, bukan memotongnya.
+  - **Mengandung kata kunci fokus halaman secara alami**, bukan
+    stuffing. Halaman edisi arsip memuat kata kunci + tahun edisinya.
+  - **Ada ketegangan, kontras, atau pertanyaan pemancing** yang membuat
+    pembaca ingin lanjut membaca. Polanya bervariasi antarhalaman:
+    tidak semua diakhiri tanda tanya, tidak satu templat untuk semua.
+  - **Hanya fakta dari halaman itu sendiri.** Angka/metrik yang disebut
+    tetap berlabel benar — jangkauan iklan bukan pengguna; label metrik
+    tidak pernah ditukar demi terdengar bombastis (§2.2).
+  - Tanpa kata "jujur/honest" tentang kita, tanpa menyuruh mengutip
+    (§2.9). Nama sumber tidak masuk verdict; sumber hidup di caption
+    dan Referensi (§2.6–2.7).
+  - Contoh disetujui pemilik: "WordPress masih menguasai Indonesia dan
+    dunia, tapi angkanya turun sepanjang 2026. Siapa yang mulai
+    menggerusnya?"
 - **Paragraf maksimal 35 kata** di /stat. Variasi organik, tidak berpola
   satu-kalimat-per-paragraf. Pengecualian: jawaban FAQ, butir Referensi,
   tabel, caption.
@@ -485,6 +507,13 @@ gelombang. Daftar periksa minimum:
 - [ ] Paragraf ≤35 kata (di luar pengecualian); verdict di pembuka; suara
       jurnalistik/praktisi, bukan datar; tanpa "jujur" tentang kita;
       tanpa perintah "kutip" ke audiens.
+- [ ] Hero verdict (Statistik/Top 10/pilar) bombastis dan memancing ingin
+      tahu: 16–32 kata, kalimat utuh subjek-predikat tidak patah,
+      mengandung kata kunci fokus alami (edisi arsip + tahun), ada
+      ketegangan/kontras/pertanyaan pemancing berpola bervariasi (tidak
+      semua tanda tanya, tidak templat), hanya fakta halaman itu, label
+      metrik tidak tertukar (jangkauan iklan ≠ pengguna), tanpa
+      "jujur/honest", tanpa perintah mengutip, tanpa nama sumber (§3).
 - [ ] News: ±1.000 kata, ≥2 sumber bernama ditaut di badan, tanpa FAQ/
       Referensi duplikat, foto nyata badan atau caption jujur, dampak
       bisnis hanya ID. Statistik/Top 10/pilar/payung: ≥±1.500 kata, FAQ
@@ -530,6 +559,8 @@ humor boleh, menutupi masalah tidak.
 - Stuffing long tail; News duplikat kluster; kanibalisasi kata kunci.
 - Kotak "Baca juga"; baris "Sumber:" bawah tabel; label "Ringkasan.";
   kata "jujur" tentang kita; perintah mengutip ke audiens.
+- Hero verdict datar/templat, kalimat patah karena dipadatkan, tanpa
+  kata kunci halaman, atau label metrik ditukar demi bombastis (§3).
 - Gambar unggulan tangkapan layar/ber-teks raksasa; gambar badan asal
   jadi/kartun ikon datar; label dapur di caption/alt/meta.
 - Plugin SEO/multibahasa; meta/schema manual; mengubah URL deklarasi
@@ -555,3 +586,10 @@ humor boleh, menutupi masalah tidak.
   ANTARA yang tautannya ke Validnews; sapuan 422 halaman menemukan 11
   kegagalan sejenis, semua dibetulkan live. Pemeriksa mesin
   `cek-nama-sumber.py` masuk repo standar dan gerbang QC §11.
+- 26 Des 2026 — Hero verdict bombastis (§3): pemilik memutuskan kalimat
+  di bawah judul hero Statistik/Top 10/pilar wajib lebih bombastis,
+  mendorong ingin tahu lebih, dan mengandung kata kunci halaman; bahasa
+  hero lama janggal karena dipadatkan sampai kalimat patah. Aturan
+  16–32 kata kalimat utuh, ketegangan/kontras/pertanyaan pemancing
+  bervariasi, label metrik terjaga; contoh disetujui pemilik masuk §3,
+  butir QC §11, dan larangan ringkas §12.

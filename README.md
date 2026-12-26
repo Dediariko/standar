@@ -31,4 +31,4 @@ Kumpulan standar penulisan, media, dan infografis untuk semua website yang dikel
 
 - Dokumen Sora adalah dokumen klien (Yudha yang memutuskan) — jangan diubah tanpa persetujuan klien.
 - Standar ini bukan izin untuk mengubah situs — perubahan live di website tetap butuh persetujuan user.
-- Terakhir diperbarui: 26 Desember 2026 (standar Garuda /stat disusun ulang sekali-baca agar agen baru pun bisa menggunakannya).
+- Terakhir diperbarui: 26 Desember 2026 (standar hero verdict bombastis /stat masuk `standar-garuda-stat.md` §3 + QC §11 + larangan §12).
