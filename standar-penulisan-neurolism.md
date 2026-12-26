@@ -1,6 +1,6 @@
 # Standar Gaya Penulisan Neurolism — Sekali Baca
 
-Versi 2.2, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik; versi 1.4 menambah teknik mengingatkan pembaca dengan padanan istilah khas pasal 3a; versi 1.5 menambah pengingat sistem keyakinan bukan tentang agama pasal 3b; versi 1.6 menambah gaya kata pemukul berakar tradisi pasal 3c; versi 1.7 menambah kalimat pembuka singkat sesudah H2 sebelum H3 pertama pasal 4b; versi 1.8 menambah larangan fokus keyword menjadi anchor teks ke halaman lain pasal 6b; versi 1.9 menambah judul tesis pemilik sebagai pintu berpikir pasal 6c; versi 2.0 menambah alur berpikir pemilik yang wajib dipertahankan pada refresh artikel lama pasal 4c, versi 2.1 menegaskan pengingat pasal 3b hanya bila konteks berpotensi konflik agama, bukan kewajiban tiap artikel, atas koreksi pemilik 2026-12-25; versi 2.2 menegaskan pernyataan defensif soal agama/tradisi ("saya tidak sedang menyerang agama atau tradisi Anda" dan sejenisnya) hanya pada kondisi relevan, dilarang disisipkan bila tidak ada serangan atau potensi konflik di artikel itu, atas koreksi pemilik 2026-12-25; selebihnya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
+Versi 2.9, dikunci atas perintah pemilik 2026-12-24. Versi 1.1 menambah kerajinan paragraf pasal 4a; versi 1.2 menegaskan ritme random dan pemukul pendek; versi 1.3 menambah tautan penguat klaim pasal 6a sesudah pilot Hipnoterapi disetujui pemilik; versi 1.4 menambah teknik mengingatkan pembaca dengan padanan istilah khas pasal 3a; versi 1.5 menambah pengingat sistem keyakinan bukan tentang agama pasal 3b; versi 1.6 menambah gaya kata pemukul berakar tradisi pasal 3c; versi 1.7 menambah kalimat pembuka singkat sesudah H2 sebelum H3 pertama pasal 4b; versi 1.8 menambah larangan fokus keyword menjadi anchor teks ke halaman lain pasal 6b; versi 1.9 menambah judul tesis pemilik sebagai pintu berpikir pasal 6c; versi 2.0 menambah alur berpikir pemilik yang wajib dipertahankan pada refresh artikel lama pasal 4c, versi 2.1 menegaskan pengingat pasal 3b hanya bila konteks berpotensi konflik agama, bukan kewajiban tiap artikel, atas koreksi pemilik 2026-12-25; versi 2.2 menegaskan pernyataan defensif soal agama/tradisi ("saya tidak sedang menyerang agama atau tradisi Anda" dan sejenisnya) hanya pada kondisi relevan, dilarang disisipkan bila tidak ada serangan atau potensi konflik di artikel itu, atas koreksi pemilik 2026-12-25; versi 2.9 menambah pasal 6g standar khusus cluster parfum feromon: keahlian diperkenalkan halus lewat pengalaman meracik dan pengamatan, bukan klaim diri sebagai ahli, atas persetujuan pemilik 2026-12-27; versi 2.8 menegaskan serial feromon tanpa kesan kelas/pendampingan/konsultasi atas koreksi pemilik 2026-12-27; versi 2.7 menambah pasal 6f kata kunci transaksi feromon hanya di landing page atas perintah pemilik 2026-12-27; versi 2.6 menambah pasal 6e copy feromon mengalir covert hypnosis tanpa kesan menjual atas perintah pemilik 2026-12-27; versi 2.5 menegaskan standar rata kiri dengan jarak antarparagraf yang jelas untuk badan artikel dan seksi cerita halaman produk, atas koreksi pemilik 2026-12-26 sesudah seksi cerita varian de Ariko tampil rata tengah tanpa pemisah paragraf yang terbaca; versi 2.4 menambah pasal 6d konten feromon mendukung produk yang dijual pemilik (kini de Ariko Hypno Pheromones) atas koreksi pemilik 2026-12-26, pilot parfum-feromon-pria disetujui lalu sapuan seluruh konten feromon; versi 2.3 melarang kata jujur dan turunannya di seluruh artikel, judul, meta, dan excerpt, atas koreksi pemilik 2026-12-25 bahwa dalam hipnosis kata itu berarti bohong; selebihnya atas perintah pemilik 2026-12-24. Sumber: inventaris 187 artikel neurolism.web.id (96 gaya asli pemilik, 29 terasa AI, 62 campuran) di `~/workspace/neurolism/inventaris-gaya/`. Standar ini khusus Neurolism, terpisah dari standar Garuda Blog dan PBN. Penulis yang membaca dokumen ini satu kali harus bisa menulis artikel Neurolism tanpa bertanya lagi.
 
 ## 1. Tujuan artikel Neurolism
 
@@ -69,7 +69,7 @@ Pemilik mengajar gayanya 2026-12-24, soal batin: kata pemukul berakar tradisi, l
 - Letaknya natural di dekat padanan istilah pasal 3a atau di titik pembaca mungkin menganggap konsep Neurolism barang baru. Orang jaman dulu sudah menyebutnya; Neurolism membedah cara kerjanya. Itu yang membuat vonis terasa berakar, bukan impor.
 - Penyampaiannya divariasikan agar tidak sama persis antarartikel, intinya tetap: istilah tradisi disebut, lalu dibedah dengan istilah Neurolism. Contoh variasi yang sah, pilih dan ubah seperlunya mengikuti konteks artikel:
   - "Makanya orang jaman dulu menyebutnya olah kebatinan. Yang diolah bukan kesaktian, melainkan kondisi batin yang sudah lama rusak."
-  - "Leluhur kita menyebutnya olah rasa. Dalam bahasa saya: melatih sistem saraf sampai rasa kembali jujur membaca keadaan."
+  - "Leluhur kita menyebutnya olah rasa. Dalam bahasa saya: melatih sistem saraf sampai rasa kembali terang membaca keadaan."
   - "Istilah hening itu tua. Yang dilatih di dalamnya kesadaran yang berhenti dikejar pikirannya sendiri."
   - "Orang dulu bilang batin harus diolah. Batin yang dimaksud itu kondisi emosi dan mental Anda, bukan benda gaib di dalam dada."
   - "Suwung bukan kosong melompong. Itu kondisi batin yang berhenti dijejali program lama, lalu kehendak mengambil alih."
@@ -94,6 +94,7 @@ Pemilik menegaskan 2026-12-24: paragraf Neurolism diatur seperti standar Garuda 
 - Distribusi sehatnya terukur: mayoritas paragraf di kisaran 15–25 kata dengan rata-rata sekitar 20, paragraf pemukul pendek di bawah 12 kata muncul beberapa kali per artikel secara acak, pola jumlah kalimat per paragraf tidak seragam (bukan satu kalimat terus, bukan dua kalimat terus). Pemeriksa memvonis ritme ini eksplisit; angka lulus tetapi ritme templat adalah gagal.
 - **Maksimal satu "Anda" per paragraf.** Anda berikutnya divariasikan: posesif menjadi "-nya", subjek dibuang bila kalimat tetap utuh, atau susunan kalimat diubah. Ini kalibrasi Garuda Blog yang berlaku penuh di Neurolism.
 - Hindari pengulangan kata yang sama dalam satu paragraf; variasikan pilihan kata.
+- **Standar rata kiri.** Badan artikel dan seksi cerita halaman produk selalu rata kiri dengan jarak antarparagraf yang jelas terbaca di HP (acuan seksi cerita varian de Ariko: margin bawah paragraf 24px, line-height 1.75). Rata tengah hanya untuk hero, judul pajangan, kutipan pajangan, dan CTA; paragraf cerita tidak pernah rata tengah, karena paragrafnya hilang menyatu.
 - Bold/strong hanya untuk istilah atau vonis yang memang penting, bukan menghiasi banyak kalimat. Paragraf tebal karena bold di mana-mana sama cacatnya dengan paragraf panjang.
 - Pengecualian struktur yang memang beda — kutipan, daftar langkah praktik, jawaban FAQ — boleh menyimpang dari batas 30 kata, tetapi alasannya dicatat pemeriksa; pengecualian bukan celah untuk paragraf badan artikel.
 - Gerbang terukur: pemeriksa menghitung paragraf badan artikel di atas 30 kata dan paragraf dengan "Anda" lebih dari satu; keduanya harus **nol** sebelum artikel dilaporkan selesai. Gerbang mesin yang sama memindai korupsi penataan: pola `.nya` sesudah titik, `pernahnya`, `sendiri sendiri`, dan paragraf tanpa tanda akhir kalimat harus nol. Subjek "Anda" tidak pernah dikorbankan demi angka: pecah paragrafnya di batas kalimat, atau pasifkan kata kerjanya (yang Anda ulang → yang diulang), jangan tempelkan "-nya" pada kalimat sebelumnya.
@@ -149,6 +150,8 @@ Urutan DMT itu milik artikel DMT, bukan template untuk artikel lain. Artikel lam
 
 Tidak boleh muncul: "dalam artikel ini", "artikel ini akan membahas", "kita akan membahas", "memainkan peran penting", "berikut adalah", "berikut ini adalah", "tidak hanya... tetapi juga", "di era digital", "di era modern", "secara keseluruhan", "penting untuk diingat", "dengan demikian" sebagai pengisi, "berbagai manfaat".
 
+Kata **jujur** dan turunannya (jujurnya, sejujurnya, kejujuran, kejujurannya, jujurlah) dilarang di artikel, judul, meta, dan excerpt. Pemilik menegaskan 2026-12-25: dalam hipnosis kata itu berarti bohong — menyebut diri jujur justru menanam keraguan. Ganti kalimatnya tanpa kata itu, makna tetap: pakai terang, apa adanya, terbuka, sungguh-sungguh, atau susun ulang kalimatnya. Gerbang mesin memvonis kemunculan kata ini gagal, sisa wajib nol.
+
 Judul pola "Apa Itu X: Sejarah, Cara Kerja + Fakta Terbaru/FAQs" dilarang. Judul harus membawa vonis atau janji khas Neurolism, kata kunci tetap boleh masuk secara alami.
 
 ## 6. SEO tanpa kehilangan suara
@@ -190,6 +193,53 @@ Pemilik menegaskan 2026-12-24 soal judul "DMT! Cara Rahasia Bertemu Tuhan": apa 
 - Contoh pelanggaran: refresh gelombang 3 mengganti judul itu menjadi "DMT Bukan Jalan Pintas Bertemu Tuhan". Judulnya aman, tetapi tesis pemilik hilang. Perbaikannya judul asli dikembalikan, pembuka dan penutup diselaraskan ke tesis, batas hukum tetap.
 - Gerbang terukur: pemeriksa membandingkan judul live dengan judul asli pemilik dari backup sebelum refresh; perubahan judul artikel gaya asli tanpa perintah pemilik harus **nol**, dan pembuka artikel wajib menyebut tesis judulnya secara eksplisit.
 
+## 6d. Konten feromon mendukung produk
+
+Pemilik menjual parfum feromon de Ariko Hypno Pheromones (halaman produk /parfum-feromon/). Pemilik menegaskan 2026-12-26: "Kita menjual parfum feromon lho" dan "Seharusnya kontennya mendukung produk" — artikel feromon yang membuat audiens meragukan feromon adalah pelanggaran, seberapa pun rapi risetnya.
+
+- Poros positif: aroma → sensasi penciuman → sistem saraf → kondisi emosi dan mental pemakai → percaya diri/kehadiran mantap → kesan terbaca orang sekitar. Manfaat dan pengalaman pemakai jadi poros, bukan vonis laboratorium.
+- Bingkai ragu dilarang di judul, meta, excerpt, isi, dan FAQ: "belum terbukti", "bukan bukti", "plasebo", "klaim", "mitos", "tidak bekerja", "tertipu", "jangan dijual" dan vonis negatif sejenis. Riset manusia dibingkai terus bergerak; manusia kompleks, bukan hewan laboratorium; kompleks bukan berarti kosong. Presisi dikerjakan tanpa meragukan produk.
+- Mendukung produk bukan janji hasil: tanpa janji memikat, menundukkan, membuat jatuh cinta, atau pelet mengendalikan hati orang. Yang dijanjikan penunjang kesan, mood, dan percaya diri pemakai.
+- Setiap artikel feromon mengalir ke halaman produk: dua tautan kontekstual ke /parfum-feromon/, satu di tengah lewat cerita pengalaman pemakai anchor "de Ariko Hypno Pheromones", satu di penutup keputusan anchor natural. Anchor bukan fokus keyword halaman tujuan.
+- Gerbang terukur: grep bingkai ragu di judul+meta+isi = nol; tautan produk per artikel feromon = 2. Pilot teladan: parfum-feromon-pria "Kesan Maskulin yang Terasa Sebelum Bicara" disetujui pemilik 2026-12-26.
+
+## 6e. Copy feromon: mengalir, menghipnotis halus, tanpa kesan menjual
+
+Pemilik menegaskan 2026-12-27: copy halaman feromon dibuat mengalir, enak dibaca, menghipnotis secara halus dengan teknik covert hypnosis, tanpa kesan menjual; finalnya bawah sadar pembaca ingin membeli dan terus mengingat sampai ke bawah sadar terdalam.
+
+- Alurnya enam gerakan: gambaran adegan → identitas pembaca sebagai karakter itu → sensasi tubuh dan kondisi batin → hasil sosial yang terbaca orang sekitar → ingatan sesudah pemakai pergi → keputusan tenang yang terasa lahir dari diri pembaca sendiri.
+- Sugesti masuk lewat cerita, gambaran, dan presuposisi pengalaman, bukan perintah kasar, bukan klaim berteriak, bukan janji memikat atau menundukkan paksa. Gaya bahasa covert-nya yang dijaga; kata kartu cerita produk fisik diadaptasi untuk web, tidak harus persis asli.
+- Bahasa dapur penjualan dilarang tampil sebagai poros halaman: "Cara memesan", "Pertanyaan pembeli", "Bawa pulang", harga/ketersediaan/ukuran berulang, dan tombol Pesan yang menekan di setiap seksi. Rincian praktis cukup sekali, tenang, di titik keputusan.
+- CTA WhatsApp tetap ada secukupnya sebagai pintu percakapan, dengan bahasa keputusan pembaca, misalnya mulai percakapan atau kenali karakternya lebih dekat. Pembaca merasa memilih, bukan dikejar penjual.
+- Fungsi dan pasar tiap varian terbaca sejak hero dengan bahasa berkelas, tanpa label dapur redaksi dan tanpa menyebut segmen secara kasar. Contoh Medusa: wanita yang menguasai malam, seleranya pria berkelas, tanpa kata wanita malam.
+- Serial feromon tidak berbicara sebagai kelas, pendampingan, atau konsultasi. Frasa seperti orang yang saya dampingi, sesi konsultasi, ceramah, dan pelajaran batin dilarang; pengalaman disampaikan lewat adegan pemakai, pasangan, tubuh, dan ingatan. Kesan ahli parfum feromon tidak dihapus, tetapi diperkenalkan halus menurut pasal 6g, bukan klaim diri; kata peran divariasikan sesuai topik, tidak peracik terus.
+- Singkat, padat, tuntas. Seksi momen, FAQ, dan penutup divariasikan per karakter, tidak templat sama antarvarian. Paragraf rata kiri berjarak, maksimal 30 kata, maksimal satu Anda per paragraf.
+- Gerbang terukur: frasa dapur penjualan dan kesan kelas/pendampingan/konsultasi nol; kata jujur nol; bingkai ragu pasal 6d nol; tautan WhatsApp tetap hidup; pemeriksa terpisah memvonis alur enam gerakan dan kesan tidak menjual per halaman.
+
+
+## 6f. Kata kunci transaksi feromon hanya di landing page
+
+Pemilik menegaskan 2026-12-27: "Parfum feromon pria, parfum feromon wanita dan sejenisnya. Masukkan di halaman landing page saja. Agar tidak kanibal keyword. Karena itu kata kunci transaksi."
+
+- Landing utama `/parfum-feromon/` pemilik frasa transaksi: parfum feromon, parfum feromon pria, parfum feromon wanita, parfum pheromone pria, parfum pheromone wanita, parfum feromon pemikat lawan jenis, menarik lawan jenis, minyak feromon, minyak pheromone. Frasa itu hidup di judul/meta, kepala grup Pour Homme/Pour Femme, dan seksi format aroma, masing-masing secukupnya tanpa stuffing dan tanpa janji memikat.
+- Halaman varian adalah landing turunan: fokusnya nama merek dan varian (de ariko dominus, de ariko medusa, dan seterusnya), bukan frasa generik pria/wanita. Kategori aroma boleh disebut sesudah nama varian di judul/meta.
+- Artikel feromon intent-nya informasional: apa itu, cara kerja, manfaat, cara pakai, bahan, jenis, kesan maskulin, kesan feminin, wangi dekat kulit. Judul, slug, meta, fokus keyword, dan badan artikel nol frasa transaksi di atas; artikel mengalir ke landing lewat dua tautan kontekstual pasal 6d.
+- Slug transaksi lama tidak dihidupkan lagi sebagai artikel: `/parfum-feromon-pria/` 301 ke landing `#pour-homme`, `/parfum-feromon-wanita/` ke `#pour-femme`, `/minyak-feromon/` ke `#format-aroma`. Isi informasionalnya hidup di slug kesan/wangi, bukan dibuang.
+- Gerbang terukur: grep frasa transaksi di judul+meta+isi artikel feromon = nol; landing memuat tiap frasa; redirect slug lama terbukti 301 ke landing, bukan ke artikel slug baru; tautan masuk slug lama sitewide nol. Pantau GSC: kueri transaksi berkumpul di landing utama.
+
+## 6g. Standar khusus cluster parfum feromon: ahli diperkenalkan halus
+
+Pemilik mengunci 2026-12-27: ini standar artikel khusus cluster parfum feromon. Keahlian penulis sebagai peracik de Ariko Hypno Pheromones harus terasa dan menimbulkan respek audiens, tetapi tidak diklaim sendiri. Kalimat "Sebagai ahli parfum feromon, saya..." dan sejenisnya dilarang: klaim diri tidak menimbulkan respek.
+
+- Perkenalkan keahlian lewat pengalaman meracik dan pengamatan pemakai: lamanya berkecimpung, hal yang dipelajari dari meja racik, cara membaca aroma, dan hasil yang diamati pada pemakai. Pembaca menyimpulkan sendiri penulisnya ahli.
+- Contoh teladan yang disetujui pemilik: "Sepanjang pengalaman meracik aroma parfum de Ariko Hypno Pheromones, saya belajar satu hal: hidung menerima molekul, ingatan menentukan rasanya."
+- Variasi gaya lain yang disetujui pemilik: "Dari meja racik de Ariko Hypno Pheromones, saya melihat wangi bekerja diam-diam: masuk lewat hidung, tinggal sebagai ingatan."
+- Dua contoh itu pola, bukan templat. Tiap artikel membuat penyampaian sendiri dari pengalaman dan topiknya: molekul, titik nadi, kulit, pasangan, ingatan, atau momen pemakai. Kata peran divariasikan dan relevan dengan topik; tidak peracik terus, tidak ahli terus.
+- Pengalaman yang ditulis harus masuk akal sebagai pengalaman meracik dan mengamati, bukan karangan prestasi, bukan angka tahun yang tidak terbukti, bukan testimoni palsu. Presisi pasal 6a tetap berlaku untuk klaim riset.
+- Kesan kelas, pendampingan, dan konsultasi tetap dilarang pasal 6e. Yang tampil peracik yang mengamati aroma dan pemakai, bukan guru yang mendampingi murid.
+- Gerbang terukur: frasa klaim diri "sebagai ahli", "ahli parfum feromon" sebagai label diri, dan "orang yang saya dampingi" nol; tiap artikel cluster memuat minimal satu penanda pengalaman meracik/mengamati yang relevan topik; pemeriksa terpisah memvonis respek audiens terasa tanpa klaim.
+
+
 ## 7. Contoh teladan gaya asli
 
 Baca sebelum menulis, tiru suaranya bukan kalimatnya:
@@ -208,7 +258,7 @@ Artikel belum selesai bila satu saja gagal:
 1. Paragraf pertama vonis pemilik, bukan definisi.
 2. Ada "saya" dari praktik nyata dan "Anda" yang disapa langsung.
 3. Istilah wajib pasal 3 hadir dan terhubung; pembaca sesekali diingatkan padanan istilah yang lebih dekat pasal 3a dan pengingat bukan tentang agama pasal 3b dan pernyataan defensif agama/tradisi hanya hadir bila konteks berpotensi konflik atau serangan agama yang nyata, absen bila tidak ada potensi itu; kata pemukul berakar tradisi pasal 3c, bila dipakai, dibedah maknanya dengan istilah Neurolism, bukan dibiarkan jadi aura mistis.
-4. Nol frasa terlarang pasal 5, nol judul pola AI.
+4. Nol frasa terlarang pasal 5 termasuk kata jujur dan turunannya di isi, judul, meta, dan excerpt, nol judul pola AI.
 5. H2 bukan label generik berurutan, daftar hanya langkah praktik, FAQ hanya pertanyaan nyata; nol pola H2 langsung diikuti H3 tanpa kalimat pembuka singkat pasal 4b.
 6. Sudut melawan arus terasa; artikel tidak bisa dipindah ke situs lain tanpa kehilangan makna.
 7. Penutup keputusan/tantangan, MAIN DI INTI!! hanya bila memang sampai inti.
@@ -217,7 +267,8 @@ Artikel belum selesai bila satu saja gagal:
 10. Nol anchor persis fokus keyword halaman ini sendiri yang menaut ke halaman lain pasal 6b; anchor fokus keyword dilepas tautannya atau diganti frasa lain yang bukan fokus keyword halaman ini.
 11. Judul tesis pemilik pasal 6c utuh: judul asli tidak diganti judul aman tanpa perintah pemilik, pembuka menyebut tesisnya, fenomena judul dibedah sejajar fenomena lain, batas bukti/risiko/hukum tetap terang.
 12. Alur berpikir pemilik pasal 4c utuh pada refresh artikel lama: urutan pertanyaan, contoh, belokan, dan kesimpulan sama dengan tulisan lama tahap demi tahap, bahasa saja yang dirapikan, penambahan hanya penguat di tahapnya, dan bagian yang tidak aman ditulis ulang konsepnya tanpa instruksi; tahap hilang atau tertukar nol, instruksi berbahaya nol.
-13. Dibaca keras-keras terdengar seperti Dedi Ariko bicara, bukan ensiklopedia.
+13. Artikel cluster parfum feromon lulus pasal 6d–6g: mendukung produk, covert tanpa kesan menjual, kata kunci transaksi hanya di landing page, keahlian terasa lewat pengalaman meracik tanpa klaim diri sebagai ahli dan tanpa kesan kelas/pendampingan.
+14. Dibaca keras-keras terdengar seperti Dedi Ariko bicara, bukan ensiklopedia.
 
 ## 9. Prioritas tulis ulang
 
