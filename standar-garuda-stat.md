@@ -217,11 +217,46 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
   also" di /stat. Angka menaut ke halaman Statistiknya; kluster dan pilar
   menaut dua arah; penyebutan sumber menaut ke News lalu keluar ke sumber
   asli. Tautan statistik tidak pernah menunjuk artikel statistik Blog
-  lama — selalu ke /stat. Satu tautan layanan alami per artikel hanya
-  bila relevan di titik ketertarikan pembaca, dibungkus konteks
-  pengalaman, tidak dipaksa, bukan promo recehan. Istilah penting yang
-  punya halaman sendiri wajib tertaut pada kemunculan pertamanya yang
-  bermakna.
+  lama — selalu ke /stat. Istilah penting yang punya halaman sendiri
+  wajib tertaut pada kemunculan pertamanya yang bermakna.
+- **Tautan layanan jangan memaksa di tempat tidak relevan (pemilik,
+  26 Desember 2026 malam).** Pemicunya paragraf News pembelajaran online
+  yang ditempeli jasa SEO — pemilik: "Ini terlalu memaksa", lalu
+  "Tautan jangan memaksa di tempat tidak relevan, masukkan standar."
+  Akar masalahnya: bunyi lama "satu tautan layanan alami bila relevan,
+  tidak dipaksa" ditafsir sapuan sebagai kuota wajib tepat satu di
+  semua halaman, memakai paragraf templat generik. Aturan penutup
+  celah tafsir itu:
+  - **Nol tautan layanan adalah hasil yang benar** bila topik artikel
+    tidak relevan dengan layanan mana pun. Tidak ada kuota
+    tepat-satu-per-artikel. QC tidak boleh menggagalkan artikel karena
+    nol tautan layanan, dan tidak boleh memaksa menambah demi angka.
+    Maksimal satu bila lulus uji di bawah — bukan target yang harus
+    dicapai.
+  - **Uji relevansi sebelum menaut, ketiganya wajib lulus:**
+    (a) pembaca artikel ini wajar butuh layanan itu pada titik ini;
+    (b) kalimatnya menyebut kaitan spesifik dengan topik/angka artikel
+    ini, bukan kalimat generik yang bisa ditempel ke artikel mana pun;
+    (c) tanpa tautan pun paragrafnya tetap memberi nilai ke pembaca.
+    Gagal satu saja = jangan taut; catat alasan lewatinya di laporan/
+    registri, itu hasil sah, bukan kekurangan.
+  - **Paragraf templat generik dilarang.** Pola terlarang antara lain:
+    "Kami sering melihat bisnis membaca angka besar lalu berhenti di
+    kagum. Yang membedakan hasil adalah eksekusi, dan [layanan] adalah
+    salah satu pintu masuk yang paling sering kami pakai bersama
+    klien." dan "Di titik keputusan itu, [layanan] membantu …" yang
+    ditempel berganti nama layanan saja. Kalimat layanan yang sah
+    spesifik topik, suara "kami" (bukan "saya") di /stat, dibungkus
+    pengalaman/keputusan nyata yang nyambung dengan angka artikel,
+    bukan promo recehan.
+  - **Contoh tidak relevan — jangan ditempeli jasa SEO:** statistik
+    pembelajaran online, televisi, pinjaman online, QRIS/dompet
+    digital, game, streaming, smartphone, demografi/populasi.
+    **Contoh relevan:** statistik SEO/pencarian → jasa SEO; harga
+    backlink/link building → backlink; CMS/WordPress/hosting/website
+    → jasa web; biaya iklan → jasa iklan; konten/copywriting →
+    penulis konten. Di luar contoh ini, uji (a)–(c) yang memutuskan,
+    bukan kemiripan kata.
 - **FAQ polos:** satu H2 "FAQ", pertanyaan H3, jawaban paragraf pendek.
   Tanpa widget akordeon/shortcode, tanpa judul bawaan widget.
 
@@ -239,7 +274,8 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
   terverifikasi saja — jangan mengarang baris.
 - Kartu edisi di halaman hidup menaut **arsip online tepat di dekat
   tautan edisi PDF** (lihat §7).
-- Satu tautan layanan alami bila relevan; tautan naik ke payung tahunan
+- Tautan layanan hanya bila lulus uji relevansi §3 — nol tautan
+  layanan sah dan bukan kekurangan; tautan naik ke payung tahunan
   bila kluster termasuk bab payung.
 
 ## 5. News (mesin long tail otomatis)
@@ -266,6 +302,11 @@ bertanggal, jurnalistik, multi-sumber.
   angka utama; tangkapan panel sumber bila ada; kutipan langsung bila ada.
 - Angka utama menaut ke kluster; kluster menaut balik ke News pada konteks
   yang sama.
+- Tautan layanan di News tunduk uji relevansi §3 penuh: News topik
+  tidak relevan (mis. pembelajaran online, televisi, pinjaman online,
+  QRIS/dompet digital, game, streaming, smartphone, demografi) terbit
+  **tanpa** tautan layanan — jangan ditempeli jasa SEO atau layanan
+  lain demi kuota, dan jangan memakai paragraf templat generik.
 
 ### Mesin otomatis 6 tahap (tidak ada News di luar antrean)
 
@@ -328,7 +369,8 @@ headline; publish massal serentak.
 - **Payung tahunan** (mis. Digital Indonesia 2027): bab-bab angka utama
   saja dari registri metrik (§2.5), nol headline kompetitor, tiap angka
   menaut ke klusternya, kartu angka siap baca, CSV, PDF edisi, embed per
-  bab, FAQ polos, satu tautan layanan alami. YoY hanya dari sumber
+  bab, FAQ polos, tautan layanan hanya bila lulus uji relevansi §3
+  (nol sah). YoY hanya dari sumber
   primer yang sama. Ukur kanibalisasi terhadap kluster selama 28 hari.
 - Top 10/pilar/payung minimal ±1.500 kata, paragraf ≤35, Referensi
   bertautan hidup, explorer/embed, PDF edisi.
@@ -360,6 +402,11 @@ di akhir tahun.
   - Sesudah dibekukan, arsip tahun itu **tidak diperbarui lagi**
     mengikuti data baru; data baru masuk halaman hidup, yang lanjut ke
     tahun berikutnya dengan judul/meta/hero tahun baru.
+  - **Edisi arsip beku tidak membawa paragraf penjualan layanan
+    templat** (pemilik, 26 Desember 2026 malam) — paragraf semacam itu
+    dihapus/tidak ikut dibekukan, sekalian mengurangi duplikat dengan
+    halaman hidup. Halaman hidup/News/Top 10 pun hanya membawa tautan
+    layanan bila lulus uji relevansi §3.
   - Dengan begitu tidak ada duplikat/kanibal kata kunci: halaman hidup
     menarget intent terbaru/tahun berjalan, arsip menarget intent
     tahunnya ("… 2026", "… 2025", "dari tahun ke tahun") dan tertaut
@@ -540,8 +587,18 @@ gelombang. Daftar periksa minimum:
 - [ ] Long tail terbukti panen dan natural di badan; intent tiap kueri
       punya rumah; tidak ada kanibalisasi kluster/arsip.
 - [ ] Tautan: internal kontekstual, angka→kluster, kluster↔News/payung,
-      istilah penting tertaut, satu tautan layanan alami bila relevan,
-      nol tautan statistik ke Blog lama, nol tautan rusak.
+      istilah penting tertaut, nol tautan statistik ke Blog lama, nol
+      tautan rusak.
+- [ ] Relevansi tautan layanan divonis eksplisit per artikel oleh
+      pemeriksa terpisah (§3): nol tautan layanan pada topik tidak
+      relevan = lulus, bukan gagal, dan pemeriksa tidak boleh memaksa
+      menambah demi kuota tepat-satu. Bila ada tautan layanan, ketiganya
+      harus terbukti: pembaca wajar butuh di titik itu; kalimat menyebut
+      kaitan spesifik topik/angka artikel (bukan templat generik yang
+      bisa ditempel ke mana pun); paragraf tetap bernilai tanpa tautan.
+      Tautan memaksa = gagal QC; perbaikannya hapus atau tulis ulang
+      spesifik topik — bukan pindah tempat. Edisi arsip beku tanpa
+      paragraf penjualan layanan templat.
 - [ ] Media: gambar unggulan standar (close-up, tanpa teks, bukan
       tangkapan layar) dicek terpisah; gambar badan mengajar dan layak
       art; semua gambar decode live dan <102.400 byte; turunan mobile
@@ -580,6 +637,11 @@ humor boleh, menutupi masalah tidak.
   atau meta sumber "via X" yang source_url-nya media lain (§2.8).
 - Headline dari kompetitor; panel tanpa label; metrik tertukar dicampur.
 - Stuffing long tail; News duplikat kluster; kanibalisasi kata kunci.
+- Tautan layanan memaksa di tempat tidak relevan, kuota
+  tepat-satu-per-artikel, paragraf layanan templat generik (mis. pola
+  "angka besar lalu berhenti di kagum … pintu masuk bersama klien"),
+  menggagalkan QC karena nol tautan layanan, atau paragraf penjualan
+  layanan templat di edisi arsip beku (§3, §7).
 - Membuat arsip tahun berjalan di tengah tahun yang menduplikasi/
   mengkanibal halaman hidup, atau memperbarui arsip edisi yang sudah
   dibekukan di akhir tahun mengikuti data baru (§7).
@@ -626,3 +688,19 @@ humor boleh, menutupi masalah tidak.
   online + PDF komprehensif, lalu halaman hidup lanjut ke tahun
   berikutnya — begitu duplikat dan kanibal kata kunci dicegah. Masuk
   glosarium, gerbang QC §11, dan larangan ringkas §12.
+- 26 Des 2026 malam — Tautan layanan jangan memaksa (§3): pemilik
+  menangkap paragraf News pembelajaran online yang ditempeli jasa SEO
+  ("Ini terlalu memaksa") dan memerintahkan masuk standar. Bunyi lama
+  "satu tautan layanan alami bila relevan" ternyata ditafsir sapuan
+  sebagai kuota wajib tepat satu di semua halaman Statistik/Top 10 dan
+  News dengan paragraf templat generik. Standar kini menutup celah itu:
+  nol tautan layanan adalah hasil benar pada topik tidak relevan dan
+  QC tidak boleh menggagalkan/memaksa demi angka; uji relevansi tiga
+  syarat (kebutuhan pembaca di titik itu, kaitan spesifik topik/angka,
+  paragraf tetap bernilai tanpa tautan) dengan alasan lewati dicatat;
+  paragraf templat generik dilarang dengan contoh polanya; contoh topik
+  tidak relevan vs relevan; edisi arsip beku tanpa paragraf penjualan
+  layanan templat; pemeriksa terpisah memvonis relevansi eksplisit per
+  artikel, tautan memaksa gagal QC dan diperbaiki dengan hapus/tulis
+  ulang spesifik, bukan pindah tempat. Masuk §3, §4, §5, §6, §7,
+  gerbang QC §11, dan larangan ringkas §12.
