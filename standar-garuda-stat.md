@@ -223,6 +223,58 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
   - Contoh disetujui pemilik: "WordPress masih menguasai Indonesia dan
     dunia, tapi angkanya turun sepanjang 2026. Siapa yang mulai
     menggerusnya?"
+- **Bahasa manusia ke pembaca (pemilik, 28 Desember 2026).** Pemilik
+  menemukan di statistik Tokopedia: "Catatan News bertanggal menjaga
+  sumber, periode, dan peringatan tetap bersama", lalu berkata:
+  "Catatan news bertanggal, itu janggal.. Gunakan bahasa manusia
+  saja". Istilah dapur redaksi boleh hidup di dokumen standar ini,
+  tetapi **tidak boleh tampil ke pembaca** — di prosa, judul bagian,
+  anchor, caption, meta, hero, explorer, tabel, maupun Referensi.
+  Kata yang tampil ke pembaca:
+  - ID: berita terkait (bukan Catatan News/News bertanggal/posting
+    News bertanggal); halaman yang terus diperbarui / halaman utama
+    (bukan halaman hidup); angka utama (bukan angka kepala);
+    ukuran/metrik (bukan penggaris); dasar perhitungan — persentase
+    itu dari apa (bukan penyebut); keterangan definisi / arti istilah
+    di halaman ini (bukan berlabel/labelnya/label metrik/Label di
+    halaman ini); platform iklan (bukan alat iklan); data/angka
+    (bukan bacaan); dilengkapi sumber / ditampilkan bersama
+    sumbernya (bukan membawa sumber); menempatkan (bukan menaruh);
+    lisensi berbayar (bukan kursi berbayar); kelompok usia (bukan
+    pita usia); jumlah orang (bukan jumlah kepala/satuan jiwa);
+    halaman statistik terkait (bukan kluster ke pembaca).
+  - EN: related news article (not dated news post/note/record);
+    page we keep updated / main page (not living page); main figure
+    (not headline number); measure/metric (not ruler); base — what
+    the percentage is of (not denominator); definition / what the
+    terms on this page mean (not labelled/metric label/labels on
+    this page); advertising platform (not ad tool); figure/data
+    (not reading); shown with its source (not carries its source);
+    paid licences (not paid seats); age group (not age band);
+    number of people (not headcount); related statistics page
+    (not cluster page).
+  - Kalimat janggal ditulis ulang utuh, bukan hanya ganti kata:
+    "menjaga sumber, periode, dan peringatan tetap bersama" ->
+    "mencatat sumber, periode, dan catatan pentingnya sekaligus";
+    "menetapkan angka itu pada waktunya" -> "mencatat angka itu
+    sesuai tanggal rilisnya"; "sisa sunyi" / "diremehkan domain"
+    -> sebut persis yang tidak terhitung dan akibatnya. Kata kerja
+    benda mati yang janggal (menjaga/menahan/memegang/duduk/
+    berdiri/melawan untuk angka) diganti kata kerja manusiawi.
+  - Halaman arsip edisi tidak boleh mengaku terus diperbarui:
+    "Edisi ini disimpan apa adanya; angka terbarunya tampil di
+    halaman utama." Salinan teks halaman utama di arsip wajib
+    disesuaikan, bukan dibiarkan.
+  - Sapuan bahasa wajib menjangkau **seluruh** konten: ID+EN,
+    hidup+arsip, Statistik+News+Top 10+legal, termasuk meta dan
+    explorer. Sapuan 27 Desember 2026 hanya menjangkau ID hidup +
+    News ID, sehingga arsip ID dan seluruh EN tetap janggal sampai
+    sapuan 28 Desember 2026 (687 konten diaudit, 679 berubah).
+  - Gerbang QC bahasa: pemeriksa terpisah menghitung sisa istilah
+    dapur di teks tampil (di luar judul sumber/nama resmi) dan
+    memvonis contoh kalimat per halaman; sisa istilah inti bukan
+    nol = belum selesai. Angka, href, tanggal terbit, dan nama
+    sumber tidak berubah oleh sapuan bahasa.
 - **Paragraf maksimal 35 kata** di /stat. Variasi organik, tidak berpola
   satu-kalimat-per-paragraf. Pengecualian: jawaban FAQ, butir Referensi,
   tabel, caption.
@@ -1125,6 +1177,11 @@ humor boleh, menutupi masalah tidak.
 - PDF edisi tanpa canonical ke artikelnya, menambah noindex pada PDF
   yang dicanonicalkan, atau memasang plugin SEO hanya untuk header
   canonical PDF (§7).
+- Istilah dapur tampil ke pembaca (Catatan News bertanggal, halaman
+  hidup, angka kepala, penggaris, penyebut, berlabel, alat iklan,
+  kursi berbayar; dated news, living page, ruler, denominator,
+  labelled, ad tool, paid seats) atau kalimat janggal ala
+  terjemahan mesin yang dibiarkan (§3 bahasa manusia).
 - Kotak "Baca juga"; baris "Sumber:" bawah tabel; label "Ringkasan.";
   kata "jujur" tentang kita; perintah mengutip ke audiens.
 - Hero verdict datar/templat, kalimat patah karena dipadatkan, tanpa
@@ -1142,6 +1199,12 @@ humor boleh, menutupi masalah tidak.
 
 ## Riwayat
 
+- 28 Des 2026 — Bahasa manusia ke pembaca dikunci pemilik
+  ("Catatan news bertanggal, itu janggal.. Gunakan bahasa manusia
+  saja", kasus statistik Tokopedia). Sapuan seluruh /stat:
+  687 konten diaudit, 679 halaman berubah (arsip ID 224, statistik
+  EN 208, News/pages EN 87, ID hidup 160), angka/href/tanggal
+  terbit utuh; peta kata tampil ID+EN masuk §3 dan larangan §12.
 - 26 Des 2026 — Mesin News long tail otomatis ditetapkan pemilik dan
   dimasukkan ke standar /stat di GitHub.
 - 26 Des 2026 — Standar disusun ulang sekali-baca agar agen baru pun bisa
