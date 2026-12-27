@@ -82,6 +82,15 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
   maksud pencarian: News untuk angka bertanggal spesifik, kluster
   hidup untuk intent evergreen tahun berjalan, edisi arsip untuk
   intent tahunnya (§5, gerbang kanibal).
+- **Fokus News** — satu frasa kata kunci nyata yang menjadi target
+  utama satu News (judul/meta/slug/anchor). Fokus News tidak boleh
+  memakai kata kunci kluster yang didukung News itu, walau frasa
+  kluster itu terbukti nyata di autocomplete; News menjangkau
+  audiens dari kata kunci lain yang relevan isinya (§5).
+- **TANPA-BUKTI** — vonis audit long tail: sesudah seed yang wajar
+  dicoba, tidak ada frasa nyata yang relevan dan lulus gerbang
+  kanibal. Halaman tetap slug/fokus lama, seed yang dicoba dicatat;
+  frasa tidak dikarang agar terlihat selesai (§5).
 - **Sumber primer** — penerbit asli angka: perusahaan pemilik platform,
   BPS, APJII, Bank Indonesia, OJK, Kemendag, Kementerian UMKM, PANDI,
   BSSN, BAKTI/Komdigi, laporan investor. Panel (StatCounter, Ookla,
@@ -228,7 +237,14 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
   word/angka yang dipenuhi isi, tanpa clickbait murahan ("Mengejutkan",
   "Wajib Tahu"), tanpa pembuka "Berapa". Meta description SEO + layak
   klik, sedikit bombastis, ada power word.
-- **Judul News jurnalistik berisi angka, tanpa nama sumber di judul.**
+- **Judul News jurnalistik berisi angka, tanpa nama sumber di judul —
+  kecuali nama sumber itu sendiri intent pencarian nyata.** Nama
+  sumber boleh masuk judul/slug News hanya bila frasa persis
+  sumber+topik terbukti disarankan autocomplete/PAA/terkait,
+  relevan dengan isi/angka utama News, dan lulus gerbang kanibal
+  (mis. `napoleoncat instagram indonesia 2026`, §5). Bila nama
+  sumber bukan intent pencarian, aturan lama berlaku penuh: nama
+  sumber tidak di judul News, hidup di badan/caption/tautan.
 - **Slug dari kata kunci fokus.** Slug Top 10 tanpa angka "10" karangan di
   tengah; slug edisi memuat tahunnya.
 - **Tanggal terbit mengikuti tanggal data/peristiwa dan divariasikan**
@@ -411,6 +427,84 @@ menjawab frasa nyata itu dengan penanda tanggal/angkanya. Dilarang
 mengarang frasa target dari judul media lalu melaporkannya sebagai
 long tail.
 
+### Fokus News: nyata saja tidak cukup (pilot + sapuan, pemilik 27 Desember 2026)
+
+Pelajaran pilot sesudah aturan kata kunci nyata di atas: frasa yang
+terbukti nyata pun bisa tetap salah jadi fokus News. Pilot pertama
+News Instagram memakai fokus "data pengguna Instagram di Indonesia
+terbaru" — frasanya terbukti autocomplete — dan pemilik menolaknya:
+"Saya ingin tidak menggunakan kata kunci pengguna", "Tanpa
+menggunakan kata kunci yang sudah digunakan artikel yang di
+dukung nya", "Kita bisa menjangkau audiens dari berbagai kata
+kunci". Pencari sumber seperti We Are Social/DataReportal justru
+audiens yang bagus dijangkau News. Pilot koreksi lalu sapuan 126
+News disetujui pemilik ("Sudah oke", "Lanjutkan").
+
+**Aturan inti.** Fokus News dilarang memakai kata kunci kluster
+yang didukungnya, walau autocomplete membuktikan frasa itu nyata.
+Ujinya intent semantik, bukan beda modifier: mengganti "2026"
+menjadi "terbaru", menambah/menghapus "di", atau sinonim dekat
+tetap intent yang sama = tetap kanibal. Frasa nyata terdekat pada
+"Angka baru tanpa frasa nyata persis" di atas juga tunduk aturan
+ini: terdekat yang sah adalah frasa nyata relevan yang bukan kata
+kunci kluster, bukan varian modifier kata kunci kluster.
+
+**Fokus alternatif yang sah** — semua wajib frasa persis terbukti
+(autocomplete/PAA/terkait/tangkapan pemilik, kolom bukti registri
+lengkap) **dan** relevan isi: angka/peristiwa utama News memang
+menjawab frasa itu, bukan ditempel:
+
+1. **Sumber + topik (+ tahun)** — pencari nama sumber/lembaga
+   penerbit angka itu, mis. `napoleoncat instagram indonesia
+   2026`, `datareportal facebook indonesia`, `datareportal tiktok
+   2026`, `questmobile deepseek`, `newzoo global games revenue
+   2025`, `apjii game online`, `imdi komdigi 2025`. Di sinilah
+   pengecualian nama sumber di judul/slug §3 berlaku: nama sumber
+   masuk karena ia intent pencarian nyata, bukan karena kita ingin
+   menyebut sumber di judul.
+2. **Metrik spesifik** — penggaris persis yang dibahas News, mis.
+   `biaya per klik google ads`, `perplexity revenue 2026`.
+3. **Peristiwa/kuartal** — momen bertanggal yang jadi berita, mis.
+   `pinterest earnings q3 2026`, `reddit earnings q3 2026`.
+4. **Pertanyaan long tail spesifik** — pertanyaan PAA/terkait yang
+   spesifik angka/tanggal/peristiwa News, bukan pertanyaan umum
+   intent kluster.
+
+**Langkah memilih fokus (agen baru, urut):**
+
+1. Tulis kata kunci kluster yang didukung News ini; frasa itu dan
+   varian modifier/sinonim dekatnya masuk daftar terlarang fokus.
+2. Panen frasa nyata dari seed sumber, metrik, peristiwa/kuartal,
+   dan pertanyaan spesifik (bukan hanya seed topik kluster);
+   catat jenis bukti, seed, frasa persis, tanggal, locale.
+3. Saring relevansi isi: buang frasa yang tidak dijawab angka/
+   peristiwa utama News, walau nyata dan ramai.
+4. Jalankan gerbang kanibal di bawah, termasuk antar-News; yang
+   lulus satu jadi fokus, sisanya boleh jadi long tail pendukung
+   natural di badan bila relevan.
+5. Tidak ada yang lulus = vonis TANPA-BUKTI: slug/fokus lama
+   tetap, seed yang dicoba dicatat di laporan/registri, frasa
+   tidak dikarang. Koreksi slug yang salah baca angka (preseden
+   Messenger 13 → 1,3 miliar) boleh dilakukan tanpa klaim kata
+   kunci — itu perbaikan fakta slug, bukan target long tail.
+
+**Mekanik mengganti fokus News yang sudah live** (pemilik, 27
+Desember 2026 — slug, tautan, dan anchor semua ikut):
+
+1. Slug diganti mengikuti fokus keyword baru (bot Google membaca
+   slug), boleh ditambah angka utama sesudah fokus.
+2. URL lama 301 ke slug baru, diverifikasi live satu per satu
+   (slug lama benar-benar mendarat di slug baru, bukan rantai/
+   halaman lain); sitemap memuat slug baru, slug lama hilang.
+3. Tautan di badan artikel lain (kluster dan News lain) yang
+   menunjuk slug lama diperbarui ke slug baru — jangan biarkan
+   tautan internal hidup dari redirect.
+4. Anchor tautan ke News itu = fokus keyword baru, **tanpa kata
+   "news"**; anchor News → kluster tetap intent kluster.
+5. Title/meta/excerpt mengikuti fokus baru; tanggal terbit, isi,
+   angka, dan label metrik tetap utuh — ganti fokus bukan
+   kesempatan mengubah tanggal atau angka.
+
 ### Gerbang kanibal News ↔ kluster ↔ edisi (satu intent, satu rumah)
 
 Pemilik, 27 Desember 2026: periksa kanibal News Instagram terhadap
@@ -442,6 +536,23 @@ juta pada November 2026: naik atau turun dari bulan sebelumnya?"
 dan "Usia pengguna Instagram pada data November 2026" — intent
 bertanggal, rumahnya News, dan seksi demografi evergreen tetap
 milik kluster.
+
+**Uji intent semantik (pilot 27 Desember 2026):** beda modifier
+bukan beda intent. "Data pengguna Instagram di Indonesia terbaru"
+melawan kata kunci kluster "data pengguna Instagram di Indonesia
+2026" tetap satu intent walau frasa pertama terbukti autocomplete
+— gagal. Fokus News yang lulus harus menjangkau audiens dari kata
+kunci lain (sumber/metrik/peristiwa/pertanyaan spesifik, §5 di
+atas), bukan varian kata kunci kluster.
+
+**Anti-kanibal antar-News:** dua News tidak boleh memegang fokus
+yang sama persis, dan tidak boleh intent semantik yang sama
+dengan modifier berbeda. Bila rencana fokus satu News sama persis
+dengan fokus News lain, tahan/ganti salah satunya sebelum
+eksekusi (preseden sapuan 27 Desember 2026: 1 dari 25 UBAH
+ditahan karena fokus rencananya sama persis dengan News lain;
+satu fokus lain digeser ke frasa nyata terbukti yang berbeda,
+`datareportal tiktok 2026` vs `datareportal tiktok indonesia`).
 
 **Anchor internal mengikuti rumah intent:** tautan kluster → News
 memakai anchor intent News bertanggal (menyebut bulan/angka/
@@ -483,6 +594,29 @@ terlihat beda.
   tanggal panen; frasa persis + seed + tanggal + locale dicatat di
   registri, lulus saring duplikat dan gerbang kanibal, baru masuk
   produksi.
+
+- **Gagal — pilot "data pengguna Instagram di Indonesia terbaru"
+  (27 Desember 2026):** frasa terbukti autocomplete, tetapi memakai
+  kata kunci kluster yang didukungnya ("data pengguna Instagram di
+  Indonesia 2026") dengan modifier "terbaru" — intent semantik
+  sama, pemilik menolak. Nyata saja tidak cukup.
+- **Lulus — pilot koreksi NapoleonCat (disetujui pemilik):** fokus
+  `napoleoncat instagram indonesia 2026`, slug
+  `napoleoncat-instagram-indonesia-2026`; frasa persis saran Google
+  Suggest, relevan isi (127,4 juta audiens iklan November 2026
+  memang angka NapoleonCat), bukan kata kunci kluster, nama sumber
+  di judul sah karena nama sumber itu intent pencarian nyata.
+  Slug lama 301 ke slug baru terverifikasi live, tautan kluster
+  diperbarui, tanggal terbit 6 Desember 2026 dan angka utuh.
+- **Lulus — sapuan 126 News (27 Desember 2026):** vonis UBAH 25 /
+  TETAP 95 / TANPA-BUKTI 6; 24 UBAH + 2 koreksi slug angka
+  dieksekusi, 1 UBAH ditahan anti-kanibal antar-News. Fokus sumber
+  yang lulus antara lain DataReportal Facebook/TikTok (pencari
+  We Are Social/DataReportal adalah audiens sah News), QuestMobile
+  DeepSeek, Newzoo, APJII, IMDI Komdigi; fokus metrik/peristiwa
+  antara lain biaya per klik Google Ads, Perplexity revenue 2026,
+  Pinterest/Reddit earnings Q3 2026. TANPA-BUKTI 6 tetap slug lama
+  dengan seed tercatat, tidak dikarang.
 
 ### Mesin otomatis 6 tahap (tidak ada News di luar antrean)
 
@@ -805,6 +939,20 @@ gelombang. Daftar periksa minimum:
       November/127,4 = gagal; H2 berpenanda tanggal/angka News =
       lulus. Anchor kluster→News berintent bertanggal, News→kluster
       berintent kluster (§5).
+- [ ] Fokus News divonis eksplisit pemeriksa terpisah (pilot+sapuan
+      27 Desember 2026), lima vonis terpisah: (1) bukti frasa —
+      jenis bukti sah + seed + frasa persis + tanggal + locale
+      tercatat; (2) relevansi isi — angka/peristiwa utama News
+      memang menjawab fokus; (3) bukan kata kunci kluster yang
+      didukungnya, termasuk varian modifier/sinonim intent sama
+      ("terbaru" vs "2026" = gagal); (4) beda dari fokus News lain
+      (sama persis/intent sama = tahan/ganti); (5) mekanik —
+      slug mengikuti fokus, URL lama 301 terverifikasi live ke
+      slug baru, tautan badan artikel lain diperbarui, anchor =
+      fokus baru tanpa kata "news", tanggal terbit/angka/label
+      metrik utuh. Nama sumber di judul/slug hanya lulus bila nama
+      sumber itu intent pencarian nyata terbukti; TANPA-BUKTI
+      tetap slug lama dengan seed tercatat (§3, §5).
 - [ ] Tautan: internal kontekstual, angka→kluster, kluster↔News/payung,
       istilah penting tertaut, nol tautan statistik ke Blog lama, nol
       tautan rusak.
@@ -868,6 +1016,16 @@ humor boleh, menutupi masalah tidak.
   Indonesia?" / "Usia pengguna Instagram di Indonesia" tanpa
   November/127,4), atau anchor internal yang menjanjikan intent
   rumah lain; satu intent satu rumah (§5).
+- Fokus News memakai kata kunci kluster yang didukungnya — termasuk
+  varian modifier/sinonim intent semantik sama ("data pengguna …
+  terbaru" melawan "data pengguna … 2026") — walau frasa itu
+  terbukti autocomplete; dua News memegang fokus sama persis/intent
+  sama; mengarang frasa untuk vonis TANPA-BUKTI (§5).
+- Nama sumber di judul/slug News bila nama sumber itu bukan intent
+  pencarian nyata terbukti; mengganti fokus tanpa slug mengikuti
+  fokus, 301 URL lama terverifikasi, tautan badan diperbarui, dan
+  anchor fokus baru tanpa kata "news"; mengubah tanggal/angka/
+  label metrik saat mengganti fokus (§3, §5).
 - Tautan layanan memaksa di tempat tidak relevan, kuota
   tepat-satu-per-artikel, paragraf layanan templat generik (mis. pola
   "angka besar lalu berhenti di kagum … pintu masuk bersama klien"),
@@ -966,3 +1124,37 @@ humor boleh, menutupi masalah tidak.
   duplikat, paragraf ≤35 kata, hero verdict bombastis berkata kunci,
   tautan layanan hanya bila relevan, nama sumber terverifikasi,
   arsip akhir tahun, share URL tiap live.
+- 27 Desember 2026 — Pilot + sapuan News long tail nyata (§3, §5,
+  §11, §12, glosarium): pilot pertama fokus "data pengguna
+  Instagram di Indonesia terbaru" ditolak pemilik walau terbukti
+  autocomplete karena memakai kata kunci kluster yang didukungnya
+  — "Tanpa menggunakan kata kunci yang sudah digunakan artikel
+  yang di dukung nya", "Kita bisa menjangkau audiens dari berbagai
+  kata kunci", pencari sumber seperti We Are Social/DataReportal
+  itu bagus. Nyata saja tidak cukup; uji intent semantik, beda
+  modifier ("terbaru" vs "2026") tetap kanibal. Pilot koreksi
+  fokus `napoleoncat instagram indonesia 2026` lulus dan disetujui
+  ("Sudah oke", "Lanjutkan"): nama sumber di judul/slug dibolehkan
+  bila nama sumber itu intent pencarian nyata terbukti +
+  relevan isi, pengecualian sadar dari aturan lama nama sumber
+  tidak di judul News (aturan lama tetap berlaku bila nama sumber
+  bukan intent). Fokus alternatif sah: sumber+topik(+tahun),
+  metrik spesifik, peristiwa/kuartal, pertanyaan long tail
+  spesifik — frasa persis terbukti + relevan isi. Sapuan 126 News:
+  UBAH 25 / TETAP 95 / TANPA-BUKTI 6, 24 UBAH + 2 koreksi slug
+  angka Messenger dieksekusi, 1 ditahan anti-kanibal antar-News
+  (fokus sama persis News lain); contoh fokus sumber DataReportal
+  Facebook/TikTok, QuestMobile DeepSeek, Newzoo, APJII, IMDI
+  Komdigi dan fokus metrik/peristiwa biaya per klik Google Ads,
+  Perplexity revenue 2026, Pinterest/Reddit earnings Q3 2026.
+  Mekanik ganti fokus: slug mengikuti fokus keyword, URL lama 301
+  ke slug baru terverifikasi live, tautan badan artikel lain
+  diperbarui, anchor = fokus baru tanpa kata "news", tanggal
+  terbit/angka/label metrik utuh. TANPA-BUKTI tidak dikarang:
+  tetap slug lama, seed dicatat; koreksi slug salah baca angka
+  boleh tanpa klaim keyword. QC pemeriksa memvonis eksplisit
+  bukti frasa, relevansi isi, bukan kata kunci kluster, beda dari
+  News lain, dan slug/301/anchor. Standar lain tetap: suara
+  "kami", paragraf ≤35 kata, hero verdict bombastis, tautan
+  layanan hanya bila relevan, nama sumber terverifikasi, arsip
+  akhir tahun.
