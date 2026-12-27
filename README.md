@@ -31,4 +31,4 @@ Kumpulan standar penulisan, media, dan infografis untuk semua website yang dikel
 
 - Dokumen Sora adalah dokumen klien (Yudha yang memutuskan) — jangan diubah tanpa persetujuan klien.
 - Standar ini bukan izin untuk mengubah situs — perubahan live di website tetap butuh persetujuan user.
-- Terakhir diperbarui: 26 Desember 2026 (standar hero verdict bombastis /stat masuk `standar-garuda-stat.md` §3 + QC §11 + larangan §12).
+- Terakhir diperbarui: 27 Desember 2026 (aturan baku seluruh situs: fokus keyword halaman sendiri tidak boleh jadi anchor teks tautan keluar (QC: "anchor keluar bebas fokus keyword halaman sendiri") — masuk `AGENTS.md` sebagai aturan lintas situs, `standar-garuda-stat.md`, standar sekali-baca Garuda Blog, kitab PBN, standar Neurolism, format artikel abadi Garuda Citizen, standar Bunda Usaha, panduan Wow Japan, dan `seni-internal-link-building.md`).

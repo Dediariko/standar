@@ -139,6 +139,8 @@ Urutan blok ini BAKU untuk setiap artikel abadi baru. Bila satu blok tidak berla
 - **Saat artikel baru terbit:** cek balik — artikel abadi lama yang relevan sebaiknya menaut ke artikel baru itu (tautan balik), supaya tidak ada artikel yang berdiri sendiri tanpa tautan masuk.
 - **Jangan ada artikel yatim:** artikel abadi yang tidak ditaut dari artikel lain dan tidak menaut ke mana pun adalah temuan — catat dan perbaiki di refresh berikutnya.
 
+- **Fokus keyword bukan anchor tautan keluar (aturan baku seluruh situs, pemilik 27 Desember 2026):** fokus keyword artikel ini sendiri — frasa target judul/slug/meta artikel abadi/berita tersebut — tidak boleh menjadi anchor teks tautan keluar ke halaman/domain mana pun di luar artikel itu, termasuk sumber, media, kompetitor, dan Referensi Blok 7; anchor yang memuat frasa fokus secara utuh juga dilarang, bukan hanya yang persis sama. Anchor fokus keyword sinyal relevansi terkuat; memberikannya ke halaman orang lain menguatkan pesaing/sumber untuk kata kunci kita sendiri. Fokus dipakai untuk judul, slug, meta, H2/FAQ, dan anchor internal yang menunjuk ke artikel ini. Sumber tetap dinamai dan ditaut, anchor diganti frasa deskriptif spesifik sumber/peristiwa/tanggal; judul sumber yang sama dengan atau memuat utuh fokus keyword tidak dijadikan anchor Referensi — judul teks biasa, tautan pada nama penerbit/tanggal. Anchor internal memakai fokus keyword halaman tujuan tetap benar dan dipertahankan. Kasus pemicu: News /stat Digital 2027, fokus `digital 2027 global overview report` jadi anchor keluar ke DataReportal — gagal.
+
 **Cara memeriksa di gate:** hitung tautan internal di badan (minimal 1); buka tiap target dan pastikan hidup (200) dan relevan dengan anchor-nya; pastikan satu target hanya ditaut sekali dari satu artikel (kecuali disengaja dan dicatat); pastikan anchor cluster tercantum di papan pelacak.
 
 ---
@@ -173,6 +175,7 @@ Urutan blok ini BAKU untuk setiap artikel abadi baru. Bila satu blok tidak berla
 - [ ] Ciri 3: semua foto badan terverifikasi sumber + lisensinya
 - [ ] Ciri 4: penutup memuat minimal 1 angka dari badan
 - [ ] Ciri 5: checker LOLOS 0 + ritme tidak rata saat dibaca sekilas
+- [ ] Anchor keluar bebas fokus keyword halaman sendiri, divonis eksplisit pemeriksa terpisah: nol anchor tautan keluar ke sumber/media/kompetitor/Referensi yang sama dengan atau memuat utuh fokus keyword artikel ini; anchor internal memakai fokus halaman tujuan tetap lulus
 - [ ] Internal link: minimal 1 tautan internal di badan, target hidup + relevan dengan anchor-nya; anchor cluster tercantum di papan pelacak (tanpa ganda)
 
 ---

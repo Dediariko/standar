@@ -83,10 +83,18 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
   hidup untuk intent evergreen tahun berjalan, edisi arsip untuk
   intent tahunnya (§5, gerbang kanibal).
 - **Fokus News** — satu frasa kata kunci nyata yang menjadi target
-  utama satu News (judul/meta/slug/anchor). Fokus News tidak boleh
+  utama satu News (judul/meta/slug; anchor internal yang menunjuk
+  ke News itu). Fokus News tidak boleh
   memakai kata kunci kluster yang didukung News itu, walau frasa
   kluster itu terbukti nyata di autocomplete; News menjangkau
   audiens dari kata kunci lain yang relevan isinya (§5).
+- **Anchor keluar** — teks tautan dari satu halaman ke halaman/
+  domain lain di luar halaman itu (sumber, media, kompetitor,
+  ekosistem Garuda lain). Fokus keyword halaman itu sendiri
+  tidak boleh menjadi anchor keluar, termasuk anchor yang
+  memuat frasa fokus secara utuh (§3). Anchor internal yang
+  menunjuk ke halaman ini memakai fokus keyword halaman ini —
+  itu benar dan dipertahankan.
 - **TANPA-BUKTI** — vonis audit long tail: sesudah seed yang wajar
   dicoba, tidak ada frasa nyata yang relevan dan lulus gerbang
   kanibal. Halaman tetap slug/fokus lama, seed yang dicoba dicatat;
@@ -153,6 +161,10 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
    hidup ke sumbernya** (sumber primer; bila sumber persisnya tidak
    publik, tautkan laporan bernama terdekat dan catat apa adanya di
    laporan kerja, bukan di halaman). Tanggal akses dicantumkan.
+   Judul sumber yang sama dengan atau memuat utuh fokus keyword
+   halaman ini tidak dijadikan anchor Referensi: judul tetap
+   teks biasa, tautan diletakkan pada nama penerbit/tanggal
+   agar atribusi akurat (§3, anchor keluar).
 7. **Tidak ada baris "Sumber:" di bawah tabel.** Sumber hidup di Referensi
    bertanggal di akhir halaman (Statistik) atau ditaut di badan (News).
 8. **Nama sumber wajib cocok dengan tautannya (QC nama sumber, pemilik
@@ -258,6 +270,47 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
   asli. Tautan statistik tidak pernah menunjuk artikel statistik Blog
   lama — selalu ke /stat. Istilah penting yang punya halaman sendiri
   wajib tertaut pada kemunculan pertamanya yang bermakna.
+- **Fokus keyword bukan anchor tautan keluar (aturan baku seluruh
+  situs, pemilik 27 Desember 2026).** Pemilik: "Aturan baku.. fokus
+  keyword tidak boleh jadi anchor teks untuk tautan keluar.." lalu
+  "Masukkan standar untuk seluruh situs." Di /stat bunyinya:
+  - **Definisi.** Fokus keyword halaman itu sendiri — frasa target
+    judul/slug/meta halaman tersebut (kluster, News, Top 10, pilar,
+    payung, edisi) — tidak boleh menjadi anchor teks tautan keluar:
+    tautan ke domain mana pun di luar halaman itu, termasuk sumber
+    data, media, kompetitor statistik, dan ekosistem Garuda (root/
+    blog/themes/layanan). Anchor yang memuat frasa fokus secara
+    utuh juga dilarang, bukan hanya yang persis sama; beda huruf
+    besar-kecil tetap dihitung sama.
+  - **Alasan.** Anchor fokus keyword adalah sinyal relevansi
+    terkuat; memberikannya ke halaman orang lain menguatkan
+    pesaing/sumber untuk kata kunci kita sendiri. Fokus keyword
+    dipakai untuk judul, slug, meta, H2/FAQ halaman ini, dan
+    anchor tautan internal yang menunjuk ke halaman ini.
+  - **Cara benar.** Sumber tetap dinamai dan ditaut di badan —
+    standar News multi-sumber (§5) dan Referensi bertautan hidup
+    (§2.6) tidak berubah — anchor diganti frasa deskriptif spesifik
+    sumber/peristiwa/tanggal. Contoh gagal (kasus pemicu pemilik):
+    News `digital-2027-global-overview-report-pengguna-internet-`
+    `tiongkok-india-indonesia-keempat`, fokus `digital 2027 global
+    overview report` dipakai sebagai anchor tautan keluar ke
+    DataReportal di badan artikel. Contoh lulus: anchor sudut
+    laporan + penerbit (+ bulan terbit terverifikasi), mis.
+    "laporan DataReportal tentang pengguna internet Tiongkok,
+    India, dan Indonesia" — sumber tetap tertaut, fokus keyword
+    tidak diserahkan.
+  - **Referensi.** Judul sumber yang sama dengan atau memuat utuh
+    fokus keyword tidak dijadikan anchor; judul tetap teks biasa,
+    tautan pada nama penerbit/tanggal (§2.6).
+  - **Batas.** Anchor internal ke halaman /stat lain memakai fokus
+    keyword halaman tujuan itu benar dan wajib dipertahankan
+    (kluster→News berintent bertanggal, News→kluster berintent
+    kluster, §5); yang dilarang hanya fokus halaman sendiri
+    sebagai anchor keluar. Nama sumber boleh di judul/slug bila
+    nama sumber itu intent pencarian nyata terbukti (pengecualian
+    NapoleonCat/DataReportal §3/§5) — aturan anchor ini tidak
+    membatalkannya: nama sumber di judul sah, fokus keyword
+    sebagai anchor keluar tetap dilarang.
 - **Tautan layanan jangan memaksa di tempat tidak relevan (pemilik,
   26 Desember 2026 malam).** Pemicunya paragraf News pembelajaran online
   yang ditempeli jasa SEO — pemilik: "Ini terlalu memaksa", lalu
@@ -345,6 +398,10 @@ bertanggal, jurnalistik, multi-sumber.
   angka utama; tangkapan panel sumber bila ada; kutipan langsung bila ada.
 - Angka utama menaut ke kluster; kluster menaut balik ke News pada konteks
   yang sama.
+- Sumber News tetap disebut dan ditautkan di badan, tetapi
+  anchor tautan keluarnya tidak boleh fokus News itu sendiri
+  atau memuat frasa fokus secara utuh (§3) — anchor memakai
+  frasa deskriptif spesifik sumber/peristiwa/tanggal.
 - Tautan layanan di News tunduk uji relevansi §3 penuh: News topik
   tidak relevan (mis. pembelajaran online, televisi, pinjaman online,
   QRIS/dompet digital, game, streaming, smartphone, demografi) terbit
@@ -956,6 +1013,15 @@ gelombang. Daftar periksa minimum:
 - [ ] Tautan: internal kontekstual, angka→kluster, kluster↔News/payung,
       istilah penting tertaut, nol tautan statistik ke Blog lama, nol
       tautan rusak.
+- [ ] Anchor keluar bebas fokus keyword halaman sendiri, divonis
+      eksplisit pemeriksa terpisah sebelum publish/lapor selesai
+      (§3): nol anchor tautan keluar — ke sumber, media,
+      kompetitor, Referensi, atau ekosistem Garuda — yang sama
+      dengan atau memuat utuh fokus keyword halaman ini;
+      anchor internal memakai fokus halaman tujuan tetap lulus.
+      Ada satu saja = gagal; perbaiki anchornya menjadi frasa
+      deskriptif sumber/peristiwa/tanggal, atribusi sumber
+      tidak dicabut.
 - [ ] Relevansi tautan layanan divonis eksplisit per artikel oleh
       pemeriksa terpisah (§3): nol tautan layanan pada topik tidak
       relevan = lulus, bukan gagal, dan pemeriksa tidak boleh memaksa
@@ -1026,6 +1092,9 @@ humor boleh, menutupi masalah tidak.
   fokus, 301 URL lama terverifikasi, tautan badan diperbarui, dan
   anchor fokus baru tanpa kata "news"; mengubah tanggal/angka/
   label metrik saat mengganti fokus (§3, §5).
+- Fokus keyword halaman sendiri menjadi anchor teks tautan
+  keluar — sama persis atau memuat frasa fokus secara utuh —
+  ke sumber/media/kompetitor/Referensi/ekosistem Garuda (§3).
 - Tautan layanan memaksa di tempat tidak relevan, kuota
   tepat-satu-per-artikel, paragraf layanan templat generik (mis. pola
   "angka besar lalu berhenti di kagum … pintu masuk bersama klien"),
@@ -1158,3 +1227,28 @@ humor boleh, menutupi masalah tidak.
   "kami", paragraf ≤35 kata, hero verdict bombastis, tautan
   layanan hanya bila relevan, nama sumber terverifikasi, arsip
   akhir tahun.
+- 27 Desember 2026 — Fokus keyword bukan anchor tautan keluar,
+  aturan baku seluruh situs (glosarium, §2.6, §3, §5, §11,
+  §12): pemilik, "Aturan baku.. fokus keyword tidak boleh
+  jadi anchor teks untuk tautan keluar.." (12:58 WIB) lalu
+  "Masukkan standar untuk seluruh situs." Kasus pemicu:
+  News Digital 2027 Global Overview Report, fokus `digital
+  2027 global overview report` dipakai sebagai anchor tautan
+  keluar ke DataReportal. Fokus halaman sendiri — termasuk
+  anchor yang memuat frasa fokus secara utuh — dilarang
+  menjadi anchor ke sumber/media/kompetitor/Referensi/
+  ekosistem Garuda; sumber tetap dinamai dan ditaut di badan
+  dengan anchor deskriptif sumber/peristiwa/tanggal, judul
+  sumber di Referensi teks biasa dengan tautan pada nama
+  penerbit/tanggal. Anchor internal memakai fokus halaman
+  tujuan tetap benar; pengecualian nama sumber di judul/slug
+  bila intent pencarian nyata (NapoleonCat/DataReportal)
+  tidak dibatalkan. QC pemeriksa terpisah memvonis eksplisit
+  "anchor keluar bebas fokus keyword halaman sendiri".
+  Aturan yang sama masuk AGENTS.md repo standar sebagai
+  aturan lintas situs + standar Garuda Blog, PBN, Neurolism,
+  Garuda Citizen, Bunda Usaha, Wow Japan, dan Seni Internal
+  Link Building. Standar lain tidak diubah: suara "kami",
+  paragraf ≤35 kata, hero verdict bombastis, tautan layanan
+  hanya bila relevan, nama sumber terverifikasi, arsip akhir
+  tahun, kata kunci nyata autocomplete/PAA bukan GSC.

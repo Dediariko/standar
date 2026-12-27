@@ -77,6 +77,8 @@
 
 3.15. **Penegakan mekanis Pasal 3.10–3.11 — Penjaga Anchor wajib semua paket (pemilik 13 Desember 2026, "Bangun, wajib semua paket").** Setiap paket draf/refresh semua situs wajib lolos `~/workspace/rnd/cek-anchor/penjaga-anchor.py` sesudah verifikasi paket dan sebelum dinyatakan siap / meminta gate. Alat itu memeriksa anchor teks dobel di satu halaman (3.11), anchor nyasar ke figcaption/caption atau markup tautan di atribut alt/title, dan frasa definisi lengkap yang ada di teks tetapi anchornya hanya bentuk pendek (3.10). Exit 0 LOLOS, 1 TIDAK LOLOS, 2 GALAT; temuan berarti paket dikembalikan untuk diperbaiki, bukan diadjudikasi sendiri. Relevansi, mutu jangkar, dan kata penghubung (3.12–3.14) tetap dinilai manual dan di gate.
 
+3.16. **Fokus keyword bukan anchor tautan keluar (aturan baku seluruh situs, pemilik 27 Desember 2026).** Pemilik: "Aturan baku.. fokus keyword tidak boleh jadi anchor teks untuk tautan keluar.." lalu "Masukkan standar untuk seluruh situs." Fokus keyword halaman itu sendiri — frasa target judul/slug/meta halaman tersebut — tidak boleh menjadi anchor teks tautan keluar dari halaman itu, ke halaman/domain mana pun di luar halaman itu: sumber data, media, jurnal/otoritas, kompetitor, Referensi, maupun ekosistem Garuda lain (root/blog/themes/layanan//stat/Citizen). Anchor yang memuat frasa fokus secara utuh juga dilarang, bukan hanya yang persis sama; beda huruf besar-kecil tetap dihitung sama. Alasannya: anchor fokus keyword sinyal relevansi terkuat; memberikannya ke halaman orang lain menguatkan pesaing/sumber untuk kata kunci kita sendiri. Fokus keyword dipakai untuk judul, slug, meta, H2/FAQ halaman itu, dan anchor internal yang menunjuk ke halaman itu. Cara benar: sumber tetap dinamai dan ditaut di badan, anchor diganti frasa deskriptif spesifik sumber/peristiwa/tanggal; judul sumber yang sama dengan atau memuat utuh fokus keyword tidak dijadikan anchor Referensi — judul teks biasa, tautan pada nama penerbit/tanggal. Batas: anchor internal/"Baca juga:" memakai fokus/judul halaman tujuan (Pasal 3.1) tetap benar dan dipertahankan; bila judul tujuan memuat utuh fokus halaman ini, itu tanda kanibal/anchor bermasalah — jangan pakai baris itu, pilih tujuan lain atau catat alasannya. Nama sumber boleh di judul/slug bila intent pencarian nyata terbukti (pengecualian /stat) — aturan anchor ini tidak membatalkannya. Kasus pemicu: News /stat Digital 2027, fokus `digital 2027 global overview report` jadi anchor keluar ke DataReportal — gagal; lulus "laporan DataReportal tentang pengguna internet Tiongkok, India, dan Indonesia".
+
 ## Pasal 4 — Relevansi dan sasaran landing page
 
 4.1. **Aturan relevansi (putusan pemilik 4 Desember 2026).** Tautan harus relevan dengan topik artikel. Artikel bertopik X menaut ke halaman X, bukan ke layanan lain. Bila ragu, tautkan ke beranda. Pelanggaran adalah temuan.
@@ -177,6 +179,8 @@ Bagian ini mendokumentasikan cara pemilik sendiri menaut ke landing page di arti
 
 7.11. Menautkan kata yang maknanya tidak cocok (Pasal 4.4) — kata yang sama dengan makna berbeda bukan alasan menaut.
 
+7.12. Fokus keyword halaman sendiri sebagai anchor teks tautan keluar — sama persis atau memuat frasa fokus secara utuh — ke sumber/media/kompetitor/Referensi/ekosistem Garuda lain (Pasal 3.16, pemilik 27 Desember 2026, berlaku seluruh situs).
+
 ## Pasal 8 — Cara memeriksa (daftar periksa QC)
 
 8.1. **Hitungan per seksi.** Untuk tiap H2: hitung tautan kontekstual + baris "Baca juga:". Seksi dengan 0 tautan dicatat alasannya (atau diperbaiki bila ada target relevan yang terlewat).
@@ -202,6 +206,8 @@ Bagian ini mendokumentasikan cara pemilik sendiri menaut ke landing page di arti
 8.11. **Periksa target tautan kontekstual dengan uji klik "bagaimana" (Pasal 4.9).** Untuk tiap tautan kontekstual yang jangkarnya berupa contoh atau hasil, tanyakan: saat pembaca mengklik ini, apakah mereka ingin tahu bagaimana contoh itu terjadi — atau soal contoh itu sendiri? Bila jawabannya "bagaimana" tetapi targetnya halaman contoh itu sendiri, targetnya diganti ke halaman panduan/metode.
 
 8.12. **Periksa target istilah peran SEO (Pasal 5.1a).** Untuk tiap tautan yang jangkarnya menyebut peran SEO ("pakar SEO", "ahli SEO", "praktisi SEO", konsultan/spesialis SEO), periksa: apakah targetnya halaman Jasa SEO (/jasa-seo/)? Peran yang menunjuk ke artikel definisi/panduan adalah temuan — targetnya diganti ke /jasa-seo/. Kata "SEO" polos bukan istilah peran — targetnya halaman definisi SEO (/blog/apa-itu-seo/), bukan /jasa-seo/ (putusan pemilik 8 Des 2026; koreksi target 9 Des 2026 — halaman definisi SEO sudah ada live).
+
+8.13. **Periksa anchor keluar (Pasal 3.16).** Pemeriksa terpisah memvonis eksplisit "anchor keluar bebas fokus keyword halaman sendiri" sebelum publish/lapor selesai: pindai semua anchor tautan keluar (termasuk Referensi) dan bandingkan dengan fokus keyword halaman ini; yang sama dengan atau memuat utuh frasa fokus = gagal, perbaiki anchornya menjadi frasa deskriptif sumber/peristiwa/tanggal tanpa mencabut atribusi sumber. Anchor internal memakai fokus halaman tujuan tetap lulus.
 
 ## Pasal 9 — Contoh baik dan contoh buruk
 

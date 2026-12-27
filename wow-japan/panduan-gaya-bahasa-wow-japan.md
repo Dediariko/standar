@@ -168,6 +168,7 @@ Yang berubah: angka menggantikan pujian, ada durasi, ada harga (gratis), ada jam
 - **Paragraf maksimal 2 kalimat; awalan maksimal 2× di prosa, 3× di daftar.**
 - **Foto nyata bila ada** (Wikimedia Commons dengan atribusi di caption bila CC BY-SA); AI hanya bila tidak ada foto nyata yang cocok.
 - **Tautan internal** ke artikel pilar/cluster yang relevan, di penyebutan pertama yang natural.
+- **Fokus keyword bukan anchor tautan keluar (aturan baku seluruh situs, pemilik 27 Desember 2026):** focus keyword artikel ini sendiri tidak boleh menjadi anchor teks tautan keluar ke halaman/domain mana pun di luar artikel itu, termasuk sumber harga/angka, media, kompetitor, dan Referensi; anchor yang memuat frasa fokus secara utuh juga dilarang, bukan hanya yang persis sama. Anchor fokus keyword sinyal relevansi terkuat; memberikannya ke halaman orang lain menguatkan pesaing/sumber untuk kata kunci kita sendiri. Focus keyword dipakai untuk judul, slug, meta, pembuka, alt gambar, H2/FAQ, dan anchor internal yang menunjuk ke artikel ini. Sumber tetap dinamai bertahun dan ditaut, anchor diganti frasa deskriptif spesifik sumber/peristiwa/tanggal; judul sumber yang sama dengan atau memuat utuh focus keyword tidak dijadikan anchor Referensi — judul teks biasa, tautan pada nama penerbit/tanggal. Anchor internal memakai fokus keyword halaman tujuan tetap benar. Kasus pemicu: News /stat Digital 2027, fokus `digital 2027 global overview report` jadi anchor keluar ke DataReportal — gagal.
 - **Nilai lebih:** setiap artikel harus berisi sesuatu yang hanya ada di artikel itu — satu detail, satu angka, atau satu sudut yang tidak dimiliki artikel peringkat atas. "Lebih lengkap" saja bukan nilai lebih.
 
 ---
@@ -179,6 +180,7 @@ Yang berubah: angka menggantikan pujian, ada durasi, ada harga (gratis), ada jam
 3. Apakah semua harga dan angka punya tahun + sumber? Kalau tidak, jangan terbitkan.
 4. Apakah ada kata dari daftar larangan (§5)? Hapus.
 5. Apakah artikel ini memberi sesuatu yang tidak ada di artikel peringkat atas? Kalau tidak, cari dulu sebelum dikirim.
+6. Anchor keluar bebas fokus keyword halaman sendiri? Pemeriksa terpisah memvonis eksplisit: nol anchor tautan keluar yang sama dengan atau memuat utuh focus keyword artikel ini (§11).
 
 ---
 

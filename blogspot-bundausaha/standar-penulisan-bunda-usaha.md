@@ -231,6 +231,8 @@ Kesan AI berasal dari tiga pola: (1) ritme terlalu rapi, (2) kalimat generik yan
 - Pilar Strategi Marketing HANYA menaut ke Garuda Website (tidak ke bordir/sablon).
 - Kedua pilar saling menaut.
 
+- **Fokus keyword bukan anchor tautan keluar (aturan baku seluruh situs, pemilik 27 Desember 2026):** fokus keyword artikel ini sendiri — frasa target judul/slug/meta artikel tersebut — tidak boleh menjadi anchor teks tautan keluar ke halaman/domain mana pun di luar artikel itu, termasuk sumber otoritas, media, kompetitor, dan Referensi; anchor yang memuat frasa fokus secara utuh juga dilarang, bukan hanya yang persis sama. Anchor fokus keyword sinyal relevansi terkuat; memberikannya ke halaman orang lain menguatkan pesaing/sumber untuk kata kunci kita sendiri. Fokus dipakai untuk judul, slug, meta, H2/FAQ, dan anchor internal yang menunjuk ke artikel ini. Sumber tetap dinamai dan ditaut, anchor diganti frasa deskriptif spesifik sumber/peristiwa/tanggal; judul sumber yang sama dengan atau memuat utuh fokus keyword tidak dijadikan anchor Referensi — judul teks biasa, tautan pada nama penerbit/tanggal. Anchor cluster → pilar memakai keyword pilar (halaman tujuan) tetap benar; yang dilarang hanya fokus artikel sendiri sebagai anchor keluar. Kasus pemicu: News /stat Digital 2027, fokus `digital 2027 global overview report` jadi anchor keluar ke DataReportal — gagal.
+
 ## 13. Standar jumlah kata dan keyword
 
 - Cluster 1.200 kata isi; pilar 2.200 kata isi; sub-cluster 1.200 kata isi. Toleransi kerja 1.150–1.250. Batas atas TIDAK mengikat (user 13 Nov 2026 03:22: "Artikel dapat dibuat lebih panjang dari rencana"). **TIDAK ADA batas atas baru 2.500 kata** (keputusan user 14 Nov 2026 21:31: "tidak apa-apa semakin panjang") — target 1.200 kata tetap PATOKAN TIDAK MENGIKAT, bukan batas. Nyata di lapangan: artikel live 1.824–3.824 kata.
@@ -241,6 +243,8 @@ Kesan AI berasal dari tiga pola: (1) ritme terlalu rapi, (2) kalimat generik yan
 ## 14. Gate pra-terbit Quality Control (user 13 Nov 2026 19:01, berlaku SEMUA situs)
 
 Tidak ada artikel boleh dilaporkan "selesai + terverifikasi" sebelum halaman LIVE-nya diperiksa: struktur paragraf di HTML live (tiap paragraf blok `<p>` terpisah, 0 kalimat menempel), gambar hidup, tautan hidup, tanggal dan judul benar. Checker draf BUKAN bukti live. Bila gagal, perbaiki dulu, baru laporkan selesai. Divisi Quality Control memegang aturan ini.
+
+Gate ini termasuk vonis eksplisit pemeriksa terpisah: **"anchor keluar bebas fokus keyword halaman sendiri"** (§12) — nol anchor tautan keluar yang sama dengan atau memuat utuh fokus keyword artikel ini sebelum artikel dilaporkan selesai.
 
 ## 15. Bukti terukur pilot V11 (live 14 Nov 2026 03:27)
 
@@ -267,3 +271,4 @@ Tidak ada artikel boleh dilaporkan "selesai + terverifikasi" sebelum halaman LIV
 - Perubahan standar ini dicatat dengan tanggal dan persetujuan user; revisi besar (mis. pencabutan aturan gabung 14 Nov 2026) ditulis di sini dan di skill/checker terkait.
 - 14 Nov 2026 04:40 — user menyetujui V3 #1 Katering live ("Sudah oke..") dan memerintahkan gaya khas ini dipakai untuk artikel selanjutnya. Perangkat interjeksi berpikir / ingatan tiba-tiba ditambahkan ke Bagian 5. Rollout standar berlanjut ke cluster berikutnya (#3 Toko Online dst.) dengan gaya ini.
 - 14 Nov 2026 21:31 — 6 keputusan sistemik dari Audit #4 (user: "Setuju semua", "Tidak apa2 semakin panjang"): (1) "di era digital" di baris tautan pilar = PENGECUALIAN, prosa tetap 0 (§7); (2) 2–3 varian bingkai per perangkat, pakai acak (§6A + bank bingkai); (3) awalan "Satu" maksimal 2×/artikel (§6A); (4) "Bu" disebar 1–2× di tengah artikel (§1, §2); (5) TIDAK ada batas atas baru 2.500 kata, target 1.200 tetap patokan tidak mengikat (§13); (6) gema pembuka diperbaiki saat giliran artikelnya (§6A). Ronde khusus bingkai baru F12–F14 ("bukan… melainkan…") berjalan sesudah pilot #29 lolos dan dinilai user di HP (§6A, bank bingkai bagian F). Pilot #29 selesai + gate lolos 22:11; penilaian user di HP masih ditunggu.
+- 27 Desember 2026 — aturan baku seluruh situs pemilik: fokus keyword artikel sendiri tidak boleh jadi anchor teks tautan keluar, termasuk anchor yang memuat frasa fokus secara utuh (§12 + vonis gate §14); anchor cluster → pilar memakai keyword halaman tujuan tetap benar.

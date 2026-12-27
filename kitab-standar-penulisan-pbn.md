@@ -215,6 +215,8 @@ Bab ini ditulis lengkap di sini supaya penulis mana pun bisa menerapkannya dari 
 8. Periksa dulu apa yang sudah tertaut sebelum menambah; frasa yang sudah tertaut di halaman yang sama tidak ditaut lagi dengan bentuk yang sama.
 9. Jangan menaut ke diri sendiri, kecuali jangkar dalam halaman yang sama seperti daftar isi.
 
+10. **Fokus keyword bukan anchor tautan keluar (aturan baku seluruh situs, pemilik 27 Desember 2026).** Fokus keyword artikel ini sendiri — frasa target judul/slug/meta artikel tersebut — tidak boleh menjadi anchor teks tautan keluar ke halaman/domain mana pun di luar artikel itu, termasuk otoritas/referensi resmi, media, dan kompetitor; anchor yang memuat frasa fokus secara utuh juga dilarang, bukan hanya yang persis sama. Anchor fokus keyword adalah sinyal relevansi terkuat; memberikannya ke halaman orang lain menguatkan pesaing/sumber untuk kata kunci kita sendiri. Fokus dipakai untuk judul, slug, meta, H2/FAQ, dan anchor internal yang menunjuk ke artikel ini. Sumber tetap dinamai dan ditaut, anchor diganti frasa deskriptif spesifik sumber/peristiwa/tanggal; judul sumber yang sama dengan atau memuat utuh fokus keyword tidak dijadikan anchor Referensi — judul teks biasa, tautan pada nama penerbit/tanggal. Anchor internal/Baca juga memakai fokus/judul halaman tujuan tetap benar; judul tujuan yang memuat utuh fokus artikel ini adalah tanda kanibal/anchor bermasalah, jangan dipakai. Kasus pemicu: News /stat Digital 2027, fokus `digital 2027 global overview report` jadi anchor keluar ke DataReportal — gagal.
+
 ### 8.4 Relevansi dan sasaran
 
 1. **Target Baca juga/Read also adalah halaman yang paling dibutuhkan pembaca sesudah seksi itu**, bukan artikel yang kebetulan terkait. Dasarnya tiga: relevan dengan niat pencarian pembaca seksi itu, relevan dengan topik yang diminati, atau berfungsi sebagai bukti/penguat data. Sub-cluster boleh menjadi target bila relevan dan menguatkan. Jangan memakai baris Baca juga untuk mendorong artikel yang topiknya bukan topik seksi itu.
@@ -229,6 +231,7 @@ Bab ini ditulis lengkap di sini supaya penulis mana pun bisa menerapkannya dari 
 
 1. Aturan tanpa jejak: tidak ada tautan antar-situs dalam jaringan, tidak ada tautan ke situs uang/klien tanpa keputusan pemilik tertulis per artikel, tidak menyebut situs lain dalam jaringan di badan artikel.
 2. Tautan keluar hanya ke otoritas yang memperkuat argumen; tautan afiliasi/berbayar memakai rel sponsored/nofollow dan tidak disembunyikan.
+3. Anchor tautan keluar tidak boleh fokus keyword artikel ini sendiri atau memuat frasa fokus secara utuh (Bab 8.3 butir 10) — termasuk ke otoritas dan referensi resmi; anchor memakai frasa deskriptif spesifik sumber/peristiwa/tanggal, atribusi sumber tidak dicabut.
 
 ### 8.6 Cara memeriksa (QC internal link)
 
@@ -239,6 +242,7 @@ Bab ini ditulis lengkap di sini supaya penulis mana pun bisa menerapkannya dari 
 5. Periksa anchor: ejaan benar, Baca juga sama kata demi kata dengan judul target saat ini, satu bentuk anchor satu tautan, tidak ada anchor menyesatkan.
 6. Periksa sasaran: Baca juga paling relevan dengan seksi, istilah definisi ke halaman definisi, uji klik "bagaimana" untuk anchor contoh/hasil, angka ke artikel statistik.
 7. Periksa halaman yatim: artikel terbit punya minimal satu tautan masuk dari artikel relevan.
+8. Periksa anchor keluar: pemeriksa terpisah memvonis eksplisit "anchor keluar bebas fokus keyword halaman sendiri" — nol anchor tautan keluar yang sama dengan atau memuat utuh fokus keyword artikel ini; anchor internal memakai fokus halaman tujuan tetap lulus.
 
 ---
 
@@ -327,6 +331,7 @@ Bab ini ditulis lengkap di sini supaya penulis mana pun bisa menerapkannya dari 
 - [ ] Semua angka bersumber + tahun; klaim platform berlabel dan tertaut resmi; korelasi ≠ sebab-akibat
 - [ ] Referensi nol yatim, jangkar = judul tujuan, bukti sitasi tercatat; Summary di bagian akhir; Metodologi hanya bila artikel statistik, bertanggal verifikasi
 - [ ] Tautan internal kontekstual + Baca juga relevan per seksi; peta cluster benar; tanpa tautan antar-PBN/ke situs uang
+- [ ] Anchor keluar bebas fokus keyword halaman sendiri (vonis eksplisit pemeriksa terpisah, Bab 8.3 butir 10): nol anchor tautan keluar sama dengan/memuat utuh fokus keyword artikel ini
 - [ ] Featured warna hidup cerah, extreme close-up micro detail/ultra realistis, tanpa teks, WebP <102.400 byte, alt + caption tampil
 - [ ] Gambar per seksi relevan dan bukan daur ulang; screenshot bukti per seksi yang bisa ditunjukkan; data pribadi tidak tampil
 - [ ] Infografis/tabel mengikuti jenis pesan, terbaca di HP, tidak menyalin teks sekitar
@@ -342,6 +347,7 @@ Bab ini ditulis lengkap di sini supaya penulis mana pun bisa menerapkannya dari 
 4. Tautan antar-situs PBN dan ke situs uang tanpa keputusan pemilik tertulis; pola judul/penulis/jadwal/media yang identik massal antar-situs; analytics bersama yang menautkan jaringan. [GitHub: standar-artikel-seo-pbn.md]
 5. Menakut-nakuti tanpa jalan keluar, vonis mutlak tanpa kondisi, menyalahkan pembaca, menjanjikan yang dilarang niche. [GitHub: gaya-khas-igameplay.md]
 6. Menginstal draf yang belum lolos gate; menyebut sapuan metadata sebagai refresh isi. [GitHub: standar-artikel-seo-pbn.md; Usulan penyempurnaan]
+7. Fokus keyword artikel sendiri menjadi anchor teks tautan keluar — sama persis atau memuat frasa fokus secara utuh — ke otoritas/referensi/media/kompetitor (pemilik 27 Desember 2026, berlaku seluruh situs).
 
 ---
 
