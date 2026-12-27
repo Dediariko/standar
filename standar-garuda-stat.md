@@ -818,6 +818,21 @@ di akhir tahun.
 - Kartu edisi di halaman hidup: **"Arsip online ↗" tepat di dekat "Edisi
   PDF · [Bulan Tahun] ↓"**. Dataset edisi menunjuk arsip online + PDF
   komprehensif.
+- **Canonical PDF ke artikelnya (pemilik, 28 Des 2026).** PDF
+  komprehensif isinya sama dengan artikel edisinya, jadi tanpa
+  canonical Google mengindeks PDF sebagai duplikat (label PDF di
+  SERP). Tidak perlu plugin: tema mengintersep permintaan PDF di
+  uploads (aturan .htaccess ditulis tema sendiri, karena berkas di
+  disk dilayani server langsung dan flush WordPress tidak menulis
+  .htaccess di LiteSpeed), mencari artikel pemiliknya dari meta
+  edisi (`_gstat_pdf_editions` field `page` = halaman arsip online
+  edisi itu, cadangan `_gstat_pdf_url` pemiliknya), lalu menyajikan
+  berkas yang sama di URL yang sama dengan header
+  `Link: <artikel>; rel="canonical"`. Jangan menambah noindex pada
+  PDF yang dicanonicalkan. Umur cache PDF moderat (sehari) agar
+  header bisa diperbarui; salinan lama yang sudah ter-cache di edge
+  Cloudflare tetap tanpa header sampai purge/TTL — purge adalah
+  jalur pemegang zona, bukan alasan mengubah URL PDF.
 - Redirect dari artikel statistik Blog lama menuju **satu halaman hidup**
   tujuan; arsip tetap tertaut dari halaman hidup. Artikel Blog lama tidak
   dihapus sebelum redirect terbukti 49/49 di URL polos dan pemilik
@@ -1041,6 +1056,10 @@ gelombang. Daftar periksa minimum:
       proporsional.
 - [ ] CSV + salin sitasi ada dan CSV cocok tabel live; embed berfungsi;
       kartu edisi arsip online di dekat PDF; PDF komprehensif termuat.
+- [ ] PDF edisi membawa header `Link: <artikel>; rel="canonical"` ke
+      artikel edisinya (cek header respons PDF dari origin, bukan
+      salinan cache edge lama); URL PDF dan berkasnya tidak berubah,
+      unduhan/range tetap jalan (§7).
 - [ ] Arsip tahun berjalan hanya dibuat di akhir tahun (§7): sebelum
       akhir tahun tidak ada halaman arsip tahun berjalan yang menarget
       kata kunci sama dengan halaman hidup; arsip yang sudah dibekukan
@@ -1103,6 +1122,9 @@ humor boleh, menutupi masalah tidak.
 - Membuat arsip tahun berjalan di tengah tahun yang menduplikasi/
   mengkanibal halaman hidup, atau memperbarui arsip edisi yang sudah
   dibekukan di akhir tahun mengikuti data baru (§7).
+- PDF edisi tanpa canonical ke artikelnya, menambah noindex pada PDF
+  yang dicanonicalkan, atau memasang plugin SEO hanya untuk header
+  canonical PDF (§7).
 - Kotak "Baca juga"; baris "Sumber:" bawah tabel; label "Ringkasan.";
   kata "jujur" tentang kita; perintah mengutip ke audiens.
 - Hero verdict datar/templat, kalimat patah karena dipadatkan, tanpa
@@ -1252,3 +1274,8 @@ humor boleh, menutupi masalah tidak.
   paragraf ≤35 kata, hero verdict bombastis, tautan layanan
   hanya bila relevan, nama sumber terverifikasi, arsip akhir
   tahun, kata kunci nyata autocomplete/PAA bukan GSC.
+- 28 Des 2026 — Canonical PDF ke artikelnya (§7): pemilik menangkap
+  PDF edisi terindeks sebagai duplikat artikelnya (label PDF di SERP)
+  dan memutuskan canonical dipasang dari tema tanpa plugin. Tema
+  1.0.75 mengintersep PDF uploads dan mengirim header Link canonical
+  ke halaman arsip online edisi itu.
