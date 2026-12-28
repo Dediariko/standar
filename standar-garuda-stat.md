@@ -439,20 +439,29 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
     eksplisit kesan promosi tiap paragraf bertautan layanan
     sebelum artikel/batch dilaporkan selesai; satu paragraf
     terkesan promosi = gagal, perbaiki dulu.
-- **Kompetitor tidak ditaut; referensi hanya resmi dan otoritas
-  (pemilik, 28 Desember 2026 malam).** Pemilik: "Saya tidak mau
-  anda menautkan ke kompetitor.. seedbacklink itu kompetitor",
-  lalu "Sumber referensi, hanya dari situs resmi dan otoritas."
-  - **Kompetitor tidak ditaut di mana pun di /stat** — badan
-    artikel, Referensi, dan News sama saja. Kompetitor = agensi/
-    penyedia jasa SEO/backlink dan vendor sejenis yang menjual
-    jasa sama (contoh seedbacklink). Uji: klik bisa berakhir
-    membeli jasa sama dari orang lain = kompetitor. Bila datanya
-    terpaksa dipakai karena tidak ada pengganti resmi/otoritas,
-    sebut nama + tanggal saja sebagai teks biasa agar atribusi
-    tidak hilang, tanpa tautan keluar, dan catat sebagai angka
-    bolong menunggu vonis pemilik (ganti metrik resmi atau
-    pertahankan teratribusi tanpa tautan).
+- **Data kompetitor tidak digunakan sama sekali; kompetitor tidak
+  ditaut; referensi hanya resmi dan otoritas (pemilik, 28 Desember
+  2026 malam, ditajami 23:07 WIB).** Pemilik: "Saya tidak mau anda
+  menautkan ke kompetitor.. seedbacklink itu kompetitor", lalu
+  "Sumber referensi, hanya dari situs resmi dan otoritas", lalu
+  penajamannya: "Jangan gunakan data seedbacklink".
+  - **Data kompetitor TIDAK digunakan sama sekali di /stat** —
+    bukan hanya tidak ditaut. Kompetitor = agensi/penyedia jasa
+    SEO/backlink dan vendor sejenis yang menjual jasa sama
+    (contoh seedbacklink). Uji: klik bisa berakhir membeli jasa
+    sama dari orang lain = kompetitor. Angka, peringkat, daftar,
+    tabel, dan grafik dari kompetitor tidak boleh tampil di
+    halaman /stat dalam peran apa pun: bukan headline, bukan
+    pendamping/pelengkap, bukan pembanding, bukan pengisi tabel,
+    dan bukan atribusi nama+tanggal tanpa tautan — menyebut nama
+    kompetitor sebagai sumber angka di halaman pun penggunaan
+    data, dilarang. Kompetitor juga tidak ditaut di mana pun —
+    badan artikel, Referensi, dan News sama saja.
+  - **Bila metrik hanya tersedia dari kompetitor:** ganti dengan
+    metrik resmi/otoritas yang menjawab maksud pencarian yang
+    sama, atau nyatakan bolong dan catat menunggu vonis pemilik.
+    Jangan pakai data kompetitornya sebagai pendamping sambil
+    menunggu, dan jangan pertahankan teratribusi tanpa tautan.
   - **Sitasi/tautan referensi keluar hanya ke situs resmi dan
     otoritas:** pemerintah/lembaga negara (BPS, Bank Indonesia,
     Komdigi, Kemendag, OJK), asosiasi penyelenggara (APJII),
@@ -467,11 +476,15 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
     otoritas tidak ketemu = angka bolong menunggu vonis pemilik;
     jangan disitasi ke berita umum dan jangan ke kompetitor.
   - **Contoh gagal:** Referensi Top 10 e-commerce menaut
-    id.seedbacklink.com untuk daftar kunjungan marketplace.
-    **Contoh lulus:** angka kunjungan itu disebut nama+tanggal
-    tanpa tautan sambil menunggu vonis, dan angka survei di
-    halaman yang sama menaut survei APJII (otoritas asosiasi),
-    angka transaksi menaut Bank Indonesia (lembaga negara).
+    id.seedbacklink.com untuk daftar kunjungan marketplace —
+    sama gagalnya bila angka kunjungan itu dipertahankan di
+    halaman disebut nama+tanggal tanpa tautan, atau dipakai
+    sebagai pendamping angka resmi. **Contoh lulus:** angka
+    kunjungan kompetitor itu dibuang; halaman memakai metrik
+    resmi/otoritas (angka survei menaut survei APJII, otoritas
+    asosiasi; angka transaksi menaut Bank Indonesia, lembaga
+    negara), dan metrik yang belum ada pengganti resminya
+    dinyatakan bolong menunggu vonis pemilik.
 - **Arsitektur paket: data kluster bersumber News kita sendiri
   (pemilik, 28 Desember 2026 malam).** Pemilik: "Saya ingin
   sebagian besar data itu bersumber dari artikel news kita.
@@ -502,14 +515,17 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
 - **FORMAT MENGIKAT (pemilik, 28 Desember 2026 malam: "Ya.
   Jadikan ini format yang mengikat untuk Garuda /stat").** Empat
   aturan sesi ini — (1) tautan layanan tanpa kesan promosi,
-  (2) kompetitor tidak ditaut di mana pun, (3) arsitektur paket
+  (2) data kompetitor tidak digunakan sama sekali dan kompetitor
+  tidak ditaut di mana pun, (3) arsitektur paket
   data kluster bersumber News pendukung long tail nyata,
   (4) referensi hanya situs resmi dan otoritas — adalah format
   mengikat, bukan anjuran. Paket baru atau refresh yang melanggar
   salah satunya dinyatakan **belum selesai** dan tidak boleh
   dilaporkan selesai sebelum diperbaiki. Pemeriksa terpisah dari
   penulis wajib memvonis keempatnya eksplisit satu per satu
-  sebelum laporan selesai; vonis yang hilang = belum selesai.
+  sebelum laporan selesai, termasuk vonis **nol data
+  kompetitor** (bukan hanya nol tautan kompetitor); vonis yang
+  hilang = belum selesai, satu angka kompetitor saja = gagal.
 - **FAQ polos:** satu H2 "FAQ", pertanyaan H3, jawaban paragraf pendek.
   Tanpa widget akordeon/shortcode, tanpa judul bawaan widget.
 
@@ -1134,6 +1150,11 @@ gelombang. Daftar periksa minimum:
       schema benar dan tunggal.
 - [ ] Angka cocok sumber primer hari bangun; label metrik + penyebut +
       periode + penerbit di setiap angka; nol headline kompetitor.
+- [ ] Nol data kompetitor jasa (uji: klik bisa berakhir membeli jasa
+      sama, mis. seedbacklink) dalam peran apa pun — headline,
+      pendamping, pembanding, pengisi tabel, atribusi nama+tanggal
+      tanpa tautan — dan nol tautan kompetitor; pemeriksa terpisah
+      memvonisnya eksplisit, satu angka kompetitor = gagal (§3).
 - [ ] QC nama sumber lulus: `cek-nama-sumber.py` pada draf/HTML live
       keluar 0; nama media pelapor cocok domain tautannya, sindikasi
       menyebut hub-nya ("via Jawawa"), pemilik data menyebut media
@@ -1284,10 +1305,14 @@ humor boleh, menutupi masalah tidak.
   klaim kebutuhan, atau ajakan jualan langsung, tanpa bingkai
   pengalaman "biasanya sebagai salah satu [peran] di Indonesia,
   kami ..." (§3).
-- Menaut kompetitor (agensi/penyedia jasa SEO/backlink, vendor
-  sejenis, mis. seedbacklink) di badan, Referensi, atau News;
-  menyitasi/menaut berita umum sebagai referensi — referensi
-  hanya situs resmi dan otoritas (§3).
+- Menggunakan data kompetitor (agensi/penyedia jasa SEO/backlink,
+  vendor sejenis, mis. seedbacklink) dalam bentuk apa pun —
+  headline, pendamping, pembanding, pengisi tabel, atribusi
+  nama+tanggal tanpa tautan — atau menaut kompetitor di badan,
+  Referensi, atau News; menyitasi/menaut berita umum sebagai
+  referensi — referensi hanya situs resmi dan otoritas (§3).
+  Metrik yang hanya ada di kompetitor diganti metrik
+  resmi/otoritas atau dinyatakan bolong, tidak dipakai.
 - Membuat arsip tahun berjalan di tengah tahun yang menduplikasi/
   mengkanibal halaman hidup, atau memperbarui arsip edisi yang sudah
   dibekukan di akhir tahun mengikuti data baru (§7).
@@ -1316,6 +1341,16 @@ humor boleh, menutupi masalah tidak.
 
 ## Riwayat
 
+- 28 Des 2026 23:07 WIB — Penajaman pemilik "Jangan gunakan data
+  seedbacklink": data kompetitor jasa (uji klik bisa berakhir
+  membeli jasa sama) tidak digunakan sama sekali di /stat, bukan
+  hanya tidak ditaut — celah lama "terpaksa dipakai disebut
+  nama+tanggal tanpa tautan" dicabut dari §3 beserta contoh
+  lulusnya. Metrik yang hanya tersedia dari kompetitor diganti
+  metrik resmi/otoritas atau dinyatakan bolong menunggu vonis,
+  tidak dipakai sebagai pendamping. Format mengikat dan gerbang
+  QC diperbarui: pemeriksa terpisah wajib memvonis nol data
+  kompetitor, satu angka kompetitor = gagal.
 - 28 Des 2026 malam — Empat aturan sesi e-commerce/marketplace
   dikunci pemilik dan dimasukkan §3 + larangan §12: tautan
   layanan tanpa kesan promosi (bingkai pengalaman "biasanya
