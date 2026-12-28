@@ -502,15 +502,33 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
     digital Indonesia yang datanya dikutip.
   - **Bukan kompetitor:** sumber resmi global, penyedia data
     murni, produk resmi, pemerintah, universitas, media umum.
-    Penyedia data/vendor alat yang juga menjual layanan
-    pemasaran adalah wilayah abu-abu: jangan dihapus diam-diam
-    dan jangan dipertahankan diam-diam — daftarkan domain,
-    jumlah halaman, contoh pemakaian, dan rekomendasi vonis
-    per domain untuk keputusan pemilik. Nama yang sudah
-    disetujui pemilik sebagai fokus News (DataReportal, We Are
-    Social, NapoleonCat) tetap boleh jadi fokus News; tautan
-    referensi ke vendor abu-abu di luar fokus itu tetap tunduk
-    aturan referensi hanya resmi/otoritas.
+    Wilayah abu-abu sudah divonis pemilik 29 Desember 2026
+    02:25–02:27 WIB: "Hapus media, agensi, direktori, vendor
+    tautan", "Datarepoltal tetap", "Dan sejenisnya", dan
+    "Ahref, backlinko, semrush itu Ok". Artinya:
+    - **Dihapus (tautan DAN data/sitasi, hidup + arsip):**
+      media niche SEO/marketing bermonetisasi jasa/kursus/
+      afiliasi (mis. Search Engine Land, Search Engine Journal,
+      Social Media Today, Content Marketing Institute), agensi
+      penyedia jasa sejenis termasuk agensi luar (mis. Dentsu,
+      LocaliQ, Orbit Media), direktori agensi/marketplace jasa
+      (mis. GoodFirms, Toptal), dan vendor tautan/penempatan
+      tautan (mis. Editorial.link, Orbink, Geoboom, BuzzStream).
+      Angka dari mereka diganti primer resmi/otoritas atau
+      dihapus bersih; arsip yang diubah wajib catatan koreksi.
+    - **Dipertahankan terlabel:** DataReportal dan penyedia
+      data sejenisnya — vendor data/panel besar seperti
+      StatCounter, Similarweb, ECDB, NapoleonCat, We Are
+      Social, technologychecker — datanya boleh dipakai dengan
+      label metrik/panel yang jelas, fokus News yang sudah
+      disetujui tidak diubah, dan pemakaian baru tidak
+      diperluas tanpa alasan.
+    - **Pengecualian bernama pemilik:** Ahrefs, Backlinko,
+      dan Semrush dipertahankan. Backlinko adalah pengecualian
+      eksplisit dari kategori media niche yang dihapus; jangan
+      menghapusnya atas nama kategori itu.
+    - Domain abu-abu baru di luar daftar ini tetap didaftarkan
+      untuk vonis pemilik, tidak dihapus/ditambah diam-diam.
   - Angka, peringkat, daftar,
     tabel, dan grafik dari kompetitor tidak boleh tampil di
     halaman /stat dalam peran apa pun: bukan headline, bukan
@@ -1419,6 +1437,7 @@ humor boleh, menutupi masalah tidak.
 
 ## Riwayat
 
+- 29 Des 2026 02:25–02:27 WIB — Vonis abu-abu pemilik: media niche, agensi, direktori, dan vendor tautan/penempatan tautan dihapus tautan+datanya termasuk arsip; DataReportal dan sejenisnya (vendor data/panel besar) dipertahankan terlabel; Ahrefs, Backlinko, Semrush pengecualian bernama dipertahankan, Backlinko eksplisit dari kategori media niche. Rincian di §3.
 - 28 Des 2026 23:10 WIB — Koreksi pemilik atas News survei APJII
   Shopee: paragraf "Biasanya sebagai salah satu konsultan SEO di
   Indonesia, kami melihat toko yang ditemukan lewat pencarian
