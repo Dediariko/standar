@@ -499,6 +499,17 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
     bolong (belum ada News pendukung atau belum ada sumber
     resmi/otoritas) menunggu vonis pemilik. News tidak dikarang
     untuk angka tanpa sumber resmi/otoritas.
+- **FORMAT MENGIKAT (pemilik, 28 Desember 2026 malam: "Ya.
+  Jadikan ini format yang mengikat untuk Garuda /stat").** Empat
+  aturan sesi ini — (1) tautan layanan tanpa kesan promosi,
+  (2) kompetitor tidak ditaut di mana pun, (3) arsitektur paket
+  data kluster bersumber News pendukung long tail nyata,
+  (4) referensi hanya situs resmi dan otoritas — adalah format
+  mengikat, bukan anjuran. Paket baru atau refresh yang melanggar
+  salah satunya dinyatakan **belum selesai** dan tidak boleh
+  dilaporkan selesai sebelum diperbaiki. Pemeriksa terpisah dari
+  penulis wajib memvonis keempatnya eksplisit satu per satu
+  sebelum laporan selesai; vonis yang hilang = belum selesai.
 - **FAQ polos:** satu H2 "FAQ", pertanyaan H3, jawaban paragraf pendek.
   Tanpa widget akordeon/shortcode, tanpa judul bawaan widget.
 
