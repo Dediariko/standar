@@ -377,13 +377,24 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
     nol tautan layanan, dan tidak boleh memaksa menambah demi angka.
     Maksimal satu bila lulus uji di bawah — bukan target yang harus
     dicapai.
-  - **Uji relevansi sebelum menaut, ketiganya wajib lulus:**
-    (a) pembaca artikel ini wajar butuh layanan itu pada titik ini;
-    (b) kalimatnya menyebut kaitan spesifik dengan topik/angka artikel
-    ini, bukan kalimat generik yang bisa ditempel ke artikel mana pun;
-    (c) tanpa tautan pun paragrafnya tetap memberi nilai ke pembaca.
+  - **Uji relevansi sebelum menaut, ketiganya wajib lulus
+    (ditajami pemilik, 28 Desember 2026 23:10 WIB):**
+    (a) **topik halaman ini memang wilayah layanan itu** — halaman
+    membahas hal yang layanan itu kerjakan, bukan sekadar
+    bersinggungan kata atau sama-sama soal bisnis/penjualan;
+    (b) **titiknya adalah titik ketertarikan pembaca** — pembaca
+    artikel ini wajar butuh layanan itu tepat pada titik ini,
+    bukan di paragraf tempelan yang dibuat-buat untuk menampung
+    tautan; (c) **paragrafnya pengamatan nyata, bukan tempelan** —
+    menyebut kaitan spesifik dengan topik/angka artikel ini dan
+    tanpa tautan pun tetap memberi nilai ke pembaca, bukan kalimat
+    generik yang bisa ditempel ke artikel mana pun.
     Gagal satu saja = jangan taut; catat alasan lewatinya di laporan/
-    registri, itu hasil sah, bukan kekurangan.
+    registri, itu hasil sah, bukan kekurangan. **Relevansi
+    mendahului bingkai:** uji ini diputuskan lebih dulu, sebelum
+    pola bingkai pengalaman di bawah dipertimbangkan — bingkai
+    yang benar tidak pernah menyelamatkan tautan yang tidak
+    relevan, dan nol tautan layanan tetap hasil yang benar.
   - **Paragraf templat generik dilarang.** Pola terlarang antara lain:
     "Kami sering melihat bisnis membaca angka besar lalu berhenti di
     kagum. Yang membedakan hasil adalah eksekusi, dan [layanan] adalah
@@ -402,10 +413,16 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
     penulis konten. Di luar contoh ini, uji (a)–(c) yang memutuskan,
     bukan kemiripan kata.
 - **Tautan layanan tanpa kesan promosi (pemilik, 28 Desember 2026
-  malam).** Pemicunya paragraf keputusan Top 10 e-commerce yang
-  berbunyi klaim orang ketiga — pemilik: "Hindari kesan promosi",
-  lalu memberi pola finalnya sendiri. Tautan layanan yang lulus uji
-  relevansi di atas wajib dibingkai sebagai pengalaman rendah hati:
+  malam; ditajami 23:10 WIB).** Pemicunya paragraf keputusan Top 10
+  e-commerce yang berbunyi klaim orang ketiga — pemilik: "Hindari
+  kesan promosi", lalu memberi pola finalnya sendiri. **Bingkai
+  pengalaman hanya untuk tautan yang sudah lulus uji relevansi
+  tiga bagian di atas.** Relevansi mendahului bingkai: paragraf
+  berbunyi "biasanya sebagai salah satu ..." di halaman yang
+  topiknya bukan wilayah layanan itu tetap tautan memaksa, sehalus
+  apa pun bunyinya — perbaikannya hapus paragraf/tautannya, bukan
+  menghaluskan bingkainya. Tautan layanan yang lulus uji relevansi
+  wajib dibingkai sebagai pengalaman rendah hati:
   - **Pola wajib:** "biasanya sebagai salah satu [peran] di
     Indonesia, kami ..." diikuti pengamatan atau pekerjaan nyata
     yang spesifik konteks halaman itu (angka/topiknya), suara
@@ -430,15 +447,35 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
     panggung; pencarian Google di luar marketplace adalah aset
     yang dimiliki sendiri. Di titik ini, biasanya sebagai salah
     satu konsultan SEO di Indonesia, kami membantu penjual
-    ditemukan pembeli yang sedang membandingkan."
+    ditemukan pembeli yang sedang membandingkan." Lulus karena
+    halaman Top 10 e-commerce itu membahas kanal penemuan penjual
+    dan pembeli yang membandingkan — pencarian memang wilayah
+    layanannya, titiknya titik keputusan pembaca.
+  - **Contoh gagal relevansi (koreksi pemilik, 28 Desember 2026
+    23:10 WIB, News survei APJII Shopee):** "Biasanya sebagai salah
+    satu konsultan SEO di Indonesia, kami melihat toko yang
+    ditemukan lewat pencarian tetap butuh katalog rapi ..." —
+    beritanya soal pilihan responden marketplace dan konten TikTok
+    Shop, bukan soal pencarian Google/SEO; topik halaman bukan
+    wilayah konsultan SEO, titiknya bukan titik ketertarikan
+    pembaca berita itu, dan paragrafnya tempelan untuk menampung
+    tautan. Bingkai pengalamannya benar, relevansinya gagal —
+    hasil benarnya nol tautan layanan di News itu.
   - **Anchor peran menunjuk halaman peran itu sendiri** bila ada
     (konsultan SEO → /jasa-seo/konsultan/, bukan /jasa-seo/ umum);
     anchor tidak boleh memakai fokus keyword halaman sendiri
     untuk tautan keluar (aturan di atas).
   - **Gerbang QC:** pemeriksa terpisah dari penulis wajib memvonis
-    eksplisit kesan promosi tiap paragraf bertautan layanan
-    sebelum artikel/batch dilaporkan selesai; satu paragraf
-    terkesan promosi = gagal, perbaiki dulu.
+    eksplisit **dua hal terpisah** tiap paragraf bertautan layanan
+    sebelum artikel/batch dilaporkan selesai: (1) **relevansi**
+    tiga bagian di atas — topik halaman wilayah layanan itu,
+    titiknya titik ketertarikan pembaca, paragrafnya pengamatan
+    nyata bukan tempelan; (2) **kesan promosi** bingkainya.
+    Lulus kesan promosi tidak menutupi gagal relevansi, dan
+    sebaliknya. Satu paragraf gagal salah satunya = gagal;
+    perbaiki dulu — gagal relevansi diperbaiki dengan menghapus
+    tautan/paragrafnya (nol tautan layanan hasil benar), bukan
+    menghaluskan bingkai.
 - **Data kompetitor tidak digunakan sama sekali; kompetitor tidak
   ditaut; referensi hanya resmi dan otoritas (pemilik, 28 Desember
   2026 malam, ditajami 23:07 WIB).** Pemilik: "Saya tidak mau anda
@@ -514,7 +551,10 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
     untuk angka tanpa sumber resmi/otoritas.
 - **FORMAT MENGIKAT (pemilik, 28 Desember 2026 malam: "Ya.
   Jadikan ini format yang mengikat untuk Garuda /stat").** Empat
-  aturan sesi ini — (1) tautan layanan tanpa kesan promosi,
+  aturan sesi ini — (1) tautan layanan hanya bila lulus uji
+  relevansi tiga bagian (relevansi mendahului bingkai; bingkai
+  pengalaman hanya untuk yang lulus, nol tautan layanan hasil
+  benar) dan tanpa kesan promosi,
   (2) data kompetitor tidak digunakan sama sekali dan kompetitor
   tidak ditaut di mana pun, (3) arsitektur paket
   data kluster bersumber News pendukung long tail nyata,
@@ -584,6 +624,10 @@ bertanggal, jurnalistik, multi-sumber.
   QRIS/dompet digital, game, streaming, smartphone, demografi) terbit
   **tanpa** tautan layanan — jangan ditempeli jasa SEO atau layanan
   lain demi kuota, dan jangan memakai paragraf templat generik.
+  Bingkai pengalaman "biasanya sebagai salah satu ..." tidak
+  menyelamatkan News yang topiknya bukan wilayah layanan itu
+  (contoh gagal News survei APJII Shopee, §3): relevansi
+  mendahului bingkai, nol tautan layanan hasil benar.
 
 ### Kata kunci nyata (pemilik, 27 Desember 2026 dini hari)
 
@@ -1220,14 +1264,19 @@ gelombang. Daftar periksa minimum:
       deskriptif sumber/peristiwa/tanggal, atribusi sumber
       tidak dicabut.
 - [ ] Relevansi tautan layanan divonis eksplisit per artikel oleh
-      pemeriksa terpisah (§3): nol tautan layanan pada topik tidak
-      relevan = lulus, bukan gagal, dan pemeriksa tidak boleh memaksa
-      menambah demi kuota tepat-satu. Bila ada tautan layanan, ketiganya
-      harus terbukti: pembaca wajar butuh di titik itu; kalimat menyebut
-      kaitan spesifik topik/angka artikel (bukan templat generik yang
-      bisa ditempel ke mana pun); paragraf tetap bernilai tanpa tautan.
-      Tautan memaksa = gagal QC; perbaikannya hapus atau tulis ulang
-      spesifik topik — bukan pindah tempat. Edisi arsip beku tanpa
+      pemeriksa terpisah (§3), **terpisah dari vonis kesan promosi**
+      bingkainya — lulus salah satu tidak menutupi gagal yang lain:
+      nol tautan layanan pada topik tidak relevan = lulus, bukan
+      gagal, dan pemeriksa tidak boleh memaksa menambah demi kuota
+      tepat-satu. Bila ada tautan layanan, ketiganya harus terbukti:
+      topik halaman memang wilayah layanan itu; titiknya titik
+      ketertarikan pembaca; paragrafnya pengamatan nyata spesifik
+      topik/angka artikel, bukan tempelan/templat generik, dan tetap
+      bernilai tanpa tautan. Relevansi mendahului bingkai — paragraf
+      "biasanya sebagai salah satu ..." yang tidak relevan tetap
+      gagal (contoh News survei APJII Shopee, §3). Tautan memaksa =
+      gagal QC; perbaikannya hapus tautan/paragrafnya — bukan pindah
+      tempat, bukan menghaluskan bingkai. Edisi arsip beku tanpa
       paragraf penjualan layanan templat.
 - [ ] Media: gambar unggulan standar (close-up, tanpa teks, bukan
       tangkapan layar) dicek terpisah; gambar badan mengajar dan layak
@@ -1304,7 +1353,11 @@ humor boleh, menutupi masalah tidak.
 - Tautan layanan terkesan promosi: klaim generik orang ketiga,
   klaim kebutuhan, atau ajakan jualan langsung, tanpa bingkai
   pengalaman "biasanya sebagai salah satu [peran] di Indonesia,
-  kami ..." (§3).
+  kami ..." (§3). Sama dilarangnya memakai bingkai pengalaman itu
+  untuk menempelkan layanan ke halaman yang topiknya bukan wilayah
+  layanan tersebut — relevansi mendahului bingkai, bingkai hanya
+  untuk tautan yang lulus uji relevansi tiga bagian, nol tautan
+  layanan hasil benar (contoh gagal News survei APJII Shopee, §3).
 - Menggunakan data kompetitor (agensi/penyedia jasa SEO/backlink,
   vendor sejenis, mis. seedbacklink) dalam bentuk apa pun —
   headline, pendamping, pembanding, pengisi tabel, atribusi
@@ -1341,6 +1394,17 @@ humor boleh, menutupi masalah tidak.
 
 ## Riwayat
 
+- 28 Des 2026 23:10 WIB — Koreksi pemilik atas News survei APJII
+  Shopee: paragraf "Biasanya sebagai salah satu konsultan SEO di
+  Indonesia, kami melihat toko yang ditemukan lewat pencarian
+  tetap butuh katalog rapi ..." tidak relevan — beritanya pilihan
+  responden marketplace/konten TikTok Shop, konsultan SEO ditempel
+  paksa. Ditajami di §3/§5/gerbang QC/§12: bingkai pengalaman
+  hanya untuk tautan yang lulus uji relevansi tiga bagian (topik
+  halaman wilayah layanan itu; titiknya titik ketertarikan
+  pembaca; paragraf pengamatan nyata bukan tempelan), relevansi
+  mendahului bingkai, nol tautan layanan hasil benar, pemeriksa
+  terpisah memvonis relevansi terpisah dari kesan promosi.
 - 28 Des 2026 23:07 WIB — Penajaman pemilik "Jangan gunakan data
   seedbacklink": data kompetitor jasa (uji klik bisa berakhir
   membeli jasa sama) tidak digunakan sama sekali di /stat, bukan
