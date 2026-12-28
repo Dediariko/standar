@@ -111,6 +111,20 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
 
 ## 1. Struktur situs dan bahasa
 
+- **Identitas situs terkunci (pemilik, 2026-12-29).** Nama situs
+  `GARUDA /stat`. Tagline Pengaturan Umum: **Statistik Digital Indonesia
+  & Dunia**; judul homepage ID `Statistik Digital Indonesia & Dunia –
+  GARUDA /stat`, deskripsi `Data pengguna, demografi, dan peringkat
+  platform digital Indonesia dan dunia.` Padanannya EN: **Digital
+  Statistics: Indonesia & the World**; judul homepage EN `GARUDA /stat –
+  Digital Statistics: Indonesia & the World`, deskripsi `User data,
+  demographics, and digital platform rankings for Indonesia and the
+  world.` Identitas ini satu bunyi di judul/meta/OG/Twitter homepage dua
+  bahasa, schema WebSite (`alternateName` per bahasa), dan kalimat
+  identitas About/Tentang. Bunyi lama `Statistics Website & Data
+  Statistics` dan `Situs Statistik & Data Statistik Indonesia` tidak
+  dipakai lagi di tempat identitas. Logo `GARUDA /stat` dan payung
+  tahunan Digital Indonesia 2027 tidak berubah oleh identitas ini.
 - EN: home `/`, statistik `/statistics/`, News `/news/`, Top 10 `/top-10/`,
   pilar `/best-websites-in-the-world/`.
 - ID: home `/id/`, statistik `/statistik/`, News `/berita/`, Top 10
