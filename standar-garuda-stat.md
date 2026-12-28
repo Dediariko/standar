@@ -401,6 +401,104 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
     → jasa web; biaya iklan → jasa iklan; konten/copywriting →
     penulis konten. Di luar contoh ini, uji (a)–(c) yang memutuskan,
     bukan kemiripan kata.
+- **Tautan layanan tanpa kesan promosi (pemilik, 28 Desember 2026
+  malam).** Pemicunya paragraf keputusan Top 10 e-commerce yang
+  berbunyi klaim orang ketiga — pemilik: "Hindari kesan promosi",
+  lalu memberi pola finalnya sendiri. Tautan layanan yang lulus uji
+  relevansi di atas wajib dibingkai sebagai pengalaman rendah hati:
+  - **Pola wajib:** "biasanya sebagai salah satu [peran] di
+    Indonesia, kami ..." diikuti pengamatan atau pekerjaan nyata
+    yang spesifik konteks halaman itu (angka/topiknya), suara
+    "kami". Kata "biasanya" dan "salah satu" adalah intinya:
+    pengalaman praktik, bukan klaim jualan. EN global: pengalaman
+    tanpa lokasi, mis. "In our work as SEO consultants, we
+    usually ..." — nol kata "Indonesia" di halaman Inggris global.
+    Variasikan pembuka dan kata kerja pengamatannya antarhalaman;
+    jangan satu templat identik disapu ke semua halaman.
+  - **Dilarang:** klaim generik orang ketiga ("Di titik itu
+    konsultan SEO membantu ...", "That is where an SEO consultant
+    helps ...", "[peran] mengurus ..."), klaim kebutuhan
+    ("biasanya membutuhkan konsultan SEO ..."), dan ajakan jualan
+    langsung ("bila Anda ingin ...", "lihat layanan ...", "di
+    sini").
+  - **Contoh gagal (versi lama pemicu):** "Marketplace menyewa
+    panggung; pencarian Google di luar marketplace adalah aset
+    yang dimiliki sendiri. Di titik itu konsultan SEO membantu
+    penjual ditemukan pembeli yang sedang membandingkan."
+  - **Contoh lulus (teks final pemilik, live di
+    e-commerce-paling-banyak-dikunjungi):** "Marketplace menyewa
+    panggung; pencarian Google di luar marketplace adalah aset
+    yang dimiliki sendiri. Di titik ini, biasanya sebagai salah
+    satu konsultan SEO di Indonesia, kami membantu penjual
+    ditemukan pembeli yang sedang membandingkan."
+  - **Anchor peran menunjuk halaman peran itu sendiri** bila ada
+    (konsultan SEO → /jasa-seo/konsultan/, bukan /jasa-seo/ umum);
+    anchor tidak boleh memakai fokus keyword halaman sendiri
+    untuk tautan keluar (aturan di atas).
+  - **Gerbang QC:** pemeriksa terpisah dari penulis wajib memvonis
+    eksplisit kesan promosi tiap paragraf bertautan layanan
+    sebelum artikel/batch dilaporkan selesai; satu paragraf
+    terkesan promosi = gagal, perbaiki dulu.
+- **Kompetitor tidak ditaut; referensi hanya resmi dan otoritas
+  (pemilik, 28 Desember 2026 malam).** Pemilik: "Saya tidak mau
+  anda menautkan ke kompetitor.. seedbacklink itu kompetitor",
+  lalu "Sumber referensi, hanya dari situs resmi dan otoritas."
+  - **Kompetitor tidak ditaut di mana pun di /stat** — badan
+    artikel, Referensi, dan News sama saja. Kompetitor = agensi/
+    penyedia jasa SEO/backlink dan vendor sejenis yang menjual
+    jasa sama (contoh seedbacklink). Uji: klik bisa berakhir
+    membeli jasa sama dari orang lain = kompetitor. Bila datanya
+    terpaksa dipakai karena tidak ada pengganti resmi/otoritas,
+    sebut nama + tanggal saja sebagai teks biasa agar atribusi
+    tidak hilang, tanpa tautan keluar, dan catat sebagai angka
+    bolong menunggu vonis pemilik (ganti metrik resmi atau
+    pertahankan teratribusi tanpa tautan).
+  - **Sitasi/tautan referensi keluar hanya ke situs resmi dan
+    otoritas:** pemerintah/lembaga negara (BPS, Bank Indonesia,
+    Komdigi, Kemendag, OJK), asosiasi penyelenggara (APJII),
+    institusi riset bereputasi, universitas, badan standar, dan
+    situs resmi platform/perusahaan pemilik data (laporan
+    investor, ruang pers resmi).
+  - **Berita umum bukan sitasi.** Bisnis.com, Katadata/Databoks,
+    Kompas, Detik, Antara, IDN Times, dan sejenisnya hanya
+    petunjuk untuk menemukan sumber primernya — bukan sitasi dan
+    bukan tautan referensi. Bila berita umum mengutip data resmi,
+    kejar dokumen resmi aslinya dan sitasi itu. Primer resmi/
+    otoritas tidak ketemu = angka bolong menunggu vonis pemilik;
+    jangan disitasi ke berita umum dan jangan ke kompetitor.
+  - **Contoh gagal:** Referensi Top 10 e-commerce menaut
+    id.seedbacklink.com untuk daftar kunjungan marketplace.
+    **Contoh lulus:** angka kunjungan itu disebut nama+tanggal
+    tanpa tautan sambil menunggu vonis, dan angka survei di
+    halaman yang sama menaut survei APJII (otoritas asosiasi),
+    angka transaksi menaut Bank Indonesia (lembaga negara).
+- **Arsitektur paket: data kluster bersumber News kita sendiri
+  (pemilik, 28 Desember 2026 malam).** Pemilik: "Saya ingin
+  sebagian besar data itu bersumber dari artikel news kita.
+  Makanya, satu paket pilar, top 10 atau data statistik, memiliki
+  beberapa artikel news dengan menargetkan keyword long tail
+  untuk menjangkau audiens dari kata kunci yang relevan lainnya."
+  - **Satu paket** = pilar/payung + Top 10 + halaman statistik
+    kluster + beberapa artikel News pendukung. Tiap News
+    menargetkan kata kunci long tail nyata yang berbeda
+    (rilis/sumber/metrik/peristiwa, terbukti autocomplete/PAA/
+    pencarian terkait — §5), menjangkau audiens dari kata kunci
+    relevan lain, dan tidak kanibal dengan kluster/Top 10 yang
+    didukungnya maupun antar-News.
+  - **Rantai sumbernya:** halaman statistik/Top 10/pilar menaut
+    ke artikel News kita sendiri yang menangkap angka bertanggal
+    itu (anchor kontekstual, bukan fokus keyword halaman
+    sendiri); News menaut keluar ke sumber resmi/otoritas.
+    Sebagian besar data kluster bersumber News sendiri, bukan
+    kluster menaut langsung ke sumber luar untuk sebagian besar
+    datanya. Sumber luar tetap disebut nama+tanggal di teks
+    kluster agar label metrik jelas.
+  - **Peta paket wajib dicatat** per paket yang dikerjakan:
+    angka utama → News pendukung (URL) → sumber luar
+    resmi/otoritas; mana yang baru dibuat, mana yang masih
+    bolong (belum ada News pendukung atau belum ada sumber
+    resmi/otoritas) menunggu vonis pemilik. News tidak dikarang
+    untuk angka tanpa sumber resmi/otoritas.
 - **FAQ polos:** satu H2 "FAQ", pertanyaan H3, jawaban paragraf pendek.
   Tanpa widget akordeon/shortcode, tanpa judul bawaan widget.
 
@@ -1171,6 +1269,14 @@ humor boleh, menutupi masalah tidak.
   "angka besar lalu berhenti di kagum … pintu masuk bersama klien"),
   menggagalkan QC karena nol tautan layanan, atau paragraf penjualan
   layanan templat di edisi arsip beku (§3, §7).
+- Tautan layanan terkesan promosi: klaim generik orang ketiga,
+  klaim kebutuhan, atau ajakan jualan langsung, tanpa bingkai
+  pengalaman "biasanya sebagai salah satu [peran] di Indonesia,
+  kami ..." (§3).
+- Menaut kompetitor (agensi/penyedia jasa SEO/backlink, vendor
+  sejenis, mis. seedbacklink) di badan, Referensi, atau News;
+  menyitasi/menaut berita umum sebagai referensi — referensi
+  hanya situs resmi dan otoritas (§3).
 - Membuat arsip tahun berjalan di tengah tahun yang menduplikasi/
   mengkanibal halaman hidup, atau memperbarui arsip edisi yang sudah
   dibekukan di akhir tahun mengikuti data baru (§7).
@@ -1199,6 +1305,17 @@ humor boleh, menutupi masalah tidak.
 
 ## Riwayat
 
+- 28 Des 2026 malam — Empat aturan sesi e-commerce/marketplace
+  dikunci pemilik dan dimasukkan §3 + larangan §12: tautan
+  layanan tanpa kesan promosi (bingkai pengalaman "biasanya
+  sebagai salah satu [peran] di Indonesia, kami ...", contoh
+  lulus/gagal dari paragraf Top 10 e-commerce, sapuan tier 1+2
+  33 paragraf); kompetitor tidak ditaut di mana pun termasuk
+  Referensi/News (kasus seedbacklink); referensi hanya situs
+  resmi dan otoritas, berita umum hanya petunjuk primer;
+  arsitektur paket pilar/Top 10/statistik + News pendukung long
+  tail nyata, rantai kluster → News kita → sumber
+  resmi/otoritas.
 - 28 Des 2026 — Bahasa manusia ke pembaca dikunci pemilik
   ("Catatan news bertanggal, itu janggal.. Gunakan bahasa manusia
   saja", kasus statistik Tokopedia). Sapuan seluruh /stat:
