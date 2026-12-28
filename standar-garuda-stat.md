@@ -478,15 +478,40 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
     menghaluskan bingkai.
 - **Data kompetitor tidak digunakan sama sekali; kompetitor tidak
   ditaut; referensi hanya resmi dan otoritas (pemilik, 28 Desember
-  2026 malam, ditajami 23:07 WIB).** Pemilik: "Saya tidak mau anda
-  menautkan ke kompetitor.. seedbacklink itu kompetitor", lalu
-  "Sumber referensi, hanya dari situs resmi dan otoritas", lalu
-  penajamannya: "Jangan gunakan data seedbacklink".
+  2026 malam, ditajami 23:07 WIB; diperluas 29 Desember 2026
+  00:12–00:13 WIB).** Pemilik: "Saya tidak mau anda menautkan ke
+  kompetitor.. seedbacklink itu kompetitor", lalu "Sumber
+  referensi, hanya dari situs resmi dan otoritas", lalu
+  penajamannya: "Jangan gunakan data seedbacklink", lalu
+  "Bersihkan seedbacklink dari arsip juga" dan "Bukan hanya
+  seedbacklink. Seluruh situs kompetitor juga ya".
   - **Data kompetitor TIDAK digunakan sama sekali di /stat** —
-    bukan hanya tidak ditaut. Kompetitor = agensi/penyedia jasa
-    SEO/backlink dan vendor sejenis yang menjual jasa sama
-    (contoh seedbacklink). Uji: klik bisa berakhir membeli jasa
-    sama dari orang lain = kompetitor. Angka, peringkat, daftar,
+    bukan hanya tidak ditaut, dan **termasuk arsip edisi beku**
+    (Desember 2026, 2025, 2024, semua bahasa) serta PDF/CSV/embed
+    turunannya. Arsip yang dibersihkan tetap label edisi dan
+    tanggal terbitnya, ditambah catatan koreksi singkat
+    berbahasa manusia — arsip tidak berubah diam-diam.
+  - **Definisi kompetitor terkunci:** situs Indonesia niche
+    digital marketing; agensi/penyedia jasa sejenis (SEO,
+    backlink, web, iklan); vendor hosting/domain Indonesia;
+    marketplace jasa/direktori agensi; media niche digital
+    marketing yang bermonetisasi jasa/kursus/afiliasi. Uji:
+    klik bisa berakhir membeli jasa sama dari orang lain =
+    kompetitor. Contoh jelas: seedbacklink, backlinkku.id,
+    penjual backlink Indonesia lain, marketplace jasa, agensi
+    digital Indonesia yang datanya dikutip.
+  - **Bukan kompetitor:** sumber resmi global, penyedia data
+    murni, produk resmi, pemerintah, universitas, media umum.
+    Penyedia data/vendor alat yang juga menjual layanan
+    pemasaran adalah wilayah abu-abu: jangan dihapus diam-diam
+    dan jangan dipertahankan diam-diam — daftarkan domain,
+    jumlah halaman, contoh pemakaian, dan rekomendasi vonis
+    per domain untuk keputusan pemilik. Nama yang sudah
+    disetujui pemilik sebagai fokus News (DataReportal, We Are
+    Social, NapoleonCat) tetap boleh jadi fokus News; tautan
+    referensi ke vendor abu-abu di luar fokus itu tetap tunduk
+    aturan referensi hanya resmi/otoritas.
+  - Angka, peringkat, daftar,
     tabel, dan grafik dari kompetitor tidak boleh tampil di
     halaman /stat dalam peran apa pun: bukan headline, bukan
     pendamping/pelengkap, bukan pembanding, bukan pengisi tabel,
@@ -1405,6 +1430,14 @@ humor boleh, menutupi masalah tidak.
   pembaca; paragraf pengamatan nyata bukan tempelan), relevansi
   mendahului bingkai, nol tautan layanan hasil benar, pemeriksa
   terpisah memvonis relevansi terpisah dari kesan promosi.
+- 29 Des 2026 00:12–00:13 WIB — Perluasan pemilik "Bersihkan
+  seedbacklink dari arsip juga" dan "Bukan hanya seedbacklink.
+  Seluruh situs kompetitor juga ya": larangan data/tautan
+  kompetitor berlaku seluruh situs kompetitor termasuk arsip
+  edisi beku dan PDF/CSV turunannya; definisi kompetitor
+  terkunci + uji klik ditulis di §3; arsip yang dibersihkan
+  wajib catatan koreksi singkat; vendor data/alat abu-abu
+  didaftarkan untuk vonis pemilik, tidak dihapus diam-diam.
 - 28 Des 2026 23:07 WIB — Penajaman pemilik "Jangan gunakan data
   seedbacklink": data kompetitor jasa (uji klik bisa berakhir
   membeli jasa sama) tidak digunakan sama sekali di /stat, bukan
