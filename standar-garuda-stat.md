@@ -475,6 +475,26 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
     pembaca berita itu, dan paragrafnya tempelan untuk menampung
     tautan. Bingkai pengalamannya benar, relevansinya gagal —
     hasil benarnya nol tautan layanan di News itu.
+  - **Rotasi peran layanan menurut relevansi topik (pemilik,
+    29 Desember 2026 10:03 WIB: "Mengapa tautan semua ke layanan
+    konsultan SEO? Kita punya beberapa layanan?").** Konsultan SEO
+    BUKAN peran bawaan. Topik halaman menentukan peran dan halaman
+    layanan: pencarian/SEO umum dan visibilitas jawaban AI ke jasa
+    SEO (/jasa-seo/); konsultan SEO (/jasa-seo/konsultan/) hanya
+    bila konteksnya konsultasi/strategi (peta kanal, daftar
+    pertimbangan pembeli); backlink/link building ke hub /backlink/
+    dan guest post ke /guest-post/ di titik ketertarikan;
+    website/WordPress/CMS/domain ke jasa web (/jasa-web/) atau web
+    developer (/web-developer/), keamanan/pembaruan ke maintenance
+    (/maintenance/), portal berita ke /jasa-web/portal-berita/;
+    konten/copywriting/video ke jasa penulis (/content-writer/);
+    iklan Meta/segmentasi audiens ke jasa iklan Facebook Ads,
+    iklan pencarian/CPC ke jasa iklan Google Ads. Platform iklan
+    halaman harus cocok dengan layanan iklannya (halaman TikTok/
+    YouTube bukan Facebook Ads). Halaman tanpa relevansi layanan
+    tetap nol tautan. Audit distribusi per tujuan dilakukan tiap
+    sapuan tautan layanan; satu peran mendominasi tanpa alasan
+    topik adalah temuan QC.
   - **Anchor peran menunjuk halaman peran itu sendiri** bila ada
     (konsultan SEO → /jasa-seo/konsultan/, bukan /jasa-seo/ umum);
     anchor tidak boleh memakai fokus keyword halaman sendiri
