@@ -76,6 +76,10 @@ Pemilik mengajar gayanya 2026-12-24, soal batin: kata pemukul berakar tradisi, l
 - Variasi di atas contoh, bukan templat wajib. Penulis membuat penyampaian sendiri selama dua gerakannya utuh: pemukul tradisi dulu, bedah Neurolism sesudahnya. Satu pemukul tradisi per artikel biasanya cukup; menumpuknya mengubah artikel jadi ceramah budaya.
 - Paragraf pemukul tradisi tunduk pada kerajinan pasal 4a: pendek, acak penempatannya, maksimal satu Anda, boleh berdiri sendiri sebagai pemukul satu-dua kalimat.
 
+## 3d. Posisi Neurolism adalah arahan penulis, bukan sisipan wajib
+
+Pemilik menegaskan 2026-12-31: kalimat "Neurolism adalah brand yang mewakili konsep Neuroplastis Spiritual System" adalah penjelasan pemilik kepada penulis agar paham memposisikan diri, bukan kalimat wajib yang ditempatkan di artikel. Dilarang menyisipkan definisi brand/konsep itu, dan variannya ("Neurolism mewakili konsep...", "Neurolism adalah singkatan dari..."), ke artikel atau halaman yang konteksnya tidak sedang membahas Neurolism itu sendiri. Pendalaman Neurolism tetap hadir lewat cara membaca topiknya — kondisi emosi dan mental, sistem saraf, pengulangan, entitas — tanpa pengumuman brand. Definisi brand hanya sah di tempat yang memang memperkenalkan Neurolism, seperti seksi khusus identitas di landing buku. Uji sebelum terbit: bila kalimat definisi brand dicabut dan paragraf tetap mengalir, kalimat itu sisipan dan harus dicabut.
+
 ## 4. Struktur mengikuti pikiran, bukan template
 
 - H2 seperlunya, mengikuti alur pikiran pemilik. Judul H2 berupa vonis atau pertanyaan yang menampar, bukan label generik "Pengertian", "Manfaat", "Cara Kerja", "Kesimpulan" berurutan.
