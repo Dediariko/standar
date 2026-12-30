@@ -1131,7 +1131,8 @@ di akhir tahun.
   edisi tahun itu: halaman arsip online + PDF komprehensif, banner arsip,
   kanonis sendiri, judul/meta/hero memuat kata kunci + tahun arsip, dan
   tautan "Arsip online ↗" tampil di kartu edisi halaman hidup tepat di
-  dekat tautan edisi PDF. Contoh yang sudah live: arsip Desember 2026.
+  dekat tautan edisi PDF sesudah arsipnya terbit tahun berikutnya
+  (aturan rilis di bawah).
   - Sesudah dibekukan, arsip tahun itu **tidak diperbarui lagi**
     mengikuti data baru; data baru masuk halaman hidup, yang lanjut ke
     tahun berikutnya dengan judul/meta/hero tahun baru.
@@ -1144,6 +1145,14 @@ di akhir tahun.
     menarget intent terbaru/tahun berjalan, arsip menarget intent
     tahunnya ("… 2026", "… 2025", "dari tahun ke tahun") dan tertaut
     dari halaman hidup.
+### Arsip online terbit setelah berganti tahun (pemilik, 2026-12-31)
+
+Arsip online edisi satu tahun terbit setelah statistik berganti tahun, agar tidak menjadi suplemen duplikat konten halaman hidupnya. Tidak ada suplemen konten: arsip online yang terbit adalah tahun-tahun sebelumnya saja.
+
+Rilisnya bertahap, bukan serentak 1 Januari. Pada Januari halaman hidup diganti data dan judul tahun baru dulu per kluster; arsip tahun sebelumnya kluster itu terbit sesudah halaman hidupnya terbukti tahun baru, dalam batch mingguan Januari–Februari mengikuti kesiapan data tahun baru tiap kluster. Arsip diberi tanggal terbit tahun rilisnya sesuai jadwal batch, isi potret Desember tahun edisi dibekukan apa adanya. Kartu arsip online dan PDF edisi muncul di halaman hidup sesudah arsipnya terbit; sebelum itu halaman hidup tidak menaut arsip yang belum terbit. Kluster yang data tahun barunya belum ada arsipnya tetap terjadwal pada batch berikutnya, tidak dipaksa terbit. Sebelum batch mingguan terbit, halaman hidup kluster batch itu diperiksa sudah tahun baru; bila belum, jadwal arsipnya digeser ke batch berikutnya.
+
+Pola pertama: 125 arsip edisi 2026 dijadwalkan delapan batch Senin 4 Januari–22 Februari 2027 (browser/OS, mesin pencari/pesan, media sosial, AI, e-commerce/musik, keuangan digital Indonesia, internet/masyarakat Indonesia, marketing/SEO/payung). Tema menyembunyikan kartu edisi yang arsipnya belum terbit dan melepas tautan badan ke arsip terjadwal sampai arsipnya terbit.
+
 - **Edisi dua tahun sebelumnya** dibuat dari data tahun itu yang
   terverifikasi sumber primer. Bila data tahun lama tidak ada/tidak bisa
   diverifikasi, jangan mengarang — catat kekosongannya di laporan.
