@@ -495,6 +495,46 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
     tetap nol tautan. Audit distribusi per tujuan dilakukan tiap
     sapuan tautan layanan; satu peran mendominasi tanpa alasan
     topik adalah temuan QC.
+  - **Dua keluarga bingkai + bank ide (pemilik, 30 Desember 2026
+    23:34–23:37 WIB).** Pemicunya paragraf keputusan statistik
+    Messenger: "Kami menjalankan jasa iklan Facebook Ads dari
+    segmen usia dan minat yang terukur" — pemilik: "Mengapa masih
+    terkesan promosi?" Klaim menjalankan jasa langsung dilarang
+    ("Kami menjalankan/mengerjakan [jasa] ...", "We run/deliver/
+    manage ...", "Pengujian itu bagian dari jasa ... yang kami
+    kerjakan"). Subjek kalimatnya data, pekerjaan mengukur, atau
+    observasi — bukan klaim menjual jasa. Tautan pada frasa
+    layanan/pekerjaan yang relevan. Dua keluarga dipakai
+    bergantian sesuai topik halaman, kata divariasikan per
+    konteks, jangan satu templat seragam:
+    1. "Kami di Garuda Website biasanya menggunakan data ini
+       untuk [pekerjaan relevan]. Data ini berguna sebagai
+       [manfaat konkret dari konteks halaman]." Contoh lulus
+       (live statistik Messenger): "Kami di Garuda Website
+       biasanya menggunakan data ini untuk layanan kampanye
+       iklan kami. Data ini berguna sebagai pembanding ukuran segmen
+       Messenger sebelum anggaran kampanye dibagi."
+    2. "Sebagai perusahaan yang menyediakan layanan [layanan
+       relevan], kami dapat mengukur [hal yang diukur dari data
+       halaman] dan menyusun strategi berdasarkan data ini."
+    Bank ide bingkai, dipakai bergiliran disesuaikan topik,
+    subjek data/pekerjaan/observasi: (1) data sebagai alat ukur
+    awal sebelum keputusan; (2) angka ini yang kami buka pertama
+    saat klien bertanya pasar; (3) dari data ini terlihat segmen
+    yang layak dikejar dan yang dibiarkan; (4) angka ini
+    mengubah cara kami menyusun prioritas; (5) di lapangan angka
+    sebesar ini sering menipu bila basisnya tidak dibaca; (6)
+    data ini kami pakai membandingkan janji platform dengan
+    jangkauan nyata; (7) keputusan anggaran biasanya mulai dari
+    tabel ini bukan dari tebakan; (8) angka ini penanda kapan
+    strategi harus digeser; (9) kami membaca data ini bersama
+    data penjualan klien sebelum menyentuh kampanye; (10) tabel
+    ini yang memisahkan audiens besar dari audiens yang membeli.
+    Anchor layanan eksplisit tetap ada — "layanan kami",
+    "layanan kampanye iklan kami", "kampanye iklan bagi klien"
+    (EN "our ... services") — yang dijaga bingkai kalimatnya:
+    data/pekerjaan mengukur, kontekstual, alami, tidak terkesan
+    promosi (pemilik, 30 Desember 2026 23:42–23:43 WIB).
   - **Anchor peran menunjuk halaman peran itu sendiri** bila ada
     (konsultan SEO → /jasa-seo/konsultan/, bukan /jasa-seo/ umum);
     anchor tidak boleh memakai fokus keyword halaman sendiri
