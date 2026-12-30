@@ -495,6 +495,31 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
     tetap nol tautan. Audit distribusi per tujuan dilakukan tiap
     sapuan tautan layanan; satu peran mendominasi tanpa alasan
     topik adalah temuan QC.
+  - **Peta topik ke layanan terkunci sebelum menulis (pemilik,
+    31 Desember 2026 03:30 WIB).** Pemicunya News We Are Social
+    media sosial beranchor "penyedia jasa SEO" — pemilik: "Media
+    sosial tidak relevan dengan jasa SEO. Tapi relevan dengan
+    layanan ads." Pasangan topik-peran-destinasi diputuskan dan
+    ditulis di brief tiap artikel SEBELUM menulis, bukan dipilih
+    saat paragraf keputusan ditulis: media sosial/segmentasi
+    audiens/jangkauan iklan ke layanan iklan (Meta ke Facebook
+    Ads, pencarian/CPC ke Google Ads, platform halaman cocok
+    layanan iklannya); pencarian/SEO/visibilitas jawaban AI ke
+    jasa SEO; website/WordPress/CMS/domain ke jasa web atau web
+    developer; konten/copywriting/video ke content writer;
+    backlink/link building ke backlink, guest post ke guest
+    post; strategi/konsultasi/peta kanal ke konsultan SEO;
+    keamanan/pembaruan ke maintenance; portal berita ke portal
+    berita. Topik di luar peta atau tanpa pasangan relevan = nol
+    tautan layanan. Brief wajib menyebut tiga hal: topik
+    halaman, peran layanan, destinasi persisnya. Pemeriksa wajib
+    memvonis pasangan topik-peran-destinasi itu eksplisit per
+    artikel dan MENGGAGALKAN pasangan yang salah walau bingkai
+    kalimatnya alami dan tidak promosi — alami tidak menutupi
+    salah peran. Audit distribusi peran dilakukan per topik tiap
+    sapuan: tabel topik x peran x destinasi, peran yang muncul
+    di topik bukan wilayahnya adalah temuan QC walau jumlahnya
+    satu.
   - **Dua keluarga bingkai + bank ide (pemilik, 30 Desember 2026
     23:34–23:37 WIB).** Pemicunya paragraf keputusan statistik
     Messenger: "Kami menjalankan jasa iklan Facebook Ads dari
@@ -546,7 +571,9 @@ di GitHub pada hari yang sama, lalu ringkasannya dishare ke ruangan Garuda
     titiknya titik ketertarikan pembaca, paragrafnya pengamatan
     nyata bukan tempelan; (2) **kesan promosi** bingkainya.
     Lulus kesan promosi tidak menutupi gagal relevansi, dan
-    sebaliknya. Satu paragraf gagal salah satunya = gagal;
+    sebaliknya; pasangan topik-peran-destinasi dari peta terkunci
+    di atas divonis eksplisit dan salah pasangan menggagalkan
+    walau bingkainya alami. Satu paragraf gagal salah satunya = gagal;
     perbaiki dulu — gagal relevansi diperbaiki dengan menghapus
     tautan/paragrafnya (nol tautan layanan hasil benar), bukan
     menghaluskan bingkai.
